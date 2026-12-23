@@ -1,0 +1,203 @@
+{
+  "viewport": {
+    "vw": 1440,
+    "vh": 1024,
+    "scrollW": 1440,
+    "scrollH": 1024,
+    "rootH": 900
+  },
+  "tokens": {
+    "bodyBg": "rgb(14, 13, 12)",
+    "bodyColor": "rgb(243, 240, 234)",
+    "bodyFont": "Manrope, \"Noto Sans SC\", -apple-system, \"system-ui\", sans-serif",
+    "bodyFs": "16px",
+    "rootBg": "rgb(14, 13, 12)",
+    "h1Text": "德国站空气净化器市场洞察",
+    "h1Font": "Manrope, sans-serif",
+    "h1Fs": "16px",
+    "sidebarBg": "rgb(22, 20, 18)",
+    "sidebarW": 256,
+    "primaryBtnBg": null
+  },
+  "sidebar": {
+    "itemCount": 13,
+    "items": [
+      {
+        "text": "新任务 ⌘N",
+        "h": 27,
+        "bg": "rgba(0, 0, 0, 0)",
+        "cls": "flex items-center justify-between px-md py-xs rounded-control text-dark-muted hover:bg-dark-overlay font-body text-body-sm"
+      },
+      {
+        "text": "搜索 ⌘K",
+        "h": 27,
+        "bg": "rgba(0, 0, 0, 0)",
+        "cls": "flex items-center justify-between px-md py-xs rounded-control text-dark-muted hover:bg-dark-overlay font-body text-body-sm"
+      },
+      {
+        "text": "工作流",
+        "h": 27,
+        "bg": "rgba(0, 0, 0, 0)",
+        "cls": "flex items-center gap-sm px-md py-xs rounded-control text-dark-muted hover:bg-dark-overlay font-body text-body-sm"
+      },
+      {
+        "text": "进行中 6",
+        "h": 27,
+        "bg": "rgba(0, 0, 0, 0)",
+        "cls": "flex items-center justify-between px-md py-xs rounded-control text-dark-muted hover:bg-dark-overlay font-body text-body-sm"
+      },
+      {
+        "text": "收件 9",
+        "h": 27,
+        "bg": "rgba(0, 0, 0, 0)",
+        "cls": "flex items-center justify-between px-md py-xs rounded-control text-dark-muted hover:bg-dark-overlay font-body text-body-sm"
+      },
+      {
+        "text": "成果",
+        "h": 27,
+        "bg": "rgba(0, 0, 0, 0)",
+        "cls": "flex items-center gap-sm px-md py-xs rounded-control text-dark-muted hover:bg-dark-overlay font-body text-body-sm"
+      },
+      {
+        "text": "专家",
+        "h": 27,
+        "bg": "rgba(0, 0, 0, 0)",
+        "cls": "flex items-center gap-sm px-md py-xs rounded-control text-dark-muted hover:bg-dark-overlay font-body text-body-sm"
+      },
+      {
+        "text": "知识中心",
+        "h": 27,
+        "bg": "rgba(0, 0, 0, 0)",
+        "cls": "flex items-center gap-sm px-md py-xs rounded-control text-dark-muted hover:bg-dark-overlay font-body text-body-sm"
+      },
+      {
+        "text": "扩展",
+        "h": 27,
+        "bg": "rgba(0, 0, 0, 0)",
+        "cls": "flex items-center gap-sm px-md py-xs rounded-control text-dark-muted hover:bg-dark-overlay font-body text-body-sm"
+      },
+      {
+        "text": "自动化",
+        "h": 27,
+        "bg": "rgba(0, 0, 0, 0)",
+        "cls": "flex items-center gap-sm px-md py-xs rounded-control text-dark-muted hover:bg-dark-overlay font-body text-body-sm"
+      },
+      {
+        "text": "全部任务",
+        "h": 25,
+        "bg": "rgb(43, 39, 34)",
+        "cls": "px-md py-xs rounded-control bg-dark-overlay text-dark-ink font-caption text-caption-sm truncate"
+      },
+      {
+        "text": "德国站 Listing 批量发布与同步",
+        "h": 25,
+        "bg": "rgb(43, 39, 34)",
+        "cls": "px-md py-xs rounded-control bg-dark-overlay text-dark-ink font-caption text-caption-sm truncate"
+      },
+      {
+        "text": "吸奶器主图合规审核",
+        "h": 25,
+        "bg": "rgba(0, 0, 0, 0)",
+        "cls": "px-md py-xs rounded-control text-dark-muted hover:bg-dark-overlay font-caption text-caption-sm truncate"
+      }
+    ],
+    "activeHighlights": [
+      {
+        "text": "全部任务",
+        "bg": "rgb(43, 39, 34)",
+        "cls": "px-md py-xs rounded-control bg-dark-overlay text-dark-ink font-caption text-caption-sm truncate"
+      },
+      {
+        "text": "德国站 Listing 批量发布与同步",
+        "bg": "rgb(43, 39, 34)",
+        "cls": "px-md py-xs rounded-control bg-dark-overlay text-dark-ink font-caption text-caption-sm truncate"
+      }
+    ],
+    "leftBorderBars": 0,
+    "workflowHasRedDot": false,
+    "accountEntry": null
+  },
+  "zone0": {
+    "present": false,
+    "readyText": false,
+    "hasBell": false,
+    "topbarHeight": null
+  },
+  "buttons": {
+    "total": 3,
+    "wrappedButtons": 0,
+    "flattenedButtons": 3,
+    "sample": [
+      {
+        "text": "定位来源 引用 1",
+        "w": 103.3,
+        "h": 18.6,
+        "fs": "12px",
+        "lh": "16.8px",
+        "textBoxTrim": "trim-both",
+        "bg": "rgba(34, 31, 27, 0.6)",
+        "radius": "6px",
+        "whiteSpace": "normal",
+        "top": 124,
+        "left": 944
+      },
+      {
+        "text": "定位来源 引用 2",
+        "w": 103.3,
+        "h": 18.6,
+        "fs": "12px",
+        "lh": "16.8px",
+        "textBoxTrim": "trim-both",
+        "bg": "rgba(34, 31, 27, 0.6)",
+        "radius": "6px",
+        "whiteSpace": "normal",
+        "top": 268,
+        "left": 944
+      },
+      {
+        "text": "定位冲突来源 引用 3",
+        "w": 127.6,
+        "h": 18.6,
+        "fs": "12px",
+        "lh": "16.8px",
+        "textBoxTrim": "trim-both",
+        "bg": "rgba(34, 31, 27, 0.6)",
+        "radius": "6px",
+        "whiteSpace": "normal",
+        "top": 523,
+        "left": 919
+      }
+    ]
+  },
+  "footerSymmetry": [
+    {
+      "pt": "12px",
+      "pb": "0px",
+      "parentPb": "12px",
+      "parentPt": "12px",
+      "text": "李 账号与设置 本期已用 1,180 credits"
+    },
+    {
+      "pt": "8px",
+      "pb": "0px",
+      "parentPb": "16px",
+      "parentPt": "16px",
+      "text": "来源 A · 2026 Q3 行业简报 报告称 H14 因风阻较大导致低档风量下"
+    }
+  ],
+  "switches": [],
+  "pressedChips": [],
+  "drawerInfo": null,
+  "redlines": {
+    "opacityAbuse": 0,
+    "boxInBox": 0,
+    "solidPrimarySpanBadges": 0
+  },
+  "visibleText": "Sage\n新任务\n⌘N\n搜索\n⌘K\n工作\n工作流\n进行中\n6\n收件\n9\n成果\n资源\n专家\n知识中心\n扩展\n自动化\n工作区\n全部任务\n德国站 Listing 批量发布与同步\n吸奶器主图合规审核\n李\n账号与设置\n本期已用 1,180 credits\n德国站空气净化器市场洞察\n深色 · 证据隔离\n点击洞察引用标签，右侧材料自动定位高亮\n望\n望野\n主责 · 市场洞察\n14:42\n高置信 · 多渠道交叉印证\n定位来源 引用 1\n夜间静音档位 (≤24 dB) 是德国卧室场景核心决策点\n\n在 Amazon.de Top 10 竞品的 1,420 条高赞评论与 Stiftung Warentest 评测中，睡眠模式噪音均排在购买考量前 2 位。\n\n少量案例支撑 · N=4\n定位来源 引用 2\n替换滤芯订阅折扣可提升首年复购\n\n目前仅在 4 个独立站公开案例中观测到 15% 订阅折扣带来复购提升，建议先小流量 A/B 验证。\n\n⚠️ 经验推测 · 尚无实证抓取支撑\n引用 9 · 视窗外 · 查看原文档\n银色拉丝外观可能在慕尼黑高端家居渠道溢价更高\n\n此条为模型基于品类趋势的纯推测，知识库中未检索到对应的区域销售对比数据。\n\n来源结论冲突 · 双栏对照\n定位冲突来源 引用 3\n德国站 HEPA H13 与 H14 滤网退货率结论冲突\n来源 A · 2026 Q3 行业简报\n\n报告称 H14 因风阻较大导致低档风量下降，退货率高出 H13 约 3.1%。\n\n来源 B · 竞品店铺后台导出\n\n竞品近 90 天后台数据显示 H14 退货率 (1.8%) 反而低于 H13 (2.4%)。\n\n参考来源材料\n已加载 3 份\n命中原文段落\n引用 1\nAmazon.de 评论摘要\n\n“Schlafmodus mit 22 dB kaum hörbar — 68% 的五星评价重点提及夜间静音表现。”\n\n引用 2\nDTC 案例库 (N=4)\n\n“4 家欧洲小家电独立站上线自动订阅 85 折后，12 个月滤芯复购率提升 11%–16%。”\n\n引用 3\n冲突抓取对照\n\n“2026 Q3 简报样本含工业商用机，而店铺导出仅为家用桌面款，口径未对齐。”",
+  "id": "node_7755926201400737356",
+  "title": "App端 · 98-S3 深色 · 市场洞察证据分级与来源高亮",
+  "declaredViewport": {
+    "width": 1440,
+    "height": 1024
+  }
+}

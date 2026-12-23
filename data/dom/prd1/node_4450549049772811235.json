@@ -1,0 +1,119 @@
+{
+  "viewport": {
+    "vw": 1440,
+    "vh": 2220,
+    "scrollW": 1440,
+    "scrollH": 2220,
+    "rootH": 444
+  },
+  "tokens": {
+    "bodyBg": "rgb(251, 250, 247)",
+    "bodyColor": "rgb(17, 17, 17)",
+    "bodyFont": "Manrope, \"Noto Sans SC\", -apple-system, \"system-ui\", sans-serif",
+    "bodyFs": "16px",
+    "rootBg": "rgb(255, 255, 255)",
+    "h1Text": "选择计费账户",
+    "h1Font": "Manrope, sans-serif",
+    "h1Fs": "28px",
+    "sidebarBg": null,
+    "sidebarW": null,
+    "primaryBtnBg": "rgb(17, 17, 17)"
+  },
+  "sidebar": {
+    "itemCount": 0,
+    "items": [],
+    "activeHighlights": [],
+    "leftBorderBars": 0,
+    "workflowHasRedDot": false,
+    "accountEntry": null
+  },
+  "zone0": {
+    "present": false,
+    "readyText": false,
+    "hasBell": false,
+    "topbarHeight": null
+  },
+  "buttons": {
+    "total": 4,
+    "wrappedButtons": 0,
+    "flattenedButtons": 0,
+    "sample": [
+      {
+        "text": "众妙之门 · 企业 成员 可用 860 credits 优先扣席",
+        "w": 574,
+        "h": 79.8,
+        "fs": "16px",
+        "lh": "24px",
+        "textBoxTrim": "trim-both",
+        "bg": "rgb(244, 240, 232)",
+        "radius": "14px",
+        "whiteSpace": "normal",
+        "top": 379,
+        "left": 433
+      },
+      {
+        "text": "众妙之门欧洲站 · 企业 计费管理员 可用 4,200 cred",
+        "w": 574,
+        "h": 79.8,
+        "fs": "16px",
+        "lh": "24px",
+        "textBoxTrim": "trim-both",
+        "bg": "rgb(255, 255, 255)",
+        "radius": "14px",
+        "whiteSpace": "normal",
+        "top": 470,
+        "left": 433
+      },
+      {
+        "text": "稍后",
+        "w": 60,
+        "h": 32,
+        "fs": "13px",
+        "lh": "20px",
+        "textBoxTrim": "trim-both",
+        "bg": "rgb(255, 255, 255)",
+        "radius": "6px",
+        "whiteSpace": "normal",
+        "top": 607,
+        "left": 433
+      },
+      {
+        "text": "继续",
+        "w": 74,
+        "h": 32,
+        "fs": "13px",
+        "lh": "20px",
+        "textBoxTrim": "trim-both",
+        "bg": "rgb(17, 17, 17)",
+        "radius": "6px",
+        "whiteSpace": "normal",
+        "top": 607,
+        "left": 933
+      }
+    ]
+  },
+  "footerSymmetry": [
+    {
+      "pt": "32px",
+      "pb": "0px",
+      "parentPb": "32px",
+      "parentPt": "32px",
+      "text": "稍后 继续"
+    }
+  ],
+  "switches": [],
+  "pressedChips": [],
+  "drawerInfo": null,
+  "redlines": {
+    "opacityAbuse": 0,
+    "boxInBox": 2,
+    "solidPrimarySpanBadges": 0
+  },
+  "visibleText": "Sage\nSage Credits\n选择计费账户\n\n选择这次在 Sage Store 用哪个账户付费\n\n众妙之门 · 企业\n成员\n可用 860 credits\n\n优先扣席位 credits，超出后从企业共享 credits 扣（本期共享已用 120 / 500）\n\n众妙之门欧洲站 · 企业\n计费管理员\n可用 4,200 credits\n\n从企业共享 credits 扣\n\n稍后\n继续",
+  "id": "node_4450549049772811235",
+  "title": "App端 · DS1-A3 首次计费账户选择引导",
+  "declaredViewport": {
+    "width": 1440,
+    "height": 2220
+  }
+}

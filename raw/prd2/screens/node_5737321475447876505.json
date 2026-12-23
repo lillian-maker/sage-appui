@@ -1,0 +1,19 @@
+{
+  "id": "node_5737321475447876505",
+  "title": "App端 · 25 侧栏账号浮层与菜单",
+  "width": 1440,
+  "height": 900,
+  "deviceType": "DESKTOP",
+  "screenType": "DESIGN",
+  "sourceUri": "screens/app-sidebar-account-menu/index.html",
+  "canvasPosition": {
+    "x": 10800,
+    "y": 260,
+    "width": 1440,
+    "height": 900
+  },
+  "htmlCode": {
+    "mimeType": "text/html",
+    "name": "projects/11167952065278097692/files/node_5737321475447876505"
+  }
+}

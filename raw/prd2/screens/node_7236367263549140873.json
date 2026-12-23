@@ -1,0 +1,19 @@
+{
+  "id": "node_7236367263549140873",
+  "title": "App端 · T05 动态字号 › 超大号 (x-large 13–34px)",
+  "width": 1440,
+  "height": 900,
+  "deviceType": "DESKTOP",
+  "screenType": "DESIGN",
+  "sourceUri": "screens/app-dynamic-type-xlarge/index.html",
+  "canvasPosition": {
+    "x": 12600,
+    "y": 29100,
+    "width": 1440,
+    "height": 900
+  },
+  "htmlCode": {
+    "mimeType": "text/html",
+    "name": "projects/11167952065278097692/files/node_7236367263549140873"
+  }
+}

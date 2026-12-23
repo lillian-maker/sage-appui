@@ -1,0 +1,378 @@
+{
+  "viewport": {
+    "vw": 1440,
+    "vh": 900,
+    "scrollW": 1440,
+    "scrollH": 900,
+    "rootH": 900
+  },
+  "tokens": {
+    "bodyBg": "rgb(251, 250, 247)",
+    "bodyColor": "rgb(17, 17, 17)",
+    "bodyFont": "Manrope, \"Noto Sans SC\", -apple-system, \"system-ui\", sans-serif",
+    "bodyFs": "16px",
+    "rootBg": "rgb(251, 250, 247)",
+    "h1Text": "多端登录与权限安全",
+    "h1Font": "Manrope, sans-serif",
+    "h1Fs": "20px",
+    "sidebarBg": "rgb(243, 240, 234)",
+    "sidebarW": 256,
+    "primaryBtnBg": "rgb(17, 17, 17)"
+  },
+  "sidebar": {
+    "itemCount": 14,
+    "items": [
+      {
+        "text": "新任务 ⌘N",
+        "h": 27,
+        "bg": "rgba(0, 0, 0, 0)",
+        "cls": "flex items-center justify-between px-md py-xs rounded-control text-muted hover:bg-overlay font-body text-body-sm"
+      },
+      {
+        "text": "搜索 ⌘K",
+        "h": 27,
+        "bg": "rgba(0, 0, 0, 0)",
+        "cls": "flex items-center justify-between px-md py-xs rounded-control text-muted hover:bg-overlay font-body text-body-sm"
+      },
+      {
+        "text": "工作流",
+        "h": 27,
+        "bg": "rgba(0, 0, 0, 0)",
+        "cls": "flex items-center gap-sm px-md py-xs rounded-control text-muted hover:bg-overlay font-body text-body-sm"
+      },
+      {
+        "text": "进行中 6",
+        "h": 27,
+        "bg": "rgba(0, 0, 0, 0)",
+        "cls": "flex items-center justify-between px-md py-xs rounded-control text-muted hover:bg-overlay font-body text-body-sm"
+      },
+      {
+        "text": "收件 9",
+        "h": 27,
+        "bg": "rgba(0, 0, 0, 0)",
+        "cls": "flex items-center justify-between px-md py-xs rounded-control text-muted hover:bg-overlay font-body text-body-sm"
+      },
+      {
+        "text": "成果",
+        "h": 27,
+        "bg": "rgba(0, 0, 0, 0)",
+        "cls": "flex items-center gap-sm px-md py-xs rounded-control text-muted hover:bg-overlay font-body text-body-sm"
+      },
+      {
+        "text": "专家",
+        "h": 27,
+        "bg": "rgba(0, 0, 0, 0)",
+        "cls": "flex items-center gap-sm px-md py-xs rounded-control text-muted hover:bg-overlay font-body text-body-sm"
+      },
+      {
+        "text": "知识中心",
+        "h": 27,
+        "bg": "rgba(0, 0, 0, 0)",
+        "cls": "flex items-center gap-sm px-md py-xs rounded-control text-muted hover:bg-overlay font-body text-body-sm"
+      },
+      {
+        "text": "扩展",
+        "h": 27,
+        "bg": "rgba(0, 0, 0, 0)",
+        "cls": "flex items-center gap-sm px-md py-xs rounded-control text-muted hover:bg-overlay font-body text-body-sm"
+      },
+      {
+        "text": "自动化",
+        "h": 27,
+        "bg": "rgba(0, 0, 0, 0)",
+        "cls": "flex items-center gap-sm px-md py-xs rounded-control text-muted hover:bg-overlay font-body text-body-sm"
+      },
+      {
+        "text": "全部任务",
+        "h": 27,
+        "bg": "rgba(0, 0, 0, 0)",
+        "cls": "px-md py-xs rounded-control text-muted hover:bg-overlay font-body text-body-sm"
+      },
+      {
+        "text": "德国站 Listing 批量发布与同步",
+        "h": 25,
+        "bg": "rgba(0, 0, 0, 0)",
+        "cls": "px-md py-xs rounded-control text-muted hover:bg-overlay font-caption text-caption-sm truncate"
+      },
+      {
+        "text": "吸奶器主图合规审核",
+        "h": 25,
+        "bg": "rgba(0, 0, 0, 0)",
+        "cls": "px-md py-xs rounded-control text-muted hover:bg-overlay font-caption text-caption-sm truncate"
+      },
+      {
+        "text": "L 账户与设置 本期已用 1,180 credits",
+        "h": 53,
+        "bg": "rgb(236, 232, 224)",
+        "cls": "w-full pt-md border-t border-border-tertiary flex items-center gap-sm px-sm py-xs rounded-control bg-overlay hover:bg-raised text-left transition-colors"
+      }
+    ],
+    "activeHighlights": [
+      {
+        "text": "搜索 ⌘K",
+        "bg": "rgba(0, 0, 0, 0)",
+        "cls": "flex items-center justify-between px-md py-xs rounded-control text-muted hover:bg-overlay font-body text-body-sm"
+      },
+      {
+        "text": "工作流",
+        "bg": "rgba(0, 0, 0, 0)",
+        "cls": "flex items-center gap-sm px-md py-xs rounded-control text-muted hover:bg-overlay font-body text-body-sm"
+      },
+      {
+        "text": "进行中 6",
+        "bg": "rgba(0, 0, 0, 0)",
+        "cls": "flex items-center justify-between px-md py-xs rounded-control text-muted hover:bg-overlay font-body text-body-sm"
+      },
+      {
+        "text": "收件 9",
+        "bg": "rgba(0, 0, 0, 0)",
+        "cls": "flex items-center justify-between px-md py-xs rounded-control text-muted hover:bg-overlay font-body text-body-sm"
+      },
+      {
+        "text": "成果",
+        "bg": "rgba(0, 0, 0, 0)",
+        "cls": "flex items-center gap-sm px-md py-xs rounded-control text-muted hover:bg-overlay font-body text-body-sm"
+      },
+      {
+        "text": "专家",
+        "bg": "rgba(0, 0, 0, 0)",
+        "cls": "flex items-center gap-sm px-md py-xs rounded-control text-muted hover:bg-overlay font-body text-body-sm"
+      },
+      {
+        "text": "知识中心",
+        "bg": "rgba(0, 0, 0, 0)",
+        "cls": "flex items-center gap-sm px-md py-xs rounded-control text-muted hover:bg-overlay font-body text-body-sm"
+      },
+      {
+        "text": "扩展",
+        "bg": "rgba(0, 0, 0, 0)",
+        "cls": "flex items-center gap-sm px-md py-xs rounded-control text-muted hover:bg-overlay font-body text-body-sm"
+      },
+      {
+        "text": "自动化",
+        "bg": "rgba(0, 0, 0, 0)",
+        "cls": "flex items-center gap-sm px-md py-xs rounded-control text-muted hover:bg-overlay font-body text-body-sm"
+      },
+      {
+        "text": "全部任务",
+        "bg": "rgba(0, 0, 0, 0)",
+        "cls": "px-md py-xs rounded-control text-muted hover:bg-overlay font-body text-body-sm"
+      },
+      {
+        "text": "德国站 Listing 批量发布与同步",
+        "bg": "rgba(0, 0, 0, 0)",
+        "cls": "px-md py-xs rounded-control text-muted hover:bg-overlay font-caption text-caption-sm truncate"
+      },
+      {
+        "text": "吸奶器主图合规审核",
+        "bg": "rgba(0, 0, 0, 0)",
+        "cls": "px-md py-xs rounded-control text-muted hover:bg-overlay font-caption text-caption-sm truncate"
+      },
+      {
+        "text": "L 账户与设置 本期已用 1,180 credits",
+        "bg": "rgb(236, 232, 224)",
+        "cls": "w-full pt-md border-t border-border-tertiary flex items-center gap-sm px-sm py-xs rounded-control bg-overlay hover:bg-raised text-left transition-colors"
+      }
+    ],
+    "leftBorderBars": 0,
+    "workflowHasRedDot": false,
+    "accountEntry": {
+      "tag": "BUTTON",
+      "type": "button",
+      "ariaHaspopup": "menu",
+      "text": "L 账户与设置 本期已用 1,180 credits",
+      "avatarText": "L",
+      "height": 53
+    }
+  },
+  "zone0": {
+    "present": false,
+    "readyText": false,
+    "hasBell": false,
+    "topbarHeight": null
+  },
+  "buttons": {
+    "total": 9,
+    "wrappedButtons": 1,
+    "flattenedButtons": 0,
+    "sample": [
+      {
+        "text": "L 账户与设置 本期已用 1,180 credits",
+        "w": 231,
+        "h": 52.6,
+        "fs": "16px",
+        "lh": "24px",
+        "textBoxTrim": "trim-both",
+        "bg": "rgb(236, 232, 224)",
+        "radius": "6px",
+        "whiteSpace": "normal",
+        "top": 835,
+        "left": 12
+      },
+      {
+        "text": "退出登录",
+        "w": 78,
+        "h": 32,
+        "fs": "13px",
+        "lh": "18.85px",
+        "textBoxTrim": "trim-both",
+        "bg": "rgb(255, 255, 255)",
+        "radius": "6px",
+        "whiteSpace": "nowrap",
+        "top": 248,
+        "left": 1151
+      },
+      {
+        "text": "退出登录",
+        "w": 78,
+        "h": 32,
+        "fs": "13px",
+        "lh": "18.85px",
+        "textBoxTrim": "trim-both",
+        "bg": "rgb(255, 255, 255)",
+        "radius": "6px",
+        "whiteSpace": "nowrap",
+        "top": 315,
+        "left": 1151
+      },
+      {
+        "text": "查看归属回执",
+        "w": 104,
+        "h": 32,
+        "fs": "13px",
+        "lh": "18.85px",
+        "textBoxTrim": "trim-both",
+        "bg": "rgb(255, 255, 255)",
+        "radius": "6px",
+        "whiteSpace": "nowrap",
+        "top": 426,
+        "left": 1026
+      },
+      {
+        "text": "迁移数据根",
+        "w": 91,
+        "h": 32,
+        "fs": "13px",
+        "lh": "18.85px",
+        "textBoxTrim": "trim-both",
+        "bg": "rgb(255, 255, 255)",
+        "radius": "6px",
+        "whiteSpace": "nowrap",
+        "top": 426,
+        "left": 1138
+      },
+      {
+        "text": "",
+        "w": 36,
+        "h": 22,
+        "fs": "16px",
+        "lh": "24px",
+        "textBoxTrim": "trim-both",
+        "bg": "rgb(17, 17, 17)",
+        "radius": "999px",
+        "whiteSpace": "normal",
+        "top": 652,
+        "left": 1193
+      },
+      {
+        "text": "",
+        "w": 36,
+        "h": 22,
+        "fs": "16px",
+        "lh": "24px",
+        "textBoxTrim": "trim-both",
+        "bg": "rgb(17, 17, 17)",
+        "radius": "999px",
+        "whiteSpace": "normal",
+        "top": 717,
+        "left": 1193
+      },
+      {
+        "text": "",
+        "w": 36,
+        "h": 22,
+        "fs": "16px",
+        "lh": "24px",
+        "textBoxTrim": "trim-both",
+        "bg": "rgb(236, 232, 224)",
+        "radius": "999px",
+        "whiteSpace": "normal",
+        "top": 781,
+        "left": 1193
+      },
+      {
+        "text": "退出全部其他设备",
+        "w": 130,
+        "h": 32,
+        "fs": "13px",
+        "lh": "18.85px",
+        "textBoxTrim": "trim-both",
+        "bg": "rgb(255, 255, 255)",
+        "radius": "6px",
+        "whiteSpace": "nowrap",
+        "top": 892,
+        "left": 1099
+      }
+    ]
+  },
+  "footerSymmetry": [
+    {
+      "pt": "12px",
+      "pb": "4px",
+      "parentPb": "12px",
+      "parentPt": "12px",
+      "text": "L 账户与设置 本期已用 1,180 credits"
+    },
+    {
+      "pt": "0px",
+      "pb": "0px",
+      "parentPb": "16px",
+      "parentPt": "16px",
+      "text": ""
+    },
+    {
+      "pt": "12px",
+      "pb": "12px",
+      "parentPb": "24px",
+      "parentPt": "24px",
+      "text": "数据目录归属凭证封印与钥匙串解封 系统钥匙串加密保护 · 校验通过 当前数据目录"
+    }
+  ],
+  "switches": [
+    {
+      "w": 36,
+      "h": 22,
+      "border": "1px",
+      "knobW": 14,
+      "knobH": 14
+    },
+    {
+      "w": 36,
+      "h": 22,
+      "border": "1px",
+      "knobW": 14,
+      "knobH": 14
+    },
+    {
+      "w": 36,
+      "h": 22,
+      "border": "1px",
+      "knobW": 14,
+      "knobH": 14
+    }
+  ],
+  "pressedChips": [],
+  "drawerInfo": null,
+  "redlines": {
+    "opacityAbuse": 0,
+    "boxInBox": 0,
+    "solidPrimarySpanBadges": 0
+  },
+  "visibleText": "Sage\n新任务\n⌘N\n搜索\n⌘K\n工作\n工作流\n进行中\n6\n收件\n9\n成果\n资源\n专家\n知识中心\n扩展\n自动化\n工作区\n全部任务\n德国站 Listing 批量发布与同步\n吸奶器主图合规审核\nL\n账户与设置\n本期已用 1,180 credits\n设置\n个人资料\n外观与语言\n通知\n记忆\n快捷键\n模型\n扩展\n安全\n企业管理\n帮助与诊断\n多端登录与权限安全\n\n管理已登录的桌面与移动设备、高风险操作二次确认及本地会话保护\n\n已登录设备\n共 3 台设备\nMacBook Pro 14\" · macOS 15.2\n当前设备\n上海 · 今天 05:20 活跃 · Sage Desktop 2.7\niPhone 16 Pro · Sage App 2.7\n上海 · 昨天 21:42 活跃 · 支持收件审批推送\n退出登录\nMac Studio · 办公室工作站\n杭州 · 12月6日 19:15 活跃\n退出登录\n数据根归属与安全启动门控\n0600 已封印\n查看归属回执\n迁移数据根\n数据目录归属凭证封印与钥匙串解封\n系统钥匙串加密保护 · 校验通过\n当前数据目录已绑定本机硬件凭证与当前企业账户；跨账户或异常权限访问将被安全门控拦截并留存审计记录。\n高风险操作与会话保护\n外部发布与付费动作需 Touch ID 复核\n包含发送对外邮件、变更账单限额与授权新连接器\n新设备登录即时提醒\n有新终端验证登录时向手机端推送确认通知\n闲置 15 分钟后自动锁定桌面端\n锁定期间自动化规则仍在后台按计划执行\n下线其他全部设备\n\n立即吊销除当前 MacBook Pro 外的所有会话凭证，需要重新扫码登录。\n\n退出全部其他设备",
+  "id": "node_4616004870074594912",
+  "title": "App端 · 69 多端登录与权限安全设置",
+  "declaredViewport": {
+    "width": 1440,
+    "height": 900
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "id": "node_596384768125251580",
+  "title": "App端 · A08e 工作流三件交付、样本三档与律衡复核门禁页（用户情绪分析）",
+  "width": 1440,
+  "height": 900,
+  "deviceType": "DESKTOP",
+  "screenType": "DESIGN",
+  "sourceUri": "screens/app-session-sentiment-delivery/index.html",
+  "canvasPosition": {
+    "x": 3600,
+    "y": 49233,
+    "width": 1440,
+    "height": 900
+  },
+  "htmlCode": {
+    "mimeType": "text/html",
+    "name": "projects/14193097608986504913/files/node_596384768125251580"
+  }
+}

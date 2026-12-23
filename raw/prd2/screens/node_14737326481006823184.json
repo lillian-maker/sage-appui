@@ -1,0 +1,19 @@
+{
+  "id": "node_14737326481006823184",
+  "title": "App端 · 26 全局搜索",
+  "width": 1440,
+  "height": 1024,
+  "deviceType": "DESKTOP",
+  "screenType": "DESIGN",
+  "sourceUri": "screens/app-global-search/index.html",
+  "canvasPosition": {
+    "x": 1800,
+    "y": 8548,
+    "width": 1440,
+    "height": 1024
+  },
+  "htmlCode": {
+    "mimeType": "text/html",
+    "name": "projects/11167952065278097692/files/node_14737326481006823184"
+  }
+}

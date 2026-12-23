@@ -1,0 +1,369 @@
+{
+  "viewport": {
+    "vw": 1440,
+    "vh": 900,
+    "scrollW": 1440,
+    "scrollH": 900,
+    "rootH": 900
+  },
+  "tokens": {
+    "bodyBg": "rgb(251, 250, 247)",
+    "bodyColor": "rgb(17, 17, 17)",
+    "bodyFont": "Manrope, \"Noto Sans SC\", -apple-system, \"system-ui\", sans-serif",
+    "bodyFs": "16px",
+    "rootBg": "rgb(251, 250, 247)",
+    "h1Text": "连接配置与授权反馈",
+    "h1Font": "Manrope, sans-serif",
+    "h1Fs": "20px",
+    "sidebarBg": "rgb(243, 240, 234)",
+    "sidebarW": 256,
+    "primaryBtnBg": "rgb(17, 17, 17)"
+  },
+  "sidebar": {
+    "itemCount": 12,
+    "items": [
+      {
+        "text": "新任务 ⌘N",
+        "h": 27,
+        "bg": "rgba(0, 0, 0, 0)",
+        "cls": "flex items-center justify-between px-md py-xs rounded-control text-muted hover:bg-overlay font-body text-body-sm"
+      },
+      {
+        "text": "搜索 ⌘K",
+        "h": 27,
+        "bg": "rgba(0, 0, 0, 0)",
+        "cls": "flex items-center justify-between px-md py-xs rounded-control text-muted hover:bg-overlay font-body text-body-sm"
+      },
+      {
+        "text": "工作流",
+        "h": 27,
+        "bg": "rgba(0, 0, 0, 0)",
+        "cls": "flex items-center gap-sm px-md py-xs rounded-control text-muted hover:bg-overlay font-body text-body-sm"
+      },
+      {
+        "text": "进行中 6",
+        "h": 27,
+        "bg": "rgba(0, 0, 0, 0)",
+        "cls": "flex items-center justify-between px-md py-xs rounded-control text-muted hover:bg-overlay font-body text-body-sm"
+      },
+      {
+        "text": "收件 9",
+        "h": 27,
+        "bg": "rgba(0, 0, 0, 0)",
+        "cls": "flex items-center justify-between px-md py-xs rounded-control text-muted hover:bg-overlay font-body text-body-sm"
+      },
+      {
+        "text": "成果",
+        "h": 27,
+        "bg": "rgba(0, 0, 0, 0)",
+        "cls": "flex items-center gap-sm px-md py-xs rounded-control text-muted hover:bg-overlay font-body text-body-sm"
+      },
+      {
+        "text": "专家",
+        "h": 27,
+        "bg": "rgba(0, 0, 0, 0)",
+        "cls": "flex items-center gap-sm px-md py-xs rounded-control text-muted hover:bg-overlay font-body text-body-sm"
+      },
+      {
+        "text": "知识中心",
+        "h": 27,
+        "bg": "rgba(0, 0, 0, 0)",
+        "cls": "flex items-center gap-sm px-md py-xs rounded-control text-muted hover:bg-overlay font-body text-body-sm"
+      },
+      {
+        "text": "扩展",
+        "h": 27,
+        "bg": "rgb(236, 232, 224)",
+        "cls": "flex items-center gap-sm px-md py-xs rounded-control bg-overlay text-ink font-body text-body-sm"
+      },
+      {
+        "text": "自动化",
+        "h": 27,
+        "bg": "rgba(0, 0, 0, 0)",
+        "cls": "flex items-center gap-sm px-md py-xs rounded-control text-muted hover:bg-overlay font-body text-body-sm"
+      },
+      {
+        "text": "全部任务",
+        "h": 25,
+        "bg": "rgba(0, 0, 0, 0)",
+        "cls": "px-md py-xs rounded-control text-muted hover:bg-overlay font-caption text-caption-sm truncate"
+      },
+      {
+        "text": "德国站 Listing 批量发布与同步",
+        "h": 25,
+        "bg": "rgba(0, 0, 0, 0)",
+        "cls": "px-md py-xs rounded-control text-muted hover:bg-overlay font-caption text-caption-sm truncate"
+      }
+    ],
+    "activeHighlights": [
+      {
+        "text": "搜索 ⌘K",
+        "bg": "rgba(0, 0, 0, 0)",
+        "cls": "flex items-center justify-between px-md py-xs rounded-control text-muted hover:bg-overlay font-body text-body-sm"
+      },
+      {
+        "text": "工作流",
+        "bg": "rgba(0, 0, 0, 0)",
+        "cls": "flex items-center gap-sm px-md py-xs rounded-control text-muted hover:bg-overlay font-body text-body-sm"
+      },
+      {
+        "text": "进行中 6",
+        "bg": "rgba(0, 0, 0, 0)",
+        "cls": "flex items-center justify-between px-md py-xs rounded-control text-muted hover:bg-overlay font-body text-body-sm"
+      },
+      {
+        "text": "收件 9",
+        "bg": "rgba(0, 0, 0, 0)",
+        "cls": "flex items-center justify-between px-md py-xs rounded-control text-muted hover:bg-overlay font-body text-body-sm"
+      },
+      {
+        "text": "成果",
+        "bg": "rgba(0, 0, 0, 0)",
+        "cls": "flex items-center gap-sm px-md py-xs rounded-control text-muted hover:bg-overlay font-body text-body-sm"
+      },
+      {
+        "text": "专家",
+        "bg": "rgba(0, 0, 0, 0)",
+        "cls": "flex items-center gap-sm px-md py-xs rounded-control text-muted hover:bg-overlay font-body text-body-sm"
+      },
+      {
+        "text": "知识中心",
+        "bg": "rgba(0, 0, 0, 0)",
+        "cls": "flex items-center gap-sm px-md py-xs rounded-control text-muted hover:bg-overlay font-body text-body-sm"
+      },
+      {
+        "text": "扩展",
+        "bg": "rgb(236, 232, 224)",
+        "cls": "flex items-center gap-sm px-md py-xs rounded-control bg-overlay text-ink font-body text-body-sm"
+      },
+      {
+        "text": "自动化",
+        "bg": "rgba(0, 0, 0, 0)",
+        "cls": "flex items-center gap-sm px-md py-xs rounded-control text-muted hover:bg-overlay font-body text-body-sm"
+      },
+      {
+        "text": "全部任务",
+        "bg": "rgba(0, 0, 0, 0)",
+        "cls": "px-md py-xs rounded-control text-muted hover:bg-overlay font-caption text-caption-sm truncate"
+      },
+      {
+        "text": "德国站 Listing 批量发布与同步",
+        "bg": "rgba(0, 0, 0, 0)",
+        "cls": "px-md py-xs rounded-control text-muted hover:bg-overlay font-caption text-caption-sm truncate"
+      }
+    ],
+    "leftBorderBars": 0,
+    "workflowHasRedDot": false,
+    "accountEntry": {
+      "tag": "BUTTON",
+      "type": "button",
+      "ariaHaspopup": "menu",
+      "text": "L 账户与设置 本期已用 1,180 credits",
+      "avatarText": "L",
+      "height": 44
+    }
+  },
+  "zone0": {
+    "present": false,
+    "readyText": false,
+    "hasBell": false,
+    "topbarHeight": null
+  },
+  "buttons": {
+    "total": 9,
+    "wrappedButtons": 2,
+    "flattenedButtons": 0,
+    "sample": [
+      {
+        "text": "L 账户与设置 本期已用 1,180 credits",
+        "w": 231,
+        "h": 44,
+        "fs": "16px",
+        "lh": "24px",
+        "textBoxTrim": "trim-both",
+        "bg": "rgba(0, 0, 0, 0)",
+        "radius": "6px",
+        "whiteSpace": "normal",
+        "top": 844,
+        "left": 12
+      },
+      {
+        "text": "返回连接器",
+        "w": 91,
+        "h": 32,
+        "fs": "13px",
+        "lh": "18.85px",
+        "textBoxTrim": "trim-both",
+        "bg": "rgb(255, 255, 255)",
+        "radius": "6px",
+        "whiteSpace": "nowrap",
+        "top": 23,
+        "left": 288
+      },
+      {
+        "text": "编辑已有连接",
+        "w": 104,
+        "h": 32,
+        "fs": "13px",
+        "lh": "18.85px",
+        "textBoxTrim": "trim-both",
+        "bg": "rgb(244, 240, 232)",
+        "radius": "6px",
+        "whiteSpace": "nowrap",
+        "top": 23,
+        "left": 1218
+      },
+      {
+        "text": "添加连接",
+        "w": 78,
+        "h": 32,
+        "fs": "13px",
+        "lh": "18.85px",
+        "textBoxTrim": "trim-both",
+        "bg": "rgb(255, 255, 255)",
+        "radius": "6px",
+        "whiteSpace": "nowrap",
+        "top": 23,
+        "left": 1330
+      },
+      {
+        "text": "仅测试连接",
+        "w": 91,
+        "h": 32,
+        "fs": "13px",
+        "lh": "18.85px",
+        "textBoxTrim": "trim-both",
+        "bg": "rgb(255, 255, 255)",
+        "radius": "6px",
+        "whiteSpace": "nowrap",
+        "top": 584,
+        "left": 313
+      },
+      {
+        "text": "保存配置",
+        "w": 78,
+        "h": 32,
+        "fs": "13px",
+        "lh": "18.85px",
+        "textBoxTrim": "trim-both",
+        "bg": "rgb(255, 255, 255)",
+        "radius": "6px",
+        "whiteSpace": "nowrap",
+        "top": 584,
+        "left": 705
+      },
+      {
+        "text": "保存并重新授权",
+        "w": 115,
+        "h": 32,
+        "fs": "13px",
+        "lh": "18.85px",
+        "textBoxTrim": "trim-both",
+        "bg": "rgb(17, 17, 17)",
+        "radius": "6px",
+        "whiteSpace": "nowrap",
+        "top": 584,
+        "left": 791
+      },
+      {
+        "text": "核对结果",
+        "w": 72.5,
+        "h": 32,
+        "fs": "12px",
+        "lh": "16.8px",
+        "textBoxTrim": "trim-both",
+        "bg": "rgb(17, 17, 17)",
+        "radius": "6px",
+        "whiteSpace": "nowrap",
+        "top": 524,
+        "left": 994
+      },
+      {
+        "text": "仅重试此步",
+        "w": 86.6,
+        "h": 32,
+        "fs": "12px",
+        "lh": "16.8px",
+        "textBoxTrim": "trim-both",
+        "bg": "rgb(255, 255, 255)",
+        "radius": "6px",
+        "whiteSpace": "nowrap",
+        "top": 524,
+        "left": 1075
+      }
+    ]
+  },
+  "footerSymmetry": [
+    {
+      "pt": "12px",
+      "pb": "0px",
+      "parentPb": "12px",
+      "parentPt": "12px",
+      "text": "L 账户与设置 本期已用 1,180 credits"
+    },
+    {
+      "pt": "12px",
+      "pb": "12px",
+      "parentPb": "24px",
+      "parentPt": "24px",
+      "text": "变更目标服务或授权账号会影响已关联的知识库 当前连接已关联 2 个外部知识库；若"
+    },
+    {
+      "pt": "12px",
+      "pb": "12px",
+      "parentPb": "24px",
+      "parentPt": "24px",
+      "text": "同时登记为外部知识库（可选） 仅当该连接提供文档或知识空间查询时勾选；纯业务工具"
+    },
+    {
+      "pt": "24px",
+      "pb": "0px",
+      "parentPb": "24px",
+      "parentPt": "24px",
+      "text": "仅测试连接 保存配置 保存并重新授权"
+    },
+    {
+      "pt": "12px",
+      "pb": "12px",
+      "parentPb": "0px",
+      "parentPt": "0px",
+      "text": "步骤 1 · 测试连接 测试通过 · 刚刚 探测仅返回前 50 项工具与资源（已"
+    },
+    {
+      "pt": "12px",
+      "pb": "12px",
+      "parentPb": "0px",
+      "parentPt": "0px",
+      "text": "步骤 2 · 保存配置 配置已保存 · 待重启生效 新配置已写入本地，重启服务后"
+    },
+    {
+      "pt": "12px",
+      "pb": "12px",
+      "parentPb": "0px",
+      "parentPt": "0px",
+      "text": "步骤 3 · 授权验证 授权完成 · 1 分钟前 已验证账号：华东运营企业版 ·"
+    },
+    {
+      "pt": "12px",
+      "pb": "12px",
+      "parentPb": "0px",
+      "parentPt": "0px",
+      "text": "步骤 4 · 登记外部知识库 结果待核对 · 2 分钟前 请求超时，暂未确认是否"
+    }
+  ],
+  "switches": [],
+  "pressedChips": [],
+  "drawerInfo": null,
+  "redlines": {
+    "opacityAbuse": 0,
+    "boxInBox": 0,
+    "solidPrimarySpanBadges": 0
+  },
+  "visibleText": "Sage\n新任务\n⌘N\n搜索\n⌘K\n工作\n工作流\n进行中\n6\n收件\n9\n成果\n资源\n专家\n知识中心\n扩展\n自动化\n工作区\n全部任务\n德国站 Listing 批量发布与同步\nL\n账户与设置\n本期已用 1,180 credits\n返回连接器\n连接配置与授权反馈\n编辑已有连接：飞书 · 华东运营团队（保留草稿，不会重复创建实例）\n编辑已有连接\n添加连接\n1. 基本信息与目标服务\n显示名称 ≠ 执行目标\n变更目标服务或授权账号会影响已关联的知识库\n当前连接已关联 2 个外部知识库；若切换企业租户或服务地址，原有文档范围可能失效并需要重新绑定。\n显示名称（用于区分多店铺/多实例）\n目标服务地址（标准工具连接 / 接口连接 / IM 执行目标）\n授权方式\n网页授权登录（推荐 · 可识别账号/组织）\n应用凭证（已配置，修改时重新输入）\n凭证仅安全保存，不在界面或诊断中明文回显。\n权限档位\n只读（推荐 · 仅查询店铺与报表）\n只读 / 写草稿（高危发布仍需逐次审批）\n支持随时在连接器详情抽屉中「断开并撤销授权」。\n同时登记为外部知识库（可选）\n仅当该连接提供文档或知识空间查询时勾选；纯业务工具型连接无需登记为知识库。\n仅测试连接\n保存配置\n保存并重新授权\n2. 分步执行与状态反馈\n部分结果待核对\n步骤 1 · 测试连接\n测试通过 · 刚刚\n探测仅返回前 50 项工具与资源（已截断，完整清单以实际授权后为准）。\n步骤 2 · 保存配置\n配置已保存 · 待重启生效\n新配置已写入本地，重启服务后切换生效；当前不代表已立即可用。\n步骤 3 · 授权验证\n授权完成 · 1 分钟前\n已验证账号：华东运营企业版 · 可访问空间权限已确认。\n步骤 4 · 登记外部知识库\n结果待核对 · 2 分钟前\n请求超时，暂未确认是否已完成登记。已保留当前草稿，请先核对结果，避免重复创建。\n核对结果\n仅重试此步",
+  "id": "node_18254295588583364292",
+  "title": "App端 · A18b 连接配置、授权与分步反馈",
+  "declaredViewport": {
+    "width": 1440,
+    "height": 900
+  }
+}

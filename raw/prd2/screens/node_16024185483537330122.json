@@ -1,0 +1,19 @@
+{
+  "id": "node_16024185483537330122",
+  "title": "App端 · 98-E1 深色 · 工作流详情抽屉（展开全部）",
+  "width": 1440,
+  "height": 900,
+  "deviceType": "DESKTOP",
+  "screenType": "DESIGN",
+  "sourceUri": "screens/app-dark-workflow-detail-expanded/index.html",
+  "canvasPosition": {
+    "x": 12600,
+    "y": 2628,
+    "width": 1440,
+    "height": 900
+  },
+  "htmlCode": {
+    "mimeType": "text/html",
+    "name": "projects/11167952065278097692/files/node_16024185483537330122"
+  }
+}

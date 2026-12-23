@@ -1,0 +1,106 @@
+{
+  "viewport": {
+    "vw": 1440,
+    "vh": 1024,
+    "scrollW": 1440,
+    "scrollH": 1024,
+    "rootH": 497
+  },
+  "tokens": {
+    "bodyBg": "rgb(251, 250, 247)",
+    "bodyColor": "rgb(17, 17, 17)",
+    "bodyFont": "Manrope, \"Noto Sans SC\", -apple-system, \"system-ui\", sans-serif",
+    "bodyFs": "16px",
+    "rootBg": "rgb(255, 255, 255)",
+    "h1Text": "登录 Sage",
+    "h1Font": "Manrope, sans-serif",
+    "h1Fs": "28px",
+    "sidebarBg": null,
+    "sidebarW": null,
+    "primaryBtnBg": "rgb(17, 17, 17)"
+  },
+  "sidebar": {
+    "itemCount": 0,
+    "items": [],
+    "activeHighlights": [],
+    "leftBorderBars": 0,
+    "workflowHasRedDot": false,
+    "accountEntry": null
+  },
+  "zone0": {
+    "present": false,
+    "readyText": false,
+    "hasBell": false,
+    "topbarHeight": null
+  },
+  "buttons": {
+    "total": 3,
+    "wrappedButtons": 0,
+    "flattenedButtons": 0,
+    "sample": [
+      {
+        "text": "使用 Sage 账号登录",
+        "w": 374,
+        "h": 32,
+        "fs": "13px",
+        "lh": "18.85px",
+        "textBoxTrim": "trim-both",
+        "bg": "rgb(255, 255, 255)",
+        "radius": "6px",
+        "whiteSpace": "nowrap",
+        "top": 352,
+        "left": 533
+      },
+      {
+        "text": "使用企业 SSO 继续",
+        "w": 374,
+        "h": 32,
+        "fs": "13px",
+        "lh": "18.85px",
+        "textBoxTrim": "trim-both",
+        "bg": "rgb(255, 255, 255)",
+        "radius": "6px",
+        "whiteSpace": "nowrap",
+        "top": 392,
+        "left": 533
+      },
+      {
+        "text": "发送登录验证码",
+        "w": 374,
+        "h": 32,
+        "fs": "13px",
+        "lh": "18.85px",
+        "textBoxTrim": "trim-both",
+        "bg": "rgb(17, 17, 17)",
+        "radius": "6px",
+        "whiteSpace": "nowrap",
+        "top": 559,
+        "left": 533
+      }
+    ]
+  },
+  "footerSymmetry": [
+    {
+      "pt": "12px",
+      "pb": "0px",
+      "parentPb": "32px",
+      "parentPt": "32px",
+      "text": "继续即表示同意《服务条款》与《隐私政策》。 想先体验？以本机试用身份进入（数据只"
+    }
+  ],
+  "switches": [],
+  "pressedChips": [],
+  "drawerInfo": null,
+  "redlines": {
+    "opacityAbuse": 0,
+    "boxInBox": 0,
+    "solidPrimarySpanBadges": 0
+  },
+  "visibleText": "登录 Sage\n\n出海品牌的 AI 数字同事与多专家协作工作台\n\n使用 Sage 账号登录\n使用企业 SSO 继续\n或使用邮箱\n工作邮箱\n发送登录验证码\n\n继续即表示同意《服务条款》与《隐私政策》。\n\n想先体验？以本机试用身份进入（数据只保存在本机）",
+  "id": "node_6413448376676810961",
+  "title": "App端 · 01 登录",
+  "declaredViewport": {
+    "width": 1440,
+    "height": 1024
+  }
+}

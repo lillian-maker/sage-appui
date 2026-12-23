@@ -1,0 +1,19 @@
+{
+  "id": "node_17750512257068555225",
+  "title": "App端 · 80 设置 › 企业额度分配",
+  "width": 1440,
+  "height": 900,
+  "deviceType": "DESKTOP",
+  "screenType": "DESIGN",
+  "sourceUri": "screens/app-settings-enterprise-quota/index.html",
+  "canvasPosition": {
+    "x": 10800,
+    "y": 43131,
+    "width": 1440,
+    "height": 900
+  },
+  "htmlCode": {
+    "mimeType": "text/html",
+    "name": "projects/14193097608986504913/files/node_17750512257068555225"
+  }
+}

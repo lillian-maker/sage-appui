@@ -1,0 +1,363 @@
+{
+  "viewport": {
+    "vw": 1440,
+    "vh": 1024,
+    "scrollW": 1440,
+    "scrollH": 1024,
+    "rootH": 900
+  },
+  "tokens": {
+    "bodyBg": "rgb(14, 13, 12)",
+    "bodyColor": "rgb(243, 240, 234)",
+    "bodyFont": "Manrope, \"Noto Sans SC\", sans-serif",
+    "bodyFs": "16px",
+    "rootBg": "rgb(14, 13, 12)",
+    "h1Text": "个人资料与账户",
+    "h1Font": "Manrope, \"Noto Sans SC\", sans-serif",
+    "h1Fs": "20px",
+    "sidebarBg": "rgb(22, 20, 18)",
+    "sidebarW": 256,
+    "primaryBtnBg": "rgb(243, 240, 234)"
+  },
+  "sidebar": {
+    "itemCount": 14,
+    "items": [
+      {
+        "text": "新任务 ⌘N",
+        "h": 27,
+        "bg": "rgba(0, 0, 0, 0)",
+        "cls": "flex items-center justify-between px-md py-xs rounded-control text-muted hover:bg-overlay hover:text-ink font-body text-body-sm"
+      },
+      {
+        "text": "搜索 ⌘K",
+        "h": 27,
+        "bg": "rgba(0, 0, 0, 0)",
+        "cls": "flex items-center justify-between px-md py-xs rounded-control text-muted hover:bg-overlay hover:text-ink font-body text-body-sm"
+      },
+      {
+        "text": "工作流",
+        "h": 27,
+        "bg": "rgba(0, 0, 0, 0)",
+        "cls": "flex items-center gap-sm px-md py-xs rounded-control text-muted hover:bg-overlay hover:text-ink font-body text-body-sm"
+      },
+      {
+        "text": "进行中 6",
+        "h": 27,
+        "bg": "rgba(0, 0, 0, 0)",
+        "cls": "flex items-center justify-between px-md py-xs rounded-control text-muted hover:bg-overlay hover:text-ink font-body text-body-sm"
+      },
+      {
+        "text": "收件 9",
+        "h": 27,
+        "bg": "rgba(0, 0, 0, 0)",
+        "cls": "flex items-center justify-between px-md py-xs rounded-control text-muted hover:bg-overlay hover:text-ink font-body text-body-sm"
+      },
+      {
+        "text": "成果",
+        "h": 27,
+        "bg": "rgba(0, 0, 0, 0)",
+        "cls": "flex items-center gap-sm px-md py-xs rounded-control text-muted hover:bg-overlay hover:text-ink font-body text-body-sm"
+      },
+      {
+        "text": "专家",
+        "h": 27,
+        "bg": "rgba(0, 0, 0, 0)",
+        "cls": "flex items-center gap-sm px-md py-xs rounded-control text-muted hover:bg-overlay hover:text-ink font-body text-body-sm"
+      },
+      {
+        "text": "知识中心",
+        "h": 27,
+        "bg": "rgba(0, 0, 0, 0)",
+        "cls": "flex items-center gap-sm px-md py-xs rounded-control text-muted hover:bg-overlay hover:text-ink font-body text-body-sm"
+      },
+      {
+        "text": "扩展",
+        "h": 27,
+        "bg": "rgba(0, 0, 0, 0)",
+        "cls": "flex items-center gap-sm px-md py-xs rounded-control text-muted hover:bg-overlay hover:text-ink font-body text-body-sm"
+      },
+      {
+        "text": "自动化",
+        "h": 27,
+        "bg": "rgba(0, 0, 0, 0)",
+        "cls": "flex items-center gap-sm px-md py-xs rounded-control text-muted hover:bg-overlay hover:text-ink font-body text-body-sm"
+      },
+      {
+        "text": "全部任务",
+        "h": 27,
+        "bg": "rgba(0, 0, 0, 0)",
+        "cls": "px-md py-xs rounded-control text-muted hover:bg-overlay hover:text-ink font-body text-body-sm"
+      },
+      {
+        "text": "德国站 Listing 批量发布与同步",
+        "h": 25,
+        "bg": "rgba(0, 0, 0, 0)",
+        "cls": "px-md py-xs rounded-control text-muted hover:bg-overlay hover:text-ink font-caption text-caption-sm truncate"
+      },
+      {
+        "text": "吸奶器主图合规审核",
+        "h": 25,
+        "bg": "rgba(0, 0, 0, 0)",
+        "cls": "px-md py-xs rounded-control text-muted hover:bg-overlay hover:text-ink font-caption text-caption-sm truncate"
+      },
+      {
+        "text": "L 账户与设置 本期已用 1,180 credits",
+        "h": 44,
+        "bg": "rgb(43, 39, 34)",
+        "cls": "w-full h-11 px-sm rounded-control bg-overlay hover:bg-overlay flex items-center gap-sm text-left transition-colors"
+      }
+    ],
+    "activeHighlights": [
+      {
+        "text": "搜索 ⌘K",
+        "bg": "rgba(0, 0, 0, 0)",
+        "cls": "flex items-center justify-between px-md py-xs rounded-control text-muted hover:bg-overlay hover:text-ink font-body text-body-sm"
+      },
+      {
+        "text": "工作流",
+        "bg": "rgba(0, 0, 0, 0)",
+        "cls": "flex items-center gap-sm px-md py-xs rounded-control text-muted hover:bg-overlay hover:text-ink font-body text-body-sm"
+      },
+      {
+        "text": "进行中 6",
+        "bg": "rgba(0, 0, 0, 0)",
+        "cls": "flex items-center justify-between px-md py-xs rounded-control text-muted hover:bg-overlay hover:text-ink font-body text-body-sm"
+      },
+      {
+        "text": "收件 9",
+        "bg": "rgba(0, 0, 0, 0)",
+        "cls": "flex items-center justify-between px-md py-xs rounded-control text-muted hover:bg-overlay hover:text-ink font-body text-body-sm"
+      },
+      {
+        "text": "成果",
+        "bg": "rgba(0, 0, 0, 0)",
+        "cls": "flex items-center gap-sm px-md py-xs rounded-control text-muted hover:bg-overlay hover:text-ink font-body text-body-sm"
+      },
+      {
+        "text": "专家",
+        "bg": "rgba(0, 0, 0, 0)",
+        "cls": "flex items-center gap-sm px-md py-xs rounded-control text-muted hover:bg-overlay hover:text-ink font-body text-body-sm"
+      },
+      {
+        "text": "知识中心",
+        "bg": "rgba(0, 0, 0, 0)",
+        "cls": "flex items-center gap-sm px-md py-xs rounded-control text-muted hover:bg-overlay hover:text-ink font-body text-body-sm"
+      },
+      {
+        "text": "扩展",
+        "bg": "rgba(0, 0, 0, 0)",
+        "cls": "flex items-center gap-sm px-md py-xs rounded-control text-muted hover:bg-overlay hover:text-ink font-body text-body-sm"
+      },
+      {
+        "text": "自动化",
+        "bg": "rgba(0, 0, 0, 0)",
+        "cls": "flex items-center gap-sm px-md py-xs rounded-control text-muted hover:bg-overlay hover:text-ink font-body text-body-sm"
+      },
+      {
+        "text": "全部任务",
+        "bg": "rgba(0, 0, 0, 0)",
+        "cls": "px-md py-xs rounded-control text-muted hover:bg-overlay hover:text-ink font-body text-body-sm"
+      },
+      {
+        "text": "德国站 Listing 批量发布与同步",
+        "bg": "rgba(0, 0, 0, 0)",
+        "cls": "px-md py-xs rounded-control text-muted hover:bg-overlay hover:text-ink font-caption text-caption-sm truncate"
+      },
+      {
+        "text": "吸奶器主图合规审核",
+        "bg": "rgba(0, 0, 0, 0)",
+        "cls": "px-md py-xs rounded-control text-muted hover:bg-overlay hover:text-ink font-caption text-caption-sm truncate"
+      },
+      {
+        "text": "L 账户与设置 本期已用 1,180 credits",
+        "bg": "rgb(43, 39, 34)",
+        "cls": "w-full h-11 px-sm rounded-control bg-overlay hover:bg-overlay flex items-center gap-sm text-left transition-colors"
+      }
+    ],
+    "leftBorderBars": 0,
+    "workflowHasRedDot": false,
+    "accountEntry": null
+  },
+  "zone0": {
+    "present": false,
+    "readyText": false,
+    "hasBell": false,
+    "topbarHeight": null
+  },
+  "buttons": {
+    "total": 8,
+    "wrappedButtons": 0,
+    "flattenedButtons": 0,
+    "sample": [
+      {
+        "text": "L 账户与设置 本期已用 1,180 credits",
+        "w": 231,
+        "h": 44,
+        "fs": "16px",
+        "lh": "24px",
+        "textBoxTrim": "trim-both",
+        "bg": "rgb(43, 39, 34)",
+        "radius": "6px",
+        "whiteSpace": "normal",
+        "top": 844,
+        "left": 12
+      },
+      {
+        "text": "保存资料",
+        "w": 84,
+        "h": 32,
+        "fs": "13px",
+        "lh": "20px",
+        "textBoxTrim": "trim-both",
+        "bg": "rgb(243, 240, 234)",
+        "radius": "6px",
+        "whiteSpace": "normal",
+        "top": 32,
+        "left": 1170
+      },
+      {
+        "text": "切换账户",
+        "w": 78,
+        "h": 32,
+        "fs": "13px",
+        "lh": "18.85px",
+        "textBoxTrim": "trim-both",
+        "bg": "rgb(34, 31, 27)",
+        "radius": "6px",
+        "whiteSpace": "normal",
+        "top": 147,
+        "left": 1151
+      },
+      {
+        "text": "德国 Amazon.de",
+        "w": 111.3,
+        "h": 17.9,
+        "fs": "11px",
+        "lh": "15.4px",
+        "textBoxTrim": "trim-both",
+        "bg": "rgb(43, 39, 34)",
+        "radius": "999px",
+        "whiteSpace": "normal",
+        "top": 367,
+        "left": 523
+      },
+      {
+        "text": "英国 Amazon.co.uk",
+        "w": 127,
+        "h": 17.9,
+        "fs": "11px",
+        "lh": "15.4px",
+        "textBoxTrim": "trim-both",
+        "bg": "rgb(43, 39, 34)",
+        "radius": "999px",
+        "whiteSpace": "normal",
+        "top": 367,
+        "left": 642
+      },
+      {
+        "text": "法国 Amazon.fr",
+        "w": 106.4,
+        "h": 17.9,
+        "fs": "11px",
+        "lh": "15.4px",
+        "textBoxTrim": "trim-both",
+        "bg": "rgb(34, 31, 27)",
+        "radius": "999px",
+        "whiteSpace": "normal",
+        "top": 367,
+        "left": 777
+      },
+      {
+        "text": "查看用量与账单",
+        "w": 117,
+        "h": 32,
+        "fs": "13px",
+        "lh": "18.85px",
+        "textBoxTrim": "trim-both",
+        "bg": "rgb(26, 24, 21)",
+        "radius": "6px",
+        "whiteSpace": "normal",
+        "top": 447,
+        "left": 1120
+      },
+      {
+        "text": "查看归属回执",
+        "w": 104,
+        "h": 32,
+        "fs": "13px",
+        "lh": "18.85px",
+        "textBoxTrim": "trim-both",
+        "bg": "rgb(34, 31, 27)",
+        "radius": "6px",
+        "whiteSpace": "normal",
+        "top": 536,
+        "left": 1133
+      }
+    ]
+  },
+  "footerSymmetry": [
+    {
+      "pt": "12px",
+      "pb": "0px",
+      "parentPb": "12px",
+      "parentPt": "12px",
+      "text": "L 账户与设置 本期已用 1,180 credits"
+    },
+    {
+      "pt": "0px",
+      "pb": "0px",
+      "parentPb": "16px",
+      "parentPt": "16px",
+      "text": ""
+    },
+    {
+      "pt": "24px",
+      "pb": "24px",
+      "parentPb": "32px",
+      "parentPt": "32px",
+      "text": "L Lillian Li (李明) 企业版管理员 lillian.li@sanb"
+    },
+    {
+      "pt": "24px",
+      "pb": "24px",
+      "parentPb": "32px",
+      "parentPt": "32px",
+      "text": "经营范围与默认业务上下文 岗位职责 默认结算币种 德国 Amazon.de 英国"
+    },
+    {
+      "pt": "16px",
+      "pb": "16px",
+      "parentPb": "32px",
+      "parentPt": "32px",
+      "text": "数据根归属门控与客户端公证 0600 已封印 Sage 0.2.6+ · Des"
+    }
+  ],
+  "switches": [],
+  "pressedChips": [
+    {
+      "text": "德国 Amazon.de",
+      "bg": "rgb(43, 39, 34)",
+      "color": "rgb(243, 240, 234)",
+      "border": "rgb(243, 240, 234)"
+    },
+    {
+      "text": "英国 Amazon.co.uk",
+      "bg": "rgb(43, 39, 34)",
+      "color": "rgb(243, 240, 234)",
+      "border": "rgb(243, 240, 234)"
+    }
+  ],
+  "drawerInfo": null,
+  "redlines": {
+    "opacityAbuse": 0,
+    "boxInBox": 0,
+    "solidPrimarySpanBadges": 0
+  },
+  "visibleText": "Sage\n新任务\n⌘N\n搜索\n⌘K\n工作\n工作流\n进行中\n6\n收件\n9\n成果\n资源\n专家\n知识中心\n扩展\n自动化\n工作区\n全部任务\n德国站 Listing 批量发布与同步\n吸奶器主图合规审核\nL\n账户与设置\n本期已用 1,180 credits\n设置\n个人资料\n用量与账单\n外观与语言\n通知\n记忆\n快捷键\n模型\n工具目录\n安全\n企业成员与角色\n关于 Sage\n个人资料与账户\n\n管理你的登录身份、团队角色与跨境业务经营范围\n\n保存资料\nL\nLillian Li (李明)\n企业版管理员\nlillian.li@sanbao-commerce.com · 所属团队：欧洲增长业务部\n切换账户\n经营范围与默认业务上下文\n岗位职责\n默认结算币种\n德国 Amazon.de\n英国 Amazon.co.uk\n法国 Amazon.fr\n当前套餐\n本期用量：1,180 / 10,000 credits · 账单周期 2026-12-01 至 2026-12-31\n查看用量与账单\n数据根归属门控与客户端公证\n0600 已封印\nSage 0.2.6+ · Desktop 2.7.4\n数据目录归属凭证与系统钥匙串加密保护校验通过 · 已启用已脱敏的拒绝说明与审计原因留痕\n查看归属回执",
+  "id": "node_5934828520312074784",
+  "title": "App端 · 99 深色模式设置 › 个人资料与用量",
+  "declaredViewport": {
+    "width": 1440,
+    "height": 1024
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "project": "Sanbao",
+  "version": "3.0.0",
+  "baseline_commit": "69806403d178b24e13f29b2714c2fe37ace4d4a5",
+  "dsh_pin": "0.2.2-rc.5",
+  "handoff_date": "2026-12-11",
+  "scope": [
+    "Chat UI Output Contracts",
+    "DTO Projection Rules",
+    "Content Review Validation UI",
+    "Commerce Diagnostics Split UI",
+    "Market Insights Evidence Isolation"
+  ]
+}

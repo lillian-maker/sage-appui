@@ -1,0 +1,117 @@
+{
+  "vw": 1440,
+  "vh": 900,
+  "scrollWidth": 1440,
+  "clientWidth": 1440,
+  "scrollHeight": 900,
+  "rootStyle": "fashion-editorial",
+  "rootMode": "light",
+  "rootScale": "standard",
+  "cssRadiusVar": "10px",
+  "canvasBg": "rgb(251, 250, 247)",
+  "sidebar": {
+    "width": 256,
+    "height": 900,
+    "activeRows": [],
+    "activeCount": 0,
+    "wfHasBadge": false,
+    "accountEntry": {
+      "tag": "BUTTON",
+      "type": null,
+      "ariaHaspopup": "dialog",
+      "text": "账 账号与设置 已登录",
+      "avatarText": "账",
+      "height": 44
+    },
+    "navLabels": [
+      "新任务",
+      "搜索",
+      "工作流",
+      "进行中",
+      "收件",
+      "成果",
+      "专家",
+      "知识中心",
+      "扩展",
+      "自动化",
+      "用量"
+    ]
+  },
+  "zone0": {
+    "hasToplineBar": true,
+    "toplineHeight": 42,
+    "toplineTop": 0,
+    "statusText": "已就绪",
+    "statusInPageHeader": false,
+    "bellInPageHeader": false
+  },
+  "btnBuckets": {
+    "total": 13,
+    "h36": 2,
+    "h32": 9,
+    "h28": 1,
+    "flat": 0,
+    "other": 1,
+    "wrapped": 0
+  },
+  "flatSamples": [],
+  "hExamples": [
+    {
+      "txt": "已就绪",
+      "h": 26,
+      "cls": "shell-status"
+    },
+    {
+      "txt": "通知中心",
+      "h": 28,
+      "cls": "icon-button"
+    },
+    {
+      "txt": "返回专家目录",
+      "h": 36,
+      "cls": "text-button"
+    },
+    {
+      "txt": "1. 身份",
+      "h": 32,
+      "cls": "text-button"
+    },
+    {
+      "txt": "2. 职责",
+      "h": 32,
+      "cls": "text-button"
+    },
+    {
+      "txt": "3. 语气",
+      "h": 32,
+      "cls": "text-button"
+    },
+    {
+      "txt": "4. 知识库",
+      "h": 32,
+      "cls": "text-button"
+    },
+    {
+      "txt": "5. 能力组装",
+      "h": 32,
+      "cls": "text-button"
+    }
+  ],
+  "wrappedSamples": [],
+  "dimDisabled": [],
+  "dimVisible": [],
+  "footerChecks": [],
+  "switches": [],
+  "drawer": null,
+  "modal": null,
+  "settingsNav": null,
+  "code": "32",
+  "screenId": "node_12379651102515818588",
+  "label": "新建专家向导",
+  "readyOk": true,
+  "consoleErrors": [],
+  "pageErrors": [],
+  "ghosts": [],
+  "banned": [],
+  "visibleTextLen": 500
+}

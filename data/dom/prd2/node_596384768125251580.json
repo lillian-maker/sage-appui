@@ -1,0 +1,450 @@
+{
+  "viewport": {
+    "vw": 1440,
+    "vh": 1024,
+    "scrollW": 1440,
+    "scrollH": 1024,
+    "rootH": 900
+  },
+  "tokens": {
+    "bodyBg": "rgb(251, 250, 247)",
+    "bodyColor": "rgb(17, 17, 17)",
+    "bodyFont": "Manrope, \"Noto Sans SC\", -apple-system, \"system-ui\", sans-serif",
+    "bodyFs": "16px",
+    "rootBg": "rgb(251, 250, 247)",
+    "h1Text": "电动吸奶器用户情绪分析",
+    "h1Font": "Manrope, sans-serif",
+    "h1Fs": "16px",
+    "sidebarBg": "rgb(243, 240, 234)",
+    "sidebarW": 256,
+    "primaryBtnBg": "rgb(17, 17, 17)"
+  },
+  "sidebar": {
+    "itemCount": 12,
+    "items": [
+      {
+        "text": "新任务 ⌘N",
+        "h": 27,
+        "bg": "rgba(0, 0, 0, 0)",
+        "cls": "flex items-center justify-between px-md py-xs rounded-control text-muted hover:bg-overlay font-body text-body-sm"
+      },
+      {
+        "text": "搜索 ⌘K",
+        "h": 27,
+        "bg": "rgba(0, 0, 0, 0)",
+        "cls": "flex items-center justify-between px-md py-xs rounded-control text-muted hover:bg-overlay font-body text-body-sm"
+      },
+      {
+        "text": "工作流",
+        "h": 27,
+        "bg": "rgba(0, 0, 0, 0)",
+        "cls": "flex items-center gap-sm px-md py-xs rounded-control text-muted hover:bg-overlay font-body text-body-sm"
+      },
+      {
+        "text": "进行中 6",
+        "h": 27,
+        "bg": "rgba(0, 0, 0, 0)",
+        "cls": "flex items-center justify-between px-md py-xs rounded-control text-muted hover:bg-overlay font-body text-body-sm"
+      },
+      {
+        "text": "收件 9",
+        "h": 27,
+        "bg": "rgba(0, 0, 0, 0)",
+        "cls": "flex items-center justify-between px-md py-xs rounded-control text-muted hover:bg-overlay font-body text-body-sm"
+      },
+      {
+        "text": "成果",
+        "h": 27,
+        "bg": "rgba(0, 0, 0, 0)",
+        "cls": "flex items-center gap-sm px-md py-xs rounded-control text-muted hover:bg-overlay font-body text-body-sm"
+      },
+      {
+        "text": "专家",
+        "h": 27,
+        "bg": "rgba(0, 0, 0, 0)",
+        "cls": "flex items-center gap-sm px-md py-xs rounded-control text-muted hover:bg-overlay font-body text-body-sm"
+      },
+      {
+        "text": "知识中心",
+        "h": 27,
+        "bg": "rgba(0, 0, 0, 0)",
+        "cls": "flex items-center gap-sm px-md py-xs rounded-control text-muted hover:bg-overlay font-body text-body-sm"
+      },
+      {
+        "text": "扩展",
+        "h": 27,
+        "bg": "rgba(0, 0, 0, 0)",
+        "cls": "flex items-center gap-sm px-md py-xs rounded-control text-muted hover:bg-overlay font-body text-body-sm"
+      },
+      {
+        "text": "自动化",
+        "h": 27,
+        "bg": "rgba(0, 0, 0, 0)",
+        "cls": "flex items-center gap-sm px-md py-xs rounded-control text-muted hover:bg-overlay font-body text-body-sm"
+      },
+      {
+        "text": "全部任务",
+        "h": 25,
+        "bg": "rgba(0, 0, 0, 0)",
+        "cls": "px-md py-xs rounded-control text-muted hover:bg-overlay font-caption text-caption-sm truncate"
+      },
+      {
+        "text": "电动吸奶器用户情绪分析",
+        "h": 25,
+        "bg": "rgb(236, 232, 224)",
+        "cls": "px-md py-xs rounded-control bg-overlay text-ink font-caption text-caption-sm truncate"
+      }
+    ],
+    "activeHighlights": [
+      {
+        "text": "搜索 ⌘K",
+        "bg": "rgba(0, 0, 0, 0)",
+        "cls": "flex items-center justify-between px-md py-xs rounded-control text-muted hover:bg-overlay font-body text-body-sm"
+      },
+      {
+        "text": "工作流",
+        "bg": "rgba(0, 0, 0, 0)",
+        "cls": "flex items-center gap-sm px-md py-xs rounded-control text-muted hover:bg-overlay font-body text-body-sm"
+      },
+      {
+        "text": "进行中 6",
+        "bg": "rgba(0, 0, 0, 0)",
+        "cls": "flex items-center justify-between px-md py-xs rounded-control text-muted hover:bg-overlay font-body text-body-sm"
+      },
+      {
+        "text": "收件 9",
+        "bg": "rgba(0, 0, 0, 0)",
+        "cls": "flex items-center justify-between px-md py-xs rounded-control text-muted hover:bg-overlay font-body text-body-sm"
+      },
+      {
+        "text": "成果",
+        "bg": "rgba(0, 0, 0, 0)",
+        "cls": "flex items-center gap-sm px-md py-xs rounded-control text-muted hover:bg-overlay font-body text-body-sm"
+      },
+      {
+        "text": "专家",
+        "bg": "rgba(0, 0, 0, 0)",
+        "cls": "flex items-center gap-sm px-md py-xs rounded-control text-muted hover:bg-overlay font-body text-body-sm"
+      },
+      {
+        "text": "知识中心",
+        "bg": "rgba(0, 0, 0, 0)",
+        "cls": "flex items-center gap-sm px-md py-xs rounded-control text-muted hover:bg-overlay font-body text-body-sm"
+      },
+      {
+        "text": "扩展",
+        "bg": "rgba(0, 0, 0, 0)",
+        "cls": "flex items-center gap-sm px-md py-xs rounded-control text-muted hover:bg-overlay font-body text-body-sm"
+      },
+      {
+        "text": "自动化",
+        "bg": "rgba(0, 0, 0, 0)",
+        "cls": "flex items-center gap-sm px-md py-xs rounded-control text-muted hover:bg-overlay font-body text-body-sm"
+      },
+      {
+        "text": "全部任务",
+        "bg": "rgba(0, 0, 0, 0)",
+        "cls": "px-md py-xs rounded-control text-muted hover:bg-overlay font-caption text-caption-sm truncate"
+      },
+      {
+        "text": "电动吸奶器用户情绪分析",
+        "bg": "rgb(236, 232, 224)",
+        "cls": "px-md py-xs rounded-control bg-overlay text-ink font-caption text-caption-sm truncate"
+      }
+    ],
+    "leftBorderBars": 0,
+    "workflowHasRedDot": false,
+    "accountEntry": null
+  },
+  "zone0": {
+    "present": false,
+    "readyText": false,
+    "hasBell": false,
+    "topbarHeight": null
+  },
+  "buttons": {
+    "total": 19,
+    "wrappedButtons": 0,
+    "flattenedButtons": 16,
+    "sample": [
+      {
+        "text": "发起申诉（3 天内）",
+        "w": 139.9,
+        "h": 19.4,
+        "fs": "13px",
+        "lh": "18.85px",
+        "textBoxTrim": "trim-both",
+        "bg": "rgb(255, 255, 255)",
+        "radius": "6px",
+        "whiteSpace": "normal",
+        "top": 11,
+        "left": 1192
+      },
+      {
+        "text": "设为定期",
+        "w": 84,
+        "h": 17.4,
+        "fs": "13px",
+        "lh": "18.85px",
+        "textBoxTrim": "trim-both",
+        "bg": "rgb(17, 17, 17)",
+        "radius": "6px",
+        "whiteSpace": "normal",
+        "top": 12,
+        "left": 1340
+      },
+      {
+        "text": "样本充足（≥50 条） 正常计费 本次有效评论 86 条 · 已",
+        "w": 245.3,
+        "h": 109.3,
+        "fs": "16px",
+        "lh": "24px",
+        "textBoxTrim": "trim-both",
+        "bg": "rgb(255, 255, 255)",
+        "radius": "10px",
+        "whiteSpace": "normal",
+        "top": 88,
+        "left": 318
+      },
+      {
+        "text": "样本偏少（30–49 条） 黄标提示 有效评论 38 条 · 正",
+        "w": 245.3,
+        "h": 109.3,
+        "fs": "16px",
+        "lh": "24px",
+        "textBoxTrim": "trim-both",
+        "bg": "rgb(255, 255, 255)",
+        "radius": "10px",
+        "whiteSpace": "normal",
+        "top": 88,
+        "left": 575
+      },
+      {
+        "text": "样本不足 · 未计费（≤29 条） 100% 解冻 有效评论 1",
+        "w": 245.3,
+        "h": 109.3,
+        "fs": "16px",
+        "lh": "24px",
+        "textBoxTrim": "trim-both",
+        "bg": "rgb(255, 255, 255)",
+        "radius": "10px",
+        "whiteSpace": "normal",
+        "top": 88,
+        "left": 833
+      },
+      {
+        "text": "在「成果」中打开",
+        "w": 130,
+        "h": 19.4,
+        "fs": "13px",
+        "lh": "18.85px",
+        "textBoxTrim": "trim-both",
+        "bg": "rgb(255, 255, 255)",
+        "radius": "6px",
+        "whiteSpace": "normal",
+        "top": 358,
+        "left": 335
+      },
+      {
+        "text": "在「成果」中打开",
+        "w": 130,
+        "h": 19.4,
+        "fs": "13px",
+        "lh": "18.85px",
+        "textBoxTrim": "trim-both",
+        "bg": "rgb(255, 255, 255)",
+        "radius": "6px",
+        "whiteSpace": "normal",
+        "top": 358,
+        "left": 592
+      },
+      {
+        "text": "在「成果」中打开",
+        "w": 130,
+        "h": 19.4,
+        "fs": "13px",
+        "lh": "18.85px",
+        "textBoxTrim": "trim-both",
+        "bg": "rgb(255, 255, 255)",
+        "radius": "6px",
+        "whiteSpace": "normal",
+        "top": 358,
+        "left": 850
+      },
+      {
+        "text": "模拟：完成律衡合规复核",
+        "w": 159.3,
+        "h": 18.6,
+        "fs": "12px",
+        "lh": "16.8px",
+        "textBoxTrim": "trim-both",
+        "bg": "rgb(255, 255, 255)",
+        "radius": "6px",
+        "whiteSpace": "normal",
+        "top": 455,
+        "left": 894
+      },
+      {
+        "text": "拉起觅位 →",
+        "w": 109.6,
+        "h": 8.6,
+        "fs": "12px",
+        "lh": "16.8px",
+        "textBoxTrim": "trim-both",
+        "bg": "rgba(0, 0, 0, 0)",
+        "radius": "0px",
+        "whiteSpace": "normal",
+        "top": 596,
+        "left": 356
+      },
+      {
+        "text": "拉起叙事 →",
+        "w": 109.6,
+        "h": 8.6,
+        "fs": "12px",
+        "lh": "16.8px",
+        "textBoxTrim": "trim-both",
+        "bg": "rgba(0, 0, 0, 0)",
+        "radius": "0px",
+        "whiteSpace": "normal",
+        "top": 596,
+        "left": 500
+      },
+      {
+        "text": "拉起同行 →",
+        "w": 109.6,
+        "h": 8.6,
+        "fs": "12px",
+        "lh": "16.8px",
+        "textBoxTrim": "trim-both",
+        "bg": "rgba(0, 0, 0, 0)",
+        "radius": "0px",
+        "whiteSpace": "normal",
+        "top": 596,
+        "left": 643
+      },
+      {
+        "text": "拉起回声 →",
+        "w": 109.6,
+        "h": 8.6,
+        "fs": "12px",
+        "lh": "16.8px",
+        "textBoxTrim": "trim-both",
+        "bg": "rgba(0, 0, 0, 0)",
+        "radius": "0px",
+        "whiteSpace": "normal",
+        "top": 596,
+        "left": 787
+      },
+      {
+        "text": "拉起北辰 →",
+        "w": 109.6,
+        "h": 8.6,
+        "fs": "12px",
+        "lh": "16.8px",
+        "textBoxTrim": "trim-both",
+        "bg": "rgba(0, 0, 0, 0)",
+        "radius": "0px",
+        "whiteSpace": "normal",
+        "top": 596,
+        "left": 930
+      },
+      {
+        "text": "一键替换为安全表达",
+        "w": 143,
+        "h": 19.4,
+        "fs": "13px",
+        "lh": "18.85px",
+        "textBoxTrim": "trim-both",
+        "bg": "rgb(255, 255, 255)",
+        "radius": "6px",
+        "whiteSpace": "normal",
+        "top": 702,
+        "left": 360
+      },
+      {
+        "text": "复制草稿",
+        "w": 76,
+        "h": 17.4,
+        "fs": "13px",
+        "lh": "18.85px",
+        "textBoxTrim": "trim-both",
+        "bg": "rgba(0, 0, 0, 0)",
+        "radius": "6px",
+        "whiteSpace": "normal",
+        "top": 703,
+        "left": 511
+      },
+      {
+        "text": "导出文件",
+        "w": 76,
+        "h": 17.4,
+        "fs": "13px",
+        "lh": "18.85px",
+        "textBoxTrim": "trim-both",
+        "bg": "rgba(0, 0, 0, 0)",
+        "radius": "6px",
+        "whiteSpace": "normal",
+        "top": 703,
+        "left": 595
+      },
+      {
+        "text": "撤回这条新记忆",
+        "w": 84.8,
+        "h": 8.6,
+        "fs": "12px",
+        "lh": "16.8px",
+        "textBoxTrim": "trim-both",
+        "bg": "rgba(0, 0, 0, 0)",
+        "radius": "0px",
+        "whiteSpace": "normal",
+        "top": 805,
+        "left": 916
+      },
+      {
+        "text": "管理记忆",
+        "w": 48.5,
+        "h": 8.6,
+        "fs": "12px",
+        "lh": "16.8px",
+        "textBoxTrim": "trim-both",
+        "bg": "rgba(0, 0, 0, 0)",
+        "radius": "0px",
+        "whiteSpace": "normal",
+        "top": 805,
+        "left": 1013
+      }
+    ]
+  },
+  "footerSymmetry": [
+    {
+      "pt": "12px",
+      "pb": "0px",
+      "parentPb": "12px",
+      "parentPt": "12px",
+      "text": "李 账号与设置 本期已用 1,180 credits"
+    },
+    {
+      "pt": "16px",
+      "pb": "0px",
+      "parentPb": "16px",
+      "parentPt": "16px",
+      "text": "参与者 · 2 听 听澜 主责专家 · 用户洞察 律 律衡 合规复核门禁"
+    }
+  ],
+  "switches": [],
+  "pressedChips": [],
+  "drawerInfo": null,
+  "redlines": {
+    "opacityAbuse": 0,
+    "boxInBox": 0,
+    "solidPrimarySpanBadges": 1
+  },
+  "visibleText": "Sage\n新任务\n⌘N\n搜索\n⌘K\n工作\n工作流\n进行中\n6\n收件\n9\n成果\n资源\n专家\n知识中心\n扩展\n自动化\n工作区\n全部任务\n电动吸奶器用户情绪分析\n李\n账号与设置\n本期已用 1,180 credits\n电动吸奶器用户情绪分析\n已交付三件产物\n发起申诉（3 天内）\n设为定期\n样本量三档结算规则（点击切换预览）\n按实际清洗后有效评论量结算\n样本充足（≥50 条）\n正常计费\n本次有效评论 86 条 · 已完成三件标准交付（内测期免扣额度）\n样本偏少（30–49 条）\n黄标提示\n有效评论 38 条 · 正常交付但标注“结论置信度偏低，建议拉长周期”\n样本不足 · 未计费（≤29 条）\n100% 解冻\n有效评论 18 条 · 额度 100% 解冻退回，支持一键改近 90 天重跑\n三件标准交付产物\n产物 1 · 报告\n深度情绪分析报告\n\n86 条有效评论 · 5 大情绪维度与痛点归因\n\n在「成果」中打开\n产物 2 · 明细\n清洗后评论明细.csv\n\n已剔除 12 条混款变体与水军评论\n\n在「成果」中打开\n产物 3 · 编码表\n主题编码表.xlsx\n\n14 个一级/二级标签频次与情感极性矩阵\n\n在「成果」中打开\n5 条业务洞察后续动作 · 专家接力\n基于本次情绪报告自动生成 5 项可执行接力；对外草稿需经「律衡」合规复核\n模拟：完成律衡合规复核\n觅位 · 选品定位\n补齐“低噪静音”卖点人群切分\n拉起觅位 →\n叙事 · 文案草稿\n重写五点描述痛点响应句式\n拉起叙事 →\n同行 · 竞品对标\n比对 Top3 竞品漏奶差评率\n拉起同行 →\n回声 → 批次转质守\n硅胶阀松动差评转质检追踪\n拉起回声 →\n北辰 · 经营决策\n评估配件包捆绑与复购策略\n拉起北辰 →\n宣称风险提示 · 律衡复核中\n检测到 2 处可能触发平台医疗宣称审核的表述：「彻底缓解乳腺堵塞」「医疗级无痛吸乳」\n已送交合规专家「律衡」复核；替换上述风险词或完成复核后方可复制/导出（本期仅生成草稿，不直接发布至店铺）\n一键替换为安全表达\n复制草稿\n导出文件\n已沿用记忆「德语/海外文案禁用医疗宣称」· 本次新记住：情绪分析优先输出三件套并经律衡复核\n撤回这条新记忆\n管理记忆\n进度\n产物 3 · 门禁 1\n待律衡合规复核放行\n情绪聚类与洞察\n听澜 · 已交付三件套\n合规复核门禁\n律衡 · 拦截 1 处医疗宣称\n参与者 · 2\n听\n听澜\n主责专家 · 用户洞察\n律\n律衡\n合规复核门禁",
+  "id": "node_596384768125251580",
+  "title": "App端 · A08e 工作流三件交付、样本三档与律衡复核门禁页（用户情绪分析）",
+  "declaredViewport": {
+    "width": 1440,
+    "height": 1024
+  }
+}

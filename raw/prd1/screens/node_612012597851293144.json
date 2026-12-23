@@ -1,0 +1,19 @@
+{
+  "id": "node_612012597851293144",
+  "title": "App端 · A15 扩展管理 › 技能",
+  "width": 1440,
+  "height": 900,
+  "deviceType": "DESKTOP",
+  "screenType": "DESIGN",
+  "sourceUri": "screens/app-extensions-skills/index.html",
+  "canvasPosition": {
+    "x": 9000,
+    "y": 30675,
+    "width": 1440,
+    "height": 900
+  },
+  "htmlCode": {
+    "mimeType": "text/html",
+    "name": "projects/14193097608986504913/files/node_612012597851293144"
+  }
+}

@@ -1,0 +1,211 @@
+{
+  "viewport": {
+    "vw": 800,
+    "vh": 900,
+    "scrollW": 800,
+    "scrollH": 900,
+    "rootH": 900
+  },
+  "tokens": {
+    "bodyBg": "rgb(251, 250, 247)",
+    "bodyColor": "rgb(17, 17, 17)",
+    "bodyFont": "Manrope, \"Noto Sans SC\", -apple-system, \"system-ui\", sans-serif",
+    "bodyFs": "16px",
+    "rootBg": "rgb(251, 250, 247)",
+    "h1Text": "德国站竞品格局调研",
+    "h1Font": "Manrope, sans-serif",
+    "h1Fs": "16px",
+    "sidebarBg": "rgb(243, 240, 234)",
+    "sidebarW": 52,
+    "primaryBtnBg": "rgb(17, 17, 17)"
+  },
+  "sidebar": {
+    "itemCount": 0,
+    "items": [],
+    "activeHighlights": [],
+    "leftBorderBars": 0,
+    "workflowHasRedDot": false,
+    "accountEntry": null
+  },
+  "zone0": {
+    "present": false,
+    "readyText": false,
+    "hasBell": false,
+    "topbarHeight": null
+  },
+  "buttons": {
+    "total": 10,
+    "wrappedButtons": 0,
+    "flattenedButtons": 8,
+    "sample": [
+      {
+        "text": "",
+        "w": 36,
+        "h": 36,
+        "fs": "16px",
+        "lh": "24px",
+        "textBoxTrim": "trim-both",
+        "bg": "rgba(0, 0, 0, 0)",
+        "radius": "6px",
+        "whiteSpace": "normal",
+        "top": 448,
+        "left": 8
+      },
+      {
+        "text": "编排",
+        "w": 50.3,
+        "h": 18.6,
+        "fs": "12px",
+        "lh": "16.8px",
+        "textBoxTrim": "trim-both",
+        "bg": "rgb(255, 255, 255)",
+        "radius": "6px",
+        "whiteSpace": "normal",
+        "top": 13,
+        "left": 641
+      },
+      {
+        "text": "进度与成果",
+        "w": 84.6,
+        "h": 16.6,
+        "fs": "12px",
+        "lh": "16.8px",
+        "textBoxTrim": "trim-both",
+        "bg": "rgb(17, 17, 17)",
+        "radius": "6px",
+        "whiteSpace": "normal",
+        "top": 14,
+        "left": 699
+      },
+      {
+        "text": "拒绝",
+        "w": 52,
+        "h": 19.4,
+        "fs": "13px",
+        "lh": "18.85px",
+        "textBoxTrim": "trim-both",
+        "bg": "rgb(255, 255, 255)",
+        "radius": "6px",
+        "whiteSpace": "normal",
+        "top": 461,
+        "left": 87
+      },
+      {
+        "text": "修改范围",
+        "w": 78,
+        "h": 19.4,
+        "fs": "13px",
+        "lh": "18.85px",
+        "textBoxTrim": "trim-both",
+        "bg": "rgb(255, 255, 255)",
+        "radius": "6px",
+        "whiteSpace": "normal",
+        "top": 461,
+        "left": 623
+      },
+      {
+        "text": "批准",
+        "w": 58,
+        "h": 17.4,
+        "fs": "13px",
+        "lh": "18.85px",
+        "textBoxTrim": "trim-both",
+        "bg": "rgb(17, 17, 17)",
+        "radius": "6px",
+        "whiteSpace": "normal",
+        "top": 462,
+        "left": 709
+      },
+      {
+        "text": "资料",
+        "w": 42.3,
+        "h": 18.6,
+        "fs": "12px",
+        "lh": "16.8px",
+        "textBoxTrim": "trim-both",
+        "bg": "rgba(244, 240, 232, 0.6)",
+        "radius": "999px",
+        "whiteSpace": "normal",
+        "top": 846,
+        "left": 81
+      },
+      {
+        "text": "专家",
+        "w": 42.3,
+        "h": 18.6,
+        "fs": "12px",
+        "lh": "16.8px",
+        "textBoxTrim": "trim-both",
+        "bg": "rgba(244, 240, 232, 0.6)",
+        "radius": "999px",
+        "whiteSpace": "normal",
+        "top": 846,
+        "left": 127
+      },
+      {
+        "text": "技能",
+        "w": 42.3,
+        "h": 18.6,
+        "fs": "12px",
+        "lh": "16.8px",
+        "textBoxTrim": "trim-both",
+        "bg": "rgba(244, 240, 232, 0.6)",
+        "radius": "999px",
+        "whiteSpace": "normal",
+        "top": 846,
+        "left": 174
+      },
+      {
+        "text": "",
+        "w": 32,
+        "h": 32,
+        "fs": "16px",
+        "lh": "24px",
+        "textBoxTrim": "trim-both",
+        "bg": "rgb(17, 17, 17)",
+        "radius": "999px",
+        "whiteSpace": "normal",
+        "top": 839,
+        "left": 739
+      }
+    ]
+  },
+  "footerSymmetry": [
+    {
+      "pt": "12px",
+      "pb": "12px",
+      "parentPb": "0px",
+      "parentPt": "0px",
+      "text": "帮我评估家用小家电进入德国市场的机会，重点看 Amazon.de 的竞争格局和 "
+    },
+    {
+      "pt": "12px",
+      "pb": "0px",
+      "parentPb": "16px",
+      "parentPt": "16px",
+      "text": "拒绝 修改范围 批准"
+    },
+    {
+      "pt": "4px",
+      "pb": "0px",
+      "parentPb": "12px",
+      "parentPt": "12px",
+      "text": "资料 专家 技能"
+    }
+  ],
+  "switches": [],
+  "pressedChips": [],
+  "drawerInfo": null,
+  "redlines": {
+    "opacityAbuse": 0,
+    "boxInBox": 0,
+    "solidPrimarySpanBadges": 1
+  },
+  "visibleText": "李\n德国站竞品格局调研\n待你确认\n编排\n进度与成果\n\n帮我评估家用小家电进入德国市场的机会，重点看 Amazon.de 的竞争格局和 EPR 合规要求，给出是否进入的建议。\n\n竞品清单.xlsx\n品牌手册 2026\n望\n望野 · 主责\n09:52\n\n我把任务拆成 5 步，前 3 步已完成。初步结论：Amazon.de 小家电类目前 20 名中，德国本土品牌占 6 席，价格带集中在 €39–69。\n\n已核验来源 · 3 项\n德国市场法规库 · 命中 3 处段落\n竞品清单.xlsx\n已核验\nAmazon.de 类目页\n公开网页\n德国 EPR 法规摘要.pdf\n已核验\n需要你确认\n只读查询\n约 40 Credits · 仅本次任务\n\n望野想用 Jungle Scout 读取 Amazon.de 小家电类目前 50 名竞品的销量估算（只读查询，不写入外部系统）。\n\n拒绝\n修改范围\n批准\n资料\n专家\n技能",
+  "id": "node_1768052018873767049",
+  "title": "App端 · 104 极窄窗口 800 任务详情",
+  "declaredViewport": {
+    "width": 800,
+    "height": 900
+  }
+}

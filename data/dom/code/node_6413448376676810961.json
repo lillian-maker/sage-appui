@@ -1,0 +1,73 @@
+{
+  "vw": 1440,
+  "vh": 900,
+  "scrollWidth": 1440,
+  "clientWidth": 1440,
+  "scrollHeight": 900,
+  "rootStyle": "fashion-editorial",
+  "rootMode": "light",
+  "rootScale": "standard",
+  "cssRadiusVar": "10px",
+  "canvasBg": "rgb(251, 250, 247)",
+  "sidebar": null,
+  "zone0": {
+    "hasToplineBar": false,
+    "toplineHeight": 0,
+    "toplineTop": null,
+    "statusText": null,
+    "statusInPageHeader": false,
+    "bellInPageHeader": false
+  },
+  "btnBuckets": {
+    "total": 3,
+    "h36": 0,
+    "h32": 0,
+    "h28": 0,
+    "flat": 0,
+    "other": 3,
+    "wrapped": 0
+  },
+  "flatSamples": [],
+  "hExamples": [
+    {
+      "txt": "使用账号登录",
+      "h": 44,
+      "cls": "login-primary"
+    },
+    {
+      "txt": "使用本机密钥直连",
+      "h": 44,
+      "cls": "login-trial login-local-byok"
+    },
+    {
+      "txt": "先试用，不登录",
+      "h": 44,
+      "cls": "login-trial"
+    }
+  ],
+  "wrappedSamples": [],
+  "dimDisabled": [],
+  "dimVisible": [],
+  "footerChecks": [
+    {
+      "pt": 28,
+      "pb": 28,
+      "parentPb": 24,
+      "symmetric": false,
+      "cls": "first-run-panel"
+    }
+  ],
+  "switches": [],
+  "drawer": null,
+  "modal": null,
+  "settingsNav": null,
+  "code": "01",
+  "screenId": "node_6413448376676810961",
+  "label": "登录",
+  "readyOk": true,
+  "consoleErrors": [],
+  "pageErrors": [],
+  "ghosts": [],
+  "banned": [],
+  "visibleTextLen": 192
+}

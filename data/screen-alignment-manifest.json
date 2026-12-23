@@ -1,0 +1,4698 @@
+{
+  "generatedAt": "2026-12-23T09:47:11.423Z",
+  "prd1ProjectId": "14193097608986504913",
+  "prd2ProjectId": "11167952065278097692",
+  "counts": {
+    "prd1Total": 160,
+    "prd2Total": 158,
+    "exactMatched": 151,
+    "exactMatchedIdenticalNormalizedHtml": 0,
+    "exactMatchedIdenticalScreenOnlyHtml": 0,
+    "exactMatchedTitleDiffs": 2,
+    "exactMatchedViewportDiffs": 87,
+    "renamedOrSplit": 0,
+    "onlyInPrd1": 9,
+    "onlyInPrd2": 7
+  },
+  "exactMatched": [
+    {
+      "matchKey": "SPEC-DIALOG",
+      "matchMethod": "node_id",
+      "prd1": {
+        "id": "node_4377864920773457872",
+        "code": "SPEC-DIALOG",
+        "title": "Sage 2.7 圆角模态对话框体系",
+        "viewport": "1280x900",
+        "width": 1280,
+        "height": 900,
+        "rawSha256": "c4e5a18fd5ac35d72c3fef25cc2aef446c4f4b64f8f8309908cb47f56d92c335",
+        "normalizedSha256": "0d2047beef4d83b924d768505a6ef6f5e47e385b99f6ee7e3b455f5d74da543b",
+        "screenOnlySha256": "9d4ff2bf8f6cf0d35f94035db53ac6ec947d83064bf6c22b28f3c093bf9386ef"
+      },
+      "prd2": {
+        "id": "node_4377864920773457872",
+        "code": "SPEC-DIALOG",
+        "title": "Sage 2.7 圆角模态对话框体系",
+        "viewport": "1440x900",
+        "width": 1440,
+        "height": 900,
+        "rawSha256": "0eee923640e8d83461fc5124d81e87e2d36fb66b9cb8b5707693079d0efa8315",
+        "normalizedSha256": "8ebae1f75c921d28f20187918687c34a340de58a01aa225f51c6d0469bec0906",
+        "screenOnlySha256": "831df9932487127d798cd20f2137480086039955f9ad79a8698e8a4173aafdf7"
+      },
+      "sameTitle": true,
+      "sameViewport": false,
+      "sameNormalizedHtml": false,
+      "sameScreenOnlyHtml": false
+    },
+    {
+      "matchKey": "SPEC-COMPOSER",
+      "matchMethod": "node_id",
+      "prd1": {
+        "id": "node_15036800567861827009",
+        "code": "SPEC-COMPOSER",
+        "title": "Sage 2.7 圆角会话画布与输入区",
+        "viewport": "1280x900",
+        "width": 1280,
+        "height": 900,
+        "rawSha256": "7e08b4ec3c576a6e7866cb30b320e90723c5c053d6dbeb84392bdb36285f107f",
+        "normalizedSha256": "759910939c9db7dafca020e88a787236561e3593b043784f2ce9e012df8f8152",
+        "screenOnlySha256": "b6cef625e5fbfc3d245318149ec12091f8d3665154f60f7d198c8b01af4dd7c1"
+      },
+      "prd2": {
+        "id": "node_15036800567861827009",
+        "code": "SPEC-COMPOSER",
+        "title": "Sage 2.7 圆角会话画布与输入区",
+        "viewport": "1440x900",
+        "width": 1440,
+        "height": 900,
+        "rawSha256": "f6106b4bf58c71be4fb477c7bfc9dc0c24908688e8ce1ff4f063ec900a7c4ba1",
+        "normalizedSha256": "658b485863487ed8797d0b7524a7dc5059331660a11dcefc8dc9211dd66c3862",
+        "screenOnlySha256": "2bd0fc7b7e85128885178319dc073f2134667301f108bf3ca7d8c3fb97504135"
+      },
+      "sameTitle": true,
+      "sameViewport": false,
+      "sameNormalizedHtml": false,
+      "sameScreenOnlyHtml": false
+    },
+    {
+      "matchKey": "A01",
+      "matchMethod": "node_id",
+      "prd1": {
+        "id": "node_8551278938256812716",
+        "code": "A01",
+        "title": "App端 · A01 工作流",
+        "viewport": "1440x900",
+        "width": 1440,
+        "height": 900,
+        "rawSha256": "528ade8c1a8d3bf6342238dd22bf31f264b7f638dd91d9b8410e5ad1f20541d3",
+        "normalizedSha256": "8ababe4b9f751a8153fc6846ae2c05bca88296189ebd6b95b31e1668ccd4db95",
+        "screenOnlySha256": "af1460ca4e1155b143cb589b38c48583783644d4c11fc345c66d065fde71d406"
+      },
+      "prd2": {
+        "id": "node_8551278938256812716",
+        "code": "A01",
+        "title": "App端 · A01 工作流",
+        "viewport": "1440x1024",
+        "width": 1440,
+        "height": 1024,
+        "rawSha256": "96a1f65ac6524e29e5a0238a4744c13978ecaabd3cf734aa1202de1db95fd253",
+        "normalizedSha256": "92db19ae1d0b57e16998a60eaada1f891b356142e7e79c461657972e68ab9685",
+        "screenOnlySha256": "e1291e7c0eab2710e624006d3183b2db532ad57c59e2522186bb391f957b762c"
+      },
+      "sameTitle": true,
+      "sameViewport": false,
+      "sameNormalizedHtml": false,
+      "sameScreenOnlyHtml": false
+    },
+    {
+      "matchKey": "A02",
+      "matchMethod": "node_id",
+      "prd1": {
+        "id": "node_18115711018931527600",
+        "code": "A02",
+        "title": "App端 · A02 详情抽屉（工业级内容审核）",
+        "viewport": "1440x900",
+        "width": 1440,
+        "height": 900,
+        "rawSha256": "160d20a543adc166919d23f669a975e47dc7963ee19d323c98b8418b56a7ec15",
+        "normalizedSha256": "c32ac996caf91c8b5e819479442457c30a86cc0f7b796325a7ec1e5f15f59ce2",
+        "screenOnlySha256": "ecd6178dc5b96e2e7ea46985416b670dfbf15c36df958ba357dffa2f8b066063"
+      },
+      "prd2": {
+        "id": "node_18115711018931527600",
+        "code": "A02",
+        "title": "App端 · A02 详情抽屉（工业级内容审核）",
+        "viewport": "1440x1024",
+        "width": 1440,
+        "height": 1024,
+        "rawSha256": "8aa94cc9b01db1a5225eb4836927564679c0a9e83e6328b275ce95f5b3d4bbdb",
+        "normalizedSha256": "fece1a1d007bc4deaa34bc4d2aa07223a1a23984cc35948c5366b1bcff637a5d",
+        "screenOnlySha256": "30d24f119a9c0dd05f57877db232692d8e75b3de431d621dcbb264f3fb187a4b"
+      },
+      "sameTitle": true,
+      "sameViewport": false,
+      "sameNormalizedHtml": false,
+      "sameScreenOnlyHtml": false
+    },
+    {
+      "matchKey": "A05",
+      "matchMethod": "node_id",
+      "prd1": {
+        "id": "node_11189239974852120845",
+        "code": "A05",
+        "title": "App端 · A05 会话报价卡（待确认）",
+        "viewport": "1440x900",
+        "width": 1440,
+        "height": 900,
+        "rawSha256": "9510b257c4a70d818e102bc1a65bdbc485d4f802d63ac6870698f747641f6d8e",
+        "normalizedSha256": "bf59472c36555e052cb6d8aa186fc389f96fb9eb3cda457472067923840b6ac1",
+        "screenOnlySha256": "f28e829e914edd66cbd55d18f09c20d41c1a902110af8ca5fff0485f7d80a536"
+      },
+      "prd2": {
+        "id": "node_11189239974852120845",
+        "code": "A05",
+        "title": "App端 · A05 会话报价卡（待确认）",
+        "viewport": "1440x900",
+        "width": 1440,
+        "height": 900,
+        "rawSha256": "d82a68fbeafb2c3fe9157910ed6e98794d9dc132c6254f47e3ec75ce8456ce99",
+        "normalizedSha256": "1166525260f0fff226023367fb4c26500856c7a760683f7a75046d1f6fac0e0b",
+        "screenOnlySha256": "7c84066aeb5063602a5b90c4e2184887b0bd8447b7f4c5c2b7f9752040e894f4"
+      },
+      "sameTitle": true,
+      "sameViewport": true,
+      "sameNormalizedHtml": false,
+      "sameScreenOnlyHtml": false
+    },
+    {
+      "matchKey": "A08",
+      "matchMethod": "node_id",
+      "prd1": {
+        "id": "node_12541961277612317876",
+        "code": "A08",
+        "title": "App端 · A08 会话审核报告与交付",
+        "viewport": "1440x900",
+        "width": 1440,
+        "height": 900,
+        "rawSha256": "0e0b35d2135d8ed3eaefd7120d55e3f1e5a5b18515abeeff85a36a7e198cbc3a",
+        "normalizedSha256": "890fc286526d975603df8bbfd1dec15cf0143d7e82adcccb15beab635fdef2e9",
+        "screenOnlySha256": "8dc1af1e3ec143a5048759cf6d4f2ec26160d1769c09f5f601c55d17554b25a4"
+      },
+      "prd2": {
+        "id": "node_12541961277612317876",
+        "code": "A08",
+        "title": "App端 · A08 会话审核报告与交付",
+        "viewport": "1440x1024",
+        "width": 1440,
+        "height": 1024,
+        "rawSha256": "d5d4b4c06e27a2f0c355916e52c4dd91a2f8cf51ccc41057b373c6ff088586e2",
+        "normalizedSha256": "e950bcfa25910d174798225b2288dbd2131b6c267a1f0e772e642024297c990e",
+        "screenOnlySha256": "844ec1ca54355170529c0312cd550698d7b68dd1dfe040be0445f237584a9437"
+      },
+      "sameTitle": true,
+      "sameViewport": false,
+      "sameNormalizedHtml": false,
+      "sameScreenOnlyHtml": false
+    },
+    {
+      "matchKey": "A09",
+      "matchMethod": "node_id",
+      "prd1": {
+        "id": "node_10628344987167959900",
+        "code": "A09",
+        "title": "App端 · A09 会话申诉弹窗",
+        "viewport": "1440x900",
+        "width": 1440,
+        "height": 900,
+        "rawSha256": "162d6d9567d5bc10bb7ce5db29c29f4babdb552cdd37a988ac9e23effd7b3900",
+        "normalizedSha256": "4f0a809b123bc7a7fe22348a29f0c4cf37c561f81979fd2ef4ce15e96ce5c0fb",
+        "screenOnlySha256": "10f7eaaa42d9857a41fc2d5887f7c1c01692b3e5811cc7ecd3987323e83129b1"
+      },
+      "prd2": {
+        "id": "node_10628344987167959900",
+        "code": "A09",
+        "title": "App端 · A09 会话申诉弹窗",
+        "viewport": "1440x1024",
+        "width": 1440,
+        "height": 1024,
+        "rawSha256": "3293c3db3134f57240dacd40756571440388bb87293500d0090496b01eaca998",
+        "normalizedSha256": "57d75dfb218f8a3fd97af65d9040090b75d37eee8dd85cf15afd08dd2f9f0ab9",
+        "screenOnlySha256": "3ba7f246c56a03b79ca55ac1f2edad7aaf280c33900800f4416c30c076473319"
+      },
+      "sameTitle": true,
+      "sameViewport": false,
+      "sameNormalizedHtml": false,
+      "sameScreenOnlyHtml": false
+    },
+    {
+      "matchKey": "A01b",
+      "matchMethod": "node_id",
+      "prd1": {
+        "id": "node_12161114485164670418",
+        "code": "A01b",
+        "title": "App端 · A01b 工作流 › 市场",
+        "viewport": "1440x900",
+        "width": 1440,
+        "height": 900,
+        "rawSha256": "e4efea18b3fdad3a1e8448fd14ef1a9e77e6a5d64c73ea32ef3c8ef7dca180e8",
+        "normalizedSha256": "f2336cd8ecb17c2618e3ee1e7660a283335f3c284f47867f1819729ebe292a59",
+        "screenOnlySha256": "bc3acda702427e2a1e30e5ed0ad5acba9209718acd1bda50c7aabc3179a63cff"
+      },
+      "prd2": {
+        "id": "node_12161114485164670418",
+        "code": "A01b",
+        "title": "App端 · A01b 工作流 › 市场",
+        "viewport": "1440x1024",
+        "width": 1440,
+        "height": 1024,
+        "rawSha256": "54ebcd1d7b6dfcd9cec5461e17fd1dd452ccf863ce905a3dcc7775179cea806f",
+        "normalizedSha256": "9b3cd44b40e9c1438f39057f9f21360a393798e1d482b702d5ce44fe7a7bfb85",
+        "screenOnlySha256": "c576223ba4bb02ddc3ca700e0c0f0e73d53a400308fa15bd83aadc323102bc22"
+      },
+      "sameTitle": true,
+      "sameViewport": false,
+      "sameNormalizedHtml": false,
+      "sameScreenOnlyHtml": false
+    },
+    {
+      "matchKey": "A13",
+      "matchMethod": "node_id",
+      "prd1": {
+        "id": "node_13479630322728804461",
+        "code": "A13",
+        "title": "App端 · A13 账号与设置 › 用量与账单",
+        "viewport": "1440x900",
+        "width": 1440,
+        "height": 900,
+        "rawSha256": "6f342c72db30f1f84f2c1c37595f3688328a087dee9ec5d0f7aade47e8da4580",
+        "normalizedSha256": "86d67af314250ed1121c92753eaa848c02b6e1c06d3c7a8bb21415b9bdc8a8a1",
+        "screenOnlySha256": "c8084ab54673e60d1bf0c199b66c8f12401c5f4d975c5aa0b6918f800e693ede"
+      },
+      "prd2": {
+        "id": "node_13479630322728804461",
+        "code": "A13",
+        "title": "App端 · A13 账号与设置 › 用量与账单",
+        "viewport": "1440x1024",
+        "width": 1440,
+        "height": 1024,
+        "rawSha256": "c98a33f57a3399d268ed7f606b0ac451cf1e09c98d097c9262618d4207551857",
+        "normalizedSha256": "09f47d9139a7767ea9323951c50a13830f3bc5cead32a603593842540935cd3e",
+        "screenOnlySha256": "417377decc67cd7d3c039d1c57054c4ee2d99b02bde34be9b81a787969f6a8d8"
+      },
+      "sameTitle": true,
+      "sameViewport": false,
+      "sameNormalizedHtml": false,
+      "sameScreenOnlyHtml": false
+    },
+    {
+      "matchKey": "A07",
+      "matchMethod": "node_id",
+      "prd1": {
+        "id": "node_9285299055372859526",
+        "code": "A07",
+        "title": "App端 · A07 会话运行中",
+        "viewport": "1440x900",
+        "width": 1440,
+        "height": 900,
+        "rawSha256": "13a857c77c8f26d9a04cc8ee3af711121a8982e0af734ed82e01e94fdab15526",
+        "normalizedSha256": "e160f0ab38dd4ee6fbc0125096f23b96c0841390dd8a97c3696bf6a306cbeed7",
+        "screenOnlySha256": "067c757355a1409cfdf996526d2506c91fdaac7b67c0330535cd75e3c1810715"
+      },
+      "prd2": {
+        "id": "node_9285299055372859526",
+        "code": "A07",
+        "title": "App端 · A07 会话运行中",
+        "viewport": "1440x1024",
+        "width": 1440,
+        "height": 1024,
+        "rawSha256": "ec18207308a44e5b77a816b8d726fbf3f55cce65ac21cb34460ef267b6f66ee5",
+        "normalizedSha256": "bd56adbed4a9c1153cbe3034795e2e024757cc1646135841053c439c095299f8",
+        "screenOnlySha256": "3e1f15f0554eee74c40fc3eb77d2e206a3c4648e393fbb03a48a646835c7c1bc"
+      },
+      "sameTitle": true,
+      "sameViewport": false,
+      "sameNormalizedHtml": false,
+      "sameScreenOnlyHtml": false
+    },
+    {
+      "matchKey": "A14",
+      "matchMethod": "node_id",
+      "prd1": {
+        "id": "node_10803004661731719531",
+        "code": "A14",
+        "title": "App端 · A14 扩展管理 › 扩展包",
+        "viewport": "1440x900",
+        "width": 1440,
+        "height": 900,
+        "rawSha256": "9253514a43aa327b2583df8b4ed881b7a648eefee258d877605cd21e8c069b7d",
+        "normalizedSha256": "f560af9f02a487f06c290deb4d0c4010d3f39f8a2c4ea099fde0294600951e36",
+        "screenOnlySha256": "d2c5b8729bd3fbd1e57cf188d9c8403ce17afc9a100026459d639d0dfc6bf1fd"
+      },
+      "prd2": {
+        "id": "node_10803004661731719531",
+        "code": "A14",
+        "title": "App端 · A14 扩展管理 › 扩展包",
+        "viewport": "1440x900",
+        "width": 1440,
+        "height": 900,
+        "rawSha256": "fbe774255a69d69cdc8df6e5a2b48d3b36d4bcf89fd3e6bcee34c83f0c8368ca",
+        "normalizedSha256": "64c3dec7912bcc6f7b2d680a91853ece8f4faf8f092e85a7c079c7c274ccedf5",
+        "screenOnlySha256": "19334e427459fec760beb4bb1e8c8b17dab68027a19722f8ab23fd5f0bbb3310"
+      },
+      "sameTitle": true,
+      "sameViewport": true,
+      "sameNormalizedHtml": false,
+      "sameScreenOnlyHtml": false
+    },
+    {
+      "matchKey": "A17",
+      "matchMethod": "node_id",
+      "prd1": {
+        "id": "node_12416808920130513237",
+        "code": "A17",
+        "title": "App端 · A17 扩展管理 › 连接器",
+        "viewport": "1440x900",
+        "width": 1440,
+        "height": 900,
+        "rawSha256": "7e14e4a479896701848c4317173a3ff02aa3009fa13b87344e768e739719c8fd",
+        "normalizedSha256": "df39d0babdf3dcf980eaf7be78dd0893c681af9aaf13ccc635626bf6aef91488",
+        "screenOnlySha256": "fae7b90f0e4d54a8eaf64397981e08db63e59babbb38add4b7d9d49623f76dc9"
+      },
+      "prd2": {
+        "id": "node_12416808920130513237",
+        "code": "A17",
+        "title": "App端 · A17 扩展管理 › 连接器",
+        "viewport": "1440x1024",
+        "width": 1440,
+        "height": 1024,
+        "rawSha256": "3cc4fb7a1bb070a7d885618db9eec00f763253fec1d87357c04546faffb794fd",
+        "normalizedSha256": "e0de0c03a114f6bec635dfff000b83a38e3d025bb7eb84bed7c9c8f6b0391474",
+        "screenOnlySha256": "68efad92edc771c2960c849610c8a01ef65dbb677b42fa5cfd15a55edc5fec1a"
+      },
+      "sameTitle": true,
+      "sameViewport": false,
+      "sameNormalizedHtml": false,
+      "sameScreenOnlyHtml": false
+    },
+    {
+      "matchKey": "A07b",
+      "matchMethod": "node_id",
+      "prd1": {
+        "id": "node_14448760317705818188",
+        "code": "A07b",
+        "title": "App端 · A07b 会话运行中取消后",
+        "viewport": "1440x900",
+        "width": 1440,
+        "height": 900,
+        "rawSha256": "edee7c207daad03f1b7e5e63728d5e4b96a94e87b98ff23752c25e9e96f27def",
+        "normalizedSha256": "01cddfdf5f344af5cd868335348643d61931ea86f2fc07c792fd32c9a9d94253",
+        "screenOnlySha256": "96b620dc39e5b0d2f991c1d610d1da1db29f54acd8c83cb28e3b5e6b4e29d3dd"
+      },
+      "prd2": {
+        "id": "node_14448760317705818188",
+        "code": "A07b",
+        "title": "App端 · A07b 会话运行中取消后",
+        "viewport": "1440x1024",
+        "width": 1440,
+        "height": 1024,
+        "rawSha256": "6770218be1aff7726631b1d2c3ce43ed5ce018216b908be373748e1eafaee049",
+        "normalizedSha256": "5ade30588b37ed9386ccaf67b2015adb82dca05069391e1887061f5c039275e6",
+        "screenOnlySha256": "29f11e4fa315d249df3046b0cc6cd7e4e0337db36f130a97dc649b6bc65c83d1"
+      },
+      "sameTitle": true,
+      "sameViewport": false,
+      "sameNormalizedHtml": false,
+      "sameScreenOnlyHtml": false
+    },
+    {
+      "matchKey": "A15",
+      "matchMethod": "node_id",
+      "prd1": {
+        "id": "node_612012597851293144",
+        "code": "A15",
+        "title": "App端 · A15 扩展管理 › 技能",
+        "viewport": "1440x900",
+        "width": 1440,
+        "height": 900,
+        "rawSha256": "9978a002573971b894520b1a8b63d3466a34b524eef9b1c807030521d8550d43",
+        "normalizedSha256": "a57cc9d114bc1734427bbe190d1ab63afd363f864e919bf263bb589c81420d5e",
+        "screenOnlySha256": "b6e99fc74fe2ba37a228e575107746e3a9b139558d432c5af2afeb2f8a3d7d1b"
+      },
+      "prd2": {
+        "id": "node_612012597851293144",
+        "code": "A15",
+        "title": "App端 · A15 扩展管理 › 技能",
+        "viewport": "1440x1024",
+        "width": 1440,
+        "height": 1024,
+        "rawSha256": "a790422cef8e2f6fda40637bca731f69dfae68054561198709e11f5cd02ae1c5",
+        "normalizedSha256": "7a591b50358cdddc98e59b7b11c133edac3e60fb083d3f1f1f31b605e3eed457",
+        "screenOnlySha256": "a949cfb126f01ae2d5962fba16135a6e9cb7ec65cd101f590f91eb6059e578c5"
+      },
+      "sameTitle": true,
+      "sameViewport": false,
+      "sameNormalizedHtml": false,
+      "sameScreenOnlyHtml": false
+    },
+    {
+      "matchKey": "A18",
+      "matchMethod": "node_id",
+      "prd1": {
+        "id": "node_3160054960252460928",
+        "code": "A18",
+        "title": "App端 · A18 连接器详情抽屉",
+        "viewport": "1440x900",
+        "width": 1440,
+        "height": 900,
+        "rawSha256": "b1e8ca19bb91ae22abd3c3fedab8943eba5378a91a2b12e2d820365d516b22e2",
+        "normalizedSha256": "3af5eefd0d44f3f8213d4541e46556bb81502635e43af274709b5e0f8fd1c3b0",
+        "screenOnlySha256": "536ed378a3eb715928ad6bb7e640c96293e55a41fc37debadf0b466f44453488"
+      },
+      "prd2": {
+        "id": "node_3160054960252460928",
+        "code": "A18",
+        "title": "App端 · A18 连接器详情抽屉",
+        "viewport": "1440x1024",
+        "width": 1440,
+        "height": 1024,
+        "rawSha256": "c7aaab1494eba82095852f3115a9e653136730c1e5177d2bf6b392b6a7aeb0a4",
+        "normalizedSha256": "ad7c4d96a397eb493130ec259d2883cc8e46e77af02205284a4a006d50e809f7",
+        "screenOnlySha256": "d869a86eab560bf2f42a2b90aa689f81ea10da06bacd18d7fbe59bed7d1ede03"
+      },
+      "sameTitle": true,
+      "sameViewport": false,
+      "sameNormalizedHtml": false,
+      "sameScreenOnlyHtml": false
+    },
+    {
+      "matchKey": "03",
+      "matchMethod": "node_id",
+      "prd1": {
+        "id": "node_7122358522196340610",
+        "code": "03",
+        "title": "App端 · 03 新建任务",
+        "viewport": "1440x900",
+        "width": 1440,
+        "height": 900,
+        "rawSha256": "31adc79b18ef7043cae93ce6073ccca272a7ce0daa4a0379851cd88e70e96d3f",
+        "normalizedSha256": "5e936a1128c172daaf3785e920b4db1f3554663da5f4e4d4272f5a4d019b5357",
+        "screenOnlySha256": "a15065c77db29fdc9146758d4af05d5ca190f8b354d4d02b43161b285b899cb5"
+      },
+      "prd2": {
+        "id": "node_7122358522196340610",
+        "code": "03",
+        "title": "App端 · 03 新建任务",
+        "viewport": "1440x900",
+        "width": 1440,
+        "height": 900,
+        "rawSha256": "a593bbd446ffdf94bdcdfc512d88b54dd6bdf0b6587cc07a83d4bb1c5c050a57",
+        "normalizedSha256": "dd205e29557cd2b31a1e8f7f12c6a1b7487a9b7f00bad9260a4123d869aabe7a",
+        "screenOnlySha256": "ab2c9d42df4e5839641b5df54f2945db8d0fda977a3b52a52b3d6335afa90e0f"
+      },
+      "sameTitle": true,
+      "sameViewport": true,
+      "sameNormalizedHtml": false,
+      "sameScreenOnlyHtml": false
+    },
+    {
+      "matchKey": "15",
+      "matchMethod": "node_id",
+      "prd1": {
+        "id": "node_8555411049583612665",
+        "code": "15",
+        "title": "App端 · 15 进行中总览",
+        "viewport": "1440x900",
+        "width": 1440,
+        "height": 900,
+        "rawSha256": "83fa716ae277e2ab66132e372c4c97b3785a715fa4e9f97bf186c900fa85e33b",
+        "normalizedSha256": "fa07fdbc8559e6010c2ae9386293cfe0be80014b9624261780856e9ddcf81ffd",
+        "screenOnlySha256": "2c0bea4027979e4aaecf817c10de6b4048fd840465957c600795c7af0f65433f"
+      },
+      "prd2": {
+        "id": "node_8555411049583612665",
+        "code": "15",
+        "title": "App端 · 15 进行中总览",
+        "viewport": "1440x900",
+        "width": 1440,
+        "height": 900,
+        "rawSha256": "3650a699d3def53d1a83ee79f7efa591e5a0b094415cba45c3c45f0359070e5e",
+        "normalizedSha256": "d1f2cdaadfa978571c65441ed8e2dbc64d8af130ddb63d18bf93062e62cbda6c",
+        "screenOnlySha256": "5be62caae1cb283c881c17f19c774c4c5095a0c9fae31120f4bd0bd8fddf5cbb"
+      },
+      "sameTitle": true,
+      "sameViewport": true,
+      "sameNormalizedHtml": false,
+      "sameScreenOnlyHtml": false
+    },
+    {
+      "matchKey": "48",
+      "matchMethod": "node_id",
+      "prd1": {
+        "id": "node_10240129445266952018",
+        "code": "48",
+        "title": "App端 · 48 收件（待我决定）",
+        "viewport": "1440x900",
+        "width": 1440,
+        "height": 900,
+        "rawSha256": "efd3e6ec433533ae5dc06577c86bd26f690c30f989a337fee6a8af76af41808c",
+        "normalizedSha256": "826cd751788ec24383508dd9df3c08ca86995ed36a419a91af3a26f662a19911",
+        "screenOnlySha256": "b23de6e7bf56adaa9b5001df1e493ea720fac672645b731a7f26cf01a09fa165"
+      },
+      "prd2": {
+        "id": "node_10240129445266952018",
+        "code": "48",
+        "title": "App端 · 48 收件（待我决定）",
+        "viewport": "1440x1024",
+        "width": 1440,
+        "height": 1024,
+        "rawSha256": "c4c327ef6feaa72e9ad65c1b53b6a958a8483c028d08266de51d7bb6f9c25540",
+        "normalizedSha256": "5f6afd1ead9368a0d5ee3432c5f55b7e9fc21d134a36d9404a9130ffca4ee88a",
+        "screenOnlySha256": "8e767ce2d842ade6ffeddb523719ae47b46b34b36900391eb414519715a4c0aa"
+      },
+      "sameTitle": true,
+      "sameViewport": false,
+      "sameNormalizedHtml": false,
+      "sameScreenOnlyHtml": false
+    },
+    {
+      "matchKey": "25",
+      "matchMethod": "node_id",
+      "prd1": {
+        "id": "node_5737321475447876505",
+        "code": "25",
+        "title": "App端 · 25 侧栏账号浮层与菜单",
+        "viewport": "1440x900",
+        "width": 1440,
+        "height": 900,
+        "rawSha256": "489ca3c490db4485564771aa0b0ec45360d05658c9557872a49ba7699b404e6c",
+        "normalizedSha256": "a7da114ecd21da944a7ad90a0a12b6b243284e6d680f76d6af0b47a44a699fb7",
+        "screenOnlySha256": "42c8ad4ed9d9058f169188e5b46f6ac09767eae93eb1306a5208a6ed081ee359"
+      },
+      "prd2": {
+        "id": "node_5737321475447876505",
+        "code": "25",
+        "title": "App端 · 25 侧栏账号浮层与菜单",
+        "viewport": "1440x900",
+        "width": 1440,
+        "height": 900,
+        "rawSha256": "9507ec2ef7ffd242898d57b02fdc76bfd89e0cb6bea08a6506f23da239e9dff3",
+        "normalizedSha256": "3bacaec4c40ccdc7167ec13cb67eb46364fa2b1d573964015b1b95d0834b185e",
+        "screenOnlySha256": "7da784b2b35439b40e5cd3a6d7c5bb77bc97d01e830199b44bc74bfb39461c24"
+      },
+      "sameTitle": true,
+      "sameViewport": true,
+      "sameNormalizedHtml": false,
+      "sameScreenOnlyHtml": false
+    },
+    {
+      "matchKey": "27",
+      "matchMethod": "node_id",
+      "prd1": {
+        "id": "node_16841272954448933559",
+        "code": "27",
+        "title": "App端 · 27 专家目录",
+        "viewport": "1440x900",
+        "width": 1440,
+        "height": 900,
+        "rawSha256": "e932963c080e209d16e9e17b0a87fd94d98fe5522cd7c1ba0978f33e31d7fdec",
+        "normalizedSha256": "e4269567071ba5057703135b77fa6e0aed189eeba8e5d1c1d72f3aeaf63f634e",
+        "screenOnlySha256": "c2a445ffc08d1ec6ddb5ab8b66c1b7b1e31b19d77094802a078dfe90b9bc7771"
+      },
+      "prd2": {
+        "id": "node_16841272954448933559",
+        "code": "27",
+        "title": "App端 · 27 专家目录",
+        "viewport": "1440x900",
+        "width": 1440,
+        "height": 900,
+        "rawSha256": "4d1d4c3405a4b06d8663be9884bff4727bc15a5b4e69f4bd97294279d691e133",
+        "normalizedSha256": "a9b13e11162004df48aa6723387d98f566dfd4c4ece783803591140455d30b06",
+        "screenOnlySha256": "52c688ed1c1c15d0514a455b64a798489a6acadeb554ea9c4b16185f8cabf9c5"
+      },
+      "sameTitle": true,
+      "sameViewport": true,
+      "sameNormalizedHtml": false,
+      "sameScreenOnlyHtml": false
+    },
+    {
+      "matchKey": "39",
+      "matchMethod": "node_id",
+      "prd1": {
+        "id": "node_11378458243446537301",
+        "code": "39",
+        "title": "App端 · 39 知识中心",
+        "viewport": "1440x900",
+        "width": 1440,
+        "height": 900,
+        "rawSha256": "842e7717641414c9b2193503c1c348a95d204aedc73f361142615dd410c6a1bb",
+        "normalizedSha256": "51dad97b5f324632285c99223c839c022df03e36a1108958982e74e34b764df5",
+        "screenOnlySha256": "9c4d13a75db62adc68020dcf120cd64529db3aacf7aa8f5c3f105704d6251d6e"
+      },
+      "prd2": {
+        "id": "node_11378458243446537301",
+        "code": "39",
+        "title": "App端 · 39 知识中心",
+        "viewport": "1440x900",
+        "width": 1440,
+        "height": 900,
+        "rawSha256": "b05eb4a9e41b0685a3056193776a045c14261ec76f2b87c4b274c592ff861217",
+        "normalizedSha256": "5909c07c78d92b27387a8af35cd264eca69aa5615151ffd16acd2e1522dc8507",
+        "screenOnlySha256": "21c7a91dffb4eb09ffd4d66cdce6fa0d4bf8ba230f653ecc61f3740125cabb63"
+      },
+      "sameTitle": true,
+      "sameViewport": true,
+      "sameNormalizedHtml": false,
+      "sameScreenOnlyHtml": false
+    },
+    {
+      "matchKey": "54",
+      "matchMethod": "node_id",
+      "prd1": {
+        "id": "node_9455389801435077729",
+        "code": "54",
+        "title": "App端 · 54 成果",
+        "viewport": "1440x900",
+        "width": 1440,
+        "height": 900,
+        "rawSha256": "635c75cea822a425d6aed902fb0620b1427d619e6f970f9b8e1da69792981bcc",
+        "normalizedSha256": "87dda055d28851bc1543a2c7becf233258e78769bff6613a66aa462a52c6ea5f",
+        "screenOnlySha256": "4909b1049dc9964c78f490132eab52e2404d01a064e0810c5c20d5716db926d2"
+      },
+      "prd2": {
+        "id": "node_9455389801435077729",
+        "code": "54",
+        "title": "App端 · 54 成果",
+        "viewport": "1440x1024",
+        "width": 1440,
+        "height": 1024,
+        "rawSha256": "bbed6efc5df00832f5e55d88e3ad54ca9b667d9628fc7de3bd58db19b864bfb8",
+        "normalizedSha256": "11d0956c7c23eb6badc55ee916e5cafa7bb376541aebb43ff97e136a15cb1613",
+        "screenOnlySha256": "e840550b6bde0e2551ac681723c77c7768d23c41eb42d4ba7eba4c66cfb8e309"
+      },
+      "sameTitle": true,
+      "sameViewport": false,
+      "sameNormalizedHtml": false,
+      "sameScreenOnlyHtml": false
+    },
+    {
+      "matchKey": "57",
+      "matchMethod": "node_id",
+      "prd1": {
+        "id": "node_15732003075981349621",
+        "code": "57",
+        "title": "App端 · 57 自动化",
+        "viewport": "1440x900",
+        "width": 1440,
+        "height": 900,
+        "rawSha256": "b9448dc42f2bdf941a88e1bf8ecacbc3af23f355c1349441927d81cfa5af1fe8",
+        "normalizedSha256": "9d660b7b1dd482bd33b9ea09c9da763be7575c3520e80ab96eae3f701875c1b7",
+        "screenOnlySha256": "bd1598cefd43b5123aca15ff7539b2f8076c9d9025ae5abd91ecf4eb7e2f3954"
+      },
+      "prd2": {
+        "id": "node_15732003075981349621",
+        "code": "57",
+        "title": "App端 · 57 自动化",
+        "viewport": "1440x1024",
+        "width": 1440,
+        "height": 1024,
+        "rawSha256": "453d965d924aec4e863e7fc35fd85a4f2aeab4ea5b15a2f8b81d34ed6c57ed4f",
+        "normalizedSha256": "291a67ed5537007258cde7bd39980e1e49d35813760897c2ac04e20b98dae7dd",
+        "screenOnlySha256": "0414b650f4cdf5ccc6f34ecd62cf0ccfbfa233ee6e67ff37c164cc8b12e9188e"
+      },
+      "sameTitle": true,
+      "sameViewport": false,
+      "sameNormalizedHtml": false,
+      "sameScreenOnlyHtml": false
+    },
+    {
+      "matchKey": "26",
+      "matchMethod": "node_id",
+      "prd1": {
+        "id": "node_14737326481006823184",
+        "code": "26",
+        "title": "App端 · 26 全局搜索",
+        "viewport": "1440x900",
+        "width": 1440,
+        "height": 900,
+        "rawSha256": "b0d2a6af31a55dc579850c4eb89332b63a554cbfdb2269babba261d152ba35ef",
+        "normalizedSha256": "2d92f8cc75a678c7d53f119e13c3cc1dbd7054251f82ac6ca520d20790cb6ac3",
+        "screenOnlySha256": "9c8a56c34ac6d137d16d9d1436aee827f0a8e71b5ed43384f4993bd35aeea86a"
+      },
+      "prd2": {
+        "id": "node_14737326481006823184",
+        "code": "26",
+        "title": "App端 · 26 全局搜索",
+        "viewport": "1440x1024",
+        "width": 1440,
+        "height": 1024,
+        "rawSha256": "337dce18cf713a59386caa733e9468ef412ff8219216a076251f3f089b5b9ebe",
+        "normalizedSha256": "4184a3873014f254ea63a9e1aa87a5ad0aff8b9c5520abe2536f43019c47bcd3",
+        "screenOnlySha256": "d3d4a3885d480adf34a5f83527ab4eda94aa6b9942bdfba36623cbed44cfb163"
+      },
+      "sameTitle": true,
+      "sameViewport": false,
+      "sameNormalizedHtml": false,
+      "sameScreenOnlyHtml": false
+    },
+    {
+      "matchKey": "16",
+      "matchMethod": "node_id",
+      "prd1": {
+        "id": "node_18230488464774649683",
+        "code": "16",
+        "title": "App端 · 16 工作区总览",
+        "viewport": "1440x900",
+        "width": 1440,
+        "height": 900,
+        "rawSha256": "460c14f096a15390a276eaf2f9ef9ef041335a7dd36bf906d8f6b4dea033b4c3",
+        "normalizedSha256": "373802139cdce5b7ee5930f43c3d4cd21af225647f92c596e58330bea5824e21",
+        "screenOnlySha256": "adf858dca9879a9829315e123d7caa18c5410cd16497448eef8e3a2d6fc7b43d"
+      },
+      "prd2": {
+        "id": "node_18230488464774649683",
+        "code": "16",
+        "title": "App端 · 16 工作区总览",
+        "viewport": "1440x900",
+        "width": 1440,
+        "height": 900,
+        "rawSha256": "e3dfa74004d96fad434ccd6fb42c857d77e1438526552d87eb7458f3bff5f7e7",
+        "normalizedSha256": "233eedb504bd688aec9af0dbeaf4566ec3050fffce1b75985939b50f5ac66da4",
+        "screenOnlySha256": "f9d84f10446a374cbcf71b1b6d0b50cb3da260ecfd983bddcf0452bbf4623501"
+      },
+      "sameTitle": true,
+      "sameViewport": true,
+      "sameNormalizedHtml": false,
+      "sameScreenOnlyHtml": false
+    },
+    {
+      "matchKey": "21",
+      "matchMethod": "node_id",
+      "prd1": {
+        "id": "node_10885075140697103321",
+        "code": "21",
+        "title": "App端 · 21 多专家编排视图",
+        "viewport": "1440x900",
+        "width": 1440,
+        "height": 900,
+        "rawSha256": "d371c99bad8775b669c00978d471c7569f86807d5e7eeac9a27690af60456591",
+        "normalizedSha256": "a4f3db1c21d4cedfbadd3cf9c07627f92127b3a6928b742742219d8836aa32a7",
+        "screenOnlySha256": "515e0ee083639b557ec423f31c5dfb1e1b659e21ba6ded6fdcb6d1e53915d8b5"
+      },
+      "prd2": {
+        "id": "node_10885075140697103321",
+        "code": "21",
+        "title": "App端 · 21 多专家编排视图",
+        "viewport": "1440x900",
+        "width": 1440,
+        "height": 900,
+        "rawSha256": "f950a55e765809ef45f010890e298ca9dfc2638debbf6f13657bdb1d58fff722",
+        "normalizedSha256": "8e65d2cd08eb6a44bee33d5970e01acdabc92eeef2e5e9fe06527d709f2db2a1",
+        "screenOnlySha256": "47872baca0a4af8fb4265095385d896fa0604321959cd38bd1ae0677896618de"
+      },
+      "sameTitle": true,
+      "sameViewport": true,
+      "sameNormalizedHtml": false,
+      "sameScreenOnlyHtml": false
+    },
+    {
+      "matchKey": "68",
+      "matchMethod": "node_id",
+      "prd1": {
+        "id": "node_5121386754694372002",
+        "code": "68",
+        "title": "App端 · 68 设置与外观",
+        "viewport": "1440x900",
+        "width": 1440,
+        "height": 900,
+        "rawSha256": "3e93b6e722add738675cc793d9a14887970dafa3d939b07dead6f01481d10f35",
+        "normalizedSha256": "dcfbc72900319526afcc674544b3b08a08444107afd64ded3e0ea461d864e004",
+        "screenOnlySha256": "04ee9b2d528f7b63476e67a8153c74a9eda2ffc35f4d3331332648c5b849870b"
+      },
+      "prd2": {
+        "id": "node_5121386754694372002",
+        "code": "68",
+        "title": "App端 · 68 设置与外观",
+        "viewport": "1440x900",
+        "width": 1440,
+        "height": 900,
+        "rawSha256": "e20998176d0b5f547155b76af6a32e2962b88d2952842da8cbe4d5435c4b3695",
+        "normalizedSha256": "dac3ad51f05d146403014febbb955ddaf7e4e822b88d61dcd14c1848202ef71f",
+        "screenOnlySha256": "bd5ea6a121d2a09180c4912d2057255c831da48f8b651bcb27afa7656e374855"
+      },
+      "sameTitle": true,
+      "sameViewport": true,
+      "sameNormalizedHtml": false,
+      "sameScreenOnlyHtml": false
+    },
+    {
+      "matchKey": "101",
+      "matchMethod": "node_id",
+      "prd1": {
+        "id": "node_16589590378450483408",
+        "code": "101",
+        "title": "App端 · 101 窄窗口 1024 任务详情",
+        "viewport": "1024x900",
+        "width": 1024,
+        "height": 900,
+        "rawSha256": "a7c38068c37d80c6129a55b4a66f81b64afc418059e5106301e99493c7481e85",
+        "normalizedSha256": "7e449963c37b2e7156fd27cc33985d253f8364d70b68332a906fa2ae60384330",
+        "screenOnlySha256": "27758508a2e75cce7f7abf88dc3dbdfb765e03ff99d754d6fa8e5701fbec0d1a"
+      },
+      "prd2": {
+        "id": "node_16589590378450483408",
+        "code": "101",
+        "title": "App端 · 101 窄窗口 1024 任务详情",
+        "viewport": "1024x900",
+        "width": 1024,
+        "height": 900,
+        "rawSha256": "10a50a0f409830da0a9086289f5d0481a119344714fdc42d6a1303d2099b1173",
+        "normalizedSha256": "64acd3fb4f44c489f71f46bd442033d0cc5aeb40e703835e6e372f6a9560cf97",
+        "screenOnlySha256": "910960c0d7c821dabaf77d4558caa338146fb2f8fd3bb95910882228d6de38c4"
+      },
+      "sameTitle": true,
+      "sameViewport": true,
+      "sameNormalizedHtml": false,
+      "sameScreenOnlyHtml": false
+    },
+    {
+      "matchKey": "01",
+      "matchMethod": "node_id",
+      "prd1": {
+        "id": "node_6413448376676810961",
+        "code": "01",
+        "title": "App端 · 01 登录",
+        "viewport": "1440x1024",
+        "width": 1440,
+        "height": 1024,
+        "rawSha256": "d1b5305840739420c6516356be72cf7e0e00ab5ac2c4bedd9277bbfb803a2a2f",
+        "normalizedSha256": "519bd557d3dd61083c95639c5c9b1d002e9a689b766c9971309bad6fe466c3f0",
+        "screenOnlySha256": "8b5af2e08a9d94488037db9bb4e139577b09785fa68137aa5984be6d10ee9942"
+      },
+      "prd2": {
+        "id": "node_6413448376676810961",
+        "code": "01",
+        "title": "App端 · 01 登录",
+        "viewport": "1440x900",
+        "width": 1440,
+        "height": 900,
+        "rawSha256": "ed2411ecc7c60f2d09690b483a7652a30e927d421bd664858e2425ba0dff1db2",
+        "normalizedSha256": "b688fe7f37801ba910a26e3c275fb98a81600319172acfc4a16ed5f4fe11e643",
+        "screenOnlySha256": "ec743c12283f29ad4ea8c954ae39969630ae393cd8467e5eb1afe448833a8f0f"
+      },
+      "sameTitle": true,
+      "sameViewport": false,
+      "sameNormalizedHtml": false,
+      "sameScreenOnlyHtml": false
+    },
+    {
+      "matchKey": "02",
+      "matchMethod": "node_id",
+      "prd1": {
+        "id": "node_11936957703899832161",
+        "code": "02",
+        "title": "App端 · 02 首次引导",
+        "viewport": "1440x900",
+        "width": 1440,
+        "height": 900,
+        "rawSha256": "07ab4a516efb46c9fd7859a2372c0239ac29e199a7934cb5e3a80bea4067cdee",
+        "normalizedSha256": "ecb8bbe4187b1fcf16b8e8d73dd145ca570bb2f931bd0e7d4b88f93eaefc0fa3",
+        "screenOnlySha256": "951d286d7ea1c680cdd2b1a48f05100bcffafd1956ff44ae03607476c8645253"
+      },
+      "prd2": {
+        "id": "node_11936957703899832161",
+        "code": "02",
+        "title": "App端 · 02 首次引导",
+        "viewport": "1440x900",
+        "width": 1440,
+        "height": 900,
+        "rawSha256": "e20b7f84c89a304b1c9f09e7b0438fc9b5d0493b98ca14e8e1a85e7710a1c76a",
+        "normalizedSha256": "f444656052bb001601f436de354c920201c450f91f71ffb56451fd7cdbff732d",
+        "screenOnlySha256": "1cd33d891eeb6417a57ddea77c030efa08f5c1c8a4a434d04165ef737b596f2c"
+      },
+      "sameTitle": true,
+      "sameViewport": true,
+      "sameNormalizedHtml": false,
+      "sameScreenOnlyHtml": false
+    },
+    {
+      "matchKey": "61",
+      "matchMethod": "node_id",
+      "prd1": {
+        "id": "node_1053840821837595999",
+        "code": "61",
+        "title": "App端 · 61 通知中心",
+        "viewport": "1440x900",
+        "width": 1440,
+        "height": 900,
+        "rawSha256": "aae3db982fc15076ea2689036827b7a8b7b48bef6168c1715980ed44dda8fe42",
+        "normalizedSha256": "238398a3355893cd98690eda81ff11efde86103a1885c4ce3fbfe632b25777a3",
+        "screenOnlySha256": "9fc1ba342af628695d8b32acca7474c218414badda2efa79fabbeacf4822cf2a"
+      },
+      "prd2": {
+        "id": "node_1053840821837595999",
+        "code": "61",
+        "title": "App端 · 61 通知中心",
+        "viewport": "1440x1024",
+        "width": 1440,
+        "height": 1024,
+        "rawSha256": "283b5b1a3490c1adb7dad28303198b990e488f05ccd0f47404976257dc55ed96",
+        "normalizedSha256": "09b805931379b6f78cbe3bbf0e5e35c37f0169d1f1e25cafd0fafa3facde0c04",
+        "screenOnlySha256": "deaa67756c95e89d6afcbfdbfe1df05bb3df284e560e84c409b1ee7f2a0cecdb"
+      },
+      "sameTitle": true,
+      "sameViewport": false,
+      "sameNormalizedHtml": false,
+      "sameScreenOnlyHtml": false
+    },
+    {
+      "matchKey": "77",
+      "matchMethod": "node_id",
+      "prd1": {
+        "id": "node_802778235240470220",
+        "code": "77",
+        "title": "App端 · 77 企业策略与审计",
+        "viewport": "1440x900",
+        "width": 1440,
+        "height": 900,
+        "rawSha256": "e6f9437e36adf04bd596e43420e661a27e49dafde7b547e914342316c51f037d",
+        "normalizedSha256": "747df290a67746e17425f3ee6570b054df842590c5dd73781a2279ac8af860de",
+        "screenOnlySha256": "f34b51739980c154d187dc424551efb8a018c15cf044176e1039663e4e8db073"
+      },
+      "prd2": {
+        "id": "node_802778235240470220",
+        "code": "77",
+        "title": "App端 · 77 企业策略与审计",
+        "viewport": "1440x1024",
+        "width": 1440,
+        "height": 1024,
+        "rawSha256": "5748d99ecd2c58b6f2d676aa46d14c4852b6eef407f0857132cc8b2d3102e607",
+        "normalizedSha256": "e98f671e7a2789f0430fee8ec7117323504a5dd58d3057fbed9654b0b3c8c58a",
+        "screenOnlySha256": "3a452655019fc5a185858963b60b5a7c76c31711a1e6d74c14b7bf3745c74547"
+      },
+      "sameTitle": true,
+      "sameViewport": false,
+      "sameNormalizedHtml": false,
+      "sameScreenOnlyHtml": false
+    },
+    {
+      "matchKey": "83",
+      "matchMethod": "node_id",
+      "prd1": {
+        "id": "node_17137084656745539887",
+        "code": "83",
+        "title": "App端 · 83 四类通用异常态",
+        "viewport": "1440x900",
+        "width": 1440,
+        "height": 900,
+        "rawSha256": "b5b5dd45a63a7ba91c58759d2ddf4a85f0ee09c9869eff04ad883cb4c290e903",
+        "normalizedSha256": "b412f04820b740c6f627d2cc68d1934e766beb755e9dbaedc9c8249cc4a6e264",
+        "screenOnlySha256": "e8a31477163bea3fe5f28330b2b802b60ad472ff661b7e0bff3a2fe34dfdb58d"
+      },
+      "prd2": {
+        "id": "node_17137084656745539887",
+        "code": "83",
+        "title": "App端 · 83 四类通用异常态",
+        "viewport": "1440x1024",
+        "width": 1440,
+        "height": 1024,
+        "rawSha256": "1bf705a17e09d893972458453c81487a09c6e7ab64119192a2625df77e74f9f4",
+        "normalizedSha256": "82d2354e8b6eb0f518126a599922ac645adba96ddb1fb16fe731f538adafc80b",
+        "screenOnlySha256": "5bb8bb6a611c3bfbd4df60868b1b0c8176de335ca74ab1858bed00d539236407"
+      },
+      "sameTitle": true,
+      "sameViewport": false,
+      "sameNormalizedHtml": false,
+      "sameScreenOnlyHtml": false
+    },
+    {
+      "matchKey": "98",
+      "matchMethod": "node_id",
+      "prd1": {
+        "id": "node_2837468642973585779",
+        "code": "98",
+        "title": "App端 · 98 深色模式任务详情",
+        "viewport": "1440x900",
+        "width": 1440,
+        "height": 900,
+        "rawSha256": "592de58dc0dbf93fc7577978c25d6838fe924b286c8be3b5161ab29720bcec3e",
+        "normalizedSha256": "1ca7001362bdbe6b9ba01269f8623bfd48bcd5efca062778d767e3083d829bdf",
+        "screenOnlySha256": "64e5237102756271c4c2ca40eb15d64a1dc48c4c287ff4f83bf2bd0b7cd3a3bb"
+      },
+      "prd2": {
+        "id": "node_2837468642973585779",
+        "code": "98",
+        "title": "App端 · 98 深色模式任务详情",
+        "viewport": "1440x900",
+        "width": 1440,
+        "height": 900,
+        "rawSha256": "c128608a05c91caa8cb2c13db728bcd75402f44173d18aa7de052038651e733d",
+        "normalizedSha256": "584fd26b6285e2f0f904668b07ab11bb0b0daf6f3d09022ef1096821092807fc",
+        "screenOnlySha256": "70c63bb6a89cdc0738a5ea92aa2eb2aa1efb7d4ab7cf0d06a49f73c34bdfcd36"
+      },
+      "sameTitle": true,
+      "sameViewport": true,
+      "sameNormalizedHtml": false,
+      "sameScreenOnlyHtml": false
+    },
+    {
+      "matchKey": "104",
+      "matchMethod": "node_id",
+      "prd1": {
+        "id": "node_1768052018873767049",
+        "code": "104",
+        "title": "App端 · 104 极窄窗口 800 任务详情",
+        "viewport": "800x900",
+        "width": 800,
+        "height": 900,
+        "rawSha256": "49ca83405570ff2bfe1015235a748e861c7ebd8cd2ce7788c78fc2ca451c66c1",
+        "normalizedSha256": "7bf452b4a37f28a9a283bdd7220f6d5173719a3f98e8687f4e72fd2a55068505",
+        "screenOnlySha256": "cb33baa38295b6772c1e1baa726db26a35ea2ec2b877a6dd7802dcff5d72ff74"
+      },
+      "prd2": {
+        "id": "node_1768052018873767049",
+        "code": "104",
+        "title": "App端 · 104 极窄窗口 800 任务详情",
+        "viewport": "800x900",
+        "width": 800,
+        "height": 900,
+        "rawSha256": "54a01fb7e7a18262a3074cee0854b8a27f26d95da9d01486f5c89e179bc923d5",
+        "normalizedSha256": "9a87935e67d89e92040eae58f1b18e3413600918706453d82335a428737813d9",
+        "screenOnlySha256": "f5498340b92448a661c20f6a31f0d969417cc6e6d0394736f9ab06495de9f6bd"
+      },
+      "sameTitle": true,
+      "sameViewport": true,
+      "sameNormalizedHtml": false,
+      "sameScreenOnlyHtml": false
+    },
+    {
+      "matchKey": "32",
+      "matchMethod": "node_id",
+      "prd1": {
+        "id": "node_12379651102515818588",
+        "code": "32",
+        "title": "App端 · 32 新建专家向导",
+        "viewport": "1440x900",
+        "width": 1440,
+        "height": 900,
+        "rawSha256": "41a361445ac0d4980d35afcffa2819701191149999a775314b40d28b6cbbbc80",
+        "normalizedSha256": "5fd388705fc8fbede1280e91bfdb1fc76f2691bc899e44a58bd0d4350ede4015",
+        "screenOnlySha256": "4f7e835805fc35cc9586ec518ef1ee2f331164038b8bceb80e7684734aaf102f"
+      },
+      "prd2": {
+        "id": "node_12379651102515818588",
+        "code": "32",
+        "title": "App端 · 32 新建专家向导",
+        "viewport": "1440x900",
+        "width": 1440,
+        "height": 900,
+        "rawSha256": "fd9fbf84f2aaeb92c51d8e1a09a9ef68319a02d6251ba24e27e0731e1104b1b4",
+        "normalizedSha256": "42fa25e004d23bcc9cd5460e0196333212950866b56545ce75cf1cd5f21d1b29",
+        "screenOnlySha256": "e487efb9335de02167edfc04bda2618e10c70172967583472546cafad9e0f685"
+      },
+      "sameTitle": true,
+      "sameViewport": true,
+      "sameNormalizedHtml": false,
+      "sameScreenOnlyHtml": false
+    },
+    {
+      "matchKey": "55",
+      "matchMethod": "node_id",
+      "prd1": {
+        "id": "node_13802144846580385331",
+        "code": "55",
+        "title": "App端 · 55 成果预览",
+        "viewport": "1440x900",
+        "width": 1440,
+        "height": 900,
+        "rawSha256": "6c7fe5c619abbe71ffd8f4194533c696be5b8d1014526db7d284c56003e7311f",
+        "normalizedSha256": "f14d3cd1767e8d6ceda1a209e48a8b89b9a1c1bd402643e1eb29ec2b4879be1e",
+        "screenOnlySha256": "02976f7321d90b428575a85dc660bcbb18fd979456a819c341cf3e8b12faf355"
+      },
+      "prd2": {
+        "id": "node_13802144846580385331",
+        "code": "55",
+        "title": "App端 · 55 成果预览",
+        "viewport": "1440x1024",
+        "width": 1440,
+        "height": 1024,
+        "rawSha256": "7676f09338e191ce4b3c15ed65236b50fb3ae0a0a682bfd82c338ff124010a2c",
+        "normalizedSha256": "6d838b7e4354dbaff68be771b8c2a04b262d74e6c46855a073da4e91da82e6a9",
+        "screenOnlySha256": "683b288fc4f60d651880212de84a8acbfcccd423d6d6b78db03f23eb180be42a"
+      },
+      "sameTitle": true,
+      "sameViewport": false,
+      "sameNormalizedHtml": false,
+      "sameScreenOnlyHtml": false
+    },
+    {
+      "matchKey": "33",
+      "matchMethod": "node_id",
+      "prd1": {
+        "id": "node_5472343927034845842",
+        "code": "33",
+        "title": "App端 · 33 专家资料与协作网络",
+        "viewport": "1440x900",
+        "width": 1440,
+        "height": 900,
+        "rawSha256": "f9d54a0e56ce2e15212bcfdb82e18586a71b8a848eef057400618e780ee6fb3c",
+        "normalizedSha256": "01f9d010c3a44a3303ff06c1b243623dfc2103c7a8203d10b83560b0a06395b8",
+        "screenOnlySha256": "08db979d163b5020e45fc0d61f1c9f30fb9c983fa67b947979e7d044d7f84412"
+      },
+      "prd2": {
+        "id": "node_5472343927034845842",
+        "code": "33",
+        "title": "App端 · 33 专家资料与协作网络",
+        "viewport": "1440x900",
+        "width": 1440,
+        "height": 900,
+        "rawSha256": "8d06fef56a235ec9547889b3679e4346347e193eec0e29536aa679e570c49ea9",
+        "normalizedSha256": "7499c57773af900086a5dc6e15b84bca0f0f679db64e9c44076ff9c1d7f20da9",
+        "screenOnlySha256": "1b5f62a70a94772089b364164237a4ff96d55d5492793e5906fc7f73a9b23271"
+      },
+      "sameTitle": true,
+      "sameViewport": true,
+      "sameNormalizedHtml": false,
+      "sameScreenOnlyHtml": false
+    },
+    {
+      "matchKey": "41",
+      "matchMethod": "node_id",
+      "prd1": {
+        "id": "node_10397490781725912280",
+        "code": "41",
+        "title": "App端 · 41 知识图谱",
+        "viewport": "1440x900",
+        "width": 1440,
+        "height": 900,
+        "rawSha256": "ea2ed806f1b7d88dbc5f9455d33dcb0ad54059045f08c188e8189071eb20b577",
+        "normalizedSha256": "18ccfd1ef3759bf64c48bc8397998e12e6ff0c4886376ee7e38a64861c597361",
+        "screenOnlySha256": "a6581403741b795a95405c7648c9c078745c51f24885a1fc7afc974333a9bd25"
+      },
+      "prd2": {
+        "id": "node_10397490781725912280",
+        "code": "41",
+        "title": "App端 · 41 知识图谱",
+        "viewport": "1440x1024",
+        "width": 1440,
+        "height": 1024,
+        "rawSha256": "31f1c25e9d8a746948fdfd3f3eaac007c75226dd4b1c64bab1f4f0a706588708",
+        "normalizedSha256": "b107c38ff6b77fb0e3bc0dd98d8a6808f7c4020664fd2825f1cce09c660d40df",
+        "screenOnlySha256": "16ad90ac187ea7093df4f05e30c53f1a5b608060982773c7fac49c425ddc6b94"
+      },
+      "sameTitle": true,
+      "sameViewport": false,
+      "sameNormalizedHtml": false,
+      "sameScreenOnlyHtml": false
+    },
+    {
+      "matchKey": "56",
+      "matchMethod": "node_id",
+      "prd1": {
+        "id": "node_1862025252193715826",
+        "code": "56",
+        "title": "App端 · 56 成果沉淀为自动化规则",
+        "viewport": "1440x900",
+        "width": 1440,
+        "height": 900,
+        "rawSha256": "8b1daf09bf94c1866ea735fffef6e319f672fd969d73d40ad6492a7d757eca69",
+        "normalizedSha256": "18a4ef34fcb05aee565ac6c647a45999971a1b058a836426c1951aad2a6526a7",
+        "screenOnlySha256": "aeb21393ef895e2dc49215707d7dc1cd2929b6169d98b6bc15c8692bfa458205"
+      },
+      "prd2": {
+        "id": "node_1862025252193715826",
+        "code": "56",
+        "title": "App端 · 56 成果沉淀为自动化规则",
+        "viewport": "1440x1024",
+        "width": 1440,
+        "height": 1024,
+        "rawSha256": "8aacb7041b914b817fa4978b76ea5d2a9d9e02e13c1df5df6470387f600698bb",
+        "normalizedSha256": "377ad1307f81964fcd3eb5cbbc13ce25c1c35891c89ad9cad1df239fea2a6bd3",
+        "screenOnlySha256": "0d67aeb140bff663af9e2e2a06a31317cd8ff1f69a8d4c398bb43d3390ae065f"
+      },
+      "sameTitle": true,
+      "sameViewport": false,
+      "sameNormalizedHtml": false,
+      "sameScreenOnlyHtml": false
+    },
+    {
+      "matchKey": "42",
+      "matchMethod": "node_id",
+      "prd1": {
+        "id": "node_5733342841184248789",
+        "code": "42",
+        "title": "App端 · 42 知识中心 › 授权范围",
+        "viewport": "1440x900",
+        "width": 1440,
+        "height": 900,
+        "rawSha256": "f3991003bc7b6d84770e29c703ee7760f20c174cb5f30b52c964c9cf87fd8647",
+        "normalizedSha256": "6279a0b87f7c7c08706ba105c3a49c6d122d5cfb2531ca56f1b76819b45ab1f3",
+        "screenOnlySha256": "e988183382822433a7d2b4eccd4acbee933cdf70a6704fe91bc052a1a75764b8"
+      },
+      "prd2": {
+        "id": "node_5733342841184248789",
+        "code": "42",
+        "title": "App端 · 42 知识中心 › 授权范围",
+        "viewport": "1440x1024",
+        "width": 1440,
+        "height": 1024,
+        "rawSha256": "da2f837fc618c80e89883a2f7fb1e664150bb5c4abe911d998a2dbddf2e61cdd",
+        "normalizedSha256": "e03f4173617f1b4edeb379e7c9b1db0520380e8c3ad1fea53840d4350cee5b87",
+        "screenOnlySha256": "b20758e152b0ba07e3e978b22d06bba4d086aaa59460ab250b47d35b68f04bc2"
+      },
+      "sameTitle": true,
+      "sameViewport": false,
+      "sameNormalizedHtml": false,
+      "sameScreenOnlyHtml": false
+    },
+    {
+      "matchKey": "58",
+      "matchMethod": "node_id",
+      "prd1": {
+        "id": "node_13323467976136845628",
+        "code": "58",
+        "title": "App端 · 58 自动化运行历史与规则详情",
+        "viewport": "1440x900",
+        "width": 1440,
+        "height": 900,
+        "rawSha256": "50b7b7683eab45638a1786a638b0ee64941e375b174cc71f46bc4db443e9a4aa",
+        "normalizedSha256": "2a16f01a1c2b12d07f30728c2c9acacfb27dda3cccea4935d44407e61059ed25",
+        "screenOnlySha256": "cb10a2465152fc0f7faf028fcf43eb0dfcd6eb13075e4e8c6be5e59ab57e5586"
+      },
+      "prd2": {
+        "id": "node_13323467976136845628",
+        "code": "58",
+        "title": "App端 · 58 自动化运行历史与规则详情",
+        "viewport": "1440x1024",
+        "width": 1440,
+        "height": 1024,
+        "rawSha256": "b9293eb3839c9e64897bec6bad9c55e8808416c695f6a792d88f186b38d061a6",
+        "normalizedSha256": "a14c50d3e58ce3052e6063e58a9221898fff12bb1959a27aea7b6fa4c694a7d9",
+        "screenOnlySha256": "f28f1ecb622b94dc0a08f07a8219bdd32bf88b1c170af59a024eea04c1aef4ec"
+      },
+      "sameTitle": true,
+      "sameViewport": false,
+      "sameNormalizedHtml": false,
+      "sameScreenOnlyHtml": false
+    },
+    {
+      "matchKey": "04",
+      "matchMethod": "node_id",
+      "prd1": {
+        "id": "node_17303802672359014592",
+        "code": "04",
+        "title": "App端 · 04 新任务模板库",
+        "viewport": "1440x900",
+        "width": 1440,
+        "height": 900,
+        "rawSha256": "bf50c3cdcb19c6e5bc417841353f9dbd5635e4d53db6d5e9cf39c4e494139bd8",
+        "normalizedSha256": "c1d7b7ef680d6f4aa3c1a892e90fa9558c618c427aacb25a9ecfa1945a911391",
+        "screenOnlySha256": "fcab3bb43df3034fe76379eb1439b22107b92763d231f4edba9d4f5adf051a99"
+      },
+      "prd2": {
+        "id": "node_17303802672359014592",
+        "code": "04",
+        "title": "App端 · 04 新任务模板库",
+        "viewport": "1440x1024",
+        "width": 1440,
+        "height": 1024,
+        "rawSha256": "12450151a6764ab6cca4c8422db69ec81f39ee6e3929f408abc852778c4fbea7",
+        "normalizedSha256": "b644c587a6cab8acb0ffb16cabeb62589b175731c71bdb2cc72017e78e82bac8",
+        "screenOnlySha256": "1e40301eb35373df629289ef6ca71be4ce621d0442d7ccb903b6a21ca9e170b6"
+      },
+      "sameTitle": true,
+      "sameViewport": false,
+      "sameNormalizedHtml": false,
+      "sameScreenOnlyHtml": false
+    },
+    {
+      "matchKey": "69",
+      "matchMethod": "node_id",
+      "prd1": {
+        "id": "node_4616004870074594912",
+        "code": "69",
+        "title": "App端 · 69 多端登录与权限安全设置",
+        "viewport": "1440x900",
+        "width": 1440,
+        "height": 900,
+        "rawSha256": "f8ec586978a71c8f3c09d8677f71306de67a2830ece8c2b7accfe239c7456341",
+        "normalizedSha256": "8a8af18cbe6f048139991962296a9d5028389d0e89b6f2eec55a4436a30121d2",
+        "screenOnlySha256": "e34eaef262faa0d9d137bbd8412397fc5cb9bcd52eca2d0e01f96959cc504abd"
+      },
+      "prd2": {
+        "id": "node_4616004870074594912",
+        "code": "69",
+        "title": "App端 · 69 多端登录与权限安全设置",
+        "viewport": "1440x1024",
+        "width": 1440,
+        "height": 1024,
+        "rawSha256": "7547a6e61ed0932d650a94746fe9d48adc88d536d7f3a86b60c34eb01e718354",
+        "normalizedSha256": "35985c38f8e9f56aa5bcf38cd03c6b356c17ad62da1766aab51eb90105b02d48",
+        "screenOnlySha256": "84df6dfc23ae92545b47c131a5fcd3ec3453013d47d3dce8519d07de2977c63c"
+      },
+      "sameTitle": true,
+      "sameViewport": false,
+      "sameNormalizedHtml": false,
+      "sameScreenOnlyHtml": false
+    },
+    {
+      "matchKey": "70",
+      "matchMethod": "node_id",
+      "prd1": {
+        "id": "node_2668846073739404604",
+        "code": "70",
+        "title": "App端 · 70 设置 › 模型与推理偏好",
+        "viewport": "1440x900",
+        "width": 1440,
+        "height": 900,
+        "rawSha256": "713d2c5cfe6e61c4374de3ccd0ab4375d3b02385bec90cf3bc5193e4513bbe26",
+        "normalizedSha256": "c6ec277ebfd03a5b0c65e7a168066c58eba4516511ada2e238acf1efa526a960",
+        "screenOnlySha256": "4226a47af0e2577a82a65cdd35018aefd94425f3551d59c8b86f11e00280a83a"
+      },
+      "prd2": {
+        "id": "node_2668846073739404604",
+        "code": "70",
+        "title": "App端 · 70 设置 › 模型与推理偏好",
+        "viewport": "1440x1024",
+        "width": 1440,
+        "height": 1024,
+        "rawSha256": "0f579e03d531109111ec61a3118b2d08ad70f16e4adac7214238039379e3422d",
+        "normalizedSha256": "5e0db8da1c726b2dcfdf0bb96a3428c6e91e924ca474ec1c8ef47933006792dd",
+        "screenOnlySha256": "f28bf29d292137f53924317604f1c98ea69ccfb2c3df3913d47c468fa86e0feb"
+      },
+      "sameTitle": true,
+      "sameViewport": false,
+      "sameNormalizedHtml": false,
+      "sameScreenOnlyHtml": false
+    },
+    {
+      "matchKey": "71",
+      "matchMethod": "node_id",
+      "prd1": {
+        "id": "node_5199859330930773204",
+        "code": "71",
+        "title": "App端 · 71 设置 › 长期记忆管理",
+        "viewport": "1440x900",
+        "width": 1440,
+        "height": 900,
+        "rawSha256": "ef179c5747e85fec30d296302d1ae24ee5f53b4c6c608eb7cf982d96167f1dcc",
+        "normalizedSha256": "020fa56e0cbf64f7143db6a9347ead9cfc161c0070c0dfadf0cd1ce503572aa1",
+        "screenOnlySha256": "f7ce94b131d5f3c86b9d3be86edcac622dbee00163c6e534d4344626ce1affb2"
+      },
+      "prd2": {
+        "id": "node_5199859330930773204",
+        "code": "71",
+        "title": "App端 · 71 设置 › 长期记忆管理",
+        "viewport": "1440x1024",
+        "width": 1440,
+        "height": 1024,
+        "rawSha256": "1a10e47bd1f9a0deea4a07121ae94e409ec56961cb243ea2d9d20017f866ec61",
+        "normalizedSha256": "fb250fd1e3806b78f098b08b00fba4684b3444e1be806d0d54898070102c66b1",
+        "screenOnlySha256": "8adc3ba430d152c384288fd5c1bc46f842744579b112bb36283dbccaebe76907"
+      },
+      "sameTitle": true,
+      "sameViewport": false,
+      "sameNormalizedHtml": false,
+      "sameScreenOnlyHtml": false
+    },
+    {
+      "matchKey": "72",
+      "matchMethod": "node_id",
+      "prd1": {
+        "id": "node_8414691721539336194",
+        "code": "72",
+        "title": "App端 · 72 设置 › 快捷键配置",
+        "viewport": "1440x900",
+        "width": 1440,
+        "height": 900,
+        "rawSha256": "d7507fcb971cf298f00d4cab00b4a960aa164ff7957720e69441142374d350df",
+        "normalizedSha256": "87223dd1940ebe483ac767a645a6651f0717551cc199eccd6982dce330ba6033",
+        "screenOnlySha256": "ec894117e1528b87dd1eeaa89b8810c04375df92a08ea5ebffcaaf2eeb37b68a"
+      },
+      "prd2": {
+        "id": "node_8414691721539336194",
+        "code": "72",
+        "title": "App端 · 72 设置 › 快捷键配置",
+        "viewport": "1440x1024",
+        "width": 1440,
+        "height": 1024,
+        "rawSha256": "4773876771a2a4c37120dd8a47a560cb746e92c2fee5e0b7c0248cf81f5e2b28",
+        "normalizedSha256": "6038f69ee78e33b21db6f8e829f5488c0b18dec216265fda04ba55eb43729033",
+        "screenOnlySha256": "7156cbdd1d1793d5b5214a2cbb905abadd0453d37f2dbd80d808c33ce3abee59"
+      },
+      "sameTitle": true,
+      "sameViewport": false,
+      "sameNormalizedHtml": false,
+      "sameScreenOnlyHtml": false
+    },
+    {
+      "matchKey": "73",
+      "matchMethod": "node_id",
+      "prd1": {
+        "id": "node_10260211817254257464",
+        "code": "73",
+        "title": "App端 · 73 设置 › 帮助与诊断",
+        "viewport": "1440x900",
+        "width": 1440,
+        "height": 900,
+        "rawSha256": "bef0f5a79413964924d2068bcc41a9ec054308c977581f46424f18bed8b35d0a",
+        "normalizedSha256": "09a018195dae7887bdb689f34a61891319f176be3045ed27ea723805ae85177d",
+        "screenOnlySha256": "1cb8f1ef34279a9d3b4b7d33e6742fcc6a9d05a97683160bd6101e3bb0e3f814"
+      },
+      "prd2": {
+        "id": "node_10260211817254257464",
+        "code": "73",
+        "title": "App端 · 73 设置 › 帮助与诊断",
+        "viewport": "1440x1024",
+        "width": 1440,
+        "height": 1024,
+        "rawSha256": "e863dee8054907a93e46a7be56bc0962ab28cef4e7dce6520126eaa8e95a9c34",
+        "normalizedSha256": "634c49198b5d79432712ad227601f47f7df975c7663b3e36eae6e8cea44a9bc8",
+        "screenOnlySha256": "c356ab095d6daf5dcada83bcc492bd83173e788e5491fe479bf17b26da6410c1"
+      },
+      "sameTitle": true,
+      "sameViewport": false,
+      "sameNormalizedHtml": false,
+      "sameScreenOnlyHtml": false
+    },
+    {
+      "matchKey": "74",
+      "matchMethod": "node_id",
+      "prd1": {
+        "id": "node_3186578091939262897",
+        "code": "74",
+        "title": "App端 · 74 设置 › 个人资料（左下角账号直达）",
+        "viewport": "1440x900",
+        "width": 1440,
+        "height": 900,
+        "rawSha256": "6abedb2a6cdb5d739973cc5362a51b4d333d988b2a9dc333ebc4a6b6533d40c1",
+        "normalizedSha256": "559d6fd2eff0ec179a6ae18e737e008ff15c662c969e460ef74f3ef87f0f2fd0",
+        "screenOnlySha256": "ed6165ff025bf438c6adbe5f7a5ed8db3a21b4500d2f90aea0a9a4594f3055a0"
+      },
+      "prd2": {
+        "id": "node_3186578091939262897",
+        "code": "74",
+        "title": "App端 · 74 设置 › 个人资料（左下角账号直达）",
+        "viewport": "1440x1024",
+        "width": 1440,
+        "height": 1024,
+        "rawSha256": "804d9dddf378f0787e4e33ff310bc8d947a3a5aadad4468569ca22f04cd86708",
+        "normalizedSha256": "18884ce4c700bc65c820f2007664d7fcb9b72c039693a12921c1f9fdc2c2c9c7",
+        "screenOnlySha256": "99ebba72989ad9268f6a871c77a362aecd3197fe8de0ab1f32b5f69681d22f8c"
+      },
+      "sameTitle": true,
+      "sameViewport": false,
+      "sameNormalizedHtml": false,
+      "sameScreenOnlyHtml": false
+    },
+    {
+      "matchKey": "25b",
+      "matchMethod": "node_id",
+      "prd1": {
+        "id": "node_3419772837765231388",
+        "code": "25b",
+        "title": "App端 · 25b 侧栏左下角实时用量浮层",
+        "viewport": "1440x900",
+        "width": 1440,
+        "height": 900,
+        "rawSha256": "7042a36eb2932787fbb700bea15b8957bce360cf320258591ce8a7f219c3b5dd",
+        "normalizedSha256": "92f6f1c8c6a6cec44c2160fbf45ce3e8560ca8a5576d33558a09bdc2f9de12c7",
+        "screenOnlySha256": "f8444e5549dbf97b35bc9998d49cfc84d6b5fe5f8a9ea2acdeb34f7cdcbc20e7"
+      },
+      "prd2": {
+        "id": "node_3419772837765231388",
+        "code": "25b",
+        "title": "App端 · 25b 侧栏左下角实时用量浮层",
+        "viewport": "1440x900",
+        "width": 1440,
+        "height": 900,
+        "rawSha256": "95d472fa03fefc6a76ef8a367f15d7aa310c208d67ac6a97eb6b1ec48976597e",
+        "normalizedSha256": "6908e9ea3d6305205534fb31bc8da5e2ed04beb45a45e9e1e21061a312366008",
+        "screenOnlySha256": "51444be7bf89734e8aea591bf63de26387dfd21bbc714cc22cb36a6b13671616"
+      },
+      "sameTitle": true,
+      "sameViewport": true,
+      "sameNormalizedHtml": false,
+      "sameScreenOnlyHtml": false
+    },
+    {
+      "matchKey": "75",
+      "matchMethod": "node_id",
+      "prd1": {
+        "id": "node_11915207201387140855",
+        "code": "75",
+        "title": "App端 · 75 设置 › 通知与勿扰",
+        "viewport": "1440x900",
+        "width": 1440,
+        "height": 900,
+        "rawSha256": "db14bc8bea23ea63fcf823b2ea6fc40d179a166a4bfe023417bcccaf95d42248",
+        "normalizedSha256": "bcb6d18de90dc11c4390380ebab0b2239fddc6e8e15b795b06a581ade23ecdf5",
+        "screenOnlySha256": "1fc9fed2230743ed078c36c26de19cb019c423888bd060423bebc21b42bf420b"
+      },
+      "prd2": {
+        "id": "node_11915207201387140855",
+        "code": "75",
+        "title": "App端 · 75 设置 › 通知与勿扰",
+        "viewport": "1440x1024",
+        "width": 1440,
+        "height": 1024,
+        "rawSha256": "4d199aeb8a9ff528c8aa7d68a15f3beb407c555c14a540854815c9efcad24125",
+        "normalizedSha256": "b93887152251427c7015df5f681948e8c6ef3f800a27e9ac1bfc5829c0e2af0a",
+        "screenOnlySha256": "215616d9ada60c15fce5fb822deecbd2689917ed970b21864437d521656a132f"
+      },
+      "sameTitle": true,
+      "sameViewport": false,
+      "sameNormalizedHtml": false,
+      "sameScreenOnlyHtml": false
+    },
+    {
+      "matchKey": "A07c",
+      "matchMethod": "node_id",
+      "prd1": {
+        "id": "node_6800565759867136839",
+        "code": "A07c",
+        "title": "App端 · A07c 会话 ActionDock 高危审批与澄清提问态",
+        "viewport": "1440x900",
+        "width": 1440,
+        "height": 900,
+        "rawSha256": "e6a9f7be6b56ff5cbad7b3a5f53a144f4e9664f0ccaa1e44fd4b7bff65f6e552",
+        "normalizedSha256": "ac00901b3ab6af68b38cc90600a94700b733802770f2d48ff678a559e5322fc2",
+        "screenOnlySha256": "e4fbd24888b5ee82b806f1be5ca05efa48f929a0bdbed9db47d3b254706abf60"
+      },
+      "prd2": {
+        "id": "node_6800565759867136839",
+        "code": "A07c",
+        "title": "App端 · A07c 会话 ActionDock 高危审批与澄清提问态",
+        "viewport": "1440x1024",
+        "width": 1440,
+        "height": 1024,
+        "rawSha256": "55bce31bfcda3b413e7686ca121cee62435917d7b8d662b4167c21ea9103bfc1",
+        "normalizedSha256": "6fe27baaf053159fb8bf54db651cae3d2b63bca794f2960f199088ba7d09c175",
+        "screenOnlySha256": "332462e29224af915125f3c1bc1ee04dca575b4cc178fc73b73ca5b6391ea2aa"
+      },
+      "sameTitle": true,
+      "sameViewport": false,
+      "sameNormalizedHtml": false,
+      "sameScreenOnlyHtml": false
+    },
+    {
+      "matchKey": "A06",
+      "matchMethod": "node_id",
+      "prd1": {
+        "id": "node_9112274483468860209",
+        "code": "A06",
+        "title": "App端 · A06 会话 Plan Card 计划与步骤编辑态",
+        "viewport": "1440x900",
+        "width": 1440,
+        "height": 900,
+        "rawSha256": "8ba468b3e6320d69f764dfbd99195516fbd4d619c1371f5d827594e26738d74b",
+        "normalizedSha256": "bc1eab5a862736dc0a1ff9c7fcb91a303a43b06edf19ad5478dc813a4704adbb",
+        "screenOnlySha256": "49cc65b0a2e56ff0d8c67fd0ef61e554828d840b1e290f4f048590a3ebaaf661"
+      },
+      "prd2": {
+        "id": "node_9112274483468860209",
+        "code": "A06",
+        "title": "App端 · A06 会话 Plan Card 计划与步骤编辑态",
+        "viewport": "1440x900",
+        "width": 1440,
+        "height": 900,
+        "rawSha256": "2717283b256d9fd481009ccd3a5a104c5e903a92465cbd26166bc4fbc656d9f5",
+        "normalizedSha256": "708a4765e98b32978b4d82b94acb04e5668f9e496caf9599b2ee18dc2ecaba10",
+        "screenOnlySha256": "43f316a14ecbec111a6d44b5f4bbeb3858b5d2b27deaddd0c231a07c1bd2fd3a"
+      },
+      "sameTitle": true,
+      "sameViewport": true,
+      "sameNormalizedHtml": false,
+      "sameScreenOnlyHtml": false
+    },
+    {
+      "matchKey": "A10a",
+      "matchMethod": "node_id",
+      "prd1": {
+        "id": "node_12944188790444619555",
+        "code": "A10a",
+        "title": "App端 · A10a 会话 Side-Chat 侧边追问抽屉",
+        "viewport": "1440x900",
+        "width": 1440,
+        "height": 900,
+        "rawSha256": "7c9a9e3ea9cf33fd731365423f83db557507eb3b1dbf49ef2ff3d2def705c5c1",
+        "normalizedSha256": "652bb5a52f9e16c75cb7779306eb11246a5ab94d34001daeb6b533c4caa36405",
+        "screenOnlySha256": "e40abcd9b11a95011fd1c6c5f0605c40131d15b265aa8d8b3166fc0bf10a35c4"
+      },
+      "prd2": {
+        "id": "node_12944188790444619555",
+        "code": "A10a",
+        "title": "App端 · A10a 会话 Side-Chat 侧边追问抽屉",
+        "viewport": "1440x1024",
+        "width": 1440,
+        "height": 1024,
+        "rawSha256": "7de33894d9ae467fc1152e58a011ab4d27cac1962daba3f1e92c3f633a4bd9c2",
+        "normalizedSha256": "6cfbda3881b5da6b5dd6eb91f8a550ee7bb0e90cd077dcf2729ca3bebf24227d",
+        "screenOnlySha256": "4b991bc907a971ca955b12e7e9342c95322cc6a1454280f2c1818ccd15ced0d6"
+      },
+      "sameTitle": true,
+      "sameViewport": false,
+      "sameNormalizedHtml": false,
+      "sameScreenOnlyHtml": false
+    },
+    {
+      "matchKey": "76",
+      "matchMethod": "node_id",
+      "prd1": {
+        "id": "node_10912564925155996054",
+        "code": "76",
+        "title": "App端 · 76 设置 › 工具目录",
+        "viewport": "1440x900",
+        "width": 1440,
+        "height": 900,
+        "rawSha256": "0f4b8ed7aec7dbb41657404aca7aecf58bff8ced4638f9616e88ab43615f79ea",
+        "normalizedSha256": "2322326442438853c5312be45c233cc7992c3d44bbed3847432e9e9d7525319b",
+        "screenOnlySha256": "2bdd82b6d670b712f089d6ceeb6ac6d3166cec5c94c4bfc5995afff824705ffa"
+      },
+      "prd2": {
+        "id": "node_10912564925155996054",
+        "code": "76",
+        "title": "App端 · 76 设置 › 工具目录",
+        "viewport": "1440x1024",
+        "width": 1440,
+        "height": 1024,
+        "rawSha256": "48318a4067540a1940a933ba9532a23be880486556de298472301150e3d7dfe3",
+        "normalizedSha256": "14983309a3e6a5b3190c8433aaa3fde5c60049fa0b03da52d28d90402bd68427",
+        "screenOnlySha256": "29d5a47bf5519ee93d6cb5c0f73ca29d697680cbbc789c1902bec6576cee682e"
+      },
+      "sameTitle": true,
+      "sameViewport": false,
+      "sameNormalizedHtml": false,
+      "sameScreenOnlyHtml": false
+    },
+    {
+      "matchKey": "78",
+      "matchMethod": "node_id",
+      "prd1": {
+        "id": "node_16760468328976603022",
+        "code": "78",
+        "title": "App端 · 78 设置 › 关于 Sage 与更新",
+        "viewport": "1440x900",
+        "width": 1440,
+        "height": 900,
+        "rawSha256": "82033a36d6026c1b520a8cb30e4db122038ae1d4caf2cc81afe3c49a66d58a4a",
+        "normalizedSha256": "2c1da0a5c2c0580e811d56ce4261d856b2d3140678fe6eac22de97b1286441ef",
+        "screenOnlySha256": "3fe3483f3d6ed05ff83823c442c2bfa9d3556e6e950b1933f75c9c5f44bdf3c6"
+      },
+      "prd2": {
+        "id": "node_16760468328976603022",
+        "code": "78",
+        "title": "App端 · 78 设置 › 关于 Sage 与更新",
+        "viewport": "1440x1024",
+        "width": 1440,
+        "height": 1024,
+        "rawSha256": "bc4e93bf935448f1217fb0d2c35507ec47167c63574f61ad1cf11c4ee3213b67",
+        "normalizedSha256": "a7ce123e7befcf5a4ad5dd551c95ddf5582c49a0efd2fd2d3eae5d23a9f92658",
+        "screenOnlySha256": "aebd15c60795b1dc7087713747cb739e1679849a85e7234bd647fb735de16260"
+      },
+      "sameTitle": true,
+      "sameViewport": false,
+      "sameNormalizedHtml": false,
+      "sameScreenOnlyHtml": false
+    },
+    {
+      "matchKey": "79",
+      "matchMethod": "node_id",
+      "prd1": {
+        "id": "node_2113004259566864398",
+        "code": "79",
+        "title": "App端 · 79 设置 › 企业成员与角色",
+        "viewport": "1440x900",
+        "width": 1440,
+        "height": 900,
+        "rawSha256": "61659e950953ef2f0be114e52e1f0c4d2110d6e656996bcbd5acddba33be1e24",
+        "normalizedSha256": "470ee52c06c2d9a2673849d1f64fde6f2fce9ab14b07ce75548fac052b7a21dc",
+        "screenOnlySha256": "45b752ddd9d30f559429269b5ea968293aeb0665d2e2c298f400a48352c40b7d"
+      },
+      "prd2": {
+        "id": "node_2113004259566864398",
+        "code": "79",
+        "title": "App端 · 79 设置 › 企业成员与角色",
+        "viewport": "1440x1024",
+        "width": 1440,
+        "height": 1024,
+        "rawSha256": "1505e6ac3fa64bb0359e1f649895ad921dc62786bff95eaefc67a64ec5d70913",
+        "normalizedSha256": "6e0841af77a66b42b5bc85071ce73198e57fe2dfda478e830ba2a02834df5fb3",
+        "screenOnlySha256": "f6a4abca1506966f46c3a29ea2f01297d2687bcedea4afb3b57b68b85a25d4f4"
+      },
+      "sameTitle": true,
+      "sameViewport": false,
+      "sameNormalizedHtml": false,
+      "sameScreenOnlyHtml": false
+    },
+    {
+      "matchKey": "80",
+      "matchMethod": "node_id",
+      "prd1": {
+        "id": "node_17750512257068555225",
+        "code": "80",
+        "title": "App端 · 80 设置 › 企业额度分配",
+        "viewport": "1440x900",
+        "width": 1440,
+        "height": 900,
+        "rawSha256": "88e4d3fdff4b51b3cc7ad96ab678a0fbc7a3058c0f4fc17e07dc664693e0d534",
+        "normalizedSha256": "7e9bbcfde1bd10e5e74a83b4cb7ddcf28867732d3d927a0b30dea5b9152dbedc",
+        "screenOnlySha256": "1437ffd55570f12c2997608b6622b4f1c0b5c267efb1dc1ddee12e3120ec1f66"
+      },
+      "prd2": {
+        "id": "node_17750512257068555225",
+        "code": "80",
+        "title": "App端 · 80 设置 › 企业额度分配",
+        "viewport": "1440x1024",
+        "width": 1440,
+        "height": 1024,
+        "rawSha256": "6885c38eaae7e7e135d1eef9ae5f9964530502a6df3cb4522a7b2104aae263bd",
+        "normalizedSha256": "9a6cd55b07bcf116054fab4cd0a2b8531fee7528ec0f92931b18a34ae4cf3734",
+        "screenOnlySha256": "fdc505831d2e406c4990f385967076684b69b43cb9d91ee8fe3bfcee90cb9604"
+      },
+      "sameTitle": true,
+      "sameViewport": false,
+      "sameNormalizedHtml": false,
+      "sameScreenOnlyHtml": false
+    },
+    {
+      "matchKey": "81",
+      "matchMethod": "node_id",
+      "prd1": {
+        "id": "node_877352763481513301",
+        "code": "81",
+        "title": "App端 · 81 设置 › 成员离职与资产交接",
+        "viewport": "1440x900",
+        "width": 1440,
+        "height": 900,
+        "rawSha256": "e1fe017886d0d670ce9ef387e5d4963471b7c02ba1b0ec69e1fcd18bd3931969",
+        "normalizedSha256": "84276a00ecde3b69884059b824a20eb73121691351c81290e8055a1df32be833",
+        "screenOnlySha256": "ed515b0c92fc8ff96cccce15fcbfddee2921aa59fcce981d58ccad77c20732a0"
+      },
+      "prd2": {
+        "id": "node_877352763481513301",
+        "code": "81",
+        "title": "App端 · 81 设置 › 成员离职与资产交接",
+        "viewport": "1440x1024",
+        "width": 1440,
+        "height": 1024,
+        "rawSha256": "a8bde96991085c2084c7b1b74bf5df3154e0ca8381136bbdc7442f7816fb5a87",
+        "normalizedSha256": "9df7accef25ce45a7735bc97e2a50047f4e39605c50f593c1bc264c5dcff606d",
+        "screenOnlySha256": "92369ced9b7b5c22154feb32e8bd5557d4f089e2b718b29449b5b7c419ae4f5e"
+      },
+      "sameTitle": true,
+      "sameViewport": false,
+      "sameNormalizedHtml": false,
+      "sameScreenOnlyHtml": false
+    },
+    {
+      "matchKey": "A07d",
+      "matchMethod": "node_id",
+      "prd1": {
+        "id": "node_9479045001780835633",
+        "code": "A07d",
+        "title": "App端 · A07d 会话多专家并行子运行态",
+        "viewport": "1440x900",
+        "width": 1440,
+        "height": 900,
+        "rawSha256": "96a62e95341b25e3d210203201d910a081bec3dec76e3d90089b11f1b3be197f",
+        "normalizedSha256": "8031097c8f6b549961aae549d344b76cd7a1bec0a3fe3356091980bbed9672dc",
+        "screenOnlySha256": "52896b93e1f08680a272040ab84ecc951d0f25a6af9af138acc74b62a7ab973b"
+      },
+      "prd2": {
+        "id": "node_9479045001780835633",
+        "code": "A07d",
+        "title": "App端 · A07d 会话多专家并行子运行态",
+        "viewport": "1440x1024",
+        "width": 1440,
+        "height": 1024,
+        "rawSha256": "5d2581b2f9f2bc4a435af1212e94c61a554951a28b3da8dcfabceeddb768b8d8",
+        "normalizedSha256": "1bc82448d65dff34c8db1f6ef6e7760a925277a9275031e6aa9f45a8eb3ea3d1",
+        "screenOnlySha256": "311862e7193b84fcec4b8cfde2e8400ed9b84e7474e5ed22f322f26c6fd3ebd7"
+      },
+      "sameTitle": true,
+      "sameViewport": false,
+      "sameNormalizedHtml": false,
+      "sameScreenOnlyHtml": false
+    },
+    {
+      "matchKey": "A04b",
+      "matchMethod": "node_id",
+      "prd1": {
+        "id": "node_17636792941153448861",
+        "code": "A04b",
+        "title": "App端 · A04b Composer 斜杠命令与高阶参数浮层",
+        "viewport": "1440x900",
+        "width": 1440,
+        "height": 900,
+        "rawSha256": "38f13266ffafe46ab858d11fa0928bd0f73663381e301bf0cd042e389006748e",
+        "normalizedSha256": "681a6bb00172a4216e908d9b80a1d4074da743cc27fcb7f5f13b65a41743d96a",
+        "screenOnlySha256": "f4aa9994671ef8962fc3a7c1b0da563deb954d5833e8a8c0e6043c0d431178d9"
+      },
+      "prd2": {
+        "id": "node_17636792941153448861",
+        "code": "A04b",
+        "title": "App端 · A04b Composer 斜杠命令与高阶参数浮层",
+        "viewport": "1440x1024",
+        "width": 1440,
+        "height": 1024,
+        "rawSha256": "8cd37f29a1cb390167a7ae8121b5c0bc92d59f5f3f87da65d38dfc0d7386bbbd",
+        "normalizedSha256": "343f915a3a893d75fe25e70b76635c1ef0e2427beefeb9f6c3b42b02e8f4a9d0",
+        "screenOnlySha256": "64a2ae206bde1b10a30e0005646b036a76a6a84e1c4b8980711d9efe7778dea8"
+      },
+      "sameTitle": true,
+      "sameViewport": false,
+      "sameNormalizedHtml": false,
+      "sameScreenOnlyHtml": false
+    },
+    {
+      "matchKey": "A11",
+      "matchMethod": "node_id",
+      "prd1": {
+        "id": "node_5420138608378656218",
+        "code": "A11",
+        "title": "App端 · A11 会话伴生浏览器实时预览面板",
+        "viewport": "1440x900",
+        "width": 1440,
+        "height": 900,
+        "rawSha256": "01b329c8b3380756d02093c4746cfc2d85c72cec3a6a077e63f9d1504c521867",
+        "normalizedSha256": "2a66c3959e5811653487ac147dd2b0b7d0add312fcce5b66904991938116d68e",
+        "screenOnlySha256": "826a56d0b8b7c75f95498137e3b74f0dba35df0a9f4852cce66c41839e07f956"
+      },
+      "prd2": {
+        "id": "node_5420138608378656218",
+        "code": "A11",
+        "title": "App端 · A11 会话伴生浏览器实时预览面板",
+        "viewport": "1440x900",
+        "width": 1440,
+        "height": 900,
+        "rawSha256": "c8d649df84e384d6709e43ddc347cd0f2b33bebee1ed4a7a85e59503a9d28a1f",
+        "normalizedSha256": "63a4a4e8e08e8d30fa5ab06fef70b28729af5f4e1dc7cacfded5fc411bb29beb",
+        "screenOnlySha256": "aace637c2fa68004f0a1b148870d9b2a6ad76432bb30cbb009a892495387185b"
+      },
+      "sameTitle": true,
+      "sameViewport": true,
+      "sameNormalizedHtml": false,
+      "sameScreenOnlyHtml": false
+    },
+    {
+      "matchKey": "15b",
+      "matchMethod": "node_id",
+      "prd1": {
+        "id": "node_7307877746428915611",
+        "code": "15b",
+        "title": "App端 · 15b 全部任务列表",
+        "viewport": "1440x900",
+        "width": 1440,
+        "height": 900,
+        "rawSha256": "bad4abb6faccd7cdf3a41550381a2d9d222df992eaa9472a1958df30067ad46a",
+        "normalizedSha256": "05f1d011d122835747153dadc964e64755075a30e17a9263eabc5df463baa890",
+        "screenOnlySha256": "5d490692cab99b9bb0a378956e74cd24a06ee88ca5e2ef9dc08c0a233d4d3c34"
+      },
+      "prd2": {
+        "id": "node_7307877746428915611",
+        "code": "15b",
+        "title": "App端 · 15b 全部任务列表",
+        "viewport": "1440x900",
+        "width": 1440,
+        "height": 900,
+        "rawSha256": "ca8bde3cb86c7eaf008a320a1f160e8681684af63b2dced82449f8554d4dada1",
+        "normalizedSha256": "11f3ed8b51071ce9326adba6ba38a81fdb76618aa31f502e28f547b592f683b3",
+        "screenOnlySha256": "5e696d6e30be0aee902b49792cfd164fa9544d42b2f662e2e81c61e18fa4e1d0"
+      },
+      "sameTitle": true,
+      "sameViewport": true,
+      "sameNormalizedHtml": false,
+      "sameScreenOnlyHtml": false
+    },
+    {
+      "matchKey": "28",
+      "matchMethod": "node_id",
+      "prd1": {
+        "id": "node_6069285534699723176",
+        "code": "28",
+        "title": "App端 · 28 专家团队",
+        "viewport": "1440x900",
+        "width": 1440,
+        "height": 900,
+        "rawSha256": "6e3bdbfece1e83e0d97ec0721222d6b430833ef2c2725e46740fc1062f4364a0",
+        "normalizedSha256": "724f7a511b9f5ebbd9b1e2c325779094280b887c7488b1f39b56dfa44b58118d",
+        "screenOnlySha256": "b0f09a041ccaadb9255055dbd41b2abeb3036060df4b68d183e0fce0a44cf8f9"
+      },
+      "prd2": {
+        "id": "node_6069285534699723176",
+        "code": "28",
+        "title": "App端 · 28 专家团队",
+        "viewport": "1440x900",
+        "width": 1440,
+        "height": 900,
+        "rawSha256": "5dcfaef1bd037bc3aa81ca743c0ea6bcc2ab8a2752933d2aadc3d34886968346",
+        "normalizedSha256": "6a98d06ff1f01e14af454bfb0e0de0db1ac69cf6e24278caa6225171145ad815",
+        "screenOnlySha256": "e6c43072a4afd1dab7bcf49027c7e9730e8e788a6392254a5c1081e53348ed81"
+      },
+      "sameTitle": true,
+      "sameViewport": true,
+      "sameNormalizedHtml": false,
+      "sameScreenOnlyHtml": false
+    },
+    {
+      "matchKey": "16b",
+      "matchMethod": "node_id",
+      "prd1": {
+        "id": "node_3554431737365149357",
+        "code": "16b",
+        "title": "App端 · 16b 工作区详情与规则编辑",
+        "viewport": "1440x900",
+        "width": 1440,
+        "height": 900,
+        "rawSha256": "beddac7e13a0e35b8a4d3bd8de7cb57fce94d303c0560ad4569f12c25ac26396",
+        "normalizedSha256": "b26d082baff958592cbdd3f93f3b9031639fd598105ebeeff30a2d6bca054584",
+        "screenOnlySha256": "b60b15e806e8b8766d5ecbce9361eb8593a79ad5e36b11bcaec9c9035f924de3"
+      },
+      "prd2": {
+        "id": "node_3554431737365149357",
+        "code": "16b",
+        "title": "App端 · 16b 工作区详情与规则编辑",
+        "viewport": "1440x900",
+        "width": 1440,
+        "height": 900,
+        "rawSha256": "04810e13e354337f771ffb50daed6c2fa28bdd711045f36d16833c1cab918129",
+        "normalizedSha256": "85c4fe66faa3416957570953f07a25fe8aca04e602aa280660717d128c67af9a",
+        "screenOnlySha256": "e27508893234008e2ed31c42d77f2fec47e4d1589c98ccff04cdb408b32402bd"
+      },
+      "sameTitle": true,
+      "sameViewport": true,
+      "sameNormalizedHtml": false,
+      "sameScreenOnlyHtml": false
+    },
+    {
+      "matchKey": "48b",
+      "matchMethod": "node_id",
+      "prd1": {
+        "id": "node_17557154370774274712",
+        "code": "48b",
+        "title": "App端 · 48b 收件渠道配置抽屉（飞书/企微/文件通道）",
+        "viewport": "1440x900",
+        "width": 1440,
+        "height": 900,
+        "rawSha256": "365d593ead769f2728cfcb5d564d76fef7db9d5f5bd83dcd718851fb9ed48dc1",
+        "normalizedSha256": "2252a1e658dac5781c94eff3f96229670799ff75a355d978e79faa56d962561e",
+        "screenOnlySha256": "f13d786dae03a77b7d21cdd8b7c42bd03ad27e63dc369d92586ab1a9c8ae93e7"
+      },
+      "prd2": {
+        "id": "node_17557154370774274712",
+        "code": "48b",
+        "title": "App端 · 48b 收件渠道配置抽屉（飞书/企微/文件通道）",
+        "viewport": "1440x1024",
+        "width": 1440,
+        "height": 1024,
+        "rawSha256": "8832b58cc08d8abd60fccc0288ab0eb7d88014765e79a2d9d6b77a330f8d53b7",
+        "normalizedSha256": "aa7e8d3b1d105a77f32b32304fd8bfad215137c8917518c66aa1597074d8fc3a",
+        "screenOnlySha256": "ef08480f423f8fa2558a89e932c7ae15c2d665f88632453396a2ce2e56790919"
+      },
+      "sameTitle": true,
+      "sameViewport": false,
+      "sameNormalizedHtml": false,
+      "sameScreenOnlyHtml": false
+    },
+    {
+      "matchKey": "98b",
+      "matchMethod": "node_id",
+      "prd1": {
+        "id": "node_233162567945495784",
+        "code": "98b",
+        "title": "App端 · 98b 深色模式 ActionDock 高危审批",
+        "viewport": "1440x900",
+        "width": 1440,
+        "height": 900,
+        "rawSha256": "9748fc9f8c7232a2fdaa443b6470c3b6e261256a460eda28d5014def3bc969ea",
+        "normalizedSha256": "645f5f40256cbd021c00fd2917b04cde7557ad858b0acd70f4a98e727f19677b",
+        "screenOnlySha256": "33fece4236f102e8fbc1aca0dc1d37dc8234872b3d20a6f0e110db9f05b70ee9"
+      },
+      "prd2": {
+        "id": "node_233162567945495784",
+        "code": "98b",
+        "title": "App端 · 98b 深色模式 ActionDock 高危审批",
+        "viewport": "1440x900",
+        "width": 1440,
+        "height": 900,
+        "rawSha256": "fa2600538b34576bc6b5ff287556e5eb3118034558d7d6d0f401b4e88b0edfb2",
+        "normalizedSha256": "da54af222016dbc3000f7e1eea77fc3d256530415a45d8ea8d77f1adeec89985",
+        "screenOnlySha256": "68dd9a94efcf96a3f84cb3e6e9872b91b68f9c9a078e813135ffae4db90ce412"
+      },
+      "sameTitle": true,
+      "sameViewport": true,
+      "sameNormalizedHtml": false,
+      "sameScreenOnlyHtml": false
+    },
+    {
+      "matchKey": "99",
+      "matchMethod": "node_id",
+      "prd1": {
+        "id": "node_5934828520312074784",
+        "code": "99",
+        "title": "App端 · 99 深色模式设置 › 个人资料与用量",
+        "viewport": "1440x1024",
+        "width": 1440,
+        "height": 1024,
+        "rawSha256": "12d0e3a5ff3a51abe894e2accbee98e6d735bcb5c371d5fdacc4b39fe46f892c",
+        "normalizedSha256": "628b16048e61547cf3ee90e1ca5569b57173d13404be031651ec2cdf5c91bad3",
+        "screenOnlySha256": "1aa07f0450a4b1fa8a3353383d7f12cd53da4c44549a01c12e3fc8ca50a82d35"
+      },
+      "prd2": {
+        "id": "node_5934828520312074784",
+        "code": "99",
+        "title": "App端 · 99 深色模式设置 › 个人资料与用量",
+        "viewport": "1440x1024",
+        "width": 1440,
+        "height": 1024,
+        "rawSha256": "4e162e0cd20db10ba9b3c08573733bca290bc1259f3d2706cccef1e6034463ab",
+        "normalizedSha256": "bce738ea8d73be00c4922bc01f7607f8f68531bb7a1737f87813fcf33e0d7f30",
+        "screenOnlySha256": "e84cd62bd93cfb1980525544cc926f688d891e6d9b2ee75ad213136cda7288ba"
+      },
+      "sameTitle": true,
+      "sameViewport": true,
+      "sameNormalizedHtml": false,
+      "sameScreenOnlyHtml": false
+    },
+    {
+      "matchKey": "105",
+      "matchMethod": "node_id",
+      "prd1": {
+        "id": "node_2344273444635562040",
+        "code": "105",
+        "title": "App端 · 105 极窄窗口 800 ActionDock 与并行子运行",
+        "viewport": "800x900",
+        "width": 800,
+        "height": 900,
+        "rawSha256": "5b93f7825772118cc909e646af2e6c72f5a678622c099ace795089bf35912799",
+        "normalizedSha256": "2a76444ba753bb8674b1e39347ecde93f6ca1f5e8430d06d5e4495d1108688c0",
+        "screenOnlySha256": "a76cad037fce8313776c23e045a0c9729e65aa6b68fee2d20d016cba81f29cb1"
+      },
+      "prd2": {
+        "id": "node_2344273444635562040",
+        "code": "105",
+        "title": "App端 · 105 极窄窗口 800 ActionDock 与并行子运行",
+        "viewport": "800x900",
+        "width": 800,
+        "height": 900,
+        "rawSha256": "25faedba7d2145bad720cc0f0e8778479a9f1bc473b5659956eabd2ec43229ff",
+        "normalizedSha256": "ea89b239937d02b33ee8c80f3275a4e894d6029c6097173a32e770e1dfab682f",
+        "screenOnlySha256": "86efa8d1f6f8425f0984d088e58611662aded5204ac15185a4af641b00ecef3e"
+      },
+      "sameTitle": true,
+      "sameViewport": true,
+      "sameNormalizedHtml": false,
+      "sameScreenOnlyHtml": false
+    },
+    {
+      "matchKey": "106",
+      "matchMethod": "node_id",
+      "prd1": {
+        "id": "node_1116639642667508246",
+        "code": "106",
+        "title": "App端 · 106 极窄窗口 800 设置与企业管理",
+        "viewport": "800x900",
+        "width": 800,
+        "height": 900,
+        "rawSha256": "a075121a42afe1fc0dd92a8dfc52ddc006f821c4eee65459f72edf5eec04c74b",
+        "normalizedSha256": "3e0a76f6a13a3f49f5d53e7def89bf1b265ea6c463fca39051d07d5a9e008714",
+        "screenOnlySha256": "f376af2abc3fdaaa2fe1162ae3909ee9d2b5ef1d39bf675cd20cc8c42ef6bdcf"
+      },
+      "prd2": {
+        "id": "node_1116639642667508246",
+        "code": "106",
+        "title": "App端 · 106 极窄窗口 800 设置与企业管理",
+        "viewport": "800x900",
+        "width": 800,
+        "height": 900,
+        "rawSha256": "f215edd8b13900a583ad1b8dd7b43bba4706c3a9554de6f2e61b84d4e23a597c",
+        "normalizedSha256": "18658cfff2dfc2a6e6905ca8aa93152c4be1045cf0aeeb7ca41e6fcc6976ff28",
+        "screenOnlySha256": "1c6c2c8473443dff8aaea7ad89bfb9e99fef031515403c6b727a83cf02812fae"
+      },
+      "sameTitle": true,
+      "sameViewport": true,
+      "sameNormalizedHtml": false,
+      "sameScreenOnlyHtml": false
+    },
+    {
+      "matchKey": "T01",
+      "matchMethod": "node_id",
+      "prd1": {
+        "id": "node_17258961242807656587",
+        "code": "T01",
+        "title": "App端 · T01 主题对照 › 标准 · 稳重 (sage)",
+        "viewport": "1440x900",
+        "width": 1440,
+        "height": 900,
+        "rawSha256": "966b6d254016b2afddc723d7af12d00e18f65a8b1f45ca0c1d2c07ead0ee9226",
+        "normalizedSha256": "2abdad42e85cede3209d9987696658d91447a4d1d920f4152ff10cfd304e3cec",
+        "screenOnlySha256": "57d5d6a15ff4e4e56d203efb68e9712995420448a5104e16d82209493368e16a"
+      },
+      "prd2": {
+        "id": "node_17258961242807656587",
+        "code": "T01",
+        "title": "App端 · T01 主题对照 › 标准 · 稳重 (sage)",
+        "viewport": "1440x900",
+        "width": 1440,
+        "height": 900,
+        "rawSha256": "a56a785418242aa801d193c89b3ca43204433daf9709eb163ea5a51c6747a5ba",
+        "normalizedSha256": "b83fc8f7d2432ed11826c1703e9743d3870f197ac195af661a71682b09852d0d",
+        "screenOnlySha256": "a87939d39d864ae5e49505d57d1451156e8121821f6c04552f750d5804759272"
+      },
+      "sameTitle": true,
+      "sameViewport": true,
+      "sameNormalizedHtml": false,
+      "sameScreenOnlyHtml": false
+    },
+    {
+      "matchKey": "T02",
+      "matchMethod": "node_id",
+      "prd1": {
+        "id": "node_16753618787873932216",
+        "code": "T02",
+        "title": "App端 · T02 主题对照 › 新锐 · 电光 (sharp-electric)",
+        "viewport": "1440x1024",
+        "width": 1440,
+        "height": 1024,
+        "rawSha256": "8ae4ce2645a42059ad91025b976642d1cf4cbbcc58be26a18fec150d4a6ab3bd",
+        "normalizedSha256": "dc440598c9144da2fd6c37d8d399a967f0f4da7748739e8034613926dacb578c",
+        "screenOnlySha256": "36d5c9c6ba33b91d7c870eb122ab62fdcdc466f985f7f7e051e2ac9a0a07f972"
+      },
+      "prd2": {
+        "id": "node_16753618787873932216",
+        "code": "T02",
+        "title": "App端 · T02 主题对照 › 新锐 · 电光 (sharp-electric)",
+        "viewport": "1440x900",
+        "width": 1440,
+        "height": 900,
+        "rawSha256": "39613638cd2c0509c785f7baab4a54945ecaa6a41056fb637ccb44dc73b08375",
+        "normalizedSha256": "74dc00123c49986bbbb13d262900f73f39f34ac06c69c2f93e2996cd61fda5d6",
+        "screenOnlySha256": "c8333e4d179a7c8bf63843ca8bde48fd7d45371678ae1f33c2758e400dd50cdc"
+      },
+      "sameTitle": true,
+      "sameViewport": false,
+      "sameNormalizedHtml": false,
+      "sameScreenOnlyHtml": false
+    },
+    {
+      "matchKey": "T03",
+      "matchMethod": "node_id",
+      "prd1": {
+        "id": "node_4095843250991807627",
+        "code": "T03",
+        "title": "App端 · T03 主题对照 › 舒适 · 易读 (comfortable-legible)",
+        "viewport": "1440x1024",
+        "width": 1440,
+        "height": 1024,
+        "rawSha256": "98c50b0d88a7a133d7491e5a49a451cc9e86b9d0d64771af9036e8b4f8537944",
+        "normalizedSha256": "319b530ac12dbedf6702010ec59e03383ddeb96946f50023d21699181c6761f5",
+        "screenOnlySha256": "805727ae113f59391a9eb16bd553e95e58e5d49467f786d4b401330e14a5eadc"
+      },
+      "prd2": {
+        "id": "node_4095843250991807627",
+        "code": "T03",
+        "title": "App端 · T03 主题对照 › 舒适 · 易读 (comfortable-legible)",
+        "viewport": "1440x900",
+        "width": 1440,
+        "height": 900,
+        "rawSha256": "0fde6d0e3c7297206895e0ac6237f6518ab5da19d012ad8f2581cd112f7e6eac",
+        "normalizedSha256": "1e76c0e1f8df3a29a2a649fab04ba1ce089704d12777431bb7449fd8e22545cc",
+        "screenOnlySha256": "a4dd9f9033ec75d5b784f183ba8830fceecb21b1486bbce2e9553af9a7e2511b"
+      },
+      "sameTitle": true,
+      "sameViewport": false,
+      "sameNormalizedHtml": false,
+      "sameScreenOnlyHtml": false
+    },
+    {
+      "matchKey": "T04",
+      "matchMethod": "node_id",
+      "prd1": {
+        "id": "node_5952037108854074072",
+        "code": "T04",
+        "title": "App端 · T04 主题对照 › 极简 · 专注 (minimal-focus)",
+        "viewport": "1440x900",
+        "width": 1440,
+        "height": 900,
+        "rawSha256": "c9d2524ef381f78f7e3cb6f6525589d35b5e8609933d8484ccba5339133a3d79",
+        "normalizedSha256": "cfa71eb6e7043b9a23c6d87d708a170da9655cec3853f43ec977d25d28f076dd",
+        "screenOnlySha256": "4d1646ac3a4b86b988ed16227516550ab9f300292f30d4193e4945b77bf355ee"
+      },
+      "prd2": {
+        "id": "node_5952037108854074072",
+        "code": "T04",
+        "title": "App端 · T04 主题对照 › 极简 · 专注 (minimal-focus)",
+        "viewport": "1440x900",
+        "width": 1440,
+        "height": 900,
+        "rawSha256": "13e8236e68bf9f5863a0d6734c2f945873d18685c14b7808c5387433a60f3fc6",
+        "normalizedSha256": "3bdcddbb33291bd260fa987a6b1e609b53f00d2b70b41357c34992416a1d3533",
+        "screenOnlySha256": "40aeec046dfe009e19af1f0466432c0d18b6958314179315c4c62feb1e783d4c"
+      },
+      "sameTitle": true,
+      "sameViewport": true,
+      "sameNormalizedHtml": false,
+      "sameScreenOnlyHtml": false
+    },
+    {
+      "matchKey": "T05",
+      "matchMethod": "node_id",
+      "prd1": {
+        "id": "node_7236367263549140873",
+        "code": "T05",
+        "title": "App端 · T05 动态字号 › 超大号 (x-large 13–34px)",
+        "viewport": "1440x900",
+        "width": 1440,
+        "height": 900,
+        "rawSha256": "ac8703d76421e2a9f0aabd97eab3a8fdedcce97c9460faa5ab231a37d77b1433",
+        "normalizedSha256": "da0e5051dac656ec16c7dcf6f3f4a4b0bd525b9dbcaca7985302c98020ecfaea",
+        "screenOnlySha256": "b39735eb2c98a2f687a76fb758a19da58ea853d65ff0b91d869700ed35bbefa6"
+      },
+      "prd2": {
+        "id": "node_7236367263549140873",
+        "code": "T05",
+        "title": "App端 · T05 动态字号 › 超大号 (x-large 13–34px)",
+        "viewport": "1440x900",
+        "width": 1440,
+        "height": 900,
+        "rawSha256": "c3b068a70c3f4656380953c385c6be47b1cb6eb9d4ed836fa9f5828880810bb7",
+        "normalizedSha256": "3b8481ad261e7a145f37eeb4526c79cc4dfbd265ddfc336fa8b4455fd5a5784a",
+        "screenOnlySha256": "49345c3cdc34a41e5332dc3fdb6bbe289aacd8b076c554ee9785e280f6a37d92"
+      },
+      "sameTitle": true,
+      "sameViewport": true,
+      "sameNormalizedHtml": false,
+      "sameScreenOnlyHtml": false
+    },
+    {
+      "matchKey": "T06",
+      "matchMethod": "node_id",
+      "prd1": {
+        "id": "node_17037796009839463434",
+        "code": "T06",
+        "title": "App端 · T06 深色对照 › 标准 · 稳重 (sage dark)",
+        "viewport": "1440x900",
+        "width": 1440,
+        "height": 900,
+        "rawSha256": "57cadc51973ee59f736e04512a3744288ddb7ed46397328ea7f6d585b19fc8ff",
+        "normalizedSha256": "d1af2640d182a06b6476da7d9348009cd771b768c2fceef000623b81fffe17a5",
+        "screenOnlySha256": "bf47c48f0b8a3a73faefd233e475b9d0b1f0809100dad4eae2de469b4e442642"
+      },
+      "prd2": {
+        "id": "node_17037796009839463434",
+        "code": "T06",
+        "title": "App端 · T06 深色对照 › 标准 · 稳重 (sage dark)",
+        "viewport": "1440x900",
+        "width": 1440,
+        "height": 900,
+        "rawSha256": "3afa22b0eebeaaec77a056ab3e98dfafca5f3be5efb4b64cc6f85947dcb2cb11",
+        "normalizedSha256": "76271843c90fbbcebbffad8a85a060791ff95d6a0a0971469882102e9f3676eb",
+        "screenOnlySha256": "9f036d839c29ae2f62d305e17f63963afa10975cbb83e44f05ae37206c4c4f12"
+      },
+      "sameTitle": true,
+      "sameViewport": true,
+      "sameNormalizedHtml": false,
+      "sameScreenOnlyHtml": false
+    },
+    {
+      "matchKey": "T07",
+      "matchMethod": "node_id",
+      "prd1": {
+        "id": "node_1366577412977359955",
+        "code": "T07",
+        "title": "App端 · T07 深色对照 › 新锐 · 电光 (sharp-electric dark)",
+        "viewport": "1440x900",
+        "width": 1440,
+        "height": 900,
+        "rawSha256": "5310c225fa88f7efc36e634b0e4432f880ce79e24207f2026ccea8b7cfa09d06",
+        "normalizedSha256": "85b04826e03768dfad7e0a574a75006ee1cb000dd607a01b5d99dae1b6fa930f",
+        "screenOnlySha256": "8b123287cf4dc79d142834cd96d979068d988213268ecc4114e2711233bcd421"
+      },
+      "prd2": {
+        "id": "node_1366577412977359955",
+        "code": "T07",
+        "title": "App端 · T07 深色对照 › 新锐 · 电光 (sharp-electric dark)",
+        "viewport": "1440x900",
+        "width": 1440,
+        "height": 900,
+        "rawSha256": "f959dd4b91c1ecb9190074d1fd96eef98bd2bec18267a24348c72acd3e84a8d9",
+        "normalizedSha256": "f1378ebed5db40ff32cb427bbae90fdfca8c443cc786a4ec400a83c611ca540d",
+        "screenOnlySha256": "6e27f312d2f9f396338af1c5641e9ca7627ad92ae25a61bd8eb9e8df0405350a"
+      },
+      "sameTitle": true,
+      "sameViewport": true,
+      "sameNormalizedHtml": false,
+      "sameScreenOnlyHtml": false
+    },
+    {
+      "matchKey": "T08",
+      "matchMethod": "node_id",
+      "prd1": {
+        "id": "node_12793020925077369010",
+        "code": "T08",
+        "title": "App端 · T08 深色对照 › 舒适 · 易读 (comfortable-legible dark)",
+        "viewport": "1440x900",
+        "width": 1440,
+        "height": 900,
+        "rawSha256": "cbf38703a887fdc0ecd292c324caabf8f05fccc8f3c2cca788d8ee0c0b1c130b",
+        "normalizedSha256": "7e758647ffbb076e71851ae6a27962a6998479e38b5a5f33096025b6264772f2",
+        "screenOnlySha256": "3f674192c4d4bb7a7b7020c056df5ec5931acaa92556ad8744a0e54b6b034ba6"
+      },
+      "prd2": {
+        "id": "node_12793020925077369010",
+        "code": "T08",
+        "title": "App端 · T08 深色对照 › 舒适 · 易读 (comfortable-legible dark)",
+        "viewport": "1440x900",
+        "width": 1440,
+        "height": 900,
+        "rawSha256": "f3397b31d5a5165dfb530a19e17c6508bffbd9e20f67271cfc0f7e47aa366697",
+        "normalizedSha256": "33ee2aa1abed0eb80fa7ed146713799c8c142ffe9d348ccba4e7cef2e27f9df9",
+        "screenOnlySha256": "c07eb8e0118bf758269c0ebbcaaaac0722411bc7feacb5cc7899a13b997b8139"
+      },
+      "sameTitle": true,
+      "sameViewport": true,
+      "sameNormalizedHtml": false,
+      "sameScreenOnlyHtml": false
+    },
+    {
+      "matchKey": "T09",
+      "matchMethod": "node_id",
+      "prd1": {
+        "id": "node_12583455702560583680",
+        "code": "T09",
+        "title": "App端 · T09 深色对照 › 极简 · 专注 (minimal-focus dark)",
+        "viewport": "1440x900",
+        "width": 1440,
+        "height": 900,
+        "rawSha256": "743576a0a89338784a2248c81cc301eb01d74a914237a3b4166abbee6246f1b3",
+        "normalizedSha256": "43d783bd0c944dc5c5936e2d7fca9d2b8f97c9461f1599a947a56f904fa23edf",
+        "screenOnlySha256": "a2a6a91af4c34eccfc81b38e369ea1fd8134bb7e784039684cbed2f7ea469ad9"
+      },
+      "prd2": {
+        "id": "node_12583455702560583680",
+        "code": "T09",
+        "title": "App端 · T09 深色对照 › 极简 · 专注 (minimal-focus dark)",
+        "viewport": "1440x900",
+        "width": 1440,
+        "height": 900,
+        "rawSha256": "baf1b9b6cf9b5f9d73f4fbe0d42278110a43af1c112d5149e6c794d6e45689e3",
+        "normalizedSha256": "98406068f255a860cc3129b83170fbef4cbdfb4da0d780e0c386c1e64becf90b",
+        "screenOnlySha256": "c3331fb5ab37ca1be76f08fe38dde9c14e88c13f8100f7fdf76f8af4ed2ae2d7"
+      },
+      "sameTitle": true,
+      "sameViewport": true,
+      "sameNormalizedHtml": false,
+      "sameScreenOnlyHtml": false
+    },
+    {
+      "matchKey": "A12",
+      "matchMethod": "node_id",
+      "prd1": {
+        "id": "node_6023778055279502451",
+        "code": "A12",
+        "title": "App端 · A12 会话断网只读、未落盘保底与重试态",
+        "viewport": "1440x900",
+        "width": 1440,
+        "height": 900,
+        "rawSha256": "31be5c926f34cb84212311fe61f6ac5f884dcbd6352a94ad8b81659827e16a51",
+        "normalizedSha256": "dbdb24d97946cfc9ee073e925ae16a2a3be5b7367f54e98f6e614dfddcb3be23",
+        "screenOnlySha256": "298f47b433999d445174d8876fc58202471b8e0dfecce626ccbae2f75c9656d8"
+      },
+      "prd2": {
+        "id": "node_6023778055279502451",
+        "code": "A12",
+        "title": "App端 · A12 会话断网只读、未落盘保底与重试态",
+        "viewport": "1440x900",
+        "width": 1440,
+        "height": 900,
+        "rawSha256": "2fbfc98e5ee105d26a00d96bde4f1febaa5b5f3f660ae59a9713463c5d93a3d1",
+        "normalizedSha256": "d981b6d987a0f283cf5d951238e6ccd81c28942a560bf8ef943ff549223c4120",
+        "screenOnlySha256": "67b197253149e6303ec78c698c5b59e59e39e99804e82a4ad383a58d5e35a13e"
+      },
+      "sameTitle": true,
+      "sameViewport": true,
+      "sameNormalizedHtml": false,
+      "sameScreenOnlyHtml": false
+    },
+    {
+      "matchKey": "SPEC-NAV-CONTROLS",
+      "matchMethod": "node_id",
+      "prd1": {
+        "id": "node_6358413986448849587",
+        "code": "SPEC-NAV-CONTROLS",
+        "title": "Sage 2.7 导航栏、交互控件与主题矩阵规范",
+        "viewport": "1280x900",
+        "width": 1280,
+        "height": 900,
+        "rawSha256": "1de86c475d980b5c8c5b98deec5f559cdd70f0f05bd5c864a6312e26fe21cdbb",
+        "normalizedSha256": "32c7a17327d46d7517dc3994ec15495b5b8456cfd2f5e8096ebfb8424e841996",
+        "screenOnlySha256": "91d52928263f46b6e8fab051a04c76ad747984e00fb08097e2a1c23ef4b0c1d9"
+      },
+      "prd2": {
+        "id": "node_6358413986448849587",
+        "code": "SPEC-NAV-CONTROLS",
+        "title": "Sage 2.7 导航栏、交互控件与主题矩阵规范",
+        "viewport": "1440x900",
+        "width": 1440,
+        "height": 900,
+        "rawSha256": "ae47472869b6cf9cce3448a737e7fec5ffed7bb12fdfe7f293c112dd43c7e2a6",
+        "normalizedSha256": "cd450866a7e33adbf07473cffdcb7a2bf4e67caef5a4a9df2b3ae9d194c6d136",
+        "screenOnlySha256": "e58a4994b3efc80ae5625e0fea54b057ed0ade8d86008575bddfd66476f7412a"
+      },
+      "sameTitle": true,
+      "sameViewport": false,
+      "sameNormalizedHtml": false,
+      "sameScreenOnlyHtml": false
+    },
+    {
+      "matchKey": "A20",
+      "matchMethod": "node_id",
+      "prd1": {
+        "id": "node_1181037901457448563",
+        "code": "A20",
+        "title": "App端 · A20 扩展管理 › 市场 › 扩展包",
+        "viewport": "1440x900",
+        "width": 1440,
+        "height": 900,
+        "rawSha256": "2409f1cedfd65ec81e4a0355e01715ba1ca0f5f79555db9d585f348c6fac2d01",
+        "normalizedSha256": "1da9aa135674a369ae0d1c33089a022e79dbfa5d5baa14625b8c9e39af274030",
+        "screenOnlySha256": "dfc72689f7944592a874cf1e8d0b346e9b60dfb9e9831605f41864e3b908e9e2"
+      },
+      "prd2": {
+        "id": "node_1181037901457448563",
+        "code": "A20",
+        "title": "App端 · A20 扩展管理 › 市场 › 扩展包",
+        "viewport": "1440x1024",
+        "width": 1440,
+        "height": 1024,
+        "rawSha256": "0d4d56ab38f91fab6afa5b1141b8fed9dd1ce3fe0f4c4f058d17893dcbbc5707",
+        "normalizedSha256": "2ca5e0d6a57479b1c97d9b2d2c7ef30c8da9be789ada7261d817e9bd4de1c97b",
+        "screenOnlySha256": "65a86cf31915fb3d2b0f91186d2b6b6ea630a6918f7a76146544c6b9059f4818"
+      },
+      "sameTitle": true,
+      "sameViewport": false,
+      "sameNormalizedHtml": false,
+      "sameScreenOnlyHtml": false
+    },
+    {
+      "matchKey": "A21",
+      "matchMethod": "node_id",
+      "prd1": {
+        "id": "node_1503490415457888794",
+        "code": "A21",
+        "title": "App端 · A21 市场扩展包详情抽屉（未安装）",
+        "viewport": "1440x900",
+        "width": 1440,
+        "height": 900,
+        "rawSha256": "7f63890cea220f0f01c69cff55130fea87a6b5e9c8a76002cae7d140234e08e0",
+        "normalizedSha256": "ec6eb08ddca509745ca47f9f548ed545aad51e766a49bc4a532d07148fa30ca9",
+        "screenOnlySha256": "f353d8703a119753bc33400c3d705a278e06c2bd2439bc2f07e9b74a9dd6ffe0"
+      },
+      "prd2": {
+        "id": "node_1503490415457888794",
+        "code": "A21",
+        "title": "App端 · A21 市场扩展包详情抽屉（未安装）",
+        "viewport": "1440x1024",
+        "width": 1440,
+        "height": 1024,
+        "rawSha256": "afda710e6688cbe7e2513e20c4f969f46e7f40614f2ce754b5c84d45d568e508",
+        "normalizedSha256": "dce55b0026ad5a362037a7b2e1ef3341cdd897713e95b126ee0ac3ca8a0b9a44",
+        "screenOnlySha256": "f96ee45310574a34eafc864dcf5741c6c9ab7752df10b3216b5c8e3e3b42fd10"
+      },
+      "sameTitle": true,
+      "sameViewport": false,
+      "sameNormalizedHtml": false,
+      "sameScreenOnlyHtml": false
+    },
+    {
+      "matchKey": "14",
+      "matchMethod": "node_id",
+      "prd1": {
+        "id": "node_17415680257413329568",
+        "code": "14",
+        "title": "App端 · 14 本月额度已用完",
+        "viewport": "1440x900",
+        "width": 1440,
+        "height": 900,
+        "rawSha256": "85756b46a23125553c9ee81ae9032fa0a6ca526e6c07098c0cafa298668e8ec8",
+        "normalizedSha256": "d1d361cb240108e26ca2a968550da35cff9a5c796631ff99a075c86c3863bbf5",
+        "screenOnlySha256": "9a5addb06afb5147176acbcbad0094bc66d53888eb1fee1bdf9ca9afc101e01c"
+      },
+      "prd2": {
+        "id": "node_17415680257413329568",
+        "code": "14",
+        "title": "App端 · 14 本月额度已用完",
+        "viewport": "1440x900",
+        "width": 1440,
+        "height": 900,
+        "rawSha256": "29b4f27fd6a603207bd871d222706f0568aad9ab3cded1f2271c3b22f19c95f1",
+        "normalizedSha256": "57e7d6df21d226d0d87cb7ea43de9baef630f5d38e715fab1ddb870cc0d6b874",
+        "screenOnlySha256": "183f6d936332e2ae60777c5aaba9ab38b5bc6fb59cde0c23452bc60b740fe89c"
+      },
+      "sameTitle": true,
+      "sameViewport": true,
+      "sameNormalizedHtml": false,
+      "sameScreenOnlyHtml": false
+    },
+    {
+      "matchKey": "23",
+      "matchMethod": "node_id",
+      "prd1": {
+        "id": "node_14225144782582659285",
+        "code": "23",
+        "title": "App端 · 23 内容审核结果卡",
+        "viewport": "1440x900",
+        "width": 1440,
+        "height": 900,
+        "rawSha256": "a53a8dcee570b60ef52f63655aa4fc8ce9e4731a7608970f46476a9c9c64830c",
+        "normalizedSha256": "452ac4486b674065e3738f6048e0eb7fdcdbdbd2c656b8e1df964f2bf81fdf69",
+        "screenOnlySha256": "6d579a65e34a4898a2e2dfee5767adc4d2cb390741313283cad459d4410ed12d"
+      },
+      "prd2": {
+        "id": "node_14225144782582659285",
+        "code": "23",
+        "title": "App端 · 23 内容审核结果卡",
+        "viewport": "1440x900",
+        "width": 1440,
+        "height": 900,
+        "rawSha256": "036354453b1c3b679471c3fe03df1fb202dc6189afb1cd90451b189669b065c3",
+        "normalizedSha256": "aff4d1019ae102c8230faabae29f7192d6226c996de7fa5bf83e3f6a0fb18934",
+        "screenOnlySha256": "4a548c95335bb6d6fcfe61a9387f32b3bea3f82f947e6ed2d315cf0caafe0031"
+      },
+      "sameTitle": true,
+      "sameViewport": true,
+      "sameNormalizedHtml": false,
+      "sameScreenOnlyHtml": false
+    },
+    {
+      "matchKey": "45",
+      "matchMethod": "node_id",
+      "prd1": {
+        "id": "node_18357848653277011433",
+        "code": "45",
+        "title": "App端 · 45 技能详情抽屉",
+        "viewport": "1440x900",
+        "width": 1440,
+        "height": 900,
+        "rawSha256": "d7d1438efcee2718e6562a18142bb218a5bf7f41cdf5653da78534d0b1357917",
+        "normalizedSha256": "33dd752e0f0d084784ac80479319b8380f4dfb363df9cd6bfeb889106143d83d",
+        "screenOnlySha256": "486cdaf48f6de685945a77b60a9f086b04e244b69e9009ad157bc28c7b654ea5"
+      },
+      "prd2": {
+        "id": "node_18357848653277011433",
+        "code": "45",
+        "title": "App端 · 45 技能详情抽屉",
+        "viewport": "1440x900",
+        "width": 1440,
+        "height": 900,
+        "rawSha256": "45ea6124ced7afe702392e989305d57dbd13332c003cf28040dd0abc7ac7bbf2",
+        "normalizedSha256": "d7c559ffc23653517127c7ed71202a2792ff8011764a9c9a9100a9cb0a77a4f2",
+        "screenOnlySha256": "3a0312c42ddd7bf9b251cd483bbe965b54e8a495765739ab98d619addf5308b7"
+      },
+      "sameTitle": true,
+      "sameViewport": true,
+      "sameNormalizedHtml": false,
+      "sameScreenOnlyHtml": false
+    },
+    {
+      "matchKey": "65",
+      "matchMethod": "node_id",
+      "prd1": {
+        "id": "node_3577048563965316957",
+        "code": "65",
+        "title": "App端 · 65 加购（跳转官网）",
+        "viewport": "1440x1024",
+        "width": 1440,
+        "height": 1024,
+        "rawSha256": "f2a4d686af9f2474e3b1781139778523afb1bc80b047b6ac6b9fe64bacb3501c",
+        "normalizedSha256": "5a0f0b1d09cce633f1e2d55072b961b48ee317512e66183121d49d0a5b7a6fd0",
+        "screenOnlySha256": "aa1ded49d41514869eae8a195a5832f6062ad0dc2bba11ee1d8f74dd1902ae6c"
+      },
+      "prd2": {
+        "id": "node_3577048563965316957",
+        "code": "65",
+        "title": "App端 · 65 加购（跳转官网）",
+        "viewport": "1440x900",
+        "width": 1440,
+        "height": 900,
+        "rawSha256": "5ae97def0530105dd7e02035e6e5f4b34711aee83f3d59fc35f1a570077077be",
+        "normalizedSha256": "a03854703f13440d772a200046ceccdd35c782d10e8d8f550b5cc3b9545556e8",
+        "screenOnlySha256": "87715d306f43c5ec7aaf30215a99b97b8a50fc136bc43161a7a3f28a583630c8"
+      },
+      "sameTitle": true,
+      "sameViewport": false,
+      "sameNormalizedHtml": false,
+      "sameScreenOnlyHtml": false
+    },
+    {
+      "matchKey": "82",
+      "matchMethod": "node_id",
+      "prd1": {
+        "id": "node_9733762849727246509",
+        "code": "82",
+        "title": "App端 · 82 确认弹窗与撤销提示条",
+        "viewport": "1440x900",
+        "width": 1440,
+        "height": 900,
+        "rawSha256": "d0ec8c4568af03a4ee8f912fbea5b5ed67ae72c2ceca8bee626bd0977578a23c",
+        "normalizedSha256": "80c99eba84d112770286413ee3a0526ac9b4f63dd47b167661e1be7f7100aa0e",
+        "screenOnlySha256": "ee09147c0081aaa92634352b5559b1aa48291e896a74f2e382d3f05ea94d89ce"
+      },
+      "prd2": {
+        "id": "node_9733762849727246509",
+        "code": "82",
+        "title": "App端 · 82 确认弹窗与撤销提示条",
+        "viewport": "1440x1024",
+        "width": 1440,
+        "height": 1024,
+        "rawSha256": "a8e786dded8ea32ee14988b0f6f875fb11ae4d9b8af8ef81ca6b4f63e8e8636a",
+        "normalizedSha256": "ffe31bf2457de5e774db2ec9abc96e62b5ae9d69c57a6040229a1daa8b9fd2b6",
+        "screenOnlySha256": "30d3e9c882861069cdfcb2650a3d169db6a109b4dd9446b3c23211860c3d0505"
+      },
+      "sameTitle": true,
+      "sameViewport": false,
+      "sameNormalizedHtml": false,
+      "sameScreenOnlyHtml": false
+    },
+    {
+      "matchKey": "A03",
+      "matchMethod": "node_id",
+      "prd1": {
+        "id": "node_2883908842700134618",
+        "code": "A03",
+        "title": "App端 · A03 详情抽屉（筹备中 · 商品分镜）",
+        "viewport": "1440x900",
+        "width": 1440,
+        "height": 900,
+        "rawSha256": "7bf6d1a037cadbf4e50d5e7fa8b26ab6272bc5f5f55c31c6a5ef52cd4ba5ff52",
+        "normalizedSha256": "54721f3f2f3ce56bcd21ee6c00ac60f756619e0a4cd090710178275d0c1b2146",
+        "screenOnlySha256": "ba88639cb14f0fb660735dce271a4c570395c8ccc2f95e8efab1aa2e083ad8c6"
+      },
+      "prd2": {
+        "id": "node_2883908842700134618",
+        "code": "A03",
+        "title": "App端 · A03 详情抽屉（筹备中 · 商品分镜）",
+        "viewport": "1440x1024",
+        "width": 1440,
+        "height": 1024,
+        "rawSha256": "684ddc9195d9acdea40689cced3027a322dbbcbe97b16072b0d16bb2f0b84a5b",
+        "normalizedSha256": "4bf7ae74ac1384af2bc95f1f4961604f3aef568a37f893f0cece3b2d1c59f064",
+        "screenOnlySha256": "895d070833e6fc768f7fb0542bce6777e74a54051ab790274257d4d58c6b9ad2"
+      },
+      "sameTitle": true,
+      "sameViewport": false,
+      "sameNormalizedHtml": false,
+      "sameScreenOnlyHtml": false
+    },
+    {
+      "matchKey": "A04",
+      "matchMethod": "node_id",
+      "prd1": {
+        "id": "node_14742076851742436615",
+        "code": "A04",
+        "title": "App端 · A04 详情抽屉浮层（1024 窄窗口）",
+        "viewport": "1024x900",
+        "width": 1024,
+        "height": 900,
+        "rawSha256": "a3c6cd16a461d7fcb2852da2533d2fb3e97dc7baaefbfe03bb6072817d6bb54c",
+        "normalizedSha256": "b218487c0a31323ea07536619f3749f0dd10683958b9ab5ce10b0aecdf0bb67a",
+        "screenOnlySha256": "9c6c2f1a33a241f5fde832994d78c89d572c90da47a77a567e6c789f5099879e"
+      },
+      "prd2": {
+        "id": "node_14742076851742436615",
+        "code": "A04",
+        "title": "App端 · A04 详情抽屉浮层（1024 窄窗口）",
+        "viewport": "1024x900",
+        "width": 1024,
+        "height": 900,
+        "rawSha256": "ff67a2f0efe373d97fc613df1dd3794063c5e7d64b4c2457f87e8becbbd6f95d",
+        "normalizedSha256": "e6dfebdddf393b95912919ed0ff8cac9e3dd3e11735774dc05fd4342edb703f7",
+        "screenOnlySha256": "79681bd1a13f303667474ef08dec9512aef10b72410fd2d38a507e09e4aa60c9"
+      },
+      "sameTitle": true,
+      "sameViewport": true,
+      "sameNormalizedHtml": false,
+      "sameScreenOnlyHtml": false
+    },
+    {
+      "matchKey": "A01c",
+      "matchMethod": "node_id",
+      "prd1": {
+        "id": "node_17493992275912914426",
+        "code": "A01c",
+        "title": "App端 · A01c 市场工作流详情抽屉（多语言 Listing 本地化）",
+        "viewport": "1440x900",
+        "width": 1440,
+        "height": 900,
+        "rawSha256": "78bbdabc2568f74528ec276a7ca231d6766b36abbb44b5d543b8ad72613273fc",
+        "normalizedSha256": "5d3042a574dec5d15df4f2e1049b892606840df9f69d31b12d731f57ec3747df",
+        "screenOnlySha256": "4c438318d578e0f36396bdf18e2885f3de16dbfa1e0fd7318519d9a1551ef92a"
+      },
+      "prd2": {
+        "id": "node_17493992275912914426",
+        "code": "A01c",
+        "title": "App端 · A01c 市场工作流详情抽屉（多语言 Listing 本地化）",
+        "viewport": "1440x1024",
+        "width": 1440,
+        "height": 1024,
+        "rawSha256": "ef06dec8753ddc34031948bef04b04f829f689c17090ef9f3a768bce3fc4a383",
+        "normalizedSha256": "fbaeefc92e581ab02749c614b1f93fd13cec2952c3a8c848c624ab2d44e35c67",
+        "screenOnlySha256": "a785dfab7b0f94b01faed33c8654d7e376b9a77fb8a31bc2e4da2940e5fe45a5"
+      },
+      "sameTitle": true,
+      "sameViewport": false,
+      "sameNormalizedHtml": false,
+      "sameScreenOnlyHtml": false
+    },
+    {
+      "matchKey": "A10b",
+      "matchMethod": "node_id",
+      "prd1": {
+        "id": "node_14072270191307377621",
+        "code": "A10b",
+        "title": "App端 · A10b 会话 · 申诉中",
+        "viewport": "1440x900",
+        "width": 1440,
+        "height": 900,
+        "rawSha256": "6dcfeb5b90f63ce0270339a6612393b2ec1d88f17757eac98744d54d0d6c1d92",
+        "normalizedSha256": "0dd76eb705ce830a47a96102131e306d89b3ff710e7b4c534390cc06f0ee91f6",
+        "screenOnlySha256": "b7bfc2d6f414963cd4b468f989550513b0c17284cc737b4fa565221f1ecd3c6b"
+      },
+      "prd2": {
+        "id": "node_14072270191307377621",
+        "code": "A10b",
+        "title": "App端 · A10b 会话 · 申诉中",
+        "viewport": "1440x1024",
+        "width": 1440,
+        "height": 1024,
+        "rawSha256": "47b95f0ffaa6c02a4b31cc316775c1f2cc5c9736f028079bc6b88be1cd03199c",
+        "normalizedSha256": "678eb8b7cdb1187bb083f0322ae1dd4ba1096561d14ad869548a2ec3a0a5cadd",
+        "screenOnlySha256": "42a686e11e5ce78eb2a3bdd33253578dcd4c5f80c249f2ee49a9eb1191623837"
+      },
+      "sameTitle": true,
+      "sameViewport": false,
+      "sameNormalizedHtml": false,
+      "sameScreenOnlyHtml": false
+    },
+    {
+      "matchKey": "A22",
+      "matchMethod": "node_id",
+      "prd1": {
+        "id": "node_14072270191307376573",
+        "code": "A22",
+        "title": "App端 · A22/A22b 进行中 · 工作流任务与交付状态",
+        "viewport": "1440x900",
+        "width": 1440,
+        "height": 900,
+        "rawSha256": "154180120d172f388c185a1f2d047d311ff96836cdc8d7a599c0dab0b46aad96",
+        "normalizedSha256": "ec97d56ab8bd64084f6d702f9cca74db525e80f147b297003f2024ac51cd33ae",
+        "screenOnlySha256": "0fa3810801817495efaf7946ff341c18194a29677a516f93be875ddb07d760fc"
+      },
+      "prd2": {
+        "id": "node_14072270191307376573",
+        "code": "A22",
+        "title": "App端 · A22/A22b 进行中 · 工作流任务与交付状态",
+        "viewport": "1440x1024",
+        "width": 1440,
+        "height": 1024,
+        "rawSha256": "b75a87bc1f7c5d7eab835a5fcc33efc71142e83003f6fc2044015665b9e0b38f",
+        "normalizedSha256": "2d89dc5dfe323c7add4804e55688efe51ef91ec06f4c9f891e0d0193e62ef611",
+        "screenOnlySha256": "9b07888b82227a0d34a878993c537b239c6c908e2c3d1e262de5876a308805f3"
+      },
+      "sameTitle": true,
+      "sameViewport": false,
+      "sameNormalizedHtml": false,
+      "sameScreenOnlyHtml": false
+    },
+    {
+      "matchKey": "A05b",
+      "matchMethod": "node_id",
+      "prd1": {
+        "id": "node_6063321457949449389",
+        "code": "A05b",
+        "title": "App端 · A05b 会话报价卡（余额不足）",
+        "viewport": "1440x900",
+        "width": 1440,
+        "height": 900,
+        "rawSha256": "c174f502679ec9cc37bfb87c67c774f4315a36ab942797538626dd2b328d3a7a",
+        "normalizedSha256": "048d01b86ddafb760cce3382f2ab1ff592ea216596ae64eb73ea30cb17663ae7",
+        "screenOnlySha256": "8575e99524f9ebf4ee4029b32a1c62626e40872c5c369e80cb3053729a0c07aa"
+      },
+      "prd2": {
+        "id": "node_6063321457949449389",
+        "code": "A05b",
+        "title": "App端 · A05b 会话报价卡（余额不足）",
+        "viewport": "1440x900",
+        "width": 1440,
+        "height": 900,
+        "rawSha256": "009b1effbd3f842704c9ec356b87f39c55a9cb348655e371b5fcfa9650ad854b",
+        "normalizedSha256": "284e6b4962128fe78e93ba813efd7e3e76d79ea443b76995e4acd0cc93ce96a1",
+        "screenOnlySha256": "d15f945733e2e73b7fb82c44894546346ce8267ae105705047732dcdad29beb3"
+      },
+      "sameTitle": true,
+      "sameViewport": true,
+      "sameNormalizedHtml": false,
+      "sameScreenOnlyHtml": false
+    },
+    {
+      "matchKey": "A02c",
+      "matchMethod": "node_id",
+      "prd1": {
+        "id": "node_15864233562769844432",
+        "code": "A02c",
+        "title": "App端 · A02c 详情抽屉 › 接入其他 AI 工具（已复制）",
+        "viewport": "1440x900",
+        "width": 1440,
+        "height": 900,
+        "rawSha256": "85b6296f8548b3c0f44c93b7f59962cd49a3e6dd49c66be6b1aef38fbd5bbaed",
+        "normalizedSha256": "50a2852904d4ef9366178c9fad79bb2fcf59e3b6fab5eb7b4317d4bdc36847db",
+        "screenOnlySha256": "e057f9eb3b949baf03ff6289f7a92e711edbd6aaa36f17014fb29a71d44a2502"
+      },
+      "prd2": {
+        "id": "node_15864233562769844432",
+        "code": "A02c",
+        "title": "App端 · A02c 详情抽屉 › 接入其他 AI 工具（已复制）",
+        "viewport": "1440x1024",
+        "width": 1440,
+        "height": 1024,
+        "rawSha256": "c6cd07cc5e542f19918ecc93dbafe307ae30cbb17869fd196b4b94572d47d93f",
+        "normalizedSha256": "4959368c5ead0adf929afccd88cc7bf29392209155a767dacf2762a93de4ed33",
+        "screenOnlySha256": "8f726e311087e63ffef0af95f9c305d849268a202a5ce56cef2f9f1394bba8db"
+      },
+      "sameTitle": true,
+      "sameViewport": false,
+      "sameNormalizedHtml": false,
+      "sameScreenOnlyHtml": false
+    },
+    {
+      "matchKey": "A01p",
+      "matchMethod": "node_id",
+      "prd1": {
+        "id": "node_1256867964204695381",
+        "code": "A01p",
+        "title": "App端 · A01p 扩展管理 › 市场空态占位（四期前）",
+        "viewport": "1440x900",
+        "width": 1440,
+        "height": 900,
+        "rawSha256": "d709c71a5f27eb655baa5d0622b4742483b9b21e332eca6d9c5444e5b6a0b794",
+        "normalizedSha256": "b2a7878397b329f722ba8d4f3c21f3ba2c5d5e36d72da6104fc28edf27fda1e8",
+        "screenOnlySha256": "f649510fd4bf0c8d2a98d2895d6c46e94124d4c5359ef5df7db24562d99f0971"
+      },
+      "prd2": {
+        "id": "node_1256867964204695381",
+        "code": "A01p",
+        "title": "App端 · A01p 扩展管理 › 市场空态占位（四期前）",
+        "viewport": "1440x900",
+        "width": 1440,
+        "height": 900,
+        "rawSha256": "4ef3cd5c439c3476961e985eadd914e5224b8ad75285a93f96c2db33966014ff",
+        "normalizedSha256": "a04589fa1a07f3314d243f8a8d399a7d7e4a40ff4e4eb3f44fb9b251a6fb68eb",
+        "screenOnlySha256": "48d1101650c8e324381bad159b1d86de95dbbd26f53b8301a242f623eb40505b"
+      },
+      "sameTitle": true,
+      "sameViewport": true,
+      "sameNormalizedHtml": false,
+      "sameScreenOnlyHtml": false
+    },
+    {
+      "matchKey": "A02b",
+      "matchMethod": "node_id",
+      "prd1": {
+        "id": "node_2747812994944858937",
+        "code": "A02b",
+        "title": "App端 · A02b 详情抽屉（展开全部区块）",
+        "viewport": "1440x900",
+        "width": 1440,
+        "height": 900,
+        "rawSha256": "b6677c1447cab1bfd27e9eb03c21e1ec734250011a9aff8b4dbd6c87370339b5",
+        "normalizedSha256": "8adc60b901617aeb6759849f0756a9ea8445f5bcfbd2289410b7f672fe19ab26",
+        "screenOnlySha256": "f35f9371b89081c9207d617bb61ecb5b434432422c2ac374ffa95286d40a88e8"
+      },
+      "prd2": {
+        "id": "node_2747812994944858937",
+        "code": "A02b",
+        "title": "App端 · A02b 详情抽屉（展开全部区块）",
+        "viewport": "1440x1024",
+        "width": 1440,
+        "height": 1024,
+        "rawSha256": "7f717dbadd9f7c78d05ca27ee33f590a0c46aee63eeacc6629d6c9b3bb3fd074",
+        "normalizedSha256": "7a2e31fdd959e6a477e31bd4870cc93ba6b2cffc710281b3c5341ab61f74a370",
+        "screenOnlySha256": "46bff087b4fe1e1d1a56a6af0cdd73f4ac591948e7d28f92d93c772938c10c47"
+      },
+      "sameTitle": true,
+      "sameViewport": false,
+      "sameNormalizedHtml": false,
+      "sameScreenOnlyHtml": false
+    },
+    {
+      "matchKey": "A16",
+      "matchMethod": "node_id",
+      "prd1": {
+        "id": "node_7596196978219764986",
+        "code": "A16",
+        "title": "App端 · A16 扩展包详情抽屉（已安装）",
+        "viewport": "1427x900",
+        "width": 1427,
+        "height": 900,
+        "rawSha256": "e57efc51b65615d0a4dd5361d4699250911b03b6137ad459deb492a8ea03fbd7",
+        "normalizedSha256": "b7fde7c135222562ba1d26019e87d02740c6fa601d90d940714256b6b4c081cf",
+        "screenOnlySha256": "9c53881799fdba75b49a96da3fedcfcd2b733796d27416f7a7abedbf47ce15f0"
+      },
+      "prd2": {
+        "id": "node_7596196978219764986",
+        "code": "A16",
+        "title": "App端 · A16 扩展包详情抽屉（已安装）",
+        "viewport": "1440x1024",
+        "width": 1440,
+        "height": 1024,
+        "rawSha256": "0cb0384c3d729f63960ac0b28bd967eb0ea7170893b8b16e1091c60014d9853b",
+        "normalizedSha256": "b9e465981cb794e94ee77d930c3e9593e80982cfafb0ba42d925fc71008656c1",
+        "screenOnlySha256": "015fefc564555fcf7b739bc33330a0807a07a4920d4f71ae859b14c43df1c9ef"
+      },
+      "sameTitle": true,
+      "sameViewport": false,
+      "sameNormalizedHtml": false,
+      "sameScreenOnlyHtml": false
+    },
+    {
+      "matchKey": "A06b",
+      "matchMethod": "node_id",
+      "prd1": {
+        "id": "node_12399757663484004788",
+        "code": "A06b",
+        "title": "App端 · A06b 会话内工作流上传与补充输入",
+        "viewport": "1440x900",
+        "width": 1440,
+        "height": 900,
+        "rawSha256": "dfb56f96893ecde721ed00040e05569fc968d24b375529ff194cade15bed06da",
+        "normalizedSha256": "3c6e881bda15ffd7fa8c20faf9366b24d9206f6130c889b6e46ea1cf654c52fa",
+        "screenOnlySha256": "f45b3321b5fd9591b0ec8e34054e9c2150a95676aec2715e0e61e11c4ff03f5e"
+      },
+      "prd2": {
+        "id": "node_12399757663484004788",
+        "code": "A06b",
+        "title": "App端 · A06b 会话内工作流上传与补充输入",
+        "viewport": "1440x1024",
+        "width": 1440,
+        "height": 1024,
+        "rawSha256": "ddcb3155d3b9e2b7a23b9df5a71ca956a6b2865a83bc39152fa8b4b503cbd795",
+        "normalizedSha256": "55565767cd07f26b98f70399b4aa2125bf6b09679cf8d4bcf40f74f883917a7b",
+        "screenOnlySha256": "0bba5b5952f0f50771238adeb67f13df5789d2bc0e57269b89506e80cac68c9c"
+      },
+      "sameTitle": true,
+      "sameViewport": false,
+      "sameNormalizedHtml": false,
+      "sameScreenOnlyHtml": false
+    },
+    {
+      "matchKey": "98-E1",
+      "matchMethod": "node_id",
+      "prd1": {
+        "id": "node_16024185483537330122",
+        "code": "98-E1",
+        "title": "App端 · 98-E1 深色 · 工作流详情抽屉（展开全部）",
+        "viewport": "1440x900",
+        "width": 1440,
+        "height": 900,
+        "rawSha256": "1f67c1431ea7d88b7d666d027ce81f39ba8e5c58f66e9188692990c1c40cb07c",
+        "normalizedSha256": "ce273c2606cfb6f7dfb815da3e3924cd94c7f80031fd6af428f2e108bda10953",
+        "screenOnlySha256": "38ac81a5b4f942f06432bb44fab4a021e2fb600d6c543ddb83d4f2a28aa8da70"
+      },
+      "prd2": {
+        "id": "node_16024185483537330122",
+        "code": "98-E1",
+        "title": "App端 · 98-E1 深色 · 工作流详情抽屉（展开全部）",
+        "viewport": "1440x900",
+        "width": 1440,
+        "height": 900,
+        "rawSha256": "71cb734456ce254d73cf2c86e3029439374647c7434ffd54c19df68e089d7d3f",
+        "normalizedSha256": "9142312bc93b34dc186aa436cba258105c27c573a9f38f7916fcb5df5936d662",
+        "screenOnlySha256": "543775e75a78d29000a4fe8c90bab55d9033ff2c8fd112fc4d1bcf1463f99931"
+      },
+      "sameTitle": true,
+      "sameViewport": true,
+      "sameNormalizedHtml": false,
+      "sameScreenOnlyHtml": false
+    },
+    {
+      "matchKey": "98-S5",
+      "matchMethod": "node_id",
+      "prd1": {
+        "id": "node_14698885985268984499",
+        "code": "98-S5",
+        "title": "App端 · 98-S5 深色 · 会话内上传与补充输入（1024 窄屏）",
+        "viewport": "1024x900",
+        "width": 1024,
+        "height": 900,
+        "rawSha256": "e4bc6f13ce405a941df4fc724fe4cd0c56b0cc42147bf710f2ce604c905a9e77",
+        "normalizedSha256": "c779a80c3ea47db24408016a6ec3a3b31f18893cdaa3912ff738867591065b2d",
+        "screenOnlySha256": "96ed21b7e50bb0e4efd07e0d423d64bb0f2a887fe1363bd543d1acb11264effb"
+      },
+      "prd2": {
+        "id": "node_14698885985268984499",
+        "code": "98-S5",
+        "title": "App端 · 98-S5 深色 · 会话内上传与补充输入（1024 窄屏）",
+        "viewport": "1024x900",
+        "width": 1024,
+        "height": 900,
+        "rawSha256": "46507990470e51087656c000a5fec56536a1b9de2afa42cb74fd5cb171c4115a",
+        "normalizedSha256": "7f8e7edb5efd125b9293a15be82a0efa9971100b5760a964cae9d55dcc9f05f6",
+        "screenOnlySha256": "b12d1968caba250948d9a1573ea43827ae67b73d285a35e2ca59d17d33c59e1c"
+      },
+      "sameTitle": true,
+      "sameViewport": true,
+      "sameNormalizedHtml": false,
+      "sameScreenOnlyHtml": false
+    },
+    {
+      "matchKey": "A18b",
+      "matchMethod": "node_id",
+      "prd1": {
+        "id": "node_18254295588583364292",
+        "code": "A18b",
+        "title": "App端 · A18b 连接配置、授权与分步反馈",
+        "viewport": "1440x900",
+        "width": 1440,
+        "height": 900,
+        "rawSha256": "78b4c69f8323a9544060f35edad89599cdf5cb1ee89cbc7d3c6bae13a63c368b",
+        "normalizedSha256": "1ad6ed74213c89fe6030fe4b8848d08a8b6cf256d55f3e4695a4af996dcaf787",
+        "screenOnlySha256": "8562cc063ba493a132fe54f2d97e7c6e1751b1b9482bf858a86f7eac8bbb6f3e"
+      },
+      "prd2": {
+        "id": "node_18254295588583364292",
+        "code": "A18b",
+        "title": "App端 · A18b 连接配置、授权与分步反馈",
+        "viewport": "1440x1024",
+        "width": 1440,
+        "height": 1024,
+        "rawSha256": "c302710d8bb39494f538b09bc58d24e614e18abad1e99bea0660a24e9c0e4fb5",
+        "normalizedSha256": "480550aa28f4e9e66941ef2b1bf5c57e6995fc243159fc4077b9af52c02e3f03",
+        "screenOnlySha256": "f926bdf5df5ebf7f8326e256f2e997d2c2f463019763bbc3ebae4df21b701787"
+      },
+      "sameTitle": true,
+      "sameViewport": false,
+      "sameNormalizedHtml": false,
+      "sameScreenOnlyHtml": false
+    },
+    {
+      "matchKey": "A08b",
+      "matchMethod": "node_id",
+      "prd1": {
+        "id": "node_4083787565358078263",
+        "code": "A08b",
+        "title": "App端 · A08b 会话输出契约与行动接缝",
+        "viewport": "1440x900",
+        "width": 1440,
+        "height": 900,
+        "rawSha256": "88462345c84b5f8c3dedfeddafa11f2a8fdfe7117cde4a43ccb2185b8dd4a27b",
+        "normalizedSha256": "99d963bdf3edd18a98c1c24252150e099ba4d2b6e7f5576bf6197f19f965b411",
+        "screenOnlySha256": "036c3c1e372f2371315b4c6e4c41c51108024b27ecbf369afbc761c5d96b696c"
+      },
+      "prd2": {
+        "id": "node_4083787565358078263",
+        "code": "A08b",
+        "title": "App端 · A08b 会话输出契约与行动接缝",
+        "viewport": "1440x1024",
+        "width": 1440,
+        "height": 1024,
+        "rawSha256": "c096b98da2871ca8725def01ce247e2a583a0b59af226a3325dc48e6d98b29ff",
+        "normalizedSha256": "c9dac64bd1d321c78956deaefbd3a855cae3b2c6bd67c20a6cdae8cb28239b3c",
+        "screenOnlySha256": "22293632f6078d861ae23bce0dc2206ad6d2f03ee738fb79a6afcc4fbe0e98f3"
+      },
+      "sameTitle": true,
+      "sameViewport": false,
+      "sameNormalizedHtml": false,
+      "sameScreenOnlyHtml": false
+    },
+    {
+      "matchKey": "A08c",
+      "matchMethod": "node_id",
+      "prd1": {
+        "id": "node_15704219337797919791",
+        "code": "A08c",
+        "title": "App端 · A08c 独立站经营诊断卡（查算分离）",
+        "viewport": "1440x900",
+        "width": 1440,
+        "height": 900,
+        "rawSha256": "94ffb4bab1387977c8fe47c31addeb0b701955abc6607ecdacd176c0fd875466",
+        "normalizedSha256": "657983afe8249170a67148403b1f6a4784dc2850460db7a1a3cebb8ab80eea6f",
+        "screenOnlySha256": "c090a7b85a0f4ac3e79339cd6c0469e96023e506938eacef5d78cfea1608dc46"
+      },
+      "prd2": {
+        "id": "node_15704219337797919791",
+        "code": "A08c",
+        "title": "App端 · A08c 独立站经营诊断卡（查算分离）",
+        "viewport": "1440x1024",
+        "width": 1440,
+        "height": 1024,
+        "rawSha256": "7f4c31ed3c3f474ce9b12452e91ce7985a8e7e6946ae52dc888c5e33767f76ee",
+        "normalizedSha256": "0b5ecacc97f65fc8ea592676cf1f6aacc1a33542d226ace17092a797eb5a21fd",
+        "screenOnlySha256": "aed307bd77fb25ff0d56af5ce46dcb7e83809bcbb345b271d3f9ed072001cf9a"
+      },
+      "sameTitle": true,
+      "sameViewport": false,
+      "sameNormalizedHtml": false,
+      "sameScreenOnlyHtml": false
+    },
+    {
+      "matchKey": "A08d",
+      "matchMethod": "node_id",
+      "prd1": {
+        "id": "node_5540989374736749866",
+        "code": "A08d",
+        "title": "App端 · A08d 市场洞察证据分级与来源高亮",
+        "viewport": "1440x900",
+        "width": 1440,
+        "height": 900,
+        "rawSha256": "5c25745a6ab1bbc7242428590e3a80cebb3762a373e9f75cc35f93d4eb5e5e43",
+        "normalizedSha256": "cdb0609a210bf3aee35ba4656cd5294aa3882abc495599daf45e3402563da574",
+        "screenOnlySha256": "0fc6beed6631d875b76b6ae6e763fd763a2b4c1b898fa0da81318f2bf2ec83aa"
+      },
+      "prd2": {
+        "id": "node_5540989374736749866",
+        "code": "A08d",
+        "title": "App端 · A08d 市场洞察证据分级与来源高亮",
+        "viewport": "1440x1024",
+        "width": 1440,
+        "height": 1024,
+        "rawSha256": "2123452281b127fbca43555a48ec4d00da0a37baa4263bb579ef486b790f7633",
+        "normalizedSha256": "1ea85b9fa2ae1ca61673de6a04a86788b523909d533f724cce366d420808d725",
+        "screenOnlySha256": "386ad596d15f6c9ac9eb855241766ccfe77734088883f614a9ab83ac91090563"
+      },
+      "sameTitle": true,
+      "sameViewport": false,
+      "sameNormalizedHtml": false,
+      "sameScreenOnlyHtml": false
+    },
+    {
+      "matchKey": "98-S1",
+      "matchMethod": "node_id",
+      "prd1": {
+        "id": "node_10599607239555614605",
+        "code": "98-S1",
+        "title": "App端 · 98-S1 深色 · 会话输出契约与行动接缝",
+        "viewport": "1440x900",
+        "width": 1440,
+        "height": 900,
+        "rawSha256": "974abdfa2eb86b7143ac5721e801665efb18f2882af6d1c6173c11a3492c1a76",
+        "normalizedSha256": "e56ad215c40b52c3db942ee4c49eaecc91cf7898457008d7079841398afb495f",
+        "screenOnlySha256": "ce074e81d222ac03883ec3399328936876aaf575445cd05c3fd665eeb1f84fc8"
+      },
+      "prd2": {
+        "id": "node_10599607239555614605",
+        "code": "98-S1",
+        "title": "App端 · 98-S1 深色 · 会话输出契约与行动接缝",
+        "viewport": "1440x1024",
+        "width": 1440,
+        "height": 1024,
+        "rawSha256": "018807d3304bd3a6209056ca2309c42b07187bf2bdd75d977d06185201003809",
+        "normalizedSha256": "1ca984b75c483be0fe772828317676b8861203dcde0b5a355fc398cd488f0464",
+        "screenOnlySha256": "1a658bf28c0db7797b8d2005381f5f793ed8c4953da8b2b5a2b4f84b20e2440c"
+      },
+      "sameTitle": true,
+      "sameViewport": false,
+      "sameNormalizedHtml": false,
+      "sameScreenOnlyHtml": false
+    },
+    {
+      "matchKey": "98-S2",
+      "matchMethod": "node_id",
+      "prd1": {
+        "id": "node_9300534118453260936",
+        "code": "98-S2",
+        "title": "App端 · 98-S2 深色 · 独立站经营诊断卡（查算分离）",
+        "viewport": "1440x900",
+        "width": 1440,
+        "height": 900,
+        "rawSha256": "e3f3b470aa4f983c1578604f2aa58489d168af3ccee3e2f27dd0e729c6457cfb",
+        "normalizedSha256": "9fded78bd53e271d00db18fa6e39ade4df61a9a22c1fc47b6052382c08b81fb8",
+        "screenOnlySha256": "bedb2e124e3ab2ca5e656e41e7708d8aa027f3c7b6f9497ad1345cf4ecd4b21a"
+      },
+      "prd2": {
+        "id": "node_9300534118453260936",
+        "code": "98-S2",
+        "title": "App端 · 98-S2 深色 · 独立站经营诊断卡（查算分离）",
+        "viewport": "1440x1024",
+        "width": 1440,
+        "height": 1024,
+        "rawSha256": "2fdeafa218f8c84774adeacd113e4999454e81831e298adb42877e748db9bd82",
+        "normalizedSha256": "8e048f38fda35d3f1934df24a80eabc4d6dd8b3b45797a151849db009e4e2b68",
+        "screenOnlySha256": "e6401aaf7a6cb374db5578417d38a0831323507c913e36f2c5bf35ab13f785e6"
+      },
+      "sameTitle": true,
+      "sameViewport": false,
+      "sameNormalizedHtml": false,
+      "sameScreenOnlyHtml": false
+    },
+    {
+      "matchKey": "98-S3",
+      "matchMethod": "node_id",
+      "prd1": {
+        "id": "node_7755926201400737356",
+        "code": "98-S3",
+        "title": "App端 · 98-S3 深色 · 市场洞察证据分级与来源高亮",
+        "viewport": "1440x900",
+        "width": 1440,
+        "height": 900,
+        "rawSha256": "8f35b259e597fbfe092cd9a9454bc01ccb7e9a1e1cf837fb07797f468e20274b",
+        "normalizedSha256": "92233b40a23dd7e3eae47a420ae1d4fb519147135ee8019bd16856d201392bb6",
+        "screenOnlySha256": "9de35a75695c9a5c4f40f3d9e030776c508ad7bb2bb58f371fd0ad70161ac567"
+      },
+      "prd2": {
+        "id": "node_7755926201400737356",
+        "code": "98-S3",
+        "title": "App端 · 98-S3 深色 · 市场洞察证据分级与来源高亮",
+        "viewport": "1440x1024",
+        "width": 1440,
+        "height": 1024,
+        "rawSha256": "b7af7e413037216912f7a27885e189e739d489f200f287f29643b04ac84203b3",
+        "normalizedSha256": "33ff4ed97eb29c08556dc6a524b9e631c80c0a0af55ae2070eed9e4c473cb4e4",
+        "screenOnlySha256": "bf3a8c63a529ad34292b6a589f6f0fb7a9558c1d1804432ca8ab3d025d712ed6"
+      },
+      "sameTitle": true,
+      "sameViewport": false,
+      "sameNormalizedHtml": false,
+      "sameScreenOnlyHtml": false
+    },
+    {
+      "matchKey": "107",
+      "matchMethod": "node_id",
+      "prd1": {
+        "id": "node_8011847072697750284",
+        "code": "107",
+        "title": "App端 · 107 极窄窗口 800 会话输出契约与行动接缝",
+        "viewport": "800x900",
+        "width": 800,
+        "height": 900,
+        "rawSha256": "deeae8083ee6da963de6f834f95f8f4bc1a39b2a07e33d003d0b6e9bb4aa47e7",
+        "normalizedSha256": "828ede647db1f2ba1f1402de39c2aa40885603ea3f15d50cb7444b921c434991",
+        "screenOnlySha256": "89c12e88eae3c7b9764909e1c78a336511d8aeb4eb4a4330b27134c67c3d0b6d"
+      },
+      "prd2": {
+        "id": "node_8011847072697750284",
+        "code": "107",
+        "title": "App端 · 107 极窄窗口 800 会话输出契约与行动接缝",
+        "viewport": "800x900",
+        "width": 800,
+        "height": 900,
+        "rawSha256": "6a3971ea39e78efad4ada62d381807946b41443e40d6c6ce043ba479763e28ea",
+        "normalizedSha256": "77a7162de6c7ca6d7c05f268030075f2fceed3d78ca6839bb30be1cdee543c4c",
+        "screenOnlySha256": "91ed52cfe85dbc980a4696748e2c3784c32a9ae8a2330b988837b41c69a8d31b"
+      },
+      "sameTitle": true,
+      "sameViewport": true,
+      "sameNormalizedHtml": false,
+      "sameScreenOnlyHtml": false
+    },
+    {
+      "matchKey": "108",
+      "matchMethod": "node_id",
+      "prd1": {
+        "id": "node_2323708994817056889",
+        "code": "108",
+        "title": "App端 · 108 极窄窗口 800 独立站经营诊断卡",
+        "viewport": "800x900",
+        "width": 800,
+        "height": 900,
+        "rawSha256": "dc2fca55bc6e00eee5f86e9bdf7aaf3ebe40fc3b763e70bf2dec651df809eab2",
+        "normalizedSha256": "deb2421c984701774c78157e9a2dddb98d79992dad79ea14ac4b8a05ee42336e",
+        "screenOnlySha256": "fb1fdc7b3076f5649f791e6a4a7c4ff86c6846e80551de905381b0a525466847"
+      },
+      "prd2": {
+        "id": "node_2323708994817056889",
+        "code": "108",
+        "title": "App端 · 108 极窄窗口 800 独立站经营诊断卡",
+        "viewport": "800x900",
+        "width": 800,
+        "height": 900,
+        "rawSha256": "58301b47103bfeaf7aea8f3f99811459ad498d33cf29eeab20100f3df9b5c311",
+        "normalizedSha256": "8811f19c0dfc5105a5a33708f16a89617e5e90da98792abacb82737514f3bfa1",
+        "screenOnlySha256": "3f64e39e15af7d491a9590143ecaea200212fdbf2f6b04b65c66fcf81edd24ac"
+      },
+      "sameTitle": true,
+      "sameViewport": true,
+      "sameNormalizedHtml": false,
+      "sameScreenOnlyHtml": false
+    },
+    {
+      "matchKey": "109",
+      "matchMethod": "node_id",
+      "prd1": {
+        "id": "node_4683685695633947521",
+        "code": "109",
+        "title": "App端 · 109 极窄窗口 800 市场洞察证据分级与来源高亮",
+        "viewport": "800x900",
+        "width": 800,
+        "height": 900,
+        "rawSha256": "65c63be1b4e42d9a335e620e1e0c94c0ba8dc01df9ea57993a7b3a5feb110f50",
+        "normalizedSha256": "8e222c7f737511ff734837b49b638fc9b1b3e7b0f0df5dfb29080f33b4987ebd",
+        "screenOnlySha256": "44bee53806f696c595243449b07f4c0247e987456b18034d80b8b50d6a2c195b"
+      },
+      "prd2": {
+        "id": "node_4683685695633947521",
+        "code": "109",
+        "title": "App端 · 109 极窄窗口 800 市场洞察证据分级与来源高亮",
+        "viewport": "800x900",
+        "width": 800,
+        "height": 900,
+        "rawSha256": "fc1f13bd4acd88c62d40431afbb7e45844f4cc21fb598ea3c6f54885bc722a1d",
+        "normalizedSha256": "49586d0c9acab4063a8da2bb10f19714262599436cbb9e3c8aa5c90c95bd5d9f",
+        "screenOnlySha256": "ff77b9d94924ba9013074334245720785ec2079a20f68197ade51fe786aa206c"
+      },
+      "sameTitle": true,
+      "sameViewport": true,
+      "sameNormalizedHtml": false,
+      "sameScreenOnlyHtml": false
+    },
+    {
+      "matchKey": "98-S4",
+      "matchMethod": "node_id",
+      "prd1": {
+        "id": "node_17596985140878073932",
+        "code": "98-S4",
+        "title": "App端 · 98-S4 深色 · 内容审核结果卡",
+        "viewport": "1440x900",
+        "width": 1440,
+        "height": 900,
+        "rawSha256": "2300b984f8060ad902ad5b64ebae2408ba808a94eb7ec0eb560ce1476ae153d5",
+        "normalizedSha256": "9e37d2b018d63594a1192bc0cb664cb28bcb61f332ef419cca55d56069558441",
+        "screenOnlySha256": "3650f36e713fd40985dc4fc290838a207a270630d675c372db8beb28815a16fa"
+      },
+      "prd2": {
+        "id": "node_17596985140878073932",
+        "code": "98-S4",
+        "title": "App端 · 98-S4 深色 · 内容审核结果卡",
+        "viewport": "1440x1024",
+        "width": 1440,
+        "height": 1024,
+        "rawSha256": "e22cc198f1885b98adf589f80d4e26f040bc16c8a0bb168f2e2cc4b4a4c13808",
+        "normalizedSha256": "3d70ced1e00ec49a1d5796f88245d55477ca096a693d4443c9dd6722492c8421",
+        "screenOnlySha256": "d38f691bbb2e7609bfff255a9244c4bafa3b550beb14fed03b3bf3df0365e011"
+      },
+      "sameTitle": true,
+      "sameViewport": false,
+      "sameNormalizedHtml": false,
+      "sameScreenOnlyHtml": false
+    },
+    {
+      "matchKey": "110",
+      "matchMethod": "node_id",
+      "prd1": {
+        "id": "node_12190861969561896338",
+        "code": "110",
+        "title": "App端 · 110 极窄窗口 800 内容审核结果卡",
+        "viewport": "800x900",
+        "width": 800,
+        "height": 900,
+        "rawSha256": "10b2e2faab6f9507248e1f406bfb40c07e2921cbd8e8e46a411640001b8c819b",
+        "normalizedSha256": "d4dd6902c66d95af8e6b1a38dcd224bcaeda1f240c9a8d49d90feee68b374fb4",
+        "screenOnlySha256": "cf6cb03fc7be280bd35d61f872735b57d26cfe9908ce6dca10735997e45f52f7"
+      },
+      "prd2": {
+        "id": "node_12190861969561896338",
+        "code": "110",
+        "title": "App端 · 110 极窄窗口 800 内容审核结果卡",
+        "viewport": "800x900",
+        "width": 800,
+        "height": 900,
+        "rawSha256": "033ef6be314c9644963b8fd830cc182c3a8547fc4c30965cd207d7eaef9b2a01",
+        "normalizedSha256": "3389354e05e80637541bf4f9e7609c7f78ef6931596d535f07a1a9c4083a8277",
+        "screenOnlySha256": "bf58a9600764cbb6d6de17ed928add361c102d7773a978ea38c31e4a641a8c02"
+      },
+      "sameTitle": true,
+      "sameViewport": true,
+      "sameNormalizedHtml": false,
+      "sameScreenOnlyHtml": false
+    },
+    {
+      "matchKey": "98-E2",
+      "matchMethod": "node_id",
+      "prd1": {
+        "id": "node_11512468671362175200",
+        "code": "98-E2",
+        "title": "App端 · 98-E2 深色 · 扩展包详情抽屉（已安装）",
+        "viewport": "1440x900",
+        "width": 1440,
+        "height": 900,
+        "rawSha256": "2ab85f5d9364431a88f119abe57d71e3f53a3b84196bff775573c3cef21cb3fb",
+        "normalizedSha256": "b8f297218a9f097683857d1b8668c2a117010a26823c8c50c792ec3816737f0c",
+        "screenOnlySha256": "2f3122e7e7d524e8964f660cb5b1a61bf5699b95b5b48ce61535edb939eb0eab"
+      },
+      "prd2": {
+        "id": "node_11512468671362175200",
+        "code": "98-E2",
+        "title": "App端 · 98-E2 深色 · 扩展包详情抽屉（已安装）",
+        "viewport": "1440x900",
+        "width": 1440,
+        "height": 900,
+        "rawSha256": "0b0daa16a92478801722d36929edecf31d7382a1d90410034497442e72c1af38",
+        "normalizedSha256": "fdcde45926a446933216a289a7723f87105bde99e85cfdea4f63631ef43aba4a",
+        "screenOnlySha256": "f71a36cbeffcaebbdd8fabac258b865ef0c0edb141f1e79556cfce856da4d21c"
+      },
+      "sameTitle": true,
+      "sameViewport": true,
+      "sameNormalizedHtml": false,
+      "sameScreenOnlyHtml": false
+    },
+    {
+      "matchKey": "98-E3",
+      "matchMethod": "node_id",
+      "prd1": {
+        "id": "node_7741730816714966489",
+        "code": "98-E3",
+        "title": "App端 · 98-E3 深色 · 连接器详情抽屉",
+        "viewport": "1440x900",
+        "width": 1440,
+        "height": 900,
+        "rawSha256": "a9ce73fb023595e9b2473c254111b64139d364e52b508286fd13ee76f761ae63",
+        "normalizedSha256": "00565035ab02ae2acde8beb85624e9257cdf9ca88736ac9d97abbb4f73e993d6",
+        "screenOnlySha256": "166439f22ca527ebfcbd9e872a46baa1c6302d7cea72c0d56a98d938ac96542c"
+      },
+      "prd2": {
+        "id": "node_7741730816714966489",
+        "code": "98-E3",
+        "title": "App端 · 98-E3 深色 · 连接器详情抽屉",
+        "viewport": "1440x1024",
+        "width": 1440,
+        "height": 1024,
+        "rawSha256": "de865b48dd8c0d2232bed5ada49adefab30cfb57364c50c527c296f7c97b4773",
+        "normalizedSha256": "335e71f74764b0790dff63cad277cc4e7433203e0894debd5d00a5cac88e14bb",
+        "screenOnlySha256": "3a277a958325b0789346655dc7ff513e9080183e1dec716b879a344f62229506"
+      },
+      "sameTitle": true,
+      "sameViewport": false,
+      "sameNormalizedHtml": false,
+      "sameScreenOnlyHtml": false
+    },
+    {
+      "matchKey": "98-E4",
+      "matchMethod": "node_id",
+      "prd1": {
+        "id": "node_10181055249037503041",
+        "code": "98-E4",
+        "title": "App端 · 98-E4 深色 · 技能详情抽屉",
+        "viewport": "1440x900",
+        "width": 1440,
+        "height": 900,
+        "rawSha256": "d996a15f46471d32841e1d2065b22a2cfae2c35eeb4b0a781e20a1bbef234bc4",
+        "normalizedSha256": "2f9a85ab24ddc611e240ec344037470aa5a920c8098cb51fdda392aae8aa761d",
+        "screenOnlySha256": "4ee392362d562505b8017663fd32c38f8ded4f5c356a55112a6218fba379e4a8"
+      },
+      "prd2": {
+        "id": "node_10181055249037503041",
+        "code": "98-E4",
+        "title": "App端 · 98-E4 深色 · 技能详情抽屉",
+        "viewport": "1440x1024",
+        "width": 1440,
+        "height": 1024,
+        "rawSha256": "cb91fd03ce1be4adb450ca9d5dc3da5d6afccf3dc1b9270a2f9d6eebc605b289",
+        "normalizedSha256": "bb406176a180eb752b637a7e0415cafbdfa6fdb4ef9e69096d36cbeb71febf5c",
+        "screenOnlySha256": "3897d80ded1b2c8f45f6450da4d2151d277c5a93f3f5fce259df71116e79d9fb"
+      },
+      "sameTitle": true,
+      "sameViewport": false,
+      "sameNormalizedHtml": false,
+      "sameScreenOnlyHtml": false
+    },
+    {
+      "matchKey": "01b",
+      "matchMethod": "node_id",
+      "prd1": {
+        "id": "node_3123305812205811806",
+        "code": "01b",
+        "title": "App端 · 01b 启动安全门控（数据根归属维护与校验失败）",
+        "viewport": "1440x900",
+        "width": 1440,
+        "height": 900,
+        "rawSha256": "bda53a5dfe98b95890e6e6780b6a913d52088d94d9b92deacea559e73f1d847c",
+        "normalizedSha256": "d7fb7104b0854e5622b13e78770a6be52ff5474ffa9d61e179cce5541344d689",
+        "screenOnlySha256": "6d85ebe336cd739a300bfb8c5093fa759675f034139ecb5f1a9b94776117ca51"
+      },
+      "prd2": {
+        "id": "node_3123305812205811806",
+        "code": "01b",
+        "title": "App端 · 01b 启动安全门控（数据根归属维护与校验失败）",
+        "viewport": "1440x900",
+        "width": 1440,
+        "height": 900,
+        "rawSha256": "d9ca5ff562438f92d5086e8923072f0340f1e3b0b31d79baf7073fdac440cda1",
+        "normalizedSha256": "ed3c11126e7092c9d158d680f4a0da1569d5251b731e03b16d9a2c74faf18af3",
+        "screenOnlySha256": "be98bc06f00855775069d90fc0f8ab5475610cdcf0428727c0f20fe9fcbcddc0"
+      },
+      "sameTitle": true,
+      "sameViewport": true,
+      "sameNormalizedHtml": false,
+      "sameScreenOnlyHtml": false
+    },
+    {
+      "matchKey": "03b",
+      "matchMethod": "node_id",
+      "prd1": {
+        "id": "node_15460628564811041309",
+        "code": "03b",
+        "title": "App端 · 03b 首页未配置模型凭证引导态（CredentialGuideCard）",
+        "viewport": "1440x900",
+        "width": 1440,
+        "height": 900,
+        "rawSha256": "7447ee2698924f90e65587c69d9703e5dd103bad4c6cecee3b096293a96e0e57",
+        "normalizedSha256": "4ee80aec32840748115eb8654d16e3b2a2ad85e62791717efc054bdcb895e2cb",
+        "screenOnlySha256": "3a563f5a456828ab6607d5c80787fb0129d1fd8aef9c8f41f4bb9e8f618820ca"
+      },
+      "prd2": {
+        "id": "node_15460628564811041309",
+        "code": "03b",
+        "title": "App端 · 03b 首页未配置模型凭证引导态（CredentialGuideCard）",
+        "viewport": "1440x900",
+        "width": 1440,
+        "height": 900,
+        "rawSha256": "b9882e7940a7602fc08b882b236ca724c38afca999ff9201fb03517bfcc7a032",
+        "normalizedSha256": "372d97216300622600bb411f6c61db2a2da1659ad4ff264fb3a7abe66d2e67ef",
+        "screenOnlySha256": "9b1fdc1e03c1904e7d7f73dd954feaee2623093b3c3d0b509d634196bcd14665"
+      },
+      "sameTitle": true,
+      "sameViewport": true,
+      "sameNormalizedHtml": false,
+      "sameScreenOnlyHtml": false
+    },
+    {
+      "matchKey": "39b",
+      "matchMethod": "node_id",
+      "prd1": {
+        "id": "node_12852286949908843546",
+        "code": "39b",
+        "title": "App端 · 39b 外部知识库创建与资料范围编辑弹窗（UI-05 完整态）",
+        "viewport": "1440x900",
+        "width": 1440,
+        "height": 900,
+        "rawSha256": "7ab3858baace004a0f9025aebd15b7779219511ba0992b57ab527bcf0a50964c",
+        "normalizedSha256": "534d684125ae601fe33afb575942ffe404f55210a24668b67cefe8e802c3c45f",
+        "screenOnlySha256": "bce2abbd011152f76963446ab954b7bbe6274c75ff2fb22e26ec6c5b810562bb"
+      },
+      "prd2": {
+        "id": "node_12852286949908843546",
+        "code": "39b",
+        "title": "App端 · 39b 外部知识库创建与资料范围编辑弹窗（UI-05 完整态）",
+        "viewport": "1440x1024",
+        "width": 1440,
+        "height": 1024,
+        "rawSha256": "dbb00d7efec0618901a1f45750fa3bb529e1c5386c1cd5cb1619163764e17c1b",
+        "normalizedSha256": "338d47dcf9e95a62507b6f910e13b23b36a1c3f6871947e90296443980e3e197",
+        "screenOnlySha256": "269baaa279a728eda87e53b72da89d4288f5f81ae44dbee6319d699b45b6e1df"
+      },
+      "sameTitle": true,
+      "sameViewport": false,
+      "sameNormalizedHtml": false,
+      "sameScreenOnlyHtml": false
+    },
+    {
+      "matchKey": "A16b",
+      "matchMethod": "node_id",
+      "prd1": {
+        "id": "node_15820989902671042435",
+        "code": "A16b",
+        "title": "App端 · A16b 扩展包卸载影响确认与对象内单步操作恢复（UI-11）",
+        "viewport": "1440x900",
+        "width": 1440,
+        "height": 900,
+        "rawSha256": "4a402913c9f54ea57ff356da674379efb666e8721b92330bbc579e8916903918",
+        "normalizedSha256": "f9d9905454253a9de3c7aeb1c3c85a16647de690809a9131b8c4d8ca32d4ba61",
+        "screenOnlySha256": "cbeb7b8d7fc57a238dd08644004e81b8a4699807d0c7dbaa48e5d8b07596bcfc"
+      },
+      "prd2": {
+        "id": "node_15820989902671042435",
+        "code": "A16b",
+        "title": "App端 · A16b 扩展包卸载影响确认与对象内单步操作恢复（UI-11）",
+        "viewport": "1440x1024",
+        "width": 1440,
+        "height": 1024,
+        "rawSha256": "ce9e3559a477a7a8b3b90ed8e5cc9d866f806873512f17a46c38176789726c81",
+        "normalizedSha256": "b58017b7baecfc467c15a75b2f7654230d3ace535be9abee72ae9f9d5e0227c8",
+        "screenOnlySha256": "e8b451c5a1f2de46f0bc8334a86f964f72395643afc3d09c9b5fe78ec29f0e98"
+      },
+      "sameTitle": true,
+      "sameViewport": false,
+      "sameNormalizedHtml": false,
+      "sameScreenOnlyHtml": false
+    },
+    {
+      "matchKey": "PROTO-CORE",
+      "matchMethod": "node_id",
+      "prd1": {
+        "id": "node_10394297870910960979",
+        "code": "PROTO-CORE",
+        "title": "Prototype · SageOS 核心全景交互原型（桌面端 1280×840）",
+        "viewport": "1280x5999",
+        "width": 1280,
+        "height": 5999,
+        "rawSha256": "ee6d4b2a9f85efd85c4360f233ef1953b5562c1303fd48de545782a0eaddfbc5",
+        "normalizedSha256": "0652f818f61ae37b7b405081f1734a2b7dbfe7f2d2ed27c0466882791caec554",
+        "screenOnlySha256": "62d93a4afdf5cb0df12243533221bf2a104caddb0fc03726ddf4c145d723ffeb"
+      },
+      "prd2": {
+        "id": "node_10394297870910960979",
+        "code": "PROTO-CORE",
+        "title": "Prototype · SageOS 核心全景交互原型（桌面端 1440×900）",
+        "viewport": "1440x900",
+        "width": 1440,
+        "height": 900,
+        "rawSha256": "eb2736cacf631798dcefdc7744194ac07c3d9d62e5e0a1555dd847df14e8c6a3",
+        "normalizedSha256": "af14f23531d90944880ee05471612cab6999d1b798e92131df26f6dc6c7e1c8a",
+        "screenOnlySha256": "45f1ac0856baeacb5defa535588b501ba713131d81aef3590c74d4c769043b77"
+      },
+      "sameTitle": false,
+      "sameViewport": false,
+      "sameNormalizedHtml": false,
+      "sameScreenOnlyHtml": false
+    },
+    {
+      "matchKey": "16c",
+      "matchMethod": "node_id",
+      "prd1": {
+        "id": "node_7974395619070671668",
+        "code": "16c",
+        "title": "App端 · 16c 工作区文件下钻与撤销写回堆栈",
+        "viewport": "1440x900",
+        "width": 1440,
+        "height": 900,
+        "rawSha256": "f19956e9f4432137564e274cadffc6850d1f56dd408665897f7a3e312fa4927a",
+        "normalizedSha256": "7e6ee51d232fbcd68ab74d141ff63f20f8342795f26b1f49d9a7d7f430c78205",
+        "screenOnlySha256": "57f0e134fac47bb8f1c469c2c394822bf91187b7f439e0f39164b00fad26be30"
+      },
+      "prd2": {
+        "id": "node_7974395619070671668",
+        "code": "16c",
+        "title": "App端 · 16c 工作区文件下钻与撤销写回堆栈",
+        "viewport": "1440x900",
+        "width": 1440,
+        "height": 900,
+        "rawSha256": "0223b333563a48b8e745f5c152a1437f897dac850be420b74133e371e882413b",
+        "normalizedSha256": "efcfd34c5eff585cc0d1580cdbbeb8dc8acd033d88a8cc2a3f978d1a46edf33e",
+        "screenOnlySha256": "0f65f7b4cb278adb59c0dfdaab7b32d3bb90cde9ca578ef7ef103b118693a7b2"
+      },
+      "sameTitle": true,
+      "sameViewport": true,
+      "sameNormalizedHtml": false,
+      "sameScreenOnlyHtml": false
+    },
+    {
+      "matchKey": "32b",
+      "matchMethod": "node_id",
+      "prd1": {
+        "id": "node_18010786260163985697",
+        "code": "32b",
+        "title": "App端 · 32b 新建专家向导（能力组装与第 6 步测试验证）",
+        "viewport": "1440x900",
+        "width": 1440,
+        "height": 900,
+        "rawSha256": "c33731992cb09290d02ee3ccd8838d8e0251c32f2875d329fb850dba3c45a7cf",
+        "normalizedSha256": "7df693bded357f98d8397addb76efc5bf4290851fec23b1473f932059e4759a7",
+        "screenOnlySha256": "9e9211b34689e5764315a7c0187f96e4cde0a86924a69df3666974a889db559b"
+      },
+      "prd2": {
+        "id": "node_18010786260163985697",
+        "code": "32b",
+        "title": "App端 · 32b 新建专家向导（能力组装与第 6 步测试验证）",
+        "viewport": "1440x900",
+        "width": 1440,
+        "height": 900,
+        "rawSha256": "e1fa9ac803bae8f0200c023ea9ec3f418a87e4edd07bc1a085b80e8a6e7d53a0",
+        "normalizedSha256": "b58f149d3939906570ea9b982c2b460a719e903383a6b597be7f0e6dc4ea3ab5",
+        "screenOnlySha256": "346f9d125b98894a3913e6d3e41591c4561e80793641b0332baf608cfb8d1612"
+      },
+      "sameTitle": true,
+      "sameViewport": true,
+      "sameNormalizedHtml": false,
+      "sameScreenOnlyHtml": false
+    },
+    {
+      "matchKey": "PROTO-GATE",
+      "matchMethod": "node_id",
+      "prd1": {
+        "id": "node_209455617696326538",
+        "code": "PROTO-GATE",
+        "title": "Prototype · SageOS 启动门控与扩展知识库联调原型",
+        "viewport": "1280x6479",
+        "width": 1280,
+        "height": 6479,
+        "rawSha256": "9653a254fe7a026eda28ab8ddd79141db9b3fba3e543659f201b789d86ed93ba",
+        "normalizedSha256": "441e44c088631b8eab18dddcb18c7328f0aac0136dd24bc170ad8e4cf3fa04f8",
+        "screenOnlySha256": "f8f62f5cad71c3aeddc283463aa92f760c4075869a2c22c74ccf0c50e185ffad"
+      },
+      "prd2": {
+        "id": "node_209455617696326538",
+        "code": "PROTO-GATE",
+        "title": "Prototype · SageOS 启动门控与扩展知识库联调原型",
+        "viewport": "1440x900",
+        "width": 1440,
+        "height": 900,
+        "rawSha256": "d72cbf45056625ad4f2176b679ce91fb10887012b565935a680f287b044db3ee",
+        "normalizedSha256": "b984a22b05c23ffdc8b5af461cf3dac3097f9fc28a9f08ebafc1c5c863b87d33",
+        "screenOnlySha256": "15573ac08a18dd682a6e1fac4772d65124edcdf33647ab90a86e04ae2a188e50"
+      },
+      "sameTitle": true,
+      "sameViewport": false,
+      "sameNormalizedHtml": false,
+      "sameScreenOnlyHtml": false
+    },
+    {
+      "matchKey": "A07e",
+      "matchMethod": "node_id",
+      "prd1": {
+        "id": "node_17938895866999323449",
+        "code": "A07e",
+        "title": "App端 · A07e 会话首次连接店铺跳转引导态（WP8.2）",
+        "viewport": "1440x900",
+        "width": 1440,
+        "height": 900,
+        "rawSha256": "af07b4679b4fc0e1dc941b9dd1fcfdc77879cfae25f89fa9dc3b3461b2a7bebd",
+        "normalizedSha256": "948df43b57f676b4321ca32ef73f53aaa0124f86562064aabb649872de6c1525",
+        "screenOnlySha256": "266e0e69db2c600162c81ca08ecd5aa8c92a0abfe99c06c6df07622d4630db05"
+      },
+      "prd2": {
+        "id": "node_17938895866999323449",
+        "code": "A07e",
+        "title": "App端 · A07e 会话首次连接店铺跳转引导态（WP8.2）",
+        "viewport": "1440x1024",
+        "width": 1440,
+        "height": 1024,
+        "rawSha256": "3ce84de684ebb7ae4388fe97b62f98399748d54bca961266cbfe85fc3c5b997c",
+        "normalizedSha256": "7dfa06cb5fb0b60c99160d7b03e1a2dc3ffae4987d53dfc74eb4f268118bc192",
+        "screenOnlySha256": "f93f622d74248cfd7245273ef5d131e877e7b20a85dc9c91667d5378af28a029"
+      },
+      "sameTitle": true,
+      "sameViewport": false,
+      "sameNormalizedHtml": false,
+      "sameScreenOnlyHtml": false
+    },
+    {
+      "matchKey": "A05c",
+      "matchMethod": "node_id",
+      "prd1": {
+        "id": "node_18093455824781416589",
+        "code": "A05c",
+        "title": "App端 · A05c 工作流三步商品确认报价卡（用户情绪分析样板）",
+        "viewport": "1440x900",
+        "width": 1440,
+        "height": 900,
+        "rawSha256": "e2888d15fca6b9e009a74decd17c5e8761b1083a48ec7ecc6638f15adfcdab8f",
+        "normalizedSha256": "d58abd9f04b0ccccf7bfe35033b90a6fca789b20dcd59b94edd0f76d5d701ba4",
+        "screenOnlySha256": "9b02181359b66943edd54313dfbb6482232985d19a03b0d72fefbd7a6fcbc333"
+      },
+      "prd2": {
+        "id": "node_18093455824781416589",
+        "code": "A05c",
+        "title": "App端 · A05c 工作流三步商品确认报价卡（用户情绪分析样板）",
+        "viewport": "1440x900",
+        "width": 1440,
+        "height": 900,
+        "rawSha256": "9648b2e45225f1451adafdb07009287c47337ce64d6fa9574da6d653e1694f11",
+        "normalizedSha256": "bd974b94991e62e98748ba0ba66bef15abf6133896fe1d97d6298dadc8e429cc",
+        "screenOnlySha256": "1e10be15c2929828bb85bd18382afdd64d5d28e1db742728f04262d2ac9c7551"
+      },
+      "sameTitle": true,
+      "sameViewport": true,
+      "sameNormalizedHtml": false,
+      "sameScreenOnlyHtml": false
+    },
+    {
+      "matchKey": "A08e",
+      "matchMethod": "node_id",
+      "prd1": {
+        "id": "node_596384768125251580",
+        "code": "A08e",
+        "title": "App端 · A08e 工作流三件交付、样本三档与律衡复核门禁页（用户情绪分析）",
+        "viewport": "1440x900",
+        "width": 1440,
+        "height": 900,
+        "rawSha256": "2cbcf0e0bb2a3631386b0290bae92b8ea57c4009ca2d70e96a8769d5039918e1",
+        "normalizedSha256": "1f143d41718f9a89cb9b7f326d2371c65ff08062eb27cd2ba21f69e793867fa3",
+        "screenOnlySha256": "0e27f46f729462fe7430bc46550a53eff21f29257cadf28602405f7db4aceaba"
+      },
+      "prd2": {
+        "id": "node_596384768125251580",
+        "code": "A08e",
+        "title": "App端 · A08e 工作流三件交付、样本三档与律衡复核门禁页（用户情绪分析）",
+        "viewport": "1440x1024",
+        "width": 1440,
+        "height": 1024,
+        "rawSha256": "702df4260713fb7a70123997768b74ce73dcba86d8ad4dc301e2a75b48e90c5b",
+        "normalizedSha256": "62ff89e6b24e1c3ae72ea97375b574b20922c3859c50d54c3fe1804a68d960f7",
+        "screenOnlySha256": "fab55751d0b45c816784e3987fc4ccc323cbfea17fa5f2835a4f8e66d23aafa3"
+      },
+      "sameTitle": true,
+      "sameViewport": false,
+      "sameNormalizedHtml": false,
+      "sameScreenOnlyHtml": false
+    },
+    {
+      "matchKey": "55b",
+      "matchMethod": "node_id",
+      "prd1": {
+        "id": "node_9176546572798071954",
+        "code": "55b",
+        "title": "App端 · 55b 内置表格交付隔离审查窗（单元格级 Diff 与红线核验）",
+        "viewport": "1440x900",
+        "width": 1440,
+        "height": 900,
+        "rawSha256": "a9515f709e5926dbb2d19353c96a27057afeaf2e0bfd9f137a5f45638eb8ad12",
+        "normalizedSha256": "a535a250a8ec8c9e3e5ceb0d94fa4b81da36195ca7a5e84586a892d939651190",
+        "screenOnlySha256": "0b98a112d25d7356ca635690938c517b7c89ca9aeaefff4aa6e1095f3c8e1f98"
+      },
+      "prd2": {
+        "id": "node_9176546572798071954",
+        "code": "55b",
+        "title": "App端 · 55b 内置表格交付隔离审查窗（单元格级 Diff 与红线核验）",
+        "viewport": "1440x1024",
+        "width": 1440,
+        "height": 1024,
+        "rawSha256": "2d39a68ebc3165b0d64ee78fcc9d036a84f8f37d8d69e418f262b4f4671b03fb",
+        "normalizedSha256": "900e853f361c2d3622d3c9a20dfbb8dc18381317d9960f349ebff8af146c8647",
+        "screenOnlySha256": "559ec0d6a61f4a9bf4f64ecc0815aefe2a167af80239de1d7f38a22228067990"
+      },
+      "sameTitle": true,
+      "sameViewport": false,
+      "sameNormalizedHtml": false,
+      "sameScreenOnlyHtml": false
+    },
+    {
+      "matchKey": "A14b",
+      "matchMethod": "node_id",
+      "prd1": {
+        "id": "node_7b6dfb33-d41b-4ef2-8303-99793d9065f3",
+        "code": "A14b",
+        "title": "App端 · A14b 扩展管理 › 扩展包 · 读取失败",
+        "viewport": "1440x900",
+        "width": 1440,
+        "height": 900,
+        "rawSha256": "bcc11e4963fcbbede3cda4f28b0b58f68c60596bc66a4eb4da099510fb6d52d8",
+        "normalizedSha256": "d69e22fff59353c5d2c5ef9a85f3e99f8655ffa458ef8872e895a243301e74a0",
+        "screenOnlySha256": "8a98ed11aafbceb1ddf51b578a4eb4edbb204085e80e021237aa080476bc14f5"
+      },
+      "prd2": {
+        "id": "node_7b6dfb33-d41b-4ef2-8303-99793d9065f3",
+        "code": "A14b",
+        "title": "App端 · A14b 扩展管理 › 扩展包 · 读取失败",
+        "viewport": "1440x900",
+        "width": 1440,
+        "height": 900,
+        "rawSha256": "3d0c9701970e27a510c57eb03e920e80088a5de971ea5fb5347d35e3aaf83405",
+        "normalizedSha256": "fd9b6c7a4cac432a1e9d4199eff8e172e2f47dbf855655db0938f824a7210c45",
+        "screenOnlySha256": "2a99f4e4b284f3b298485ae9bd49e3ee6877d433d624b51c07be7a9ade1e64bd"
+      },
+      "sameTitle": true,
+      "sameViewport": true,
+      "sameNormalizedHtml": false,
+      "sameScreenOnlyHtml": false
+    },
+    {
+      "matchKey": "03",
+      "matchMethod": "node_id",
+      "prd1": {
+        "id": "node_14815701862067649235",
+        "code": "03",
+        "title": "App端 · 03 新建任务（默认 · 商务蓝）",
+        "viewport": "1440x900",
+        "width": 1440,
+        "height": 900,
+        "rawSha256": "7d68fa0f40b635337d4a24845518ec881631dcf999de06513cfda208e151f298",
+        "normalizedSha256": "e46ca52c5004a3b34f1aacef55dbc757fed30bdf16002d0f8cadfba5f672f866",
+        "screenOnlySha256": "9d3d717127e7e0465c61354b049b1b7af5aaa9ede614296a539949f84eb682e7"
+      },
+      "prd2": {
+        "id": "node_14815701862067649235",
+        "code": "03c",
+        "title": "App端 · 03c 新建任务（标准 · 稳重主题对照）",
+        "viewport": "1440x900",
+        "width": 1440,
+        "height": 900,
+        "rawSha256": "34fb1fb76105c5455ce65897dc9a30ffab97ebdcf967f538fc6d4829eb6ff45f",
+        "normalizedSha256": "79f13945f63c0d4f586c373e9ed86a84dde7aaeba603300972cc936eded48433",
+        "screenOnlySha256": "8eeb5e737eb7d0004b9c6319685611a22358fe16ecfc2026f0a156d9cd9f7a31"
+      },
+      "sameTitle": false,
+      "sameViewport": true,
+      "sameNormalizedHtml": false,
+      "sameScreenOnlyHtml": false
+    },
+    {
+      "matchKey": "68b",
+      "matchMethod": "node_id",
+      "prd1": {
+        "id": "node_17833792154872234352",
+        "code": "68b",
+        "title": "App端 · 68b 切换主题页（已切换为 时尚 · 编辑）",
+        "viewport": "1440x900",
+        "width": 1440,
+        "height": 900,
+        "rawSha256": "a4f413bf8722a5f9a7118a36d7cb44753ffda81a33a0a00240bcc6f6c88d99f2",
+        "normalizedSha256": "a1e5efa08f4df2567973bc5029e4709a020e20a8eea713cfa5d793c8538abfd2",
+        "screenOnlySha256": "d7d819582cdbcb4165cc3dc3e137474f485d6cab9bd902dba24b14564d811e43"
+      },
+      "prd2": {
+        "id": "node_17833792154872234352",
+        "code": "68b",
+        "title": "App端 · 68b 切换主题页（已切换为 时尚 · 编辑）",
+        "viewport": "1440x1024",
+        "width": 1440,
+        "height": 1024,
+        "rawSha256": "26fc559a2d11f65232c8699f2636c6c0ee1ed3f845e319d3f1b9dfb6f80de70d",
+        "normalizedSha256": "2b97d8cfefa453cb70d66e7b687182d0fa40c11c92ea5ed1754eedbb3095b5a5",
+        "screenOnlySha256": "333dcf38adc96f673ad2c77b397a2f675862f800c1529161108cf50ceec3d1fa"
+      },
+      "sameTitle": true,
+      "sameViewport": false,
+      "sameNormalizedHtml": false,
+      "sameScreenOnlyHtml": false
+    },
+    {
+      "matchKey": "A14c",
+      "matchMethod": "node_id",
+      "prd1": {
+        "id": "node_4935648391808139151",
+        "code": "A14c",
+        "title": "App端 · A14c 扩展管理 › 扩展包 · 刷新失败",
+        "viewport": "1440x900",
+        "width": 1440,
+        "height": 900,
+        "rawSha256": "e9f11bf3ee26ce11a018db8d0d0e145d5ed2580cd7040fc570aa7d4bdeacec77",
+        "normalizedSha256": "763d99350e6c82db4259a64b8a791fa14fa8d3c91679ac6451e10d215d0a53e8",
+        "screenOnlySha256": "ec197707e96d6bc85bd9bdcd0dcba524e9e36602cccd71560da1c0be29c0b09a"
+      },
+      "prd2": {
+        "id": "node_4935648391808139151",
+        "code": "A14c",
+        "title": "App端 · A14c 扩展管理 › 扩展包 · 刷新失败",
+        "viewport": "1440x1024",
+        "width": 1440,
+        "height": 1024,
+        "rawSha256": "6a4f1179f895c86fccd6bcd8e895ca2e9f5020c5ebd217736a9ddf4ecdf6a97d",
+        "normalizedSha256": "13ad185c4a17be823baea31865621d31c7804729f38bbd83f466bb99d20f7004",
+        "screenOnlySha256": "7a5faf07a19863028d7a28d308b250ac870287f3557c035e1fcc5debb57a40bd"
+      },
+      "sameTitle": true,
+      "sameViewport": false,
+      "sameNormalizedHtml": false,
+      "sameScreenOnlyHtml": false
+    },
+    {
+      "matchKey": "A20b",
+      "matchMethod": "node_id",
+      "prd1": {
+        "id": "node_13399113581861811938",
+        "code": "A20b",
+        "title": "App端 · A20b 扩展管理 › 市场 › 扩展包 · 安装失败",
+        "viewport": "1440x900",
+        "width": 1440,
+        "height": 900,
+        "rawSha256": "075dec945ae2557d1719fa7aaae1bab71c883236cdb97e9a5c8fd8c3b7eba1ba",
+        "normalizedSha256": "dce216632b6dd5c2b6391c9c2e9d459e14cf18252a52dd3908d32668b9ab86df",
+        "screenOnlySha256": "7dfd8a987f98be4a9a15d9b59d733a5ea5fc188b286068c3bb3c943c50145d6a"
+      },
+      "prd2": {
+        "id": "node_13399113581861811938",
+        "code": "A20b",
+        "title": "App端 · A20b 扩展管理 › 市场 › 扩展包 · 安装失败",
+        "viewport": "1440x1024",
+        "width": 1440,
+        "height": 1024,
+        "rawSha256": "f5461f002900e7d9daa4d66415f84a1418da11c624afd33088736e68b8b94bb8",
+        "normalizedSha256": "3d41d84455a4d1223470b3f5838e5a698ac5ed97a6e25e3d6913e8650445d9d8",
+        "screenOnlySha256": "357a272e05eb7556d37ec5b116dba239e4030d55bbd2c13859555a9908ddfe4c"
+      },
+      "sameTitle": true,
+      "sameViewport": false,
+      "sameNormalizedHtml": false,
+      "sameScreenOnlyHtml": false
+    },
+    {
+      "matchKey": "A21b",
+      "matchMethod": "node_id",
+      "prd1": {
+        "id": "node_16001313776044792327",
+        "code": "A21b",
+        "title": "App端 · A21b 市场扩展包详情抽屉 · 安装失败",
+        "viewport": "1440x900",
+        "width": 1440,
+        "height": 900,
+        "rawSha256": "32e0f6e19710ff02627794b3f4d0588daf1f12c7bcc50c9d7578abbb0f35e7ab",
+        "normalizedSha256": "86ead92039d8ee52c0e7cc15838996704ef9f2d81b4be616d3170ec37093ed87",
+        "screenOnlySha256": "18ceaee9bffbdbe157e9c4e61b05224132d2495f8b5152fc19440a312e0b2e0d"
+      },
+      "prd2": {
+        "id": "node_16001313776044792327",
+        "code": "A21b",
+        "title": "App端 · A21b 市场扩展包详情抽屉 · 安装失败",
+        "viewport": "1440x1024",
+        "width": 1440,
+        "height": 1024,
+        "rawSha256": "c609b9d959471bebb773bba05ee715e9550e625cabc5ab923ef49cc6e8835dee",
+        "normalizedSha256": "af22b0e6c0a9326170a5707651b90b5546d4c20d92f3f24d9dcd30c9d4e135a3",
+        "screenOnlySha256": "c3daaa807e78600ae9d054b45d4489806f9c70c7f598d5ed2cf443948c39ce59"
+      },
+      "sameTitle": true,
+      "sameViewport": false,
+      "sameNormalizedHtml": false,
+      "sameScreenOnlyHtml": false
+    },
+    {
+      "matchKey": "DS1-A2",
+      "matchMethod": "node_id",
+      "prd1": {
+        "id": "node_3413191178452574397",
+        "code": "DS1-A2",
+        "title": "App端 · DS1-A2 当前计费账户选择器（展开态）",
+        "viewport": "1440x900",
+        "width": 1440,
+        "height": 900,
+        "rawSha256": "0d1082a26cabfa89f2ce4d7b9234559d1cd4fb9ef42fecf69581e47ad7f57994",
+        "normalizedSha256": "91e726cceae426627d208007f192fb38a475934b9ee8489a40da31489ffb1fde",
+        "screenOnlySha256": "30bee2dda7824f0e241ef8ec3fe0e829c86e34afadb055dbcb3f6df041a39b81"
+      },
+      "prd2": {
+        "id": "node_3413191178452574397",
+        "code": "DS1-A2",
+        "title": "App端 · DS1-A2 当前计费账户选择器（展开态）",
+        "viewport": "1440x1024",
+        "width": 1440,
+        "height": 1024,
+        "rawSha256": "b5f80946784c0de996f484ff0ef058fbac4e163b4acaa0bc03bde4f79fc32d88",
+        "normalizedSha256": "7274a936883e8d91f67fba89c62a94701571b2ae25e0aacad38318c24c66b2fd",
+        "screenOnlySha256": "206d9ad292f0f589432e4ba34ab21c63756304ebcac9aefcc1947b4d753c2737"
+      },
+      "sameTitle": true,
+      "sameViewport": false,
+      "sameNormalizedHtml": false,
+      "sameScreenOnlyHtml": false
+    },
+    {
+      "matchKey": "DS1-A3",
+      "matchMethod": "node_id",
+      "prd1": {
+        "id": "node_4450549049772811235",
+        "code": "DS1-A3",
+        "title": "App端 · DS1-A3 首次计费账户选择引导",
+        "viewport": "1440x2220",
+        "width": 1440,
+        "height": 2220,
+        "rawSha256": "b348815afcff4eb413284354ffc27183cf73d809c66ece4233acd821b66fecde",
+        "normalizedSha256": "abc6f2c7896de621a72115543b7e01b57c34ccb91030f29f89b7db51c4c34c6c",
+        "screenOnlySha256": "aba47be8f9443d0cf668840bb064191ed5ef81052bebb2f970a01c27d988ced4"
+      },
+      "prd2": {
+        "id": "node_4450549049772811235",
+        "code": "DS1-A3",
+        "title": "App端 · DS1-A3 首次计费账户选择引导",
+        "viewport": "1440x1024",
+        "width": 1440,
+        "height": 1024,
+        "rawSha256": "3c19e4d495089b3d108872357bf8d35c18d8659f010080559fa7abe8f122fd6a",
+        "normalizedSha256": "32c8ebc565e4693187d9d47c91120400a78165711b3c70e1bd536b82f7a7e1c2",
+        "screenOnlySha256": "b08d93220711edc14458de2f993d8cbe512a63ac9e444fc386d052e598ae68ba"
+      },
+      "sameTitle": true,
+      "sameViewport": false,
+      "sameNormalizedHtml": false,
+      "sameScreenOnlyHtml": false
+    },
+    {
+      "matchKey": "DS1-A4",
+      "matchMethod": "node_id",
+      "prd1": {
+        "id": "node_15596539714661900507",
+        "code": "DS1-A4",
+        "title": "App端 · DS1-A4 切换计费账户确认弹窗",
+        "viewport": "1440x900",
+        "width": 1440,
+        "height": 900,
+        "rawSha256": "bccc16bb99cfd6035accbd15caeabd418cb59f511506baa2c439b05d32ceed61",
+        "normalizedSha256": "a5b8757e345dea5a432d53b940c5494abbd9de21838f125527c47801fd8cbd11",
+        "screenOnlySha256": "89155b1fe96a09e6a1faa5b096240c812f1474e9ab1b5db7291a3bcb0db3d70c"
+      },
+      "prd2": {
+        "id": "node_15596539714661900507",
+        "code": "DS1-A4",
+        "title": "App端 · DS1-A4 切换计费账户确认弹窗",
+        "viewport": "1440x900",
+        "width": 1440,
+        "height": 900,
+        "rawSha256": "06f45a572f158e4c6191aa8e0b78c3b53ebb1eb8a6044ac3dde861feb8e34ccb",
+        "normalizedSha256": "4b9626c915b56006f1690a549ec157dc8f10ddc1f5d9d5ef13352b827f7c33b8",
+        "screenOnlySha256": "f22a9678914989c082c47b09cf1da42cc94647ef544d365a1e6d42dcefe38293"
+      },
+      "sameTitle": true,
+      "sameViewport": true,
+      "sameNormalizedHtml": false,
+      "sameScreenOnlyHtml": false
+    },
+    {
+      "matchKey": "DS1-A5a",
+      "matchMethod": "node_id",
+      "prd1": {
+        "id": "node_13744553329406948605",
+        "code": "DS1-A5a",
+        "title": "App端 · DS1-A5a 计费账户失效（已回退个人账户）",
+        "viewport": "1440x900",
+        "width": 1440,
+        "height": 900,
+        "rawSha256": "a3849cb5f46228abdb7df922cc409c836389af4023141f7b3c2a65e6decfac24",
+        "normalizedSha256": "273ca6e0897db1966b3e432c31d7dcca54c82084722967af81cf54637f4cb277",
+        "screenOnlySha256": "1416130efb79bb119bed310337e6fbc878345111b249dfd3c54233dc7fc4e3f2"
+      },
+      "prd2": {
+        "id": "node_13744553329406948605",
+        "code": "DS1-A5a",
+        "title": "App端 · DS1-A5a 计费账户失效（已回退个人账户）",
+        "viewport": "1440x900",
+        "width": 1440,
+        "height": 900,
+        "rawSha256": "bccca31e505669e48a19d04793ffdc2d78b4fccf300405e3f43e556a8072fa2f",
+        "normalizedSha256": "0d2128b5e270d69918c680f092165928a9d2ced9615080041032b05438576cd2",
+        "screenOnlySha256": "4fb26c015d8c25d8f4bc448e09f2e65d5c0ed935bafe6316f3f5a80ed3cfd22d"
+      },
+      "sameTitle": true,
+      "sameViewport": true,
+      "sameNormalizedHtml": false,
+      "sameScreenOnlyHtml": false
+    },
+    {
+      "matchKey": "DS1-A5b",
+      "matchMethod": "node_id",
+      "prd1": {
+        "id": "node_13136419000540660897",
+        "code": "DS1-A5b",
+        "title": "App端 · DS1-A5b 计费账户不可用与未选择状态",
+        "viewport": "1440x900",
+        "width": 1440,
+        "height": 900,
+        "rawSha256": "e3f89baa453fe3a564b2bb85c521eb317ecf0ed3be0ce2f9fb558e7321199e5d",
+        "normalizedSha256": "87cbe8323ae664a4a9792f67eedb2df5f25f6f184fdc9fff89c1c8210a4fbe2c",
+        "screenOnlySha256": "0d4a334f5f33f8ec72fda74d20467d787d2ef16eb74db91290fe617d203aa705"
+      },
+      "prd2": {
+        "id": "node_13136419000540660897",
+        "code": "DS1-A5b",
+        "title": "App端 · DS1-A5b 计费账户不可用与未选择状态",
+        "viewport": "1440x900",
+        "width": 1440,
+        "height": 900,
+        "rawSha256": "7e09593d9866be5a4325c89cf7eeb2c7a161dd7e2a9f86eff62057af44ecb608",
+        "normalizedSha256": "97d24297ba19acbe58df160753732a2a5e640207bbc723b4ccdebe208a9108f6",
+        "screenOnlySha256": "8580ff38eea715f33f4aa231733bb604bf06f1a883b8fe5ddaa064dca8185768"
+      },
+      "sameTitle": true,
+      "sameViewport": true,
+      "sameNormalizedHtml": false,
+      "sameScreenOnlyHtml": false
+    },
+    {
+      "matchKey": "DS1-A5c",
+      "matchMethod": "node_id",
+      "prd1": {
+        "id": "node_15523690858812541383",
+        "code": "DS1-A5c",
+        "title": "App端 · DS1-A5c 没有可用计费账户状态",
+        "viewport": "1440x900",
+        "width": 1440,
+        "height": 900,
+        "rawSha256": "713e7abfb054cea6c868c8398baaa272ffed6f878319c60ea58bbf385dd56ef4",
+        "normalizedSha256": "52546126f7e15744e383a05ced07dc08414b0e39d8518b4b8247eada9bdd035e",
+        "screenOnlySha256": "220b9698508e8deb19d55180c03fd1655b4a9dba657863c9b7733904aab86583"
+      },
+      "prd2": {
+        "id": "node_15523690858812541383",
+        "code": "DS1-A5c",
+        "title": "App端 · DS1-A5c 没有可用计费账户状态",
+        "viewport": "1440x900",
+        "width": 1440,
+        "height": 900,
+        "rawSha256": "344dfa404b8995e9cd81c70c8eb6c037e5c8dfe612366f662b1821a772a44683",
+        "normalizedSha256": "68e930d8e05e29a4f5b9658cb02e08bde1b1f88614a4252c73d716bd14ce4baa",
+        "screenOnlySha256": "a935d41ecf7a20c4170c56ce2599a1f2701b2b6263c4fe2a320d55c567c16598"
+      },
+      "sameTitle": true,
+      "sameViewport": true,
+      "sameNormalizedHtml": false,
+      "sameScreenOnlyHtml": false
+    },
+    {
+      "matchKey": "DS1-A6a",
+      "matchMethod": "node_id",
+      "prd1": {
+        "id": "node_14391102440108881447",
+        "code": "DS1-A6a",
+        "title": "App端 · DS1-A6a 企业报价卡（成员共享额度用完）",
+        "viewport": "1440x900",
+        "width": 1440,
+        "height": 900,
+        "rawSha256": "76f0083da0ae3285416d250fa396a1d7dc3a5ee7ddcbf490b2e067f227f2d311",
+        "normalizedSha256": "130b8d2ec076392c7e86697bf2fdbef9981497501f92bec09a23a5838cb202c3",
+        "screenOnlySha256": "bd4e60b249cb309e812bf8e45576655d4a57b371300fb313bdd1dcbbc278a78a"
+      },
+      "prd2": {
+        "id": "node_14391102440108881447",
+        "code": "DS1-A6a",
+        "title": "App端 · DS1-A6a 企业报价卡（成员共享额度用完）",
+        "viewport": "1440x900",
+        "width": 1440,
+        "height": 900,
+        "rawSha256": "d9dfa54857081d1f966f6a3b83f869c567d182fe26ba43a671a2481171909143",
+        "normalizedSha256": "50aa854da7f36e7e38e868f595bbc0b28d0a66dcbac13b00d8c4b94cc979d9a7",
+        "screenOnlySha256": "5ec08028b37dadefbde091f91fed92293756d69539a1cfb2857b1224dafc729f"
+      },
+      "sameTitle": true,
+      "sameViewport": true,
+      "sameNormalizedHtml": false,
+      "sameScreenOnlyHtml": false
+    },
+    {
+      "matchKey": "DS1-A6b",
+      "matchMethod": "node_id",
+      "prd1": {
+        "id": "node_16132621065240075076",
+        "code": "DS1-A6b",
+        "title": "App端 · DS1-A6b 企业报价卡（成员遇企业余额不足）",
+        "viewport": "1440x900",
+        "width": 1440,
+        "height": 900,
+        "rawSha256": "e00c7cacf9990cb5976dcf46bb80acdbe00d653ed8450c81c3b8dc523449a16c",
+        "normalizedSha256": "5c4f6ffa108960bc6004b63ed4e1b0f14e652b091012adf345da550c651549b9",
+        "screenOnlySha256": "b6381517048e46bd9f137b12813c7dc3e4d00f2d75cadcaa866dd6f190df062d"
+      },
+      "prd2": {
+        "id": "node_16132621065240075076",
+        "code": "DS1-A6b",
+        "title": "App端 · DS1-A6b 企业报价卡（成员遇企业余额不足）",
+        "viewport": "1440x900",
+        "width": 1440,
+        "height": 900,
+        "rawSha256": "e1384cab5ab70879551ad86a1c923ad46c32b4cfa803f5373aff104fab0e26ea",
+        "normalizedSha256": "472596fb4a8e90b16d5dbd0326f82ee18663f8af48105d17782f5fb9cc6f9dc5",
+        "screenOnlySha256": "2850aa9e7ca17394b23f0ab7a543684ce55071ca8aad679324189e0e7f4f74d5"
+      },
+      "sameTitle": true,
+      "sameViewport": true,
+      "sameNormalizedHtml": false,
+      "sameScreenOnlyHtml": false
+    },
+    {
+      "matchKey": "DS1-A6c",
+      "matchMethod": "node_id",
+      "prd1": {
+        "id": "node_2152933180788739069",
+        "code": "DS1-A6c",
+        "title": "App端 · DS1-A6c 企业报价卡（管理员余额不足与无席位共享）",
+        "viewport": "1440x900",
+        "width": 1440,
+        "height": 900,
+        "rawSha256": "06df18d2b381ebff1e584cc2635fe0ce41ca230188bcd67e332fab98544f3bea",
+        "normalizedSha256": "9bcf5c62c8b82aede2693d12ffdee9748ff39bf1fbdb833ea435c8e548fa0a3f",
+        "screenOnlySha256": "48af841ff8cdecb051499ca936d10af3a683115ba1b5e277e608aca521e023c7"
+      },
+      "prd2": {
+        "id": "node_2152933180788739069",
+        "code": "DS1-A6c",
+        "title": "App端 · DS1-A6c 企业报价卡（管理员余额不足与无席位共享）",
+        "viewport": "1440x900",
+        "width": 1440,
+        "height": 900,
+        "rawSha256": "c99b5b986ebb1810b33dd7bee7c049a1bff668edc239d037ef21800d6f3d6fcd",
+        "normalizedSha256": "45ebe5055959ebd850e34d9229f89bbb821355f803218d319a9c1fa0066363aa",
+        "screenOnlySha256": "e8381e69e0de3d784f6bdb858cbea3e55bfcf6c879f8592827f9e1ad1dc258b6"
+      },
+      "sameTitle": true,
+      "sameViewport": true,
+      "sameNormalizedHtml": false,
+      "sameScreenOnlyHtml": false
+    },
+    {
+      "matchKey": "DS1-B1a",
+      "matchMethod": "node_id",
+      "prd1": {
+        "id": "node_16531025927211659089",
+        "code": "DS1-B1a",
+        "title": "App端 · DS1-B1a 云端 Store 连不上（首次进入整板）",
+        "viewport": "1440x900",
+        "width": 1440,
+        "height": 900,
+        "rawSha256": "e19b1255ffc3af30ecd8ddeadbf0b309aea0d0f090ee2c4e4154f5373e45e16d",
+        "normalizedSha256": "1b7db1a1efebb73705e79fab4c65350b68cfe731d6da632a9285b201d85fe7d5",
+        "screenOnlySha256": "28aeb1a2b562d636de0749c51bca475f1afa2547deb281c908146e705fa0ffb0"
+      },
+      "prd2": {
+        "id": "node_16531025927211659089",
+        "code": "DS1-B1a",
+        "title": "App端 · DS1-B1a 云端 Store 连不上（首次进入整板）",
+        "viewport": "1440x1024",
+        "width": 1440,
+        "height": 1024,
+        "rawSha256": "36cd9578b3fefe116de169f1971af6be73c90ea043c8815cd5cdb3a568cbdb4b",
+        "normalizedSha256": "38170da02a6149bb4a80b77059559c27674c1b33c25d024ef02881c2f1b6e71a",
+        "screenOnlySha256": "df115710b813a76b2851484b22c206d635dc316fc7ba30d406072a0dd1ccc9e4"
+      },
+      "sameTitle": true,
+      "sameViewport": false,
+      "sameNormalizedHtml": false,
+      "sameScreenOnlyHtml": false
+    },
+    {
+      "matchKey": "DS1-B1b",
+      "matchMethod": "node_id",
+      "prd1": {
+        "id": "node_664353676965731951",
+        "code": "DS1-B1b",
+        "title": "App端 · DS1-B1b 云端 Store 连接中断（中途断网本地只读）",
+        "viewport": "1440x900",
+        "width": 1440,
+        "height": 900,
+        "rawSha256": "d8b29696eddaed6e6befedd0fef7d4a36558dd1bc0cf7ede6951899da533b6d7",
+        "normalizedSha256": "6cdeea8ede03257da30730608af32c6465eb6ea96d53f0d12941779888ab0e14",
+        "screenOnlySha256": "302d00ffe87c18e3310eea514db3ed3e484ecc275253bf6e8908d867a043bd47"
+      },
+      "prd2": {
+        "id": "node_664353676965731951",
+        "code": "DS1-B1b",
+        "title": "App端 · DS1-B1b 云端 Store 连接中断（中途断网本地只读）",
+        "viewport": "1440x1024",
+        "width": 1440,
+        "height": 1024,
+        "rawSha256": "79a0b301e28aff6877c29374271641d809d63e6f4f9c1e516d20d0108959911e",
+        "normalizedSha256": "36cf3e6d9fa52b9387f2a4bb6a7d735706908ddf5b05617d0a1b9feef3f3a3af",
+        "screenOnlySha256": "05a5a6dd57f3329d6659f98d0d3408c97d57fa5f93264077cb0ac6194f3c7b78"
+      },
+      "sameTitle": true,
+      "sameViewport": false,
+      "sameNormalizedHtml": false,
+      "sameScreenOnlyHtml": false
+    },
+    {
+      "matchKey": "DS1-B2a",
+      "matchMethod": "node_id",
+      "prd1": {
+        "id": "node_11320230824777634170",
+        "code": "DS1-B2a",
+        "title": "App端 · DS1-B2a 工作流目录刷新失败（保留上次读取结果）",
+        "viewport": "1440x900",
+        "width": 1440,
+        "height": 900,
+        "rawSha256": "2c79e4753b298f06531ba3a4eec9e597956ae606e9ce47e66714c9622f4cb51e",
+        "normalizedSha256": "0857d38f00ce505bdb701816901c61444486c4e250ee698a501b4a463200dd2f",
+        "screenOnlySha256": "92d48597f84edf74732fc4e40556e755279d60099ca729eca2957979929a5c39"
+      },
+      "prd2": {
+        "id": "node_11320230824777634170",
+        "code": "DS1-B2a",
+        "title": "App端 · DS1-B2a 工作流目录刷新失败（保留上次读取结果）",
+        "viewport": "1440x1024",
+        "width": 1440,
+        "height": 1024,
+        "rawSha256": "93ece6e0220058d24bcbd12286c784e626de258fc3e62411492aae1ab96da9db",
+        "normalizedSha256": "3e435ca8d5f038bae8eae3592c282cf9eecfdf87170ca7ed858a36f631d9f9a5",
+        "screenOnlySha256": "014291aed0200efa8f93a178f052e37849456a015a47406a11e8699080113671"
+      },
+      "sameTitle": true,
+      "sameViewport": false,
+      "sameNormalizedHtml": false,
+      "sameScreenOnlyHtml": false
+    },
+    {
+      "matchKey": "DS1-B2b",
+      "matchMethod": "node_id",
+      "prd1": {
+        "id": "node_13293113854413320131",
+        "code": "DS1-B2b",
+        "title": "App端 · DS1-B2b 工作流目录无法读取（无缓存整板）",
+        "viewport": "1440x900",
+        "width": 1440,
+        "height": 900,
+        "rawSha256": "2310058b082ef7e1f4052caadf4114653e421edb9eab4a837bfdf83250264606",
+        "normalizedSha256": "ef63f95ec569155055f18c031ebd316974e6cac832f01ac0ead22610aad7a329",
+        "screenOnlySha256": "18f9d00ecb97583d91c89400951ab326271ade922993b5d54a6dd3f8fcb7e0b4"
+      },
+      "prd2": {
+        "id": "node_13293113854413320131",
+        "code": "DS1-B2b",
+        "title": "App端 · DS1-B2b 工作流目录无法读取（无缓存整板）",
+        "viewport": "1440x1024",
+        "width": 1440,
+        "height": 1024,
+        "rawSha256": "d332bb9093ed914ef871e1b120106eafb99d3e19045a6d4c1344c58e5028653a",
+        "normalizedSha256": "615b5a3c981273eb9ba881dcf605bb2996e1c7a458f116de38ee57d347d22a41",
+        "screenOnlySha256": "c49043b6f3562b8695361b79e5024072998f7eea4d40bf217232936ab7451c2c"
+      },
+      "sameTitle": true,
+      "sameViewport": false,
+      "sameNormalizedHtml": false,
+      "sameScreenOnlyHtml": false
+    },
+    {
+      "matchKey": "DS1-B3a",
+      "matchMethod": "node_id",
+      "prd1": {
+        "id": "node_5195905806537598379",
+        "code": "DS1-B3a",
+        "title": "App端 · DS1-B3a 登录与账户关联异常（未登录 · 失效 · 未关联网站）",
+        "viewport": "1440x900",
+        "width": 1440,
+        "height": 900,
+        "rawSha256": "a8c202d1a6561347f5ac13965a26da88ef69c7c50da3600150111ff9a4ce3097",
+        "normalizedSha256": "9bcbd49cb4e3cb2b8fabe4d688e63fd3a83548be7d6cdec28852187fec802263",
+        "screenOnlySha256": "f8c7b7308e317c891a2c638a37a68021429a05b00d792277a51b9b580618ad5c"
+      },
+      "prd2": {
+        "id": "node_5195905806537598379",
+        "code": "DS1-B3a",
+        "title": "App端 · DS1-B3a 登录与账户关联异常（未登录 · 失效 · 未关联网站）",
+        "viewport": "1440x900",
+        "width": 1440,
+        "height": 900,
+        "rawSha256": "27c3dcb2b96078033eac1e8be04ce7d5474c5903c66aaad68841737ac266dccc",
+        "normalizedSha256": "b32eaa223db32f7ff99b31be85995e6c7e87c428885b3e8bdfbd07dc606790a8",
+        "screenOnlySha256": "7820efe591ff13661328de75d6b5c6556904bf4fa9168224db3889c2c0c72008"
+      },
+      "sameTitle": true,
+      "sameViewport": true,
+      "sameNormalizedHtml": false,
+      "sameScreenOnlyHtml": false
+    },
+    {
+      "matchKey": "DS1-B3b",
+      "matchMethod": "node_id",
+      "prd1": {
+        "id": "node_4403927691144129761",
+        "code": "DS1-B3b",
+        "title": "App端 · DS1-B3b Store 权限与环境异常（未开内测 · 登录被拒 · 未配置）",
+        "viewport": "1440x900",
+        "width": 1440,
+        "height": 900,
+        "rawSha256": "5d11fabb2a6c84d90d34b5f6efad59bd72978af98318ee65981d8ebbb210ca3f",
+        "normalizedSha256": "be0ba8d10f585ed44d78620159d4e7bfbb281068054deccc7970c779a6e34e17",
+        "screenOnlySha256": "d6e026718e44a36c4a0b7fd956b6274080196a6fc7f829f69c94b47b33637802"
+      },
+      "prd2": {
+        "id": "node_4403927691144129761",
+        "code": "DS1-B3b",
+        "title": "App端 · DS1-B3b Store 权限与环境异常（未开内测 · 登录被拒 · 未配置）",
+        "viewport": "1440x900",
+        "width": 1440,
+        "height": 900,
+        "rawSha256": "2c1baf9bdc62c592aeda648ecdb0390c25c73000d94ba94c9f267fe77722dc48",
+        "normalizedSha256": "a18ea445f64065814a9501eddf59b853b82e2c0694b8a8aa6183f2766489f0d3",
+        "screenOnlySha256": "b64802845c3de299f0c92a3ab1608509b73e2a77daf5b518a0112e9b5ca43c20"
+      },
+      "sameTitle": true,
+      "sameViewport": true,
+      "sameNormalizedHtml": false,
+      "sameScreenOnlyHtml": false
+    },
+    {
+      "matchKey": "DS1-B4",
+      "matchMethod": "node_id",
+      "prd1": {
+        "id": "node_15228504042203928016",
+        "code": "DS1-B4",
+        "title": "App端 · DS1-B4 云端 Store 连接加载中与超时取消",
+        "viewport": "1440x900",
+        "width": 1440,
+        "height": 900,
+        "rawSha256": "7cd57089e8d7a1570afc68dd36609abbe0bdb513a230565c0831f449c38ea986",
+        "normalizedSha256": "9e545af79d48d4c388d45d7953f1773d730250544d0cd9a43b355233600c2a21",
+        "screenOnlySha256": "79b16eca6487f54c51b42b6c9d1d7d32123c52bc71c17919d687a8923796b45b"
+      },
+      "prd2": {
+        "id": "node_15228504042203928016",
+        "code": "DS1-B4",
+        "title": "App端 · DS1-B4 云端 Store 连接加载中与超时取消",
+        "viewport": "1440x1024",
+        "width": 1440,
+        "height": 1024,
+        "rawSha256": "0e73c9ae9d4c55485dee98f22b3c6c6fab9cfac681fb7739696f25b6db32b214",
+        "normalizedSha256": "be3085feb107b1b17cd631cccee4b27f6a30af0ac7be6beef66c9d181c1b86c8",
+        "screenOnlySha256": "ec0aaefe8e2b26647337231cac2bc994027ebf61fa42bf1a63354b2274a9b3c9"
+      },
+      "sameTitle": true,
+      "sameViewport": false,
+      "sameNormalizedHtml": false,
+      "sameScreenOnlyHtml": false
+    },
+    {
+      "matchKey": "DS1-B5",
+      "matchMethod": "node_id",
+      "prd1": {
+        "id": "node_2853003068094731285",
+        "code": "DS1-B5",
+        "title": "App端 · DS1-B5 余额与账户同步失败及离线禁写",
+        "viewport": "1440x900",
+        "width": 1440,
+        "height": 900,
+        "rawSha256": "08e180f78eb42fbcfb4b181c7b24f4b688e2cf91e1d985586383a2019359de16",
+        "normalizedSha256": "4aaa3d7aee8a0396a7a56ee04ef645502574de7ebfd447152ca7a51ef8694e77",
+        "screenOnlySha256": "a7081ec7e872de0b3d424380feb43098629dc65a38f739cbc7391fc066eff7ca"
+      },
+      "prd2": {
+        "id": "node_2853003068094731285",
+        "code": "DS1-B5",
+        "title": "App端 · DS1-B5 余额与账户同步失败及离线禁写",
+        "viewport": "1440x900",
+        "width": 1440,
+        "height": 900,
+        "rawSha256": "18e8c14a3cc4d9cc8740cc1bcecfbbb524791a23109e264cabbdc5e07521d8b0",
+        "normalizedSha256": "7584ccb9d4c68fb86ebcff900df0713b7616e0fdd960d4491c42145f834039fd",
+        "screenOnlySha256": "a3bc12b1ff5055aeb0f980929b11d200584089989eefe49a4b7dfed2380efee4"
+      },
+      "sameTitle": true,
+      "sameViewport": true,
+      "sameNormalizedHtml": false,
+      "sameScreenOnlyHtml": false
+    }
+  ],
+  "renamedOrSplit": [],
+  "onlyInPrd1": [
+    {
+      "id": "node_2384931907179490598",
+      "code": "S2-24",
+      "title": "App端 · S2-24 按钮、列表与同步加载态规范标本",
+      "viewport": "1440x900",
+      "width": 1440,
+      "height": 900,
+      "sourceUri": "screens/app-loading-sync-states/index.html"
+    },
+    {
+      "id": "node_2630340089568833988",
+      "code": "A13b",
+      "title": "App端 · A13b 账户与设置 › 用量明细与退款记录",
+      "viewport": "1440x900",
+      "width": 1440,
+      "height": 900,
+      "sourceUri": "screens/app-account-billing-details/index.html"
+    },
+    {
+      "id": "node_1785787116044335279",
+      "code": "DS3-A05d",
+      "title": "App端 · DS3-A05d 会话报价卡（报价过期与原账户报价）",
+      "viewport": "1440x900",
+      "width": 1440,
+      "height": 900,
+      "sourceUri": "screens/app-session-quote-expired-account/index.html"
+    },
+    {
+      "id": "node_17167767466874318746",
+      "code": "DS3-A05e",
+      "title": "App端 · DS3-A05e 会话报价卡（充值到账后继续运行）",
+      "viewport": "1440x900",
+      "width": 1440,
+      "height": 900,
+      "sourceUri": "screens/app-session-quote-topup-resumed/index.html"
+    },
+    {
+      "id": "node_6839673944602675876",
+      "code": "DS3-A07f",
+      "title": "App端 · DS3-A07f 会话 · 运行失败与重试",
+      "viewport": "1440x900",
+      "width": 1440,
+      "height": 900,
+      "sourceUri": "screens/app-session-failed-retry/index.html"
+    },
+    {
+      "id": "node_11676933387352942975",
+      "code": "DS3-A08f",
+      "title": "App端 · DS3-A08f 会话 · 部分交付与按合格计费",
+      "viewport": "1440x900",
+      "width": 1440,
+      "height": 900,
+      "sourceUri": "screens/app-session-partial-delivery/index.html"
+    },
+    {
+      "id": "node_10971631830819866857",
+      "code": "DS3-A10c",
+      "title": "App端 · DS3-A10c 会话 · 申诉判定结果（成立与不成立）",
+      "viewport": "1440x900",
+      "width": 1440,
+      "height": 900,
+      "sourceUri": "screens/app-session-appeal-outcomes/index.html"
+    },
+    {
+      "id": "node_5635380553256720892",
+      "code": "DS2-A10d",
+      "title": "App端 · DS2-A10d 会话 · 申诉补充材料弹窗",
+      "viewport": "1440x900",
+      "width": 1440,
+      "height": 900,
+      "sourceUri": "screens/app-session-appeal-supplement-modal/index.html"
+    },
+    {
+      "id": "node_4242299482738317937",
+      "code": "DS2-Cards",
+      "title": "App端 · DS2-Cards 会话内工作流卡片全状态规范板",
+      "viewport": "1440x900",
+      "width": 1440,
+      "height": 900,
+      "sourceUri": "screens/app-session-workflow-cards-states/index.html"
+    }
+  ],
+  "onlyInPrd2": [
+    {
+      "id": "node_17725462980120498460",
+      "code": "W08",
+      "title": "网站端 · W08 申诉弹窗",
+      "viewport": "1440x1024",
+      "width": 1440,
+      "height": 1024,
+      "sourceUri": "screens/web-appeal-modal/index.html"
+    },
+    {
+      "id": "node_13542800844105260424",
+      "code": "W09",
+      "title": "网站端 · W09/W49 申诉中与判定结果",
+      "viewport": "1440x1024",
+      "width": 1440,
+      "height": 1024,
+      "sourceUri": "screens/web-appeal-status/index.html"
+    },
+    {
+      "id": "node_9733174585120973167",
+      "code": "W39",
+      "title": "网站端 · W39 报价余额不足拦截",
+      "viewport": "1440x1024",
+      "width": 1440,
+      "height": 1024,
+      "sourceUri": "screens/web-run-quote-insufficient/index.html"
+    },
+    {
+      "id": "node_9468326815157927846",
+      "code": "W06b",
+      "title": "网站端 · W06b/W40/W48 取消、失败重试与部分交付",
+      "viewport": "1440x1024",
+      "width": 1440,
+      "height": 1024,
+      "sourceUri": "screens/web-run-cancelled-failed/index.html"
+    },
+    {
+      "id": "node_11721504647448446700",
+      "code": "W03b",
+      "title": "网站端 · W03b 接入其他 AI 工具（一键复制）",
+      "viewport": "1440x1024",
+      "width": 1440,
+      "height": 1024,
+      "sourceUri": "screens/web-workflow-connect-copy/index.html"
+    },
+    {
+      "id": "node_13241942479274263746",
+      "code": "A20c",
+      "title": "App端 · A20c 扩展管理 › Store 接入计划核验与四态回执抽屉（ADR-0687）",
+      "viewport": "1440x1024",
+      "width": 1440,
+      "height": 1024,
+      "sourceUri": "screens/app-market-import-plan-drawer/index.html"
+    },
+    {
+      "id": "node_3373369438450972353",
+      "code": "A08f",
+      "title": "App端 · A08f 会话确定性业务核算卡（四大跨境核算器契约）",
+      "viewport": "1440x1024",
+      "width": 1440,
+      "height": 1024,
+      "sourceUri": "screens/app-session-deterministic-calculators/index.html"
+    }
+  ]
+}

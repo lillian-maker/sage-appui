@@ -1,0 +1,19 @@
+{
+  "id": "node_10912564925155996054",
+  "title": "App端 · 76 设置 › 工具目录",
+  "width": 1440,
+  "height": 900,
+  "deviceType": "DESKTOP",
+  "screenType": "DESIGN",
+  "sourceUri": "screens/app-settings-tools/index.html",
+  "canvasPosition": {
+    "x": 10800,
+    "y": 34501,
+    "width": 1440,
+    "height": 900
+  },
+  "htmlCode": {
+    "mimeType": "text/html",
+    "name": "projects/14193097608986504913/files/node_10912564925155996054"
+  }
+}

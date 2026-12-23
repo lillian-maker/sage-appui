@@ -1,0 +1,19 @@
+{
+  "id": "node_16760468328976603022",
+  "title": "App端 · 78 设置 › 关于 Sage 与更新",
+  "width": 1440,
+  "height": 900,
+  "deviceType": "DESKTOP",
+  "screenType": "DESIGN",
+  "sourceUri": "screens/app-settings-about/index.html",
+  "canvasPosition": {
+    "x": 10835,
+    "y": 52321,
+    "width": 1440,
+    "height": 900
+  },
+  "htmlCode": {
+    "mimeType": "text/html",
+    "name": "projects/14193097608986504913/files/node_16760468328976603022"
+  }
+}

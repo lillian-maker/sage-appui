@@ -1,0 +1,19 @@
+{
+  "id": "node_9479045001780835633",
+  "title": "App端 · A07d 会话多专家并行子运行态",
+  "width": 1440,
+  "height": 900,
+  "deviceType": "DESKTOP",
+  "screenType": "DESIGN",
+  "sourceUri": "screens/app-session-parallel-subruns/index.html",
+  "canvasPosition": {
+    "x": 3680,
+    "y": 5018,
+    "width": 1440,
+    "height": 900
+  },
+  "htmlCode": {
+    "mimeType": "text/html",
+    "name": "projects/14193097608986504913/files/node_9479045001780835633"
+  }
+}

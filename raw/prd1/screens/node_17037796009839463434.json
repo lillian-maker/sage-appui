@@ -1,0 +1,19 @@
+{
+  "id": "node_17037796009839463434",
+  "title": "App端 · T06 深色对照 › 标准 · 稳重 (sage dark)",
+  "width": 1440,
+  "height": 900,
+  "deviceType": "DESKTOP",
+  "screenType": "DESIGN",
+  "sourceUri": "screens/app-dark-theme-sage/index.html",
+  "canvasPosition": {
+    "x": 12600,
+    "y": 46235,
+    "width": 1440,
+    "height": 900
+  },
+  "htmlCode": {
+    "mimeType": "text/html",
+    "name": "projects/14193097608986504913/files/node_17037796009839463434"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "id": "node_9176546572798071954",
+  "title": "App端 · 55b 内置表格交付隔离审查窗（单元格级 Diff 与红线核验）",
+  "width": 1440,
+  "height": 1024,
+  "deviceType": "DESKTOP",
+  "screenType": "DESIGN",
+  "sourceUri": "screens/app-deliverable-excel-diff/index.html",
+  "canvasPosition": {
+    "x": 5400,
+    "y": 12100,
+    "width": 1440,
+    "height": 1024
+  },
+  "htmlCode": {
+    "mimeType": "text/html",
+    "name": "projects/11167952065278097692/files/node_9176546572798071954"
+  }
+}

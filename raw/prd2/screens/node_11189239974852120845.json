@@ -1,0 +1,19 @@
+{
+  "id": "node_11189239974852120845",
+  "title": "App端 · A05 会话报价卡（待确认）",
+  "width": 1440,
+  "height": 900,
+  "deviceType": "DESKTOP",
+  "screenType": "DESIGN",
+  "sourceUri": "screens/app-session-quote-card/index.html",
+  "canvasPosition": {
+    "x": 3600,
+    "y": 2628,
+    "width": 1440,
+    "height": 900
+  },
+  "htmlCode": {
+    "mimeType": "text/html",
+    "name": "projects/11167952065278097692/files/node_11189239974852120845"
+  }
+}

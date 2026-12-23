@@ -1,0 +1,152 @@
+{
+  "viewport": {
+    "vw": 800,
+    "vh": 900,
+    "scrollW": 800,
+    "scrollH": 900,
+    "rootH": 900
+  },
+  "tokens": {
+    "bodyBg": "rgb(251, 250, 247)",
+    "bodyColor": "rgb(17, 17, 17)",
+    "bodyFont": "Manrope, \"Noto Sans SC\", -apple-system, \"system-ui\", sans-serif",
+    "bodyFs": "16px",
+    "rootBg": "rgb(251, 250, 247)",
+    "h1Text": "北美独立站运费与库存巡检",
+    "h1Font": "Manrope, sans-serif",
+    "h1Fs": "16px",
+    "sidebarBg": "rgb(243, 240, 234)",
+    "sidebarW": 52,
+    "primaryBtnBg": "rgb(17, 17, 17)"
+  },
+  "sidebar": {
+    "itemCount": 0,
+    "items": [],
+    "activeHighlights": [],
+    "leftBorderBars": 0,
+    "workflowHasRedDot": false,
+    "accountEntry": null
+  },
+  "zone0": {
+    "present": false,
+    "readyText": false,
+    "hasBell": false,
+    "topbarHeight": null
+  },
+  "buttons": {
+    "total": 6,
+    "wrappedButtons": 5,
+    "flattenedButtons": 0,
+    "sample": [
+      {
+        "text": "L",
+        "w": 28,
+        "h": 28,
+        "fs": "11px",
+        "lh": "15.4px",
+        "textBoxTrim": "trim-both",
+        "bg": "rgb(236, 232, 224)",
+        "radius": "999px",
+        "whiteSpace": "normal",
+        "top": 860,
+        "left": 12
+      },
+      {
+        "text": "契约 3",
+        "w": 51.5,
+        "h": 32,
+        "fs": "12px",
+        "lh": "16.8px",
+        "textBoxTrim": "trim-both",
+        "bg": "rgb(255, 255, 255)",
+        "radius": "6px",
+        "whiteSpace": "nowrap",
+        "top": 12,
+        "left": 732
+      },
+      {
+        "text": "调整满减阈值",
+        "w": 96.7,
+        "h": 32,
+        "fs": "12px",
+        "lh": "16.8px",
+        "textBoxTrim": "trim-both",
+        "bg": "rgb(17, 17, 17)",
+        "radius": "6px",
+        "whiteSpace": "nowrap",
+        "top": 337,
+        "left": 81
+      },
+      {
+        "text": "同步至 Shopify",
+        "w": 107.8,
+        "h": 32,
+        "fs": "12px",
+        "lh": "16.8px",
+        "textBoxTrim": "trim-both",
+        "bg": "rgb(244, 240, 232)",
+        "radius": "6px",
+        "whiteSpace": "nowrap",
+        "top": 337,
+        "left": 186
+      },
+      {
+        "text": "批量改运费",
+        "w": 86.6,
+        "h": 32,
+        "fs": "12px",
+        "lh": "16.8px",
+        "textBoxTrim": "trim-both",
+        "bg": "rgb(244, 240, 232)",
+        "radius": "6px",
+        "whiteSpace": "nowrap",
+        "top": 337,
+        "left": 302
+      },
+      {
+        "text": "展开技术详情",
+        "w": 90.7,
+        "h": 32,
+        "fs": "12px",
+        "lh": "16.8px",
+        "textBoxTrim": "trim-both",
+        "bg": "rgb(255, 255, 255)",
+        "radius": "6px",
+        "whiteSpace": "nowrap",
+        "top": 403,
+        "left": 680
+      }
+    ]
+  },
+  "footerSymmetry": [
+    {
+      "pt": "12px",
+      "pb": "12px",
+      "parentPb": "16px",
+      "parentPt": "16px",
+      "text": "建议将满包邮门槛从 $49 调整至 $59。 操作链接已熔断 修改运费（非受控内"
+    },
+    {
+      "pt": "12px",
+      "pb": "12px",
+      "parentPb": "0px",
+      "parentPt": "0px",
+      "text": "调整满减阈值 同步至 Shopify 批量改运费"
+    }
+  ],
+  "switches": [],
+  "pressedChips": [],
+  "drawerInfo": null,
+  "redlines": {
+    "opacityAbuse": 0,
+    "boxInBox": 0,
+    "solidPrimarySpanBadges": 0
+  },
+  "visibleText": "L\n北美独立站运费与库存巡检\n受控行动审批\n契约 3\n\n建议将满包邮门槛从 $49 调整至 $59。\n\n操作链接已熔断\n修改运费（非受控内部动作链接）\n在渲染前已自动剥离为纯文本。\n库存与运费影响明细\n2026-11-26 至 2026-12-09 · USD · 结构容错对齐\nSKU\t可用库存\t单均运费\t状态\nX1-DE-AIR\t312 件\t$6.80\t充足\nX1-FILTER-PRO\t48 件\t$4.20\t低库存\n调整满减阈值\n同步至 Shopify\n批量改运费\n结构降级展示 (Fallback)\n展开技术详情\n第三方 ERP 仓库回传结构与预期不匹配，已保留原始脱敏载荷。",
+  "id": "node_8011847072697750284",
+  "title": "App端 · 107 极窄窗口 800 会话输出契约与行动接缝",
+  "declaredViewport": {
+    "width": 800,
+    "height": 900
+  }
+}

@@ -1,0 +1,140 @@
+{
+  "viewport": {
+    "vw": 1440,
+    "vh": 1024,
+    "scrollW": 1440,
+    "scrollH": 1024,
+    "rootH": 65
+  },
+  "tokens": {
+    "bodyBg": "rgb(251, 250, 247)",
+    "bodyColor": "rgb(17, 17, 17)",
+    "bodyFont": "Manrope, \"Noto Sans SC\", -apple-system, \"system-ui\", sans-serif",
+    "bodyFs": "16px",
+    "rootBg": "rgba(251, 250, 247, 0.9)",
+    "h1Text": "工业级内容审核 · 申诉详情",
+    "h1Font": "Manrope, sans-serif",
+    "h1Fs": "20px",
+    "sidebarBg": "rgb(255, 255, 255)",
+    "sidebarW": 379,
+    "primaryBtnBg": "rgb(17, 17, 17)"
+  },
+  "sidebar": {
+    "itemCount": 0,
+    "items": [],
+    "activeHighlights": [],
+    "leftBorderBars": 0,
+    "workflowHasRedDot": false,
+    "accountEntry": null
+  },
+  "zone0": {
+    "present": false,
+    "readyText": false,
+    "hasBell": false,
+    "topbarHeight": null
+  },
+  "buttons": {
+    "total": 4,
+    "wrappedButtons": 0,
+    "flattenedButtons": 3,
+    "sample": [
+      {
+        "text": "W09 申诉中",
+        "w": 89.6,
+        "h": 16.6,
+        "fs": "12px",
+        "lh": "16.8px",
+        "textBoxTrim": "trim-both",
+        "bg": "rgb(17, 17, 17)",
+        "radius": "999px",
+        "whiteSpace": "normal",
+        "top": 102,
+        "left": 903
+      },
+      {
+        "text": "W49 申诉成立",
+        "w": 100.2,
+        "h": 16.6,
+        "fs": "12px",
+        "lh": "16.8px",
+        "textBoxTrim": "trim-both",
+        "bg": "rgba(0, 0, 0, 0)",
+        "radius": "999px",
+        "whiteSpace": "normal",
+        "top": 102,
+        "left": 993
+      },
+      {
+        "text": "W49 不成立",
+        "w": 88,
+        "h": 16.6,
+        "fs": "12px",
+        "lh": "16.8px",
+        "textBoxTrim": "trim-both",
+        "bg": "rgba(0, 0, 0, 0)",
+        "radius": "999px",
+        "whiteSpace": "normal",
+        "top": 102,
+        "left": 1093
+      },
+      {
+        "text": "补充材料",
+        "w": 84,
+        "h": 25.4,
+        "fs": "13px",
+        "lh": "18.85px",
+        "textBoxTrim": "trim-both",
+        "bg": "rgb(17, 17, 17)",
+        "radius": "6px",
+        "whiteSpace": "normal",
+        "top": 194,
+        "left": 1077
+      }
+    ]
+  },
+  "footerSymmetry": [
+    {
+      "pt": "4px",
+      "pb": "4px",
+      "parentPb": "0px",
+      "parentPt": "0px",
+      "text": "W09 申诉中 W49 申诉成立 W49 不成立"
+    },
+    {
+      "pt": "24px",
+      "pb": "24px",
+      "parentPb": "0px",
+      "parentPt": "0px",
+      "text": "申诉内容 运行编号 R20261202-0042 申诉对象 场景-03.jpg "
+    },
+    {
+      "pt": "24px",
+      "pb": "24px",
+      "parentPb": "0px",
+      "parentPt": "0px",
+      "text": "进度时间线 ✓ 提交申诉 12月2日 14:15 · 李琳 ✓ 运营受理与复核分"
+    },
+    {
+      "pt": "24px",
+      "pb": "24px",
+      "parentPb": "96px",
+      "parentPt": "0px",
+      "text": "Sage · 你的出海 AI 团队 © 2026 深圳市众妙之门科技有限公司"
+    }
+  ],
+  "switches": [],
+  "pressedChips": [],
+  "drawerInfo": null,
+  "redlines": {
+    "opacityAbuse": 0,
+    "boxInBox": 0,
+    "solidPrimarySpanBadges": 1
+  },
+  "visibleText": "Sage\n产品\nAI 团队\n企业服务\n价格\n文档\n李\n李琳\n下载\n待验收与申诉\n/\nA1202-01\n工业级内容审核 · 申诉详情\nW09 申诉中\nW49 申诉成立\nW49 不成立\n申诉中\n已提交申诉，运营将在 2 个工作日内判定\n\n申诉期间已扣的 40 credits 先不动；你可以补充材料，判定结果会写明理由。\n\n补充材料\n申诉内容\n运行编号\nR20261202-0042\n申诉对象\n场景-03.jpg\n问题类型\n结论判错\n理由\n第 3 条：图里有婴儿床作参照物，暖光灯与婴儿头部距离可以测出，不应记为无法判断。\n提交时间\n12月2日 14:15\n进度时间线\n✓\n提交申诉\n12月2日 14:15 · 李琳\n✓\n运营受理与复核分配\n12月2日 14:22\n•\n等待判定\n预计 2 个工作日内完成\nSage · 你的出海 AI 团队\n© 2026 深圳市众妙之门科技有限公司",
+  "id": "node_13542800844105260424",
+  "title": "网站端 · W09/W49 申诉中与判定结果",
+  "declaredViewport": {
+    "width": 1440,
+    "height": 1024
+  }
+}

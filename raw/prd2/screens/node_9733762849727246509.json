@@ -1,0 +1,19 @@
+{
+  "id": "node_9733762849727246509",
+  "title": "App端 · 82 确认弹窗与撤销提示条",
+  "width": 1440,
+  "height": 1024,
+  "deviceType": "DESKTOP",
+  "screenType": "DESIGN",
+  "sourceUri": "screens/app-confirm-undo-toast/index.html",
+  "canvasPosition": {
+    "x": 0,
+    "y": 8132,
+    "width": 1440,
+    "height": 1024
+  },
+  "htmlCode": {
+    "mimeType": "text/html",
+    "name": "projects/11167952065278097692/files/node_9733762849727246509"
+  }
+}

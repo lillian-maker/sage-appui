@@ -1,0 +1,19 @@
+{
+  "id": "node_13479630322728804461",
+  "title": "App端 · A13 账号与设置 › 用量与账单",
+  "width": 1440,
+  "height": 900,
+  "deviceType": "DESKTOP",
+  "screenType": "DESIGN",
+  "sourceUri": "screens/app-account-billing/index.html",
+  "canvasPosition": {
+    "x": 10921,
+    "y": 4692,
+    "width": 1440,
+    "height": 900
+  },
+  "htmlCode": {
+    "mimeType": "text/html",
+    "name": "projects/14193097608986504913/files/node_13479630322728804461"
+  }
+}

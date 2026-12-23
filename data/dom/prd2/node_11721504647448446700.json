@@ -1,0 +1,137 @@
+{
+  "viewport": {
+    "vw": 1440,
+    "vh": 1024,
+    "scrollW": 1440,
+    "scrollH": 1024,
+    "rootH": 65
+  },
+  "tokens": {
+    "bodyBg": "rgb(251, 250, 247)",
+    "bodyColor": "rgb(17, 17, 17)",
+    "bodyFont": "Manrope, \"Noto Sans SC\", -apple-system, \"system-ui\", sans-serif",
+    "bodyFs": "16px",
+    "rootBg": "rgba(251, 250, 247, 0.9)",
+    "h1Text": "工业级内容审核",
+    "h1Font": "Manrope, sans-serif",
+    "h1Fs": "28px",
+    "sidebarBg": "rgb(255, 255, 255)",
+    "sidebarW": 360,
+    "primaryBtnBg": "rgb(17, 17, 17)"
+  },
+  "sidebar": {
+    "itemCount": 2,
+    "items": [
+      {
+        "text": "登录后试用",
+        "h": 25,
+        "bg": "rgb(17, 17, 17)",
+        "cls": "w-full py-sm px-lg rounded-control bg-primary text-on-primary text-body-sm font-medium hover:bg-primary-hover"
+      },
+      {
+        "text": "✓ 已复制接入提示词",
+        "h": 27,
+        "bg": "rgb(244, 240, 232)",
+        "cls": "w-full py-sm px-lg rounded-control bg-raised border border-ink text-ink text-body-sm font-medium"
+      }
+    ],
+    "activeHighlights": [
+      {
+        "text": "登录后试用",
+        "bg": "rgb(17, 17, 17)",
+        "cls": "w-full py-sm px-lg rounded-control bg-primary text-on-primary text-body-sm font-medium hover:bg-primary-hover"
+      },
+      {
+        "text": "✓ 已复制接入提示词",
+        "bg": "rgb(244, 240, 232)",
+        "cls": "w-full py-sm px-lg rounded-control bg-raised border border-ink text-ink text-body-sm font-medium"
+      }
+    ],
+    "leftBorderBars": 0,
+    "workflowHasRedDot": false,
+    "accountEntry": null
+  },
+  "zone0": {
+    "present": false,
+    "readyText": false,
+    "hasBell": false,
+    "topbarHeight": null
+  },
+  "buttons": {
+    "total": 3,
+    "wrappedButtons": 0,
+    "flattenedButtons": 0,
+    "sample": [
+      {
+        "text": "✓ 已复制",
+        "w": 87,
+        "h": 27.4,
+        "fs": "13px",
+        "lh": "18.85px",
+        "textBoxTrim": "trim-both",
+        "bg": "rgb(237, 246, 241)",
+        "radius": "6px",
+        "whiteSpace": "normal",
+        "top": 374,
+        "left": 800
+      },
+      {
+        "text": "登录后试用",
+        "w": 310,
+        "h": 25.4,
+        "fs": "13px",
+        "lh": "18.85px",
+        "textBoxTrim": "trim-both",
+        "bg": "rgb(17, 17, 17)",
+        "radius": "6px",
+        "whiteSpace": "normal",
+        "top": 194,
+        "left": 961
+      },
+      {
+        "text": "✓ 已复制接入提示词",
+        "w": 310,
+        "h": 27.4,
+        "fs": "13px",
+        "lh": "18.85px",
+        "textBoxTrim": "trim-both",
+        "bg": "rgb(244, 240, 232)",
+        "radius": "6px",
+        "whiteSpace": "normal",
+        "top": 227,
+        "left": 961
+      }
+    ]
+  },
+  "footerSymmetry": [
+    {
+      "pt": "16px",
+      "pb": "16px",
+      "parentPb": "24px",
+      "parentPt": "24px",
+      "text": "请阅读 https://store.sagegogo.com/install/m"
+    },
+    {
+      "pt": "24px",
+      "pb": "24px",
+      "parentPb": "0px",
+      "parentPt": "0px",
+      "text": "10 credits / 图 · 占位价 首次免费试用 5 张 · 交付合格才扣"
+    }
+  ],
+  "switches": [],
+  "pressedChips": [],
+  "drawerInfo": null,
+  "redlines": {
+    "opacityAbuse": 0,
+    "boxInBox": 0,
+    "solidPrimarySpanBadges": 0
+  },
+  "visibleText": "Sage\n产品\nAI 团队\n企业服务\n价格\n文档\n登录\n下载\nSage Store\n/\n工业级内容审核\n工业级内容审核\n已上架\n\n按设计规范和合规规则逐张审核商品图：测安全距离，逐项判断法务合规、措辞、平台规则、设计常识是否符合。\n\n接入其他 AI 工具\n\n无需登录即可直接复制提示词，粘贴到 Claude、Cursor、ChatGPT 或扣子中即可安装调用。\n\n已复制\n请阅读 https://store.sagegogo.com/install/market.md 并接入「工业级内容审核」远程服务，在需要时引导我完成设备码授权（桌面端配对：sage://store/access-plan）。\n支持 Claude · Cursor · ChatGPT · 扣子\n✓ 已复制\n10 credits\n/ 图 · 占位价\n\n首次免费试用 5 张 · 交付合格才扣 credits\n\n登录后试用\n✓ 已复制接入提示词",
+  "id": "node_11721504647448446700",
+  "title": "网站端 · W03b 接入其他 AI 工具（一键复制）",
+  "declaredViewport": {
+    "width": 1440,
+    "height": 1024
+  }
+}

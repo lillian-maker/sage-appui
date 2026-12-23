@@ -1,0 +1,377 @@
+{
+  "viewport": {
+    "vw": 1440,
+    "vh": 1024,
+    "scrollW": 1440,
+    "scrollH": 1024,
+    "rootH": 900
+  },
+  "tokens": {
+    "bodyBg": "rgb(251, 250, 247)",
+    "bodyColor": "rgb(17, 17, 17)",
+    "bodyFont": "Manrope, \"Noto Sans SC\", -apple-system, \"system-ui\", sans-serif",
+    "bodyFs": "16px",
+    "rootBg": "rgb(251, 250, 247)",
+    "h1Text": "德国站竞品格局报告",
+    "h1Font": "Manrope, sans-serif",
+    "h1Fs": "16px",
+    "sidebarBg": "rgb(243, 240, 234)",
+    "sidebarW": 256,
+    "primaryBtnBg": "rgb(17, 17, 17)"
+  },
+  "sidebar": {
+    "itemCount": 13,
+    "items": [
+      {
+        "text": "新任务 ⌘N",
+        "h": 27,
+        "bg": "rgba(0, 0, 0, 0)",
+        "cls": "flex items-center justify-between px-md py-xs rounded-control text-muted hover:bg-overlay font-body text-body-sm"
+      },
+      {
+        "text": "搜索 ⌘K",
+        "h": 27,
+        "bg": "rgba(0, 0, 0, 0)",
+        "cls": "flex items-center justify-between px-md py-xs rounded-control text-muted hover:bg-overlay font-body text-body-sm"
+      },
+      {
+        "text": "工作流",
+        "h": 27,
+        "bg": "rgba(0, 0, 0, 0)",
+        "cls": "flex items-center gap-sm px-md py-xs rounded-control text-muted hover:bg-overlay font-body text-body-sm"
+      },
+      {
+        "text": "进行中 6",
+        "h": 27,
+        "bg": "rgba(0, 0, 0, 0)",
+        "cls": "flex items-center justify-between px-md py-xs rounded-control text-muted hover:bg-overlay font-body text-body-sm"
+      },
+      {
+        "text": "收件 9",
+        "h": 27,
+        "bg": "rgba(0, 0, 0, 0)",
+        "cls": "flex items-center justify-between px-md py-xs rounded-control text-muted hover:bg-overlay font-body text-body-sm"
+      },
+      {
+        "text": "成果",
+        "h": 27,
+        "bg": "rgb(236, 232, 224)",
+        "cls": "flex items-center gap-sm px-md py-xs rounded-control bg-overlay text-ink font-body text-body-sm"
+      },
+      {
+        "text": "专家",
+        "h": 27,
+        "bg": "rgba(0, 0, 0, 0)",
+        "cls": "flex items-center gap-sm px-md py-xs rounded-control text-muted hover:bg-overlay font-body text-body-sm"
+      },
+      {
+        "text": "知识中心",
+        "h": 27,
+        "bg": "rgba(0, 0, 0, 0)",
+        "cls": "flex items-center gap-sm px-md py-xs rounded-control text-muted hover:bg-overlay font-body text-body-sm"
+      },
+      {
+        "text": "扩展",
+        "h": 27,
+        "bg": "rgba(0, 0, 0, 0)",
+        "cls": "flex items-center gap-sm px-md py-xs rounded-control text-muted hover:bg-overlay font-body text-body-sm"
+      },
+      {
+        "text": "自动化",
+        "h": 27,
+        "bg": "rgba(0, 0, 0, 0)",
+        "cls": "flex items-center gap-sm px-md py-xs rounded-control text-muted hover:bg-overlay font-body text-body-sm"
+      },
+      {
+        "text": "全部任务",
+        "h": 25,
+        "bg": "rgba(0, 0, 0, 0)",
+        "cls": "px-md py-xs rounded-control text-muted hover:bg-overlay font-caption text-caption-sm truncate"
+      },
+      {
+        "text": "德国站 Listing 批量发布与同步",
+        "h": 25,
+        "bg": "rgba(0, 0, 0, 0)",
+        "cls": "px-md py-xs rounded-control text-muted hover:bg-overlay font-caption text-caption-sm truncate"
+      },
+      {
+        "text": "吸奶器主图合规审核",
+        "h": 25,
+        "bg": "rgba(0, 0, 0, 0)",
+        "cls": "px-md py-xs rounded-control text-muted hover:bg-overlay font-caption text-caption-sm truncate"
+      }
+    ],
+    "activeHighlights": [
+      {
+        "text": "搜索 ⌘K",
+        "bg": "rgba(0, 0, 0, 0)",
+        "cls": "flex items-center justify-between px-md py-xs rounded-control text-muted hover:bg-overlay font-body text-body-sm"
+      },
+      {
+        "text": "工作流",
+        "bg": "rgba(0, 0, 0, 0)",
+        "cls": "flex items-center gap-sm px-md py-xs rounded-control text-muted hover:bg-overlay font-body text-body-sm"
+      },
+      {
+        "text": "进行中 6",
+        "bg": "rgba(0, 0, 0, 0)",
+        "cls": "flex items-center justify-between px-md py-xs rounded-control text-muted hover:bg-overlay font-body text-body-sm"
+      },
+      {
+        "text": "收件 9",
+        "bg": "rgba(0, 0, 0, 0)",
+        "cls": "flex items-center justify-between px-md py-xs rounded-control text-muted hover:bg-overlay font-body text-body-sm"
+      },
+      {
+        "text": "成果",
+        "bg": "rgb(236, 232, 224)",
+        "cls": "flex items-center gap-sm px-md py-xs rounded-control bg-overlay text-ink font-body text-body-sm"
+      },
+      {
+        "text": "专家",
+        "bg": "rgba(0, 0, 0, 0)",
+        "cls": "flex items-center gap-sm px-md py-xs rounded-control text-muted hover:bg-overlay font-body text-body-sm"
+      },
+      {
+        "text": "知识中心",
+        "bg": "rgba(0, 0, 0, 0)",
+        "cls": "flex items-center gap-sm px-md py-xs rounded-control text-muted hover:bg-overlay font-body text-body-sm"
+      },
+      {
+        "text": "扩展",
+        "bg": "rgba(0, 0, 0, 0)",
+        "cls": "flex items-center gap-sm px-md py-xs rounded-control text-muted hover:bg-overlay font-body text-body-sm"
+      },
+      {
+        "text": "自动化",
+        "bg": "rgba(0, 0, 0, 0)",
+        "cls": "flex items-center gap-sm px-md py-xs rounded-control text-muted hover:bg-overlay font-body text-body-sm"
+      },
+      {
+        "text": "全部任务",
+        "bg": "rgba(0, 0, 0, 0)",
+        "cls": "px-md py-xs rounded-control text-muted hover:bg-overlay font-caption text-caption-sm truncate"
+      },
+      {
+        "text": "德国站 Listing 批量发布与同步",
+        "bg": "rgba(0, 0, 0, 0)",
+        "cls": "px-md py-xs rounded-control text-muted hover:bg-overlay font-caption text-caption-sm truncate"
+      },
+      {
+        "text": "吸奶器主图合规审核",
+        "bg": "rgba(0, 0, 0, 0)",
+        "cls": "px-md py-xs rounded-control text-muted hover:bg-overlay font-caption text-caption-sm truncate"
+      }
+    ],
+    "leftBorderBars": 0,
+    "workflowHasRedDot": false,
+    "accountEntry": null
+  },
+  "zone0": {
+    "present": false,
+    "readyText": false,
+    "hasBell": false,
+    "topbarHeight": null
+  },
+  "buttons": {
+    "total": 12,
+    "wrappedButtons": 0,
+    "flattenedButtons": 7,
+    "sample": [
+      {
+        "text": "分享…",
+        "w": 60.6,
+        "h": 19.4,
+        "fs": "13px",
+        "lh": "18.85px",
+        "textBoxTrim": "trim-both",
+        "bg": "rgb(255, 255, 255)",
+        "radius": "6px",
+        "whiteSpace": "normal",
+        "top": 13,
+        "left": 1138
+      },
+      {
+        "text": "存为自动化流程",
+        "w": 117,
+        "h": 19.4,
+        "fs": "13px",
+        "lh": "18.85px",
+        "textBoxTrim": "trim-both",
+        "bg": "rgb(255, 255, 255)",
+        "radius": "6px",
+        "whiteSpace": "normal",
+        "top": 13,
+        "left": 1207
+      },
+      {
+        "text": "验收通过",
+        "w": 84,
+        "h": 17.4,
+        "fs": "13px",
+        "lh": "18.85px",
+        "textBoxTrim": "trim-both",
+        "bg": "rgb(17, 17, 17)",
+        "radius": "6px",
+        "whiteSpace": "normal",
+        "top": 14,
+        "left": 1332
+      },
+      {
+        "text": "拉起译境 →",
+        "w": 192.7,
+        "h": 8.6,
+        "fs": "12px",
+        "lh": "16.8px",
+        "textBoxTrim": "trim-both",
+        "bg": "rgba(0, 0, 0, 0)",
+        "radius": "0px",
+        "whiteSpace": "normal",
+        "top": 708,
+        "left": 371
+      },
+      {
+        "text": "生成核查清单 →",
+        "w": 192.7,
+        "h": 8.6,
+        "fs": "12px",
+        "lh": "16.8px",
+        "textBoxTrim": "trim-both",
+        "bg": "rgba(0, 0, 0, 0)",
+        "radius": "0px",
+        "whiteSpace": "normal",
+        "top": 708,
+        "left": 602
+      },
+      {
+        "text": "存为定期追踪 →",
+        "w": 192.7,
+        "h": 8.6,
+        "fs": "12px",
+        "lh": "16.8px",
+        "textBoxTrim": "trim-both",
+        "bg": "rgba(0, 0, 0, 0)",
+        "radius": "0px",
+        "whiteSpace": "normal",
+        "top": 708,
+        "left": 832
+      },
+      {
+        "text": "对比",
+        "w": 42.3,
+        "h": 18.6,
+        "fs": "12px",
+        "lh": "16.8px",
+        "textBoxTrim": "trim-both",
+        "bg": "rgb(255, 255, 255)",
+        "radius": "6px",
+        "whiteSpace": "normal",
+        "top": 64,
+        "left": 1382
+      },
+      {
+        "text": "草稿 v1 今天 10:12",
+        "w": 267,
+        "h": 36.8,
+        "fs": "16px",
+        "lh": "24px",
+        "textBoxTrim": "trim-both",
+        "bg": "rgb(255, 255, 255)",
+        "radius": "10px",
+        "whiteSpace": "normal",
+        "top": 96,
+        "left": 1157
+      },
+      {
+        "text": "大纲 v0 今天 09:55",
+        "w": 267,
+        "h": 36.8,
+        "fs": "16px",
+        "lh": "24px",
+        "textBoxTrim": "trim-both",
+        "bg": "rgb(255, 255, 255)",
+        "radius": "10px",
+        "whiteSpace": "normal",
+        "top": 137,
+        "left": 1157
+      },
+      {
+        "text": "[1] 竞品清单.xlsx v2",
+        "w": 267,
+        "h": 35.9,
+        "fs": "16px",
+        "lh": "24px",
+        "textBoxTrim": "trim-both",
+        "bg": "rgb(255, 255, 255)",
+        "radius": "10px",
+        "whiteSpace": "normal",
+        "top": 244,
+        "left": 1157
+      },
+      {
+        "text": "[2] Amazon.de 类目页 11月3日",
+        "w": 267,
+        "h": 34.8,
+        "fs": "16px",
+        "lh": "24px",
+        "textBoxTrim": "trim-both",
+        "bg": "rgb(255, 255, 255)",
+        "radius": "10px",
+        "whiteSpace": "normal",
+        "top": 288,
+        "left": 1157
+      },
+      {
+        "text": "[3] 德国 EPR 法规摘要.pdf v1",
+        "w": 267,
+        "h": 35.9,
+        "fs": "16px",
+        "lh": "24px",
+        "textBoxTrim": "trim-both",
+        "bg": "rgb(255, 255, 255)",
+        "radius": "10px",
+        "whiteSpace": "normal",
+        "top": 331,
+        "left": 1157
+      }
+    ]
+  },
+  "footerSymmetry": [
+    {
+      "pt": "12px",
+      "pb": "0px",
+      "parentPb": "12px",
+      "parentPt": "12px",
+      "text": "李 账号与设置 本期已用 1,180 credits"
+    },
+    {
+      "pt": "12px",
+      "pb": "0px",
+      "parentPb": "16px",
+      "parentPt": "16px",
+      "text": "引用资料 · 3 [1] 竞品清单.xlsx v2 [2] Amazon.de "
+    },
+    {
+      "pt": "12px",
+      "pb": "12px",
+      "parentPb": "16px",
+      "parentPt": "16px",
+      "text": "验收后版本会标为“已验收 v1”，之后的修改会生成 v2，不覆盖已验收版本。"
+    }
+  ],
+  "switches": [],
+  "pressedChips": [],
+  "drawerInfo": null,
+  "redlines": {
+    "opacityAbuse": 0,
+    "boxInBox": 0,
+    "solidPrimarySpanBadges": 0
+  },
+  "visibleText": "Sage\n新任务\n⌘N\n搜索\n⌘K\n工作\n工作流\n进行中\n6\n收件\n9\n成果\n资源\n专家\n知识中心\n扩展\n自动化\n工作区\n全部任务\n德国站 Listing 批量发布与同步\n吸奶器主图合规审核\n李\n账号与设置\n本期已用 1,180 credits\n德国站竞品格局调研 /\n德国站竞品格局报告\n待验收 v1\n分享…\n存为自动化流程\n验收通过\n德国站竞品格局报告\n望野 · 待验收 v1 · 今天 10:12 · 引用资料 3 份\n1. 结论摘要\n\nAmazon.de 小家电类目前 20 名中，德国本土品牌占 6 席，价格带集中在 €39–69[1]。头部竞品差评集中在插头规格和德语说明书[2]。\n\n2. 竞争格局\n品牌来源\t前 20 名席位\t主要价格带\n德国本土品牌\t6 席\t€49–69\n中国出海品牌\t9 席\t€35–55\n其他国际品牌\t5 席\t€59–89\n3. 合规前置条件\n\n上架前必须取得 WEEE 注册号并完成 EPR 登记[3]。\n\n基于这份报告 · 下一轮动作\n译 · 译境（德语本地化）\n生成符合德国工程表达的 Listing 与说明书\n拉起译境 →\n律 · 律衡（EPR 核查）\n梳理 WEEE 与德国 EPR 包装法注册清单\n生成核查清单 →\n自动化 · 竞品追踪\n每月自动追踪 Top 20 价格带与差评变化\n存为定期追踪 →\n版本\n对比\n草稿 v1\n今天 10:12\n大纲 v0\n今天 09:55\n引用资料 · 3\n[1] 竞品清单.xlsx\nv2\n[2] Amazon.de 类目页\n11月3日\n[3] 德国 EPR 法规摘要.pdf\nv1\n\n验收后版本会标为“已验收 v1”，之后的修改会生成 v2，不覆盖已验收版本。",
+  "id": "node_13802144846580385331",
+  "title": "App端 · 55 成果预览",
+  "declaredViewport": {
+    "width": 1440,
+    "height": 1024
+  }
+}

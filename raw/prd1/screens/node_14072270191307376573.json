@@ -1,0 +1,19 @@
+{
+  "id": "node_14072270191307376573",
+  "title": "App端 · A22/A22b 进行中 · 工作流任务与交付状态",
+  "width": 1440,
+  "height": 900,
+  "deviceType": "DESKTOP",
+  "screenType": "DESIGN",
+  "sourceUri": "screens/app-in-progress-workflows/index.html",
+  "canvasPosition": {
+    "x": 5400,
+    "y": 30603,
+    "width": 1440,
+    "height": 900
+  },
+  "htmlCode": {
+    "mimeType": "text/html",
+    "name": "projects/14193097608986504913/files/node_14072270191307376573"
+  }
+}

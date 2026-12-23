@@ -1,0 +1,19 @@
+{
+  "id": "node_13323467976136845628",
+  "title": "App端 · 58 自动化运行历史与规则详情",
+  "width": 1440,
+  "height": 900,
+  "deviceType": "DESKTOP",
+  "screenType": "DESIGN",
+  "sourceUri": "screens/app-automation-detail/index.html",
+  "canvasPosition": {
+    "x": 7224,
+    "y": 23008,
+    "width": 1440,
+    "height": 900
+  },
+  "htmlCode": {
+    "mimeType": "text/html",
+    "name": "projects/14193097608986504913/files/node_13323467976136845628"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "id": "node_5934828520312074784",
+  "title": "App端 · 99 深色模式设置 › 个人资料与用量",
+  "width": 1440,
+  "height": 1024,
+  "deviceType": "DESKTOP",
+  "screenType": "DESIGN",
+  "sourceUri": "screens/app-dark-settings-profile/index.html",
+  "canvasPosition": {
+    "x": 12782,
+    "y": 4713,
+    "width": 1440,
+    "height": 1024
+  },
+  "htmlCode": {
+    "mimeType": "text/html",
+    "name": "projects/14193097608986504913/files/node_5934828520312074784"
+  }
+}

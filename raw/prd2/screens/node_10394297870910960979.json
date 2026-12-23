@@ -1,0 +1,19 @@
+{
+  "id": "node_10394297870910960979",
+  "title": "Prototype · SageOS 核心全景交互原型（桌面端 1440×900）",
+  "width": 1440,
+  "height": 900,
+  "deviceType": "DESKTOP",
+  "screenType": "DESIGN",
+  "sourceUri": "screens/prototype-sageos/index.html",
+  "canvasPosition": {
+    "x": -1800,
+    "y": 1444,
+    "width": 1440,
+    "height": 900
+  },
+  "htmlCode": {
+    "mimeType": "text/html",
+    "name": "projects/11167952065278097692/files/node_10394297870910960979"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "id": "node_12583455702560583680",
+  "title": "App端 · T09 深色对照 › 极简 · 专注 (minimal-focus dark)",
+  "width": 1440,
+  "height": 900,
+  "deviceType": "DESKTOP",
+  "screenType": "DESIGN",
+  "sourceUri": "screens/app-dark-theme-minimal-focus/index.html",
+  "canvasPosition": {
+    "x": 12600,
+    "y": 53794,
+    "width": 1440,
+    "height": 900
+  },
+  "htmlCode": {
+    "mimeType": "text/html",
+    "name": "projects/14193097608986504913/files/node_12583455702560583680"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "id": "node_15596539714661900507",
+  "title": "App端 · DS1-A4 切换计费账户确认弹窗",
+  "width": 1440,
+  "height": 900,
+  "deviceType": "DESKTOP",
+  "screenType": "DESIGN",
+  "sourceUri": "screens/app-billing-account-switch-confirm/index.html",
+  "canvasPosition": {
+    "x": 10800,
+    "y": 25163,
+    "width": 1440,
+    "height": 900
+  },
+  "htmlCode": {
+    "mimeType": "text/html",
+    "name": "projects/11167952065278097692/files/node_15596539714661900507"
+  }
+}

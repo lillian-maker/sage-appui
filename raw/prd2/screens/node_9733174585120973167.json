@@ -1,0 +1,19 @@
+{
+  "id": "node_9733174585120973167",
+  "title": "网站端 · W39 报价余额不足拦截",
+  "width": 1440,
+  "height": 1024,
+  "deviceType": "DESKTOP",
+  "screenType": "DESIGN",
+  "sourceUri": "screens/web-run-quote-insufficient/index.html",
+  "canvasPosition": {
+    "x": 14400,
+    "y": 4996,
+    "width": 1440,
+    "height": 1024
+  },
+  "htmlCode": {
+    "mimeType": "text/html",
+    "name": "projects/11167952065278097692/files/node_9733174585120973167"
+  }
+}

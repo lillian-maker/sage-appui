@@ -1,0 +1,19 @@
+{
+  "id": "node_6069285534699723176",
+  "title": "App端 · 28 专家团队",
+  "width": 1440,
+  "height": 900,
+  "deviceType": "DESKTOP",
+  "screenType": "DESIGN",
+  "sourceUri": "screens/app-expert-teams/index.html",
+  "canvasPosition": {
+    "x": 7173,
+    "y": 1626,
+    "width": 1440,
+    "height": 900
+  },
+  "htmlCode": {
+    "mimeType": "text/html",
+    "name": "projects/14193097608986504913/files/node_6069285534699723176"
+  }
+}

@@ -1,0 +1,292 @@
+{
+  "viewport": {
+    "vw": 1440,
+    "vh": 1024,
+    "scrollW": 1440,
+    "scrollH": 1024,
+    "rootH": 900
+  },
+  "tokens": {
+    "bodyBg": "rgb(251, 250, 247)",
+    "bodyColor": "rgb(17, 17, 17)",
+    "bodyFont": "Manrope, \"Noto Sans SC\", -apple-system, \"system-ui\", sans-serif",
+    "bodyFs": "16px",
+    "rootBg": "rgb(251, 250, 247)",
+    "h1Text": "德国站便携吸奶器新品测算 · SYN0000101",
+    "h1Font": "Manrope, sans-serif",
+    "h1Fs": "16px",
+    "sidebarBg": "rgb(243, 240, 234)",
+    "sidebarW": 256,
+    "primaryBtnBg": "rgb(17, 17, 17)"
+  },
+  "sidebar": {
+    "itemCount": 13,
+    "items": [
+      {
+        "text": "新任务 ⌘N",
+        "h": 36,
+        "bg": "rgba(0, 0, 0, 0)",
+        "cls": "h-[36px] flex items-center justify-between px-md rounded-[10px] text-muted hover:bg-overlay font-body text-body-sm"
+      },
+      {
+        "text": "搜索 ⌘K",
+        "h": 32,
+        "bg": "rgba(0, 0, 0, 0)",
+        "cls": "h-[32px] flex items-center justify-between px-md rounded-control text-muted hover:bg-overlay font-body text-body-sm"
+      },
+      {
+        "text": "工作流",
+        "h": 27,
+        "bg": "rgba(0, 0, 0, 0)",
+        "cls": "flex items-center gap-sm px-md py-xs rounded-control text-muted hover:bg-overlay font-body text-body-sm shrink-0"
+      },
+      {
+        "text": "进行中 6",
+        "h": 27,
+        "bg": "rgba(0, 0, 0, 0)",
+        "cls": "flex items-center justify-between px-md py-xs rounded-control text-muted hover:bg-overlay font-body text-body-sm shrink-0"
+      },
+      {
+        "text": "收件 9",
+        "h": 27,
+        "bg": "rgba(0, 0, 0, 0)",
+        "cls": "flex items-center justify-between px-md py-xs rounded-control text-muted hover:bg-overlay font-body text-body-sm shrink-0"
+      },
+      {
+        "text": "成果",
+        "h": 27,
+        "bg": "rgba(0, 0, 0, 0)",
+        "cls": "flex items-center gap-sm px-md py-xs rounded-control text-muted hover:bg-overlay font-body text-body-sm shrink-0"
+      },
+      {
+        "text": "专家",
+        "h": 27,
+        "bg": "rgba(0, 0, 0, 0)",
+        "cls": "flex items-center gap-sm px-md py-xs rounded-control text-muted hover:bg-overlay font-body text-body-sm shrink-0"
+      },
+      {
+        "text": "知识中心",
+        "h": 27,
+        "bg": "rgba(0, 0, 0, 0)",
+        "cls": "flex items-center gap-sm px-md py-xs rounded-control text-muted hover:bg-overlay font-body text-body-sm shrink-0"
+      },
+      {
+        "text": "扩展",
+        "h": 27,
+        "bg": "rgba(0, 0, 0, 0)",
+        "cls": "flex items-center gap-sm px-md py-xs rounded-control text-muted hover:bg-overlay font-body text-body-sm shrink-0"
+      },
+      {
+        "text": "自动化",
+        "h": 27,
+        "bg": "rgba(0, 0, 0, 0)",
+        "cls": "flex items-center gap-sm px-md py-xs rounded-control text-muted hover:bg-overlay font-body text-body-sm shrink-0"
+      },
+      {
+        "text": "全部任务",
+        "h": 25,
+        "bg": "rgba(0, 0, 0, 0)",
+        "cls": "px-md py-xs rounded-control text-muted hover:bg-overlay font-caption text-caption-sm truncate shrink-0"
+      },
+      {
+        "text": "德国站便携吸奶器新品测算 · SYN0000101",
+        "h": 25,
+        "bg": "rgb(236, 232, 224)",
+        "cls": "px-md py-xs rounded-control bg-overlay text-ink font-caption text-caption-sm truncate shrink-0"
+      },
+      {
+        "text": "吸奶器主图合规审核",
+        "h": 25,
+        "bg": "rgba(0, 0, 0, 0)",
+        "cls": "px-md py-xs rounded-control text-muted hover:bg-overlay font-caption text-caption-sm truncate shrink-0"
+      }
+    ],
+    "activeHighlights": [
+      {
+        "text": "搜索 ⌘K",
+        "bg": "rgba(0, 0, 0, 0)",
+        "cls": "h-[32px] flex items-center justify-between px-md rounded-control text-muted hover:bg-overlay font-body text-body-sm"
+      },
+      {
+        "text": "工作流",
+        "bg": "rgba(0, 0, 0, 0)",
+        "cls": "flex items-center gap-sm px-md py-xs rounded-control text-muted hover:bg-overlay font-body text-body-sm shrink-0"
+      },
+      {
+        "text": "进行中 6",
+        "bg": "rgba(0, 0, 0, 0)",
+        "cls": "flex items-center justify-between px-md py-xs rounded-control text-muted hover:bg-overlay font-body text-body-sm shrink-0"
+      },
+      {
+        "text": "收件 9",
+        "bg": "rgba(0, 0, 0, 0)",
+        "cls": "flex items-center justify-between px-md py-xs rounded-control text-muted hover:bg-overlay font-body text-body-sm shrink-0"
+      },
+      {
+        "text": "成果",
+        "bg": "rgba(0, 0, 0, 0)",
+        "cls": "flex items-center gap-sm px-md py-xs rounded-control text-muted hover:bg-overlay font-body text-body-sm shrink-0"
+      },
+      {
+        "text": "专家",
+        "bg": "rgba(0, 0, 0, 0)",
+        "cls": "flex items-center gap-sm px-md py-xs rounded-control text-muted hover:bg-overlay font-body text-body-sm shrink-0"
+      },
+      {
+        "text": "知识中心",
+        "bg": "rgba(0, 0, 0, 0)",
+        "cls": "flex items-center gap-sm px-md py-xs rounded-control text-muted hover:bg-overlay font-body text-body-sm shrink-0"
+      },
+      {
+        "text": "扩展",
+        "bg": "rgba(0, 0, 0, 0)",
+        "cls": "flex items-center gap-sm px-md py-xs rounded-control text-muted hover:bg-overlay font-body text-body-sm shrink-0"
+      },
+      {
+        "text": "自动化",
+        "bg": "rgba(0, 0, 0, 0)",
+        "cls": "flex items-center gap-sm px-md py-xs rounded-control text-muted hover:bg-overlay font-body text-body-sm shrink-0"
+      },
+      {
+        "text": "全部任务",
+        "bg": "rgba(0, 0, 0, 0)",
+        "cls": "px-md py-xs rounded-control text-muted hover:bg-overlay font-caption text-caption-sm truncate shrink-0"
+      },
+      {
+        "text": "德国站便携吸奶器新品测算 · SYN0000101",
+        "bg": "rgb(236, 232, 224)",
+        "cls": "px-md py-xs rounded-control bg-overlay text-ink font-caption text-caption-sm truncate shrink-0"
+      },
+      {
+        "text": "吸奶器主图合规审核",
+        "bg": "rgba(0, 0, 0, 0)",
+        "cls": "px-md py-xs rounded-control text-muted hover:bg-overlay font-caption text-caption-sm truncate shrink-0"
+      }
+    ],
+    "leftBorderBars": 0,
+    "workflowHasRedDot": false,
+    "accountEntry": null
+  },
+  "zone0": {
+    "present": false,
+    "readyText": false,
+    "hasBell": false,
+    "topbarHeight": null
+  },
+  "buttons": {
+    "total": 6,
+    "wrappedButtons": 0,
+    "flattenedButtons": 5,
+    "sample": [
+      {
+        "text": "生成完整利润表",
+        "w": 117,
+        "h": 19.4,
+        "fs": "13px",
+        "lh": "18.85px",
+        "textBoxTrim": "trim-both",
+        "bg": "rgb(244, 240, 232)",
+        "radius": "6px",
+        "whiteSpace": "nowrap",
+        "top": 444,
+        "left": 808
+      },
+      {
+        "text": "补充头程必填依据",
+        "w": 128,
+        "h": 17.4,
+        "fs": "13px",
+        "lh": "18.85px",
+        "textBoxTrim": "trim-both",
+        "bg": "rgb(17, 17, 17)",
+        "radius": "6px",
+        "whiteSpace": "nowrap",
+        "top": 445,
+        "left": 933
+      },
+      {
+        "text": "资料",
+        "w": 50.3,
+        "h": 18.6,
+        "fs": "12px",
+        "lh": "16.8px",
+        "textBoxTrim": "trim-both",
+        "bg": "rgb(244, 240, 232)",
+        "radius": "999px",
+        "whiteSpace": "normal",
+        "top": 854,
+        "left": 335
+      },
+      {
+        "text": "专家",
+        "w": 50.3,
+        "h": 18.6,
+        "fs": "12px",
+        "lh": "16.8px",
+        "textBoxTrim": "trim-both",
+        "bg": "rgb(244, 240, 232)",
+        "radius": "999px",
+        "whiteSpace": "normal",
+        "top": 854,
+        "left": 389
+      },
+      {
+        "text": "技能",
+        "w": 50.3,
+        "h": 18.6,
+        "fs": "12px",
+        "lh": "16.8px",
+        "textBoxTrim": "trim-both",
+        "bg": "rgb(244, 240, 232)",
+        "radius": "999px",
+        "whiteSpace": "normal",
+        "top": 854,
+        "left": 444
+      },
+      {
+        "text": "",
+        "w": 32,
+        "h": 32,
+        "fs": "16px",
+        "lh": "24px",
+        "textBoxTrim": "trim-both",
+        "bg": "rgb(17, 17, 17)",
+        "radius": "10px",
+        "whiteSpace": "normal",
+        "top": 847,
+        "left": 1029
+      }
+    ]
+  },
+  "footerSymmetry": [
+    {
+      "pt": "8px",
+      "pb": "8px",
+      "parentPb": "0px",
+      "parentPt": "0px",
+      "text": "所有数值由后端确定性引擎直出，缺参项不参与汇总净利推导 生成完整利润表 补充头程"
+    },
+    {
+      "pt": "16px",
+      "pb": "0px",
+      "parentPb": "16px",
+      "parentPt": "16px",
+      "text": "参与者 · 2 明 明镜 主责 · 经营分析与利润核算 知 知量 供应链与采购核"
+    }
+  ],
+  "switches": [],
+  "pressedChips": [],
+  "drawerInfo": null,
+  "redlines": {
+    "opacityAbuse": 0,
+    "boxInBox": 0,
+    "solidPrimarySpanBadges": 3
+  },
+  "visibleText": "Sage\n新任务\n⌘N\n搜索\n⌘K\n工作\n工作流\n进行中\n6\n收件\n9\n成果\n资源\n专家\n知识中心\n扩展\n自动化\n工作区\n全部任务\n德国站便携吸奶器新品测算 · SYN0000101\n吸奶器主图合规审核\n李\n账号与设置\n本期已用 1,180 credits\n德国站便携吸奶器新品测算 · SYN0000101\n四大确定性核算器契约\n明\n知\n后端直出十进制 · 禁前端自算\n明\n明镜\n经营分析与利润核算\n协同：知量 · 15:42\n确定性业务核算回执\nSKU: SYN0000101 · 3 项已计算 · 1 项缺参弃权\nprecision: decimal-exact\n1. 毛利与保本 ROAS 核算\n已核算\ncalc.margin_roas · v2.4.0\n站点含税售价\n$39.90\nFBA 配送 + 佣金\n$11.41\n净毛利率\n28.42%\n保本 ROAS\n3.52\n2. 头程材积重与阶梯运费\n无法计算 · 缺少必填依据\ncalc.freight_volumetric · v1.8.2\n\n无法计算 · 缺少必填依据（不编造默认估算值）：缺少 外箱长/宽/高 (cm) 与 起运港渠道，已按契约熔断输出。\n\n实重 (kg)\n1.24\n材积重 (kg)\n-\n阶梯单价\n-\n单件头程运费\n-\n3. Listing 硬性合规尺寸阈值\n已核算\ncalc.listing_dimensions · v3.1.0\n单品包装尺寸\n28.4×19.2×8.6 cm\n分档判定\n标准大件\n最长边上限\n45.70 cm\n合规余量\n+17.30 cm\n4. 1688 阶梯采购报价\n已核算\ncalc.1688_tiered_quote · v2.0.1\n当前采购阶梯\n500–1,999 件\n含税出厂单价\n¥24.80\n下一阶梯 (≥2,000)\n¥22.40\n阶梯降幅\n-9.68%\n所有数值由后端确定性引擎直出，缺参项不参与汇总净利推导\n生成完整利润表\n补充头程必填依据\n资料\n专家\n技能\n主责：明镜 · 经营分析与利润核算\n核算进度\n3 / 4 已核算\n✓\n毛利与保本 ROAS\n明镜 · 已完成\n!\n头程材积重与运费\n缺少外箱尺寸与渠道\n✓\nListing 合规尺寸阈值\n明镜 · 已完成\n✓\n1688 阶梯采购报价\n知量 · 已完成\n参与者 · 2\n明\n明镜\n主责 · 经营分析与利润核算\n知\n知量\n供应链与采购核算",
+  "id": "node_3373369438450972353",
+  "title": "App端 · A08f 会话确定性业务核算卡（四大跨境核算器契约）",
+  "declaredViewport": {
+    "width": 1440,
+    "height": 1024
+  }
+}

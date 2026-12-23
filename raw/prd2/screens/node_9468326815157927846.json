@@ -1,0 +1,19 @@
+{
+  "id": "node_9468326815157927846",
+  "title": "网站端 · W06b/W40/W48 取消、失败重试与部分交付",
+  "width": 1440,
+  "height": 1024,
+  "deviceType": "DESKTOP",
+  "screenType": "DESIGN",
+  "sourceUri": "screens/web-run-cancelled-failed/index.html",
+  "canvasPosition": {
+    "x": 14400,
+    "y": 1444,
+    "width": 1440,
+    "height": 1024
+  },
+  "htmlCode": {
+    "mimeType": "text/html",
+    "name": "projects/11167952065278097692/files/node_9468326815157927846"
+  }
+}

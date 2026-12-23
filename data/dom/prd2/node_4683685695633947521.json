@@ -1,0 +1,107 @@
+{
+  "viewport": {
+    "vw": 800,
+    "vh": 900,
+    "scrollW": 800,
+    "scrollH": 900,
+    "rootH": 900
+  },
+  "tokens": {
+    "bodyBg": "rgb(251, 250, 247)",
+    "bodyColor": "rgb(17, 17, 17)",
+    "bodyFont": "Manrope, \"Noto Sans SC\", -apple-system, \"system-ui\", sans-serif",
+    "bodyFs": "16px",
+    "rootBg": "rgb(251, 250, 247)",
+    "h1Text": "德国站空气净化器市场洞察",
+    "h1Font": "Manrope, sans-serif",
+    "h1Fs": "16px",
+    "sidebarBg": "rgb(243, 240, 234)",
+    "sidebarW": 52,
+    "primaryBtnBg": null
+  },
+  "sidebar": {
+    "itemCount": 0,
+    "items": [],
+    "activeHighlights": [],
+    "leftBorderBars": 0,
+    "workflowHasRedDot": false,
+    "accountEntry": null
+  },
+  "zone0": {
+    "present": false,
+    "readyText": false,
+    "hasBell": false,
+    "topbarHeight": null
+  },
+  "buttons": {
+    "total": 2,
+    "wrappedButtons": 0,
+    "flattenedButtons": 2,
+    "sample": [
+      {
+        "text": "引用 1",
+        "w": 52.3,
+        "h": 18.6,
+        "fs": "12px",
+        "lh": "16.8px",
+        "textBoxTrim": "trim-both",
+        "bg": "rgb(244, 240, 232)",
+        "radius": "6px",
+        "whiteSpace": "normal",
+        "top": 76,
+        "left": 719
+      },
+      {
+        "text": "引用 3",
+        "w": 52.3,
+        "h": 18.6,
+        "fs": "12px",
+        "lh": "16.8px",
+        "textBoxTrim": "trim-both",
+        "bg": "rgb(244, 240, 232)",
+        "radius": "6px",
+        "whiteSpace": "normal",
+        "top": 295,
+        "left": 719
+      }
+    ]
+  },
+  "footerSymmetry": [
+    {
+      "pt": "4px",
+      "pb": "4px",
+      "parentPb": "0px",
+      "parentPt": "0px",
+      "text": "引用 9 · 视窗外 · 查看原文档"
+    },
+    {
+      "pt": "8px",
+      "pb": "0px",
+      "parentPb": "12px",
+      "parentPt": "12px",
+      "text": "来源 A · 行业简报 H14 退货率高出 H13 约 3.1%。 来源 B ·"
+    },
+    {
+      "pt": "8px",
+      "pb": "8px",
+      "parentPb": "12px",
+      "parentPt": "12px",
+      "text": "引用 1“Schlafmodus mit 22 dB kaum hörbar —"
+    }
+  ],
+  "switches": [],
+  "pressedChips": [],
+  "drawerInfo": null,
+  "redlines": {
+    "opacityAbuse": 0,
+    "boxInBox": 0,
+    "solidPrimarySpanBadges": 0
+  },
+  "visibleText": "李\n望 · 望野\n德国站空气净化器市场洞察\n800px · 证据隔离\n来源 3 份\n高置信 · 多渠道交叉印证\n引用 1\n夜间静音档位 (≤24 dB) 是核心决策点\n\nTop 10 竞品 1,420 条评论与评测均将睡眠模式噪音列为前 2 考量。\n\n⚠️ 经验推测\n引用 9 · 视窗外 · 查看原文档\n银色拉丝外观可能在慕尼黑溢价更高\n\n知识库中未检索到对应的区域销售对比数据。\n\n来源结论冲突 · 双栏对照\n引用 3\nHEPA H13 与 H14 滤网退货率结论冲突\n来源 A · 行业简报\nH14 退货率高出 H13 约 3.1%。\n来源 B · 店铺导出\nH14 退货率 (1.8%) 低于 H13 (2.4%)。\n已定位参考来源\n引用 1“Schlafmodus mit 22 dB kaum hörbar — 68% 五星评价提及夜间静音。”",
+  "id": "node_4683685695633947521",
+  "title": "App端 · 109 极窄窗口 800 市场洞察证据分级与来源高亮",
+  "declaredViewport": {
+    "width": 800,
+    "height": 900
+  }
+}

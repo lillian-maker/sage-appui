@@ -1,0 +1,128 @@
+{
+  "viewport": {
+    "vw": 1440,
+    "vh": 900,
+    "scrollW": 1440,
+    "scrollH": 900,
+    "rootH": 900
+  },
+  "tokens": {
+    "bodyBg": "rgb(251, 250, 247)",
+    "bodyColor": "rgb(17, 17, 17)",
+    "bodyFont": "Manrope, \"Noto Sans SC\", -apple-system, \"system-ui\", sans-serif",
+    "bodyFs": "16px",
+    "rootBg": "rgb(251, 250, 247)",
+    "h1Text": "用量与账单",
+    "h1Font": "Manrope, sans-serif",
+    "h1Fs": "20px",
+    "sidebarBg": "rgb(243, 240, 234)",
+    "sidebarW": 256,
+    "primaryBtnBg": "rgb(17, 17, 17)"
+  },
+  "sidebar": {
+    "itemCount": 0,
+    "items": [],
+    "activeHighlights": [],
+    "leftBorderBars": 0,
+    "workflowHasRedDot": false,
+    "accountEntry": null
+  },
+  "zone0": {
+    "present": false,
+    "readyText": false,
+    "hasBell": false,
+    "topbarHeight": null
+  },
+  "buttons": {
+    "total": 2,
+    "wrappedButtons": 0,
+    "flattenedButtons": 0,
+    "sample": [
+      {
+        "text": "取消",
+        "w": 60,
+        "h": 32,
+        "fs": "13px",
+        "lh": "20px",
+        "textBoxTrim": "trim-both",
+        "bg": "rgb(255, 255, 255)",
+        "radius": "6px",
+        "whiteSpace": "normal",
+        "top": 533,
+        "left": 757
+      },
+      {
+        "text": "确认切换账户",
+        "w": 110,
+        "h": 32,
+        "fs": "13px",
+        "lh": "20px",
+        "textBoxTrim": "trim-both",
+        "bg": "rgb(17, 17, 17)",
+        "radius": "6px",
+        "whiteSpace": "normal",
+        "top": 533,
+        "left": 825
+      }
+    ]
+  },
+  "footerSymmetry": [
+    {
+      "pt": "12px",
+      "pb": "4px",
+      "parentPb": "12px",
+      "parentPt": "12px",
+      "text": "李 账号与设置 本期已用 1,180 credits"
+    },
+    {
+      "pt": "0px",
+      "pb": "0px",
+      "parentPb": "16px",
+      "parentPt": "16px",
+      "text": ""
+    },
+    {
+      "pt": "0px",
+      "pb": "0px",
+      "parentPb": "16px",
+      "parentPt": "16px",
+      "text": ""
+    },
+    {
+      "pt": "12px",
+      "pb": "12px",
+      "parentPb": "24px",
+      "parentPt": "24px",
+      "text": "切换前 李琳 · 个人（Pro+ · 可用 4,820 credits） 切换后"
+    },
+    {
+      "pt": "4px",
+      "pb": "0px",
+      "parentPb": "12px",
+      "parentPt": "12px",
+      "text": "切换后 众妙之门 · 企业（Teams · 共享池可用 6,820 credit"
+    },
+    {
+      "pt": "12px",
+      "pb": "0px",
+      "parentPb": "24px",
+      "parentPt": "24px",
+      "text": "取消 确认切换账户"
+    }
+  ],
+  "switches": [],
+  "pressedChips": [],
+  "drawerInfo": null,
+  "redlines": {
+    "opacityAbuse": 0,
+    "boxInBox": 0,
+    "solidPrimarySpanBadges": 0
+  },
+  "visibleText": "Sage\n新任务\n⌘N\n搜索\n⌘K\n工作\n工作流\n进行中\n6\n收件\n9\n成果\n资源\n专家\n知识中心\n扩展\n自动化\n工作区\n全部任务\n德国站 Listing 批量发布与同步\n吸奶器主图合规审核\n李\n账号与设置\n本期已用 1,180 credits\n设置\n个人资料\n用量与账单\n外观与语言\n通知\n记忆\n快捷键\n模型\n工具目录\n安全\n企业管理\n帮助与诊断\n关于 Sage\n用量与账单\n\n账户信息、用量与账单；加购统一走 Sage 计费页\n\n4,820\n可用余额（credits · Pro+ 个人主力版 · 6,000 credits/月）\n加购 Credits\n确认切换默认计费账户？\n切换前\n李琳 · 个人（Pro+ · 可用 4,820 credits）\n切换后\n众妙之门 · 企业（Teams · 共享池可用 6,820 credits）\n\n仅对后续新发起的任务与工作流报价生效，已在运行中的任务继续沿用启动时锁定的原计费账户。\n\n取消\n确认切换账户",
+  "id": "node_15596539714661900507",
+  "title": "App端 · DS1-A4 切换计费账户确认弹窗",
+  "declaredViewport": {
+    "width": 1440,
+    "height": 900
+  }
+}

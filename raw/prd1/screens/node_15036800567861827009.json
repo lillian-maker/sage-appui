@@ -1,0 +1,19 @@
+{
+  "id": "node_15036800567861827009",
+  "title": "Sage 2.7 圆角会话画布与输入区",
+  "width": 1280,
+  "height": 900,
+  "deviceType": "DESKTOP",
+  "screenType": "DESIGN",
+  "sourceUri": "screens/sage-editorial-rounded-session/index.html",
+  "canvasPosition": {
+    "x": 0,
+    "y": 5341,
+    "width": 1280,
+    "height": 900
+  },
+  "htmlCode": {
+    "mimeType": "text/html",
+    "name": "projects/14193097608986504913/files/node_15036800567861827009"
+  }
+}

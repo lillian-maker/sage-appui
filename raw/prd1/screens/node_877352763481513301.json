@@ -1,0 +1,19 @@
+{
+  "id": "node_877352763481513301",
+  "title": "App端 · 81 设置 › 成员离职与资产交接",
+  "width": 1440,
+  "height": 900,
+  "deviceType": "DESKTOP",
+  "screenType": "DESIGN",
+  "sourceUri": "screens/app-settings-enterprise-offboarding/index.html",
+  "canvasPosition": {
+    "x": 10800,
+    "y": 45046,
+    "width": 1440,
+    "height": 900
+  },
+  "htmlCode": {
+    "mimeType": "text/html",
+    "name": "projects/14193097608986504913/files/node_877352763481513301"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "id": "node_17137084656745539887",
+  "title": "App端 · 83 四类通用异常态",
+  "width": 1440,
+  "height": 900,
+  "deviceType": "DESKTOP",
+  "screenType": "DESIGN",
+  "sourceUri": "screens/app-empty-error-states/index.html",
+  "canvasPosition": {
+    "x": 1794,
+    "y": 16363,
+    "width": 1440,
+    "height": 900
+  },
+  "htmlCode": {
+    "mimeType": "text/html",
+    "name": "projects/14193097608986504913/files/node_17137084656745539887"
+  }
+}

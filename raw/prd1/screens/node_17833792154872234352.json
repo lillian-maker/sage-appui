@@ -1,0 +1,19 @@
+{
+  "id": "node_17833792154872234352",
+  "title": "App端 · 68b 切换主题页（已切换为 时尚 · 编辑）",
+  "width": 1440,
+  "height": 900,
+  "deviceType": "DESKTOP",
+  "screenType": "DESIGN",
+  "sourceUri": "screens/app-settings-appearance-switched/index.html",
+  "canvasPosition": {
+    "x": 10818,
+    "y": 49564,
+    "width": 1440,
+    "height": 900
+  },
+  "htmlCode": {
+    "mimeType": "text/html",
+    "name": "projects/14193097608986504913/files/node_17833792154872234352"
+  }
+}

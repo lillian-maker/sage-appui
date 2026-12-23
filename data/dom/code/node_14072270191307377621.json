@@ -1,0 +1,148 @@
+{
+  "vw": 1440,
+  "vh": 900,
+  "scrollWidth": 1440,
+  "clientWidth": 1440,
+  "scrollHeight": 900,
+  "rootStyle": "fashion-editorial",
+  "rootMode": "light",
+  "rootScale": "standard",
+  "cssRadiusVar": "10px",
+  "canvasBg": "rgb(251, 250, 247)",
+  "sidebar": {
+    "width": 256,
+    "height": 900,
+    "activeRows": [
+      "新任务 ⌘N"
+    ],
+    "activeCount": 1,
+    "wfHasBadge": false,
+    "accountEntry": {
+      "tag": "BUTTON",
+      "type": null,
+      "ariaHaspopup": "dialog",
+      "text": "账 账号与设置 已登录",
+      "avatarText": "账",
+      "height": 44
+    },
+    "navLabels": [
+      "新任务",
+      "搜索",
+      "工作流",
+      "进行中",
+      "收件",
+      "成果",
+      "专家",
+      "知识中心",
+      "扩展",
+      "自动化",
+      "用量"
+    ]
+  },
+  "zone0": {
+    "hasToplineBar": false,
+    "toplineHeight": 0,
+    "toplineTop": null,
+    "statusText": "已就绪",
+    "statusInPageHeader": false,
+    "bellInPageHeader": false
+  },
+  "btnBuckets": {
+    "total": 32,
+    "h36": 6,
+    "h32": 12,
+    "h28": 7,
+    "flat": 1,
+    "other": 6,
+    "wrapped": 0
+  },
+  "flatSamples": [
+    {
+      "txt": "演示剧本 · m61-a10b-appealing",
+      "h": 19,
+      "w": 247,
+      "cls": "session-title-edit"
+    }
+  ],
+  "hExamples": [
+    {
+      "txt": "演示剧本 · m61-a10b-appeal",
+      "h": 19,
+      "cls": "session-title-edit"
+    },
+    {
+      "txt": "对话",
+      "h": 26,
+      "cls": "sage-session-mode-tab"
+    },
+    {
+      "txt": "编排",
+      "h": 26,
+      "cls": "sage-session-mode-tab"
+    },
+    {
+      "txt": "侧面板",
+      "h": 32,
+      "cls": "text-button side-panel-toggle"
+    },
+    {
+      "txt": "已就绪",
+      "h": 26,
+      "cls": "shell-status"
+    },
+    {
+      "txt": "通知中心",
+      "h": 28,
+      "cls": "icon-button"
+    },
+    {
+      "txt": "编辑",
+      "h": 40,
+      "cls": "text-button"
+    },
+    {
+      "txt": "复制",
+      "h": 28,
+      "cls": "icon-button"
+    }
+  ],
+  "wrappedSamples": [],
+  "dimDisabled": [],
+  "dimVisible": [],
+  "footerChecks": [
+    {
+      "pt": 10,
+      "pb": 10,
+      "parentPb": 12,
+      "symmetric": false,
+      "cls": "delivery-appeal-status"
+    },
+    {
+      "pt": 8,
+      "pb": 0,
+      "parentPb": 12,
+      "symmetric": false,
+      "cls": "delivery-next-steps"
+    },
+    {
+      "pt": 8,
+      "pb": 0,
+      "parentPb": 12,
+      "symmetric": false,
+      "cls": "composer-bindings"
+    }
+  ],
+  "switches": [],
+  "drawer": null,
+  "modal": null,
+  "settingsNav": null,
+  "code": "A10b",
+  "screenId": "node_14072270191307377621",
+  "label": "会话 · 申诉中",
+  "readyOk": true,
+  "consoleErrors": [],
+  "pageErrors": [],
+  "ghosts": [],
+  "banned": [],
+  "visibleTextLen": 950
+}

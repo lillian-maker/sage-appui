@@ -1,0 +1,19 @@
+{
+  "id": "node_3373369438450972353",
+  "title": "App端 · A08f 会话确定性业务核算卡（四大跨境核算器契约）",
+  "width": 1440,
+  "height": 1024,
+  "deviceType": "DESKTOP",
+  "screenType": "DESIGN",
+  "sourceUri": "screens/app-session-deterministic-calculators/index.html",
+  "canvasPosition": {
+    "x": 3600,
+    "y": 20453,
+    "width": 1440,
+    "height": 1024
+  },
+  "htmlCode": {
+    "mimeType": "text/html",
+    "name": "projects/11167952065278097692/files/node_3373369438450972353"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "id": "node_17557154370774274712",
+  "title": "App端 · 48b 收件渠道配置抽屉（飞书/企微/文件通道）",
+  "width": 1440,
+  "height": 900,
+  "deviceType": "DESKTOP",
+  "screenType": "DESIGN",
+  "sourceUri": "screens/app-inbox-channels-drawer/index.html",
+  "canvasPosition": {
+    "x": 5400,
+    "y": 37884,
+    "width": 1440,
+    "height": 900
+  },
+  "htmlCode": {
+    "mimeType": "text/html",
+    "name": "projects/14193097608986504913/files/node_17557154370774274712"
+  }
+}

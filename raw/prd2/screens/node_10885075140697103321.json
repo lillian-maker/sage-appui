@@ -1,0 +1,19 @@
+{
+  "id": "node_10885075140697103321",
+  "title": "App端 · 21 多专家编排视图",
+  "width": 1440,
+  "height": 900,
+  "deviceType": "DESKTOP",
+  "screenType": "DESIGN",
+  "sourceUri": "screens/app-orchestration/index.html",
+  "canvasPosition": {
+    "x": 5400,
+    "y": 6180,
+    "width": 1440,
+    "height": 900
+  },
+  "htmlCode": {
+    "mimeType": "text/html",
+    "name": "projects/11167952065278097692/files/node_10885075140697103321"
+  }
+}

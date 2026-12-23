@@ -1,0 +1,476 @@
+{
+  "viewport": {
+    "vw": 1440,
+    "vh": 900,
+    "scrollW": 1440,
+    "scrollH": 900,
+    "rootH": 900
+  },
+  "tokens": {
+    "bodyBg": "rgb(251, 250, 247)",
+    "bodyColor": "rgb(17, 17, 17)",
+    "bodyFont": "Manrope, \"Noto Sans SC\", -apple-system, \"system-ui\", sans-serif",
+    "bodyFs": "16px",
+    "rootBg": "rgb(251, 250, 247)",
+    "h1Text": "X1 德语 Listing 上架前审核",
+    "h1Font": "Manrope, sans-serif",
+    "h1Fs": "16px",
+    "sidebarBg": "rgb(243, 240, 234)",
+    "sidebarW": 256,
+    "primaryBtnBg": "rgb(17, 17, 17)"
+  },
+  "sidebar": {
+    "itemCount": 13,
+    "items": [
+      {
+        "text": "新任务 ⌘N",
+        "h": 27,
+        "bg": "rgba(0, 0, 0, 0)",
+        "cls": "flex items-center justify-between px-md py-xs rounded-control text-muted hover:bg-overlay font-body text-body-sm"
+      },
+      {
+        "text": "搜索 ⌘K",
+        "h": 27,
+        "bg": "rgba(0, 0, 0, 0)",
+        "cls": "flex items-center justify-between px-md py-xs rounded-control text-muted hover:bg-overlay font-body text-body-sm"
+      },
+      {
+        "text": "工作流",
+        "h": 27,
+        "bg": "rgba(0, 0, 0, 0)",
+        "cls": "flex items-center gap-sm px-md py-xs rounded-control text-muted hover:bg-overlay font-body text-body-sm"
+      },
+      {
+        "text": "进行中 6",
+        "h": 27,
+        "bg": "rgba(0, 0, 0, 0)",
+        "cls": "flex items-center justify-between px-md py-xs rounded-control text-muted hover:bg-overlay font-body text-body-sm"
+      },
+      {
+        "text": "收件 9",
+        "h": 27,
+        "bg": "rgba(0, 0, 0, 0)",
+        "cls": "flex items-center justify-between px-md py-xs rounded-control text-muted hover:bg-overlay font-body text-body-sm"
+      },
+      {
+        "text": "成果",
+        "h": 27,
+        "bg": "rgba(0, 0, 0, 0)",
+        "cls": "flex items-center gap-sm px-md py-xs rounded-control text-muted hover:bg-overlay font-body text-body-sm"
+      },
+      {
+        "text": "专家",
+        "h": 27,
+        "bg": "rgba(0, 0, 0, 0)",
+        "cls": "flex items-center gap-sm px-md py-xs rounded-control text-muted hover:bg-overlay font-body text-body-sm"
+      },
+      {
+        "text": "知识中心",
+        "h": 27,
+        "bg": "rgba(0, 0, 0, 0)",
+        "cls": "flex items-center gap-sm px-md py-xs rounded-control text-muted hover:bg-overlay font-body text-body-sm"
+      },
+      {
+        "text": "扩展",
+        "h": 27,
+        "bg": "rgba(0, 0, 0, 0)",
+        "cls": "flex items-center gap-sm px-md py-xs rounded-control text-muted hover:bg-overlay font-body text-body-sm"
+      },
+      {
+        "text": "自动化",
+        "h": 27,
+        "bg": "rgba(0, 0, 0, 0)",
+        "cls": "flex items-center gap-sm px-md py-xs rounded-control text-muted hover:bg-overlay font-body text-body-sm"
+      },
+      {
+        "text": "全部任务",
+        "h": 25,
+        "bg": "rgb(236, 232, 224)",
+        "cls": "px-md py-xs rounded-control bg-overlay text-ink font-caption text-caption-sm truncate"
+      },
+      {
+        "text": "X1 德语 Listing 上架前审核",
+        "h": 25,
+        "bg": "rgb(236, 232, 224)",
+        "cls": "px-md py-xs rounded-control bg-overlay text-ink font-caption text-caption-sm truncate"
+      },
+      {
+        "text": "德国站竞品格局调研",
+        "h": 25,
+        "bg": "rgba(0, 0, 0, 0)",
+        "cls": "px-md py-xs rounded-control text-muted hover:bg-overlay font-caption text-caption-sm truncate"
+      }
+    ],
+    "activeHighlights": [
+      {
+        "text": "搜索 ⌘K",
+        "bg": "rgba(0, 0, 0, 0)",
+        "cls": "flex items-center justify-between px-md py-xs rounded-control text-muted hover:bg-overlay font-body text-body-sm"
+      },
+      {
+        "text": "工作流",
+        "bg": "rgba(0, 0, 0, 0)",
+        "cls": "flex items-center gap-sm px-md py-xs rounded-control text-muted hover:bg-overlay font-body text-body-sm"
+      },
+      {
+        "text": "进行中 6",
+        "bg": "rgba(0, 0, 0, 0)",
+        "cls": "flex items-center justify-between px-md py-xs rounded-control text-muted hover:bg-overlay font-body text-body-sm"
+      },
+      {
+        "text": "收件 9",
+        "bg": "rgba(0, 0, 0, 0)",
+        "cls": "flex items-center justify-between px-md py-xs rounded-control text-muted hover:bg-overlay font-body text-body-sm"
+      },
+      {
+        "text": "成果",
+        "bg": "rgba(0, 0, 0, 0)",
+        "cls": "flex items-center gap-sm px-md py-xs rounded-control text-muted hover:bg-overlay font-body text-body-sm"
+      },
+      {
+        "text": "专家",
+        "bg": "rgba(0, 0, 0, 0)",
+        "cls": "flex items-center gap-sm px-md py-xs rounded-control text-muted hover:bg-overlay font-body text-body-sm"
+      },
+      {
+        "text": "知识中心",
+        "bg": "rgba(0, 0, 0, 0)",
+        "cls": "flex items-center gap-sm px-md py-xs rounded-control text-muted hover:bg-overlay font-body text-body-sm"
+      },
+      {
+        "text": "扩展",
+        "bg": "rgba(0, 0, 0, 0)",
+        "cls": "flex items-center gap-sm px-md py-xs rounded-control text-muted hover:bg-overlay font-body text-body-sm"
+      },
+      {
+        "text": "自动化",
+        "bg": "rgba(0, 0, 0, 0)",
+        "cls": "flex items-center gap-sm px-md py-xs rounded-control text-muted hover:bg-overlay font-body text-body-sm"
+      },
+      {
+        "text": "全部任务",
+        "bg": "rgb(236, 232, 224)",
+        "cls": "px-md py-xs rounded-control bg-overlay text-ink font-caption text-caption-sm truncate"
+      },
+      {
+        "text": "X1 德语 Listing 上架前审核",
+        "bg": "rgb(236, 232, 224)",
+        "cls": "px-md py-xs rounded-control bg-overlay text-ink font-caption text-caption-sm truncate"
+      },
+      {
+        "text": "德国站竞品格局调研",
+        "bg": "rgba(0, 0, 0, 0)",
+        "cls": "px-md py-xs rounded-control text-muted hover:bg-overlay font-caption text-caption-sm truncate"
+      }
+    ],
+    "leftBorderBars": 0,
+    "workflowHasRedDot": false,
+    "accountEntry": null
+  },
+  "zone0": {
+    "present": false,
+    "readyText": false,
+    "hasBell": false,
+    "topbarHeight": null
+  },
+  "buttons": {
+    "total": 18,
+    "wrappedButtons": 0,
+    "flattenedButtons": 17,
+    "sample": [
+      {
+        "text": "编排",
+        "w": 50.3,
+        "h": 18.6,
+        "fs": "12px",
+        "lh": "16.8px",
+        "textBoxTrim": "trim-both",
+        "bg": "rgb(255, 255, 255)",
+        "radius": "6px",
+        "whiteSpace": "normal",
+        "top": 11,
+        "left": 1306
+      },
+      {
+        "text": "+ 邀请",
+        "w": 59.8,
+        "h": 18.6,
+        "fs": "12px",
+        "lh": "16.8px",
+        "textBoxTrim": "trim-both",
+        "bg": "rgb(255, 255, 255)",
+        "radius": "6px",
+        "whiteSpace": "normal",
+        "top": 11,
+        "left": 1364
+      },
+      {
+        "text": "模拟部分通过态",
+        "w": 102.8,
+        "h": 18.6,
+        "fs": "12px",
+        "lh": "16.8px",
+        "textBoxTrim": "trim-both",
+        "bg": "rgb(255, 255, 255)",
+        "radius": "6px",
+        "whiteSpace": "normal",
+        "top": 233,
+        "left": 811
+      },
+      {
+        "text": "导出报告",
+        "w": 66.5,
+        "h": 18.6,
+        "fs": "12px",
+        "lh": "16.8px",
+        "textBoxTrim": "trim-both",
+        "bg": "rgb(255, 255, 255)",
+        "radius": "6px",
+        "whiteSpace": "normal",
+        "top": 233,
+        "left": 918
+      },
+      {
+        "text": "采用全部",
+        "w": 72.5,
+        "h": 16.6,
+        "fs": "12px",
+        "lh": "16.8px",
+        "textBoxTrim": "trim-both",
+        "bg": "rgb(17, 17, 17)",
+        "radius": "6px",
+        "whiteSpace": "normal",
+        "top": 234,
+        "left": 989
+      },
+      {
+        "text": "全部 3",
+        "w": 58.3,
+        "h": 16.6,
+        "fs": "12px",
+        "lh": "16.8px",
+        "textBoxTrim": "trim-both",
+        "bg": "rgb(17, 17, 17)",
+        "radius": "999px",
+        "whiteSpace": "normal",
+        "top": 343,
+        "left": 375
+      },
+      {
+        "text": "平台政策 1",
+        "w": 82.6,
+        "h": 16.6,
+        "fs": "12px",
+        "lh": "16.8px",
+        "textBoxTrim": "trim-both",
+        "bg": "rgb(244, 240, 232)",
+        "radius": "999px",
+        "whiteSpace": "normal",
+        "top": 343,
+        "left": 437
+      },
+      {
+        "text": "目标市场法规 1",
+        "w": 106.8,
+        "h": 16.6,
+        "fs": "12px",
+        "lh": "16.8px",
+        "textBoxTrim": "trim-both",
+        "bg": "rgb(244, 240, 232)",
+        "radius": "999px",
+        "whiteSpace": "normal",
+        "top": 343,
+        "left": 524
+      },
+      {
+        "text": "品牌规范 1",
+        "w": 82.6,
+        "h": 16.6,
+        "fs": "12px",
+        "lh": "16.8px",
+        "textBoxTrim": "trim-both",
+        "bg": "rgb(244, 240, 232)",
+        "radius": "999px",
+        "whiteSpace": "normal",
+        "top": 343,
+        "left": 635
+      },
+      {
+        "text": "事实与数据 0",
+        "w": 94.7,
+        "h": 16.6,
+        "fs": "12px",
+        "lh": "16.8px",
+        "textBoxTrim": "trim-both",
+        "bg": "rgb(244, 240, 232)",
+        "radius": "999px",
+        "whiteSpace": "normal",
+        "top": 343,
+        "left": 721
+      },
+      {
+        "text": "提交定位替换",
+        "w": 96.7,
+        "h": 16.6,
+        "fs": "12px",
+        "lh": "16.8px",
+        "textBoxTrim": "trim-both",
+        "bg": "rgb(17, 17, 17)",
+        "radius": "6px",
+        "whiteSpace": "normal",
+        "top": 502,
+        "left": 375
+      },
+      {
+        "text": "复制",
+        "w": 50.3,
+        "h": 18.6,
+        "fs": "12px",
+        "lh": "16.8px",
+        "textBoxTrim": "trim-both",
+        "bg": "rgb(255, 255, 255)",
+        "radius": "6px",
+        "whiteSpace": "normal",
+        "top": 501,
+        "left": 476
+      },
+      {
+        "text": "忽略",
+        "w": 48.3,
+        "h": 16.6,
+        "fs": "12px",
+        "lh": "16.8px",
+        "textBoxTrim": "trim-both",
+        "bg": "rgba(0, 0, 0, 0)",
+        "radius": "6px",
+        "whiteSpace": "normal",
+        "top": 502,
+        "left": 530
+      },
+      {
+        "text": "提交定位替换",
+        "w": 96.7,
+        "h": 16.6,
+        "fs": "12px",
+        "lh": "16.8px",
+        "textBoxTrim": "trim-both",
+        "bg": "rgb(17, 17, 17)",
+        "radius": "6px",
+        "whiteSpace": "normal",
+        "top": 685,
+        "left": 375
+      },
+      {
+        "text": "复制",
+        "w": 50.3,
+        "h": 18.6,
+        "fs": "12px",
+        "lh": "16.8px",
+        "textBoxTrim": "trim-both",
+        "bg": "rgb(255, 255, 255)",
+        "radius": "6px",
+        "whiteSpace": "normal",
+        "top": 684,
+        "left": 476
+      },
+      {
+        "text": "忽略",
+        "w": 48.3,
+        "h": 16.6,
+        "fs": "12px",
+        "lh": "16.8px",
+        "textBoxTrim": "trim-both",
+        "bg": "rgba(0, 0, 0, 0)",
+        "radius": "6px",
+        "whiteSpace": "normal",
+        "top": 685,
+        "left": 530
+      },
+      {
+        "text": "查看对比",
+        "w": 74.5,
+        "h": 18.6,
+        "fs": "12px",
+        "lh": "16.8px",
+        "textBoxTrim": "trim-both",
+        "bg": "rgb(255, 255, 255)",
+        "radius": "6px",
+        "whiteSpace": "normal",
+        "top": 736,
+        "left": 987
+      },
+      {
+        "text": "↑",
+        "w": 28,
+        "h": 28,
+        "fs": "13px",
+        "lh": "18.85px",
+        "textBoxTrim": "trim-both",
+        "bg": "rgb(17, 17, 17)",
+        "radius": "999px",
+        "whiteSpace": "normal",
+        "top": 847,
+        "left": 1037
+      }
+    ]
+  },
+  "footerSymmetry": [
+    {
+      "pt": "12px",
+      "pb": "0px",
+      "parentPb": "12px",
+      "parentPt": "12px",
+      "text": "李 账号与设置 本期已用 1,180 credits"
+    },
+    {
+      "pt": "0px",
+      "pb": "0px",
+      "parentPb": "16px",
+      "parentPt": "16px",
+      "text": "- L14 Luftreiniger X1 - tötet 99,9 % all"
+    },
+    {
+      "pt": "0px",
+      "pb": "0px",
+      "parentPb": "16px",
+      "parentPt": "16px",
+      "text": "- L42 Du wirst die frische Luft lieben.."
+    },
+    {
+      "pt": "12px",
+      "pb": "12px",
+      "parentPb": "12px",
+      "parentPt": "4px",
+      "text": "回复律衡，或补充要求… 资料 专家 技能 ↑"
+    },
+    {
+      "pt": "8px",
+      "pb": "0px",
+      "parentPb": "12px",
+      "parentPt": "12px",
+      "text": "资料 专家 技能 ↑"
+    },
+    {
+      "pt": "12px",
+      "pb": "0px",
+      "parentPb": "16px",
+      "parentPt": "16px",
+      "text": "参与者 · 4 律 律衡 · 合规与风险控制 立 立言 · Amazon 政策文"
+    }
+  ],
+  "switches": [],
+  "pressedChips": [],
+  "drawerInfo": null,
+  "redlines": {
+    "opacityAbuse": 0,
+    "boxInBox": 0,
+    "solidPrimarySpanBadges": 1
+  },
+  "visibleText": "Sage\n新任务\n⌘N\n搜索\n⌘K\n工作\n工作流\n进行中\n6\n收件\n9\n成果\n资源\n专家\n知识中心\n扩展\n自动化\n工作区\n全部任务\nX1 德语 Listing 上架前审核\n德国站竞品格局调研\n李\n账号与设置\n本期已用 1,180 credits\nX1 德语 Listing 上架前审核\n德国市场进入\n待你确认\n编排\n+ 邀请\n李\n李琳 · 今天 14:05\n上架前帮我审核这份德语 Listing 和主图，看看有没有违反 Amazon.de 政策和德国法规的地方。\nX1 Listing DE v2.docx\nX1 主图.png\n律\n律衡\n主责\n合规与认证 · 14:11\n已由律衡、立言、译境、绘影四位专家并行审核，呈交汇总。结论：需要修改 3 处后再上架。\n内容审核结果\nX1 Listing DE v2 · 主图 · Amazon.de\n发现 3 处风险\n·\n部分覆盖 4/5 维度\n·\n状态待核定\n·\n基线版本 v1\n模拟部分通过态\n导出报告\n采用全部\n覆盖率提示：德国本土文化语境 本期未完成校验；仅当覆盖率为完整且无已知风险时，才展示绿色“审核通过”。\n等待新版本保存确认\n全部 3\n平台政策 1\n目标市场法规 1\n品牌规范 1\n事实与数据 0\n健康功效宣称超出允许范围\n商品标题 · 第 14 行\n·\n平台政策\n- L14\nLuftreiniger X1 - tötet 99,9 % aller Viren...\n+ L14\nLuftreiniger X1 - filtert bis zu 99,9 % der Partikel ab 0,3 µm (经第三方检测)\n依据：德国《反不正当竞争法》(UWG §5) · Amazon 除菌产品政策 · 医疗宣称\n提交定位替换\n复制\n忽略\n品牌规范：对外内容应使用正式称谓 \"Sie\"\n五点描述第 2 条 · 第 42 行\n·\n品牌规范\n- L42\nDu wirst die frische Luft lieben...\n+ L42\nSie werden die frische Luft lieben...\n依据：工作区「德国市场进入」规则第 3 条\n提交定位替换\n复制\n忽略\n主图右上角含促销文字\n主图 1 · 第 1 版\n图片 · 已生成修改版\n查看对比\n回复律衡，或补充要求…\n资料\n专家\n技能\n↑\n进度\n成果 2\n资料 3\n✓\n拆分审核对象与维度\n律衡 · 1 分钟\n✓\n平台政策审核\n立言 · 2 分钟\n✓\n法规与品牌规范审核\n律衡 · 译境 · 4 分钟\n•\n汇总结果待你拍板\n3 处待确认\n参与者 · 4\n律\n律衡 · 合规与风险控制\n立\n立言 · Amazon 政策文案\n译\n译境 · 德语本地化\n绘\n绘影 · 主图视觉规范",
+  "id": "node_14225144782582659285",
+  "title": "App端 · 23 内容审核结果卡",
+  "declaredViewport": {
+    "width": 1440,
+    "height": 900
+  }
+}

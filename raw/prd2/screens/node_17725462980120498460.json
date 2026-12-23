@@ -1,0 +1,19 @@
+{
+  "id": "node_17725462980120498460",
+  "title": "网站端 · W08 申诉弹窗",
+  "width": 1440,
+  "height": 1024,
+  "deviceType": "DESKTOP",
+  "screenType": "DESIGN",
+  "sourceUri": "screens/web-appeal-modal/index.html",
+  "canvasPosition": {
+    "x": 14400,
+    "y": 2628,
+    "width": 1440,
+    "height": 1024
+  },
+  "htmlCode": {
+    "mimeType": "text/html",
+    "name": "projects/11167952065278097692/files/node_17725462980120498460"
+  }
+}

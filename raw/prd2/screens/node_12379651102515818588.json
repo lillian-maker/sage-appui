@@ -1,0 +1,19 @@
+{
+  "id": "node_12379651102515818588",
+  "title": "App端 · 32 新建专家向导",
+  "width": 1440,
+  "height": 900,
+  "deviceType": "DESKTOP",
+  "screenType": "DESIGN",
+  "sourceUri": "screens/app-create-expert/index.html",
+  "canvasPosition": {
+    "x": 7200,
+    "y": 2628,
+    "width": 1440,
+    "height": 900
+  },
+  "htmlCode": {
+    "mimeType": "text/html",
+    "name": "projects/11167952065278097692/files/node_12379651102515818588"
+  }
+}

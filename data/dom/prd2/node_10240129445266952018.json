@@ -1,0 +1,403 @@
+{
+  "viewport": {
+    "vw": 1440,
+    "vh": 1024,
+    "scrollW": 1440,
+    "scrollH": 1024,
+    "rootH": 900
+  },
+  "tokens": {
+    "bodyBg": "rgb(251, 250, 247)",
+    "bodyColor": "rgb(17, 17, 17)",
+    "bodyFont": "Manrope, \"Noto Sans SC\", -apple-system, \"system-ui\", sans-serif",
+    "bodyFs": "16px",
+    "rootBg": "rgb(251, 250, 247)",
+    "h1Text": "收件",
+    "h1Font": "Manrope, sans-serif",
+    "h1Fs": "28px",
+    "sidebarBg": "rgb(243, 240, 234)",
+    "sidebarW": 256,
+    "primaryBtnBg": "rgb(17, 17, 17)"
+  },
+  "sidebar": {
+    "itemCount": 13,
+    "items": [
+      {
+        "text": "新任务 ⌘N",
+        "h": 27,
+        "bg": "rgba(0, 0, 0, 0)",
+        "cls": "flex items-center justify-between px-md py-xs rounded-control text-muted hover:bg-overlay font-body text-body-sm"
+      },
+      {
+        "text": "搜索 ⌘K",
+        "h": 27,
+        "bg": "rgba(0, 0, 0, 0)",
+        "cls": "flex items-center justify-between px-md py-xs rounded-control text-muted hover:bg-overlay font-body text-body-sm"
+      },
+      {
+        "text": "工作流",
+        "h": 27,
+        "bg": "rgba(0, 0, 0, 0)",
+        "cls": "flex items-center gap-sm px-md py-xs rounded-control text-muted hover:bg-overlay font-body text-body-sm"
+      },
+      {
+        "text": "进行中 6",
+        "h": 27,
+        "bg": "rgba(0, 0, 0, 0)",
+        "cls": "flex items-center justify-between px-md py-xs rounded-control text-muted hover:bg-overlay font-body text-body-sm"
+      },
+      {
+        "text": "收件 9",
+        "h": 27,
+        "bg": "rgb(236, 232, 224)",
+        "cls": "flex items-center justify-between px-md py-xs rounded-control bg-overlay text-ink font-body text-body-sm"
+      },
+      {
+        "text": "成果",
+        "h": 27,
+        "bg": "rgba(0, 0, 0, 0)",
+        "cls": "flex items-center gap-sm px-md py-xs rounded-control text-muted hover:bg-overlay font-body text-body-sm"
+      },
+      {
+        "text": "专家",
+        "h": 27,
+        "bg": "rgba(0, 0, 0, 0)",
+        "cls": "flex items-center gap-sm px-md py-xs rounded-control text-muted hover:bg-overlay font-body text-body-sm"
+      },
+      {
+        "text": "知识中心",
+        "h": 27,
+        "bg": "rgba(0, 0, 0, 0)",
+        "cls": "flex items-center gap-sm px-md py-xs rounded-control text-muted hover:bg-overlay font-body text-body-sm"
+      },
+      {
+        "text": "扩展",
+        "h": 27,
+        "bg": "rgba(0, 0, 0, 0)",
+        "cls": "flex items-center gap-sm px-md py-xs rounded-control text-muted hover:bg-overlay font-body text-body-sm"
+      },
+      {
+        "text": "自动化",
+        "h": 27,
+        "bg": "rgba(0, 0, 0, 0)",
+        "cls": "flex items-center gap-sm px-md py-xs rounded-control text-muted hover:bg-overlay font-body text-body-sm"
+      },
+      {
+        "text": "全部任务",
+        "h": 25,
+        "bg": "rgba(0, 0, 0, 0)",
+        "cls": "px-md py-xs rounded-control text-muted hover:bg-overlay font-caption text-caption-sm truncate"
+      },
+      {
+        "text": "德国站 Listing 批量发布与同步",
+        "h": 25,
+        "bg": "rgba(0, 0, 0, 0)",
+        "cls": "px-md py-xs rounded-control text-muted hover:bg-overlay font-caption text-caption-sm truncate"
+      },
+      {
+        "text": "吸奶器主图合规审核",
+        "h": 25,
+        "bg": "rgba(0, 0, 0, 0)",
+        "cls": "px-md py-xs rounded-control text-muted hover:bg-overlay font-caption text-caption-sm truncate"
+      }
+    ],
+    "activeHighlights": [
+      {
+        "text": "搜索 ⌘K",
+        "bg": "rgba(0, 0, 0, 0)",
+        "cls": "flex items-center justify-between px-md py-xs rounded-control text-muted hover:bg-overlay font-body text-body-sm"
+      },
+      {
+        "text": "工作流",
+        "bg": "rgba(0, 0, 0, 0)",
+        "cls": "flex items-center gap-sm px-md py-xs rounded-control text-muted hover:bg-overlay font-body text-body-sm"
+      },
+      {
+        "text": "进行中 6",
+        "bg": "rgba(0, 0, 0, 0)",
+        "cls": "flex items-center justify-between px-md py-xs rounded-control text-muted hover:bg-overlay font-body text-body-sm"
+      },
+      {
+        "text": "收件 9",
+        "bg": "rgb(236, 232, 224)",
+        "cls": "flex items-center justify-between px-md py-xs rounded-control bg-overlay text-ink font-body text-body-sm"
+      },
+      {
+        "text": "成果",
+        "bg": "rgba(0, 0, 0, 0)",
+        "cls": "flex items-center gap-sm px-md py-xs rounded-control text-muted hover:bg-overlay font-body text-body-sm"
+      },
+      {
+        "text": "专家",
+        "bg": "rgba(0, 0, 0, 0)",
+        "cls": "flex items-center gap-sm px-md py-xs rounded-control text-muted hover:bg-overlay font-body text-body-sm"
+      },
+      {
+        "text": "知识中心",
+        "bg": "rgba(0, 0, 0, 0)",
+        "cls": "flex items-center gap-sm px-md py-xs rounded-control text-muted hover:bg-overlay font-body text-body-sm"
+      },
+      {
+        "text": "扩展",
+        "bg": "rgba(0, 0, 0, 0)",
+        "cls": "flex items-center gap-sm px-md py-xs rounded-control text-muted hover:bg-overlay font-body text-body-sm"
+      },
+      {
+        "text": "自动化",
+        "bg": "rgba(0, 0, 0, 0)",
+        "cls": "flex items-center gap-sm px-md py-xs rounded-control text-muted hover:bg-overlay font-body text-body-sm"
+      },
+      {
+        "text": "全部任务",
+        "bg": "rgba(0, 0, 0, 0)",
+        "cls": "px-md py-xs rounded-control text-muted hover:bg-overlay font-caption text-caption-sm truncate"
+      },
+      {
+        "text": "德国站 Listing 批量发布与同步",
+        "bg": "rgba(0, 0, 0, 0)",
+        "cls": "px-md py-xs rounded-control text-muted hover:bg-overlay font-caption text-caption-sm truncate"
+      },
+      {
+        "text": "吸奶器主图合规审核",
+        "bg": "rgba(0, 0, 0, 0)",
+        "cls": "px-md py-xs rounded-control text-muted hover:bg-overlay font-caption text-caption-sm truncate"
+      }
+    ],
+    "leftBorderBars": 0,
+    "workflowHasRedDot": false,
+    "accountEntry": null
+  },
+  "zone0": {
+    "present": true,
+    "readyText": true,
+    "hasBell": true,
+    "topbarHeight": 129
+  },
+  "buttons": {
+    "total": 14,
+    "wrappedButtons": 4,
+    "flattenedButtons": 4,
+    "sample": [
+      {
+        "text": "渠道配置（飞书 / 企微消息回调）",
+        "w": 218.4,
+        "h": 19.4,
+        "fs": "13px",
+        "lh": "18.85px",
+        "textBoxTrim": "trim-both",
+        "bg": "rgb(255, 255, 255)",
+        "radius": "6px",
+        "whiteSpace": "nowrap",
+        "top": 30,
+        "left": 1077
+      },
+      {
+        "text": "已就绪",
+        "w": 64.4,
+        "h": 26.8,
+        "fs": "12px",
+        "lh": "16.8px",
+        "textBoxTrim": "trim-both",
+        "bg": "rgb(255, 255, 255)",
+        "radius": "999px",
+        "whiteSpace": "nowrap",
+        "top": 27,
+        "left": 1304
+      },
+      {
+        "text": "",
+        "w": 32,
+        "h": 32,
+        "fs": "16px",
+        "lh": "24px",
+        "textBoxTrim": "trim-both",
+        "bg": "rgb(255, 255, 255)",
+        "radius": "6px",
+        "whiteSpace": "normal",
+        "top": 24,
+        "left": 1376
+      },
+      {
+        "text": "全部 9",
+        "w": 45,
+        "h": 30.8,
+        "fs": "13px",
+        "lh": "18.85px",
+        "textBoxTrim": "trim-both",
+        "bg": "rgba(0, 0, 0, 0)",
+        "radius": "0px",
+        "whiteSpace": "normal",
+        "top": 95,
+        "left": 288
+      },
+      {
+        "text": "需要我决定 4",
+        "w": 84,
+        "h": 32.8,
+        "fs": "13px",
+        "lh": "18.85px",
+        "textBoxTrim": "trim-both",
+        "bg": "rgba(0, 0, 0, 0)",
+        "radius": "0px",
+        "whiteSpace": "normal",
+        "top": 94,
+        "left": 357
+      },
+      {
+        "text": "@ 与指派 3",
+        "w": 72.5,
+        "h": 30.8,
+        "fs": "13px",
+        "lh": "18.85px",
+        "textBoxTrim": "trim-both",
+        "bg": "rgba(0, 0, 0, 0)",
+        "radius": "0px",
+        "whiteSpace": "normal",
+        "top": 95,
+        "left": 465
+      },
+      {
+        "text": "外部消息 5",
+        "w": 71,
+        "h": 30.8,
+        "fs": "13px",
+        "lh": "18.85px",
+        "textBoxTrim": "trim-both",
+        "bg": "rgba(0, 0, 0, 0)",
+        "radius": "0px",
+        "whiteSpace": "normal",
+        "top": 95,
+        "left": 562
+      },
+      {
+        "text": "待你审批 10 分钟前 使用 Jungle Scout 读取竞品",
+        "w": 419,
+        "h": 85.6,
+        "fs": "16px",
+        "lh": "24px",
+        "textBoxTrim": "trim-both",
+        "bg": "rgb(236, 232, 224)",
+        "radius": "0px",
+        "whiteSpace": "normal",
+        "top": 129,
+        "left": 256
+      },
+      {
+        "text": "待你补充 1 小时前 需要确认目标价格带 Amazon.de 关",
+        "w": 419,
+        "h": 85.4,
+        "fs": "16px",
+        "lh": "24px",
+        "textBoxTrim": "trim-both",
+        "bg": "rgba(0, 0, 0, 0)",
+        "radius": "0px",
+        "whiteSpace": "normal",
+        "top": 214,
+        "left": 256
+      },
+      {
+        "text": "待你验收 昨天 德语 Listing 本地化样稿 v1 德国市场",
+        "w": 419,
+        "h": 86.6,
+        "fs": "16px",
+        "lh": "24px",
+        "textBoxTrim": "trim-both",
+        "bg": "rgba(0, 0, 0, 0)",
+        "radius": "0px",
+        "whiteSpace": "normal",
+        "top": 300,
+        "left": 256
+      },
+      {
+        "text": "CY 邀请 昨天 Chen Yu 邀请你加入任务 首页文案 A/",
+        "w": 419,
+        "h": 88.6,
+        "fs": "16px",
+        "lh": "24px",
+        "textBoxTrim": "trim-both",
+        "bg": "rgba(0, 0, 0, 0)",
+        "radius": "0px",
+        "whiteSpace": "normal",
+        "top": 386,
+        "left": 256
+      },
+      {
+        "text": "批准并下一条",
+        "w": 126,
+        "h": 17.4,
+        "fs": "13px",
+        "lh": "18.85px",
+        "textBoxTrim": "trim-both",
+        "bg": "rgb(17, 17, 17)",
+        "radius": "6px",
+        "whiteSpace": "nowrap",
+        "top": 850,
+        "left": 708
+      },
+      {
+        "text": "修改范围",
+        "w": 86,
+        "h": 19.4,
+        "fs": "13px",
+        "lh": "18.85px",
+        "textBoxTrim": "trim-both",
+        "bg": "rgb(255, 255, 255)",
+        "radius": "6px",
+        "whiteSpace": "nowrap",
+        "top": 849,
+        "left": 842
+      },
+      {
+        "text": "拒绝",
+        "w": 60,
+        "h": 19.4,
+        "fs": "13px",
+        "lh": "18.85px",
+        "textBoxTrim": "trim-both",
+        "bg": "rgb(255, 255, 255)",
+        "radius": "6px",
+        "whiteSpace": "nowrap",
+        "top": 849,
+        "left": 936
+      }
+    ]
+  },
+  "footerSymmetry": [
+    {
+      "pt": "12px",
+      "pb": "0px",
+      "parentPb": "12px",
+      "parentPt": "12px",
+      "text": "李 账号与设置 本期已用 1,180 credits"
+    },
+    {
+      "pt": "12px",
+      "pb": "12px",
+      "parentPb": "0px",
+      "parentPt": "0px",
+      "text": "这条审批也会出现在任务详情里，两处状态同步；通知中心只提醒一次，不重复列出待处理"
+    },
+    {
+      "pt": "16px",
+      "pb": "0px",
+      "parentPb": "32px",
+      "parentPt": "32px",
+      "text": "批准并下一条 修改范围 拒绝 在任务中打开"
+    }
+  ],
+  "switches": [],
+  "pressedChips": [],
+  "drawerInfo": null,
+  "redlines": {
+    "opacityAbuse": 0,
+    "boxInBox": 0,
+    "solidPrimarySpanBadges": 0
+  },
+  "visibleText": "Sage\n新任务\n⌘N\n搜索\n⌘K\n工作\n工作流\n进行中\n6\n收件\n9\n成果\n资源\n专家\n知识中心\n扩展\n自动化\n工作区\n全部任务\n德国站 Listing 批量发布与同步\n吸奶器主图合规审核\n李\n账号与设置\n本期已用 1,180 credits\n收件\n\n按紧急度置顶所有需要你决定的审批与提问，快速通过或驳回\n\n渠道配置（飞书 / 企微消息回调）\n已就绪\n全部\n9\n需要我决定\n4\n@ 与指派\n3\n外部消息\n5\n待你审批\n10 分钟前\n使用 Jungle Scout 读取竞品销量\n德国站竞品格局调研 · 望野\n待你补充\n1 小时前\n需要确认目标价格带\nAmazon.de 关键词与类目机会 · 觅位\n待你验收\n昨天\n德语 Listing 本地化样稿 v1\n德国市场进入 · 译境\nCY\n邀请\n昨天\nChen Yu 邀请你加入任务\n首页文案 A/B 方案 · 品牌官网改版\n德国市场进入\n/\n德国站竞品格局调研\n使用 Jungle Scout 读取竞品销量\n需要你确认\n\n一句话决策点：是否授权望野本次只读查询 Amazon.de 前 50 名竞品销量估算（约 40 Credits）？\n\n望野想用 Jungle Scout 读取 Amazon.de 小家电类目前 50 名竞品的销量估算。\n\nSage 建议：批准 · 只读查询不写入任何外部店铺数据\n影响面对比：约 40 Credits（本月剩余 1,860，占比 2.1%）· 比人工逐个统计快 40 分钟\n推荐\n发起\n望野（主责专家）· 任务负责人 Lillian Li\n动作\n只读查询，不写入任何外部系统\n范围\nAmazon.de · 小家电类目 · 前 50 名\n预计消耗\n约 40 Credits · 计入企业额度\n有效期\n仅本次任务\n\n这条审批也会出现在任务详情里，两处状态同步；通知中心只提醒一次，不重复列出待处理事项。\n\n批准并下一条\n修改范围\n拒绝\n在任务中打开",
+  "id": "node_10240129445266952018",
+  "title": "App端 · 48 收件（待我决定）",
+  "declaredViewport": {
+    "width": 1440,
+    "height": 1024
+  }
+}

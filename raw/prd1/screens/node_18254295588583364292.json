@@ -1,0 +1,19 @@
+{
+  "id": "node_18254295588583364292",
+  "title": "App端 · A18b 连接配置、授权与分步反馈",
+  "width": 1440,
+  "height": 900,
+  "deviceType": "DESKTOP",
+  "screenType": "DESIGN",
+  "sourceUri": "screens/app-connector-config-modal/index.html",
+  "canvasPosition": {
+    "x": 9000,
+    "y": 28348,
+    "width": 1440,
+    "height": 900
+  },
+  "htmlCode": {
+    "mimeType": "text/html",
+    "name": "projects/14193097608986504913/files/node_18254295588583364292"
+  }
+}

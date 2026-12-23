@@ -1,0 +1,19 @@
+{
+  "id": "node_14698885985268984499",
+  "title": "App端 · 98-S5 深色 · 会话内上传与补充输入（1024 窄屏）",
+  "width": 1024,
+  "height": 900,
+  "deviceType": "TABLET",
+  "screenType": "DESIGN",
+  "sourceUri": "screens/app-dark-session-workflow-input/index.html",
+  "canvasPosition": {
+    "x": 12600,
+    "y": 12100,
+    "width": 1024,
+    "height": 900
+  },
+  "htmlCode": {
+    "mimeType": "text/html",
+    "name": "projects/11167952065278097692/files/node_14698885985268984499"
+  }
+}

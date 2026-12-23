@@ -1,0 +1,19 @@
+{
+  "id": "node_5420138608378656218",
+  "title": "App端 · A11 会话伴生浏览器实时预览面板",
+  "width": 1440,
+  "height": 900,
+  "deviceType": "DESKTOP",
+  "screenType": "DESIGN",
+  "sourceUri": "screens/app-session-companion-browser/index.html",
+  "canvasPosition": {
+    "x": 3612,
+    "y": 25604,
+    "width": 1440,
+    "height": 900
+  },
+  "htmlCode": {
+    "mimeType": "text/html",
+    "name": "projects/14193097608986504913/files/node_5420138608378656218"
+  }
+}

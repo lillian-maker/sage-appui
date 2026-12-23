@@ -1,0 +1,19 @@
+{
+  "id": "node_12852286949908843546",
+  "title": "App端 · 39b 外部知识库创建与资料范围编辑弹窗（UI-05 完整态）",
+  "width": 1440,
+  "height": 1024,
+  "deviceType": "DESKTOP",
+  "screenType": "DESIGN",
+  "sourceUri": "screens/app-knowledge-external-modal/index.html",
+  "canvasPosition": {
+    "x": 7200,
+    "y": 7364,
+    "width": 1440,
+    "height": 1024
+  },
+  "htmlCode": {
+    "mimeType": "text/html",
+    "name": "projects/11167952065278097692/files/node_12852286949908843546"
+  }
+}

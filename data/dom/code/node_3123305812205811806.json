@@ -1,0 +1,78 @@
+{
+  "vw": 1440,
+  "vh": 900,
+  "scrollWidth": 1440,
+  "clientWidth": 1440,
+  "scrollHeight": 900,
+  "rootStyle": "fashion-editorial",
+  "rootMode": "light",
+  "rootScale": "standard",
+  "cssRadiusVar": "10px",
+  "canvasBg": "rgb(251, 250, 247)",
+  "sidebar": null,
+  "zone0": {
+    "hasToplineBar": false,
+    "toplineHeight": 0,
+    "toplineTop": null,
+    "statusText": null,
+    "statusInPageHeader": false,
+    "bellInPageHeader": false
+  },
+  "btnBuckets": {
+    "total": 3,
+    "h36": 2,
+    "h32": 1,
+    "h28": 0,
+    "flat": 0,
+    "other": 0,
+    "wrapped": 0
+  },
+  "flatSamples": [],
+  "hExamples": [
+    {
+      "txt": "取消并退出",
+      "h": 36,
+      "cls": "text-button"
+    },
+    {
+      "txt": "选择空目录",
+      "h": 36,
+      "cls": "text-button"
+    },
+    {
+      "txt": "确认认领此目录",
+      "h": 34,
+      "cls": "primary-button"
+    }
+  ],
+  "wrappedSamples": [],
+  "dimDisabled": [],
+  "dimVisible": [],
+  "footerChecks": [
+    {
+      "pt": 28,
+      "pb": 28,
+      "parentPb": 54,
+      "symmetric": false,
+      "cls": "sg-dialog knowledge-dialog startup-g"
+    }
+  ],
+  "switches": [],
+  "drawer": null,
+  "modal": {
+    "cls": "sg-dialog knowledge-dialog startup-gate-dialog",
+    "w": 560,
+    "h": 315,
+    "radius": "14px"
+  },
+  "settingsNav": null,
+  "code": "01b",
+  "screenId": "node_3123305812205811806",
+  "label": "启动安全门控（数据根归属维护与校验失败）",
+  "readyOk": true,
+  "consoleErrors": [],
+  "pageErrors": [],
+  "ghosts": [],
+  "banned": [],
+  "visibleTextLen": 155
+}

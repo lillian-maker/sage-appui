@@ -1,0 +1,120 @@
+{
+  "viewport": {
+    "vw": 800,
+    "vh": 900,
+    "scrollW": 800,
+    "scrollH": 900,
+    "rootH": 900
+  },
+  "tokens": {
+    "bodyBg": "rgb(251, 250, 247)",
+    "bodyColor": "rgb(17, 17, 17)",
+    "bodyFont": "Manrope, \"Noto Sans SC\", -apple-system, \"system-ui\", sans-serif",
+    "bodyFs": "16px",
+    "rootBg": "rgb(251, 250, 247)",
+    "h1Text": "独立站北美站周度经营诊断",
+    "h1Font": "Manrope, sans-serif",
+    "h1Fs": "16px",
+    "sidebarBg": "rgb(243, 240, 234)",
+    "sidebarW": 52,
+    "primaryBtnBg": "rgb(17, 17, 17)"
+  },
+  "sidebar": {
+    "itemCount": 0,
+    "items": [],
+    "activeHighlights": [],
+    "leftBorderBars": 0,
+    "workflowHasRedDot": false,
+    "accountEntry": null
+  },
+  "zone0": {
+    "present": false,
+    "readyText": false,
+    "hasBell": false,
+    "topbarHeight": null
+  },
+  "buttons": {
+    "total": 3,
+    "wrappedButtons": 2,
+    "flattenedButtons": 0,
+    "sample": [
+      {
+        "text": "L",
+        "w": 28,
+        "h": 28,
+        "fs": "11px",
+        "lh": "15.4px",
+        "textBoxTrim": "trim-both",
+        "bg": "rgb(236, 232, 224)",
+        "radius": "999px",
+        "whiteSpace": "normal",
+        "top": 860,
+        "left": 12
+      },
+      {
+        "text": "自动下调广告预算",
+        "w": 123,
+        "h": 32,
+        "fs": "12px",
+        "lh": "16.8px",
+        "textBoxTrim": "trim-both",
+        "bg": "rgb(244, 240, 232)",
+        "radius": "6px",
+        "whiteSpace": "nowrap",
+        "top": 361,
+        "left": 81
+      },
+      {
+        "text": "重新接入 Meta Ads",
+        "w": 128.6,
+        "h": 32,
+        "fs": "12px",
+        "lh": "16.8px",
+        "textBoxTrim": "trim-both",
+        "bg": "rgb(17, 17, 17)",
+        "radius": "6px",
+        "whiteSpace": "nowrap",
+        "top": 361,
+        "left": 642
+      }
+    ]
+  },
+  "footerSymmetry": [
+    {
+      "pt": "8px",
+      "pb": "0px",
+      "parentPb": "12px",
+      "parentPt": "12px",
+      "text": "实测 ROAS：-（花费缺失，禁止补 0 或估算 ROI）"
+    },
+    {
+      "pt": "12px",
+      "pb": "12px",
+      "parentPb": "0px",
+      "parentPt": "0px",
+      "text": "⚠️ 模型推断 · 2. 推断诊断 模型假设：加购至结账流失约一半，可能与运费展"
+    },
+    {
+      "pt": "12px",
+      "pb": "12px",
+      "parentPb": "0px",
+      "parentPt": "0px",
+      "text": "自动下调广告预算 重新接入 Meta Ads"
+    }
+  ],
+  "switches": [],
+  "pressedChips": [],
+  "drawerInfo": null,
+  "redlines": {
+    "opacityAbuse": 0,
+    "boxInBox": 0,
+    "solidPrimarySpanBadges": 0
+  },
+  "visibleText": "L\n独立站北美站周度经营诊断\n800px · 查算分离\n部分未接入\n独立站经营诊断\nUSD · 近 7 天 (12.03–12.09)\n部分数据源未接入\n|\n严格查算分离\n1. 基础度量 (Core Metrics · 后端直出)\n独立访客\n已接入\n18,420\n+6.4%\nShopify · 环比\n转化率\n已接入\n2.35%\n成交\n加购 8.2% · 结账 4.1%\n广告花费\n未接入\n-\nMeta Ads 未接入（禁止补 0）\n实测 ROAS：-（花费缺失，禁止补 0 或估算 ROI）\n⚠️ 模型推断\n·\n2. 推断诊断\n\n模型假设：加购至结账流失约一半，可能与运费展示较晚有关，建议先抽查结账日志。\n\n自动下调广告预算\n重新接入 Meta Ads",
+  "id": "node_2323708994817056889",
+  "title": "App端 · 108 极窄窗口 800 独立站经营诊断卡",
+  "declaredViewport": {
+    "width": 800,
+    "height": 900
+  }
+}

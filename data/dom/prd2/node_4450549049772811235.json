@@ -1,0 +1,272 @@
+{
+  "viewport": {
+    "vw": 1440,
+    "vh": 1024,
+    "scrollW": 1440,
+    "scrollH": 1024,
+    "rootH": 900
+  },
+  "tokens": {
+    "bodyBg": "rgb(251, 250, 247)",
+    "bodyColor": "rgb(17, 17, 17)",
+    "bodyFont": "Manrope, \"Noto Sans SC\", -apple-system, \"system-ui\", sans-serif",
+    "bodyFs": "16px",
+    "rootBg": "rgb(251, 250, 247)",
+    "h1Text": "上午好",
+    "h1Font": "Manrope, sans-serif",
+    "h1Fs": "28px",
+    "sidebarBg": "rgb(243, 240, 234)",
+    "sidebarW": 256,
+    "primaryBtnBg": "rgb(17, 17, 17)"
+  },
+  "sidebar": {
+    "itemCount": 13,
+    "items": [
+      {
+        "text": "新任务 ⌘N",
+        "h": 36,
+        "bg": "rgb(255, 255, 255)",
+        "cls": "h-[36px] flex items-center justify-between px-sm rounded-[10px] bg-surface border border-border text-ink font-body text-body-sm font-medium transition-colors"
+      },
+      {
+        "text": "搜索 ⌘K",
+        "h": 32,
+        "bg": "rgba(0, 0, 0, 0)",
+        "cls": "h-[32px] flex items-center justify-between px-sm rounded-control text-muted hover:bg-overlay font-body text-body-sm transition-colors"
+      },
+      {
+        "text": "工作流",
+        "h": 32,
+        "bg": "rgba(0, 0, 0, 0)",
+        "cls": "h-[32px] flex items-center gap-sm px-sm rounded-control text-muted hover:bg-overlay font-body text-body-sm transition-colors"
+      },
+      {
+        "text": "进行中 6",
+        "h": 32,
+        "bg": "rgba(0, 0, 0, 0)",
+        "cls": "h-[32px] flex items-center justify-between px-sm rounded-control text-muted hover:bg-overlay font-body text-body-sm transition-colors"
+      },
+      {
+        "text": "收件 9",
+        "h": 32,
+        "bg": "rgba(0, 0, 0, 0)",
+        "cls": "h-[32px] flex items-center justify-between px-sm rounded-control text-muted hover:bg-overlay font-body text-body-sm transition-colors"
+      },
+      {
+        "text": "成果",
+        "h": 32,
+        "bg": "rgba(0, 0, 0, 0)",
+        "cls": "h-[32px] flex items-center gap-sm px-sm rounded-control text-muted hover:bg-overlay font-body text-body-sm transition-colors"
+      },
+      {
+        "text": "专家",
+        "h": 32,
+        "bg": "rgba(0, 0, 0, 0)",
+        "cls": "h-[32px] flex items-center gap-sm px-sm rounded-control text-muted hover:bg-overlay font-body text-body-sm transition-colors"
+      },
+      {
+        "text": "知识中心",
+        "h": 32,
+        "bg": "rgba(0, 0, 0, 0)",
+        "cls": "h-[32px] flex items-center gap-sm px-sm rounded-control text-muted hover:bg-overlay font-body text-body-sm transition-colors"
+      },
+      {
+        "text": "扩展",
+        "h": 32,
+        "bg": "rgba(0, 0, 0, 0)",
+        "cls": "h-[32px] flex items-center gap-sm px-sm rounded-control text-muted hover:bg-overlay font-body text-body-sm transition-colors"
+      },
+      {
+        "text": "自动化",
+        "h": 32,
+        "bg": "rgba(0, 0, 0, 0)",
+        "cls": "h-[32px] flex items-center gap-sm px-sm rounded-control text-muted hover:bg-overlay font-body text-body-sm transition-colors"
+      },
+      {
+        "text": "全部任务",
+        "h": 30,
+        "bg": "rgba(0, 0, 0, 0)",
+        "cls": "h-[30px] shrink-0 flex items-center px-sm rounded-control text-muted hover:bg-overlay font-caption text-caption-sm truncate transition-colors"
+      },
+      {
+        "text": "德国站 Listing 批量发布与同步",
+        "h": 30,
+        "bg": "rgba(0, 0, 0, 0)",
+        "cls": "h-[30px] shrink-0 flex items-center px-sm rounded-control text-muted hover:bg-overlay font-caption text-caption-sm truncate transition-colors"
+      },
+      {
+        "text": "吸奶器主图合规审核",
+        "h": 30,
+        "bg": "rgba(0, 0, 0, 0)",
+        "cls": "h-[30px] shrink-0 flex items-center px-sm rounded-control text-muted hover:bg-overlay font-caption text-caption-sm truncate transition-colors"
+      }
+    ],
+    "activeHighlights": [
+      {
+        "text": "搜索 ⌘K",
+        "bg": "rgba(0, 0, 0, 0)",
+        "cls": "h-[32px] flex items-center justify-between px-sm rounded-control text-muted hover:bg-overlay font-body text-body-sm transition-colors"
+      },
+      {
+        "text": "工作流",
+        "bg": "rgba(0, 0, 0, 0)",
+        "cls": "h-[32px] flex items-center gap-sm px-sm rounded-control text-muted hover:bg-overlay font-body text-body-sm transition-colors"
+      },
+      {
+        "text": "进行中 6",
+        "bg": "rgba(0, 0, 0, 0)",
+        "cls": "h-[32px] flex items-center justify-between px-sm rounded-control text-muted hover:bg-overlay font-body text-body-sm transition-colors"
+      },
+      {
+        "text": "收件 9",
+        "bg": "rgba(0, 0, 0, 0)",
+        "cls": "h-[32px] flex items-center justify-between px-sm rounded-control text-muted hover:bg-overlay font-body text-body-sm transition-colors"
+      },
+      {
+        "text": "成果",
+        "bg": "rgba(0, 0, 0, 0)",
+        "cls": "h-[32px] flex items-center gap-sm px-sm rounded-control text-muted hover:bg-overlay font-body text-body-sm transition-colors"
+      },
+      {
+        "text": "专家",
+        "bg": "rgba(0, 0, 0, 0)",
+        "cls": "h-[32px] flex items-center gap-sm px-sm rounded-control text-muted hover:bg-overlay font-body text-body-sm transition-colors"
+      },
+      {
+        "text": "知识中心",
+        "bg": "rgba(0, 0, 0, 0)",
+        "cls": "h-[32px] flex items-center gap-sm px-sm rounded-control text-muted hover:bg-overlay font-body text-body-sm transition-colors"
+      },
+      {
+        "text": "扩展",
+        "bg": "rgba(0, 0, 0, 0)",
+        "cls": "h-[32px] flex items-center gap-sm px-sm rounded-control text-muted hover:bg-overlay font-body text-body-sm transition-colors"
+      },
+      {
+        "text": "自动化",
+        "bg": "rgba(0, 0, 0, 0)",
+        "cls": "h-[32px] flex items-center gap-sm px-sm rounded-control text-muted hover:bg-overlay font-body text-body-sm transition-colors"
+      },
+      {
+        "text": "全部任务",
+        "bg": "rgba(0, 0, 0, 0)",
+        "cls": "h-[30px] shrink-0 flex items-center px-sm rounded-control text-muted hover:bg-overlay font-caption text-caption-sm truncate transition-colors"
+      },
+      {
+        "text": "德国站 Listing 批量发布与同步",
+        "bg": "rgba(0, 0, 0, 0)",
+        "cls": "h-[30px] shrink-0 flex items-center px-sm rounded-control text-muted hover:bg-overlay font-caption text-caption-sm truncate transition-colors"
+      },
+      {
+        "text": "吸奶器主图合规审核",
+        "bg": "rgba(0, 0, 0, 0)",
+        "cls": "h-[30px] shrink-0 flex items-center px-sm rounded-control text-muted hover:bg-overlay font-caption text-caption-sm truncate transition-colors"
+      }
+    ],
+    "leftBorderBars": 0,
+    "workflowHasRedDot": false,
+    "accountEntry": null
+  },
+  "zone0": {
+    "present": true,
+    "readyText": true,
+    "hasBell": true,
+    "topbarHeight": 42
+  },
+  "buttons": {
+    "total": 5,
+    "wrappedButtons": 1,
+    "flattenedButtons": 0,
+    "sample": [
+      {
+        "text": "已就绪",
+        "w": 64.4,
+        "h": 26.8,
+        "fs": "12px",
+        "lh": "16.8px",
+        "textBoxTrim": "trim-both",
+        "bg": "rgb(255, 255, 255)",
+        "radius": "999px",
+        "whiteSpace": "nowrap",
+        "top": 8,
+        "left": 1324
+      },
+      {
+        "text": "",
+        "w": 28,
+        "h": 28,
+        "fs": "16px",
+        "lh": "24px",
+        "textBoxTrim": "trim-both",
+        "bg": "rgb(255, 255, 255)",
+        "radius": "6px",
+        "whiteSpace": "normal",
+        "top": 7,
+        "left": 1396
+      },
+      {
+        "text": "李琳 · 个人（Pro+） 可用 4,820 credits 优",
+        "w": 494,
+        "h": 75.8,
+        "fs": "16px",
+        "lh": "24px",
+        "textBoxTrim": "trim-both",
+        "bg": "rgb(244, 240, 232)",
+        "radius": "14px",
+        "whiteSpace": "normal",
+        "top": 378,
+        "left": 473
+      },
+      {
+        "text": "众妙之门 · 企业（Teams） 共享池可用 6,820 cre",
+        "w": 494,
+        "h": 75.8,
+        "fs": "16px",
+        "lh": "24px",
+        "textBoxTrim": "trim-both",
+        "bg": "rgb(255, 255, 255)",
+        "radius": "14px",
+        "whiteSpace": "normal",
+        "top": 466,
+        "left": 473
+      },
+      {
+        "text": "确认并进入工作台",
+        "w": 152,
+        "h": 36,
+        "fs": "13px",
+        "lh": "18.85px",
+        "textBoxTrim": "trim-both",
+        "bg": "rgb(17, 17, 17)",
+        "radius": "6px",
+        "whiteSpace": "nowrap",
+        "top": 583,
+        "left": 815
+      }
+    ]
+  },
+  "footerSymmetry": [
+    {
+      "pt": "16px",
+      "pb": "0px",
+      "parentPb": "32px",
+      "parentPt": "32px",
+      "text": "之后可随时在「账号与设置 › 用量与账单」中修改 确认并进入工作台"
+    }
+  ],
+  "switches": [],
+  "pressedChips": [],
+  "drawerInfo": null,
+  "redlines": {
+    "opacityAbuse": 0,
+    "boxInBox": 2,
+    "solidPrimarySpanBadges": 0
+  },
+  "visibleText": "Sage\n新任务\n⌘N\n搜索\n⌘K\n工作\n工作流\n进行中\n6\n收件\n9\n成果\n资源\n专家\n知识中心\n扩展\n自动化\n工作区\n全部任务\n德国站 Listing 批量发布与同步\n吸奶器主图合规审核\n李\n账号与设置\n本期已用 1,180 credits\n已就绪\n上午好\n\n今天先推进最重要的一件事。Sage 助手已准备好，随时可以开始。\n\n描述你想完成的任务…\n资料\n专家\n技能\n发送\n首次使用 · 计费主体引导\n选择默认计费账户\n\n选择默认用于云端工作流与市场资源的计费主体；之后可随时在设置或报价确认前切换\n\n李琳 · 个人（Pro+）\n可用 4,820 credits\n\n优先使用个人 Pro+ 月度额度，超出后可按需加购\n\n众妙之门 · 企业（Teams）\n共享池可用 6,820 credits\n\n从企业 Teams 共享额度池扣除，账单统一归属企业主体\n\n之后可随时在「账号与设置 › 用量与账单」中修改\n确认并进入工作台",
+  "id": "node_4450549049772811235",
+  "title": "App端 · DS1-A3 首次计费账户选择引导",
+  "declaredViewport": {
+    "width": 1440,
+    "height": 1024
+  }
+}

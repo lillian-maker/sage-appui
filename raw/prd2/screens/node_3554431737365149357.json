@@ -1,0 +1,19 @@
+{
+  "id": "node_3554431737365149357",
+  "title": "App端 · 16b 工作区详情与规则编辑",
+  "width": 1440,
+  "height": 900,
+  "deviceType": "DESKTOP",
+  "screenType": "DESIGN",
+  "sourceUri": "screens/app-workspace-detail/index.html",
+  "canvasPosition": {
+    "x": 5400,
+    "y": 3812,
+    "width": 1440,
+    "height": 900
+  },
+  "htmlCode": {
+    "mimeType": "text/html",
+    "name": "projects/11167952065278097692/files/node_3554431737365149357"
+  }
+}

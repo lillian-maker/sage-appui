@@ -1,0 +1,19 @@
+{
+  "id": "node_8555411049583612665",
+  "title": "App端 · 15 进行中总览",
+  "width": 1440,
+  "height": 900,
+  "deviceType": "DESKTOP",
+  "screenType": "DESIGN",
+  "sourceUri": "screens/app-in-progress/index.html",
+  "canvasPosition": {
+    "x": 5412,
+    "y": 24219,
+    "width": 1440,
+    "height": 900
+  },
+  "htmlCode": {
+    "mimeType": "text/html",
+    "name": "projects/14193097608986504913/files/node_8555411049583612665"
+  }
+}

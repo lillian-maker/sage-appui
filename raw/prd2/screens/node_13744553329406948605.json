@@ -1,0 +1,19 @@
+{
+  "id": "node_13744553329406948605",
+  "title": "App端 · DS1-A5a 计费账户失效（已回退个人账户）",
+  "width": 1440,
+  "height": 900,
+  "deviceType": "DESKTOP",
+  "screenType": "DESIGN",
+  "sourceUri": "screens/app-billing-account-fallback/index.html",
+  "canvasPosition": {
+    "x": 10800,
+    "y": 26347,
+    "width": 1440,
+    "height": 900
+  },
+  "htmlCode": {
+    "mimeType": "text/html",
+    "name": "projects/11167952065278097692/files/node_13744553329406948605"
+  }
+}

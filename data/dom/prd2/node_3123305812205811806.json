@@ -1,0 +1,153 @@
+{
+  "viewport": {
+    "vw": 1440,
+    "vh": 900,
+    "scrollW": 1440,
+    "scrollH": 900,
+    "rootH": 900
+  },
+  "tokens": {
+    "bodyBg": "rgb(251, 250, 247)",
+    "bodyColor": "rgb(17, 17, 17)",
+    "bodyFont": "Manrope, \"Noto Sans SC\", -apple-system, \"system-ui\", sans-serif",
+    "bodyFs": "16px",
+    "rootBg": "rgb(251, 250, 247)",
+    "h1Text": "检测到已有本地数据目录",
+    "h1Font": "Manrope, sans-serif",
+    "h1Fs": "16px",
+    "sidebarBg": null,
+    "sidebarW": null,
+    "primaryBtnBg": "rgb(17, 17, 17)"
+  },
+  "sidebar": {
+    "itemCount": 0,
+    "items": [],
+    "activeHighlights": [],
+    "leftBorderBars": 0,
+    "workflowHasRedDot": false,
+    "accountEntry": null
+  },
+  "zone0": {
+    "present": false,
+    "readyText": false,
+    "hasBell": false,
+    "topbarHeight": null
+  },
+  "buttons": {
+    "total": 5,
+    "wrappedButtons": 0,
+    "flattenedButtons": 5,
+    "sample": [
+      {
+        "text": "预览态：首次绑定三选一",
+        "w": 149.3,
+        "h": 14.6,
+        "fs": "12px",
+        "lh": "16.8px",
+        "textBoxTrim": "trim-both",
+        "bg": "rgb(255, 255, 255)",
+        "radius": "999px",
+        "whiteSpace": "normal",
+        "top": 13,
+        "left": 1134
+      },
+      {
+        "text": "钥匙串解封失败硬拒绝",
+        "w": 137.2,
+        "h": 14.6,
+        "fs": "12px",
+        "lh": "16.8px",
+        "textBoxTrim": "trim-both",
+        "bg": "rgba(0, 0, 0, 0)",
+        "radius": "999px",
+        "whiteSpace": "normal",
+        "top": 13,
+        "left": 1288
+      },
+      {
+        "text": "取消并退出",
+        "w": 89,
+        "h": 17.4,
+        "fs": "13px",
+        "lh": "18.85px",
+        "textBoxTrim": "trim-both",
+        "bg": "rgba(0, 0, 0, 0)",
+        "radius": "6px",
+        "whiteSpace": "nowrap",
+        "top": 566,
+        "left": 643
+      },
+      {
+        "text": "选择新空目录",
+        "w": 104,
+        "h": 19.4,
+        "fs": "13px",
+        "lh": "18.85px",
+        "textBoxTrim": "trim-both",
+        "bg": "rgb(255, 255, 255)",
+        "radius": "6px",
+        "whiteSpace": "nowrap",
+        "top": 565,
+        "left": 740
+      },
+      {
+        "text": "确认归属并绑定",
+        "w": 123,
+        "h": 17.4,
+        "fs": "13px",
+        "lh": "18.85px",
+        "textBoxTrim": "trim-both",
+        "bg": "rgb(17, 17, 17)",
+        "radius": "6px",
+        "whiteSpace": "nowrap",
+        "top": 566,
+        "left": 852
+      }
+    ]
+  },
+  "footerSymmetry": [
+    {
+      "pt": "12px",
+      "pb": "0px",
+      "parentPb": "24px",
+      "parentPt": "24px",
+      "text": "本地数据目录路径 ~/Library/Application Support/S"
+    },
+    {
+      "pt": "8px",
+      "pb": "8px",
+      "parentPb": "0px",
+      "parentPt": "12px",
+      "text": "~/Library/Application Support/Sage/data-"
+    },
+    {
+      "pt": "12px",
+      "pb": "0px",
+      "parentPb": "24px",
+      "parentPt": "24px",
+      "text": "安全承诺：确认绑定仅向系统钥匙串写入当前账户的目录归属签名，原数据零字节改动；若"
+    },
+    {
+      "pt": "12px",
+      "pb": "0px",
+      "parentPb": "24px",
+      "parentPt": "24px",
+      "text": "取消并退出 选择新空目录 确认归属并绑定"
+    }
+  ],
+  "switches": [],
+  "pressedChips": [],
+  "drawerInfo": null,
+  "redlines": {
+    "opacityAbuse": 1,
+    "boxInBox": 0,
+    "solidPrimarySpanBadges": 0
+  },
+  "visibleText": "Sage v0.2.11\n预览态：首次绑定三选一\n钥匙串解封失败硬拒绝\nSage 桌面端\n正在检查本地数据目录归属与安全凭证…\n首次绑定确认 · 三选一\n检测到已有本地数据目录\n\n以下目录已存在历史任务记录与本地知识索引，但尚未与当前账户建立归属绑定。为防止数据误读或跨账户混用，请确认下一步处理方式：\n\n本地数据目录路径\n~/Library/Application Support/Sage/data-root\n\n安全承诺：确认绑定仅向系统钥匙串写入当前账户的目录归属签名，原数据零字节改动；若目录不属于当前账户，请勿强行绑定。\n\n取消并退出\n选择新空目录\n确认归属并绑定\n当前登录账户：lillian.li@sanbao-commerce.com · 数据默认加密存储于本机",
+  "id": "node_3123305812205811806",
+  "title": "App端 · 01b 启动安全门控（数据根归属维护与校验失败）",
+  "declaredViewport": {
+    "width": 1440,
+    "height": 900
+  }
+}

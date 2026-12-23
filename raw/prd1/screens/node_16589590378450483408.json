@@ -1,0 +1,19 @@
+{
+  "id": "node_16589590378450483408",
+  "title": "App端 · 101 窄窗口 1024 任务详情",
+  "width": 1024,
+  "height": 900,
+  "deviceType": "TABLET",
+  "screenType": "DESIGN",
+  "sourceUri": "screens/app-narrow-session-1024/index.html",
+  "canvasPosition": {
+    "x": 12600,
+    "y": 55706,
+    "width": 1024,
+    "height": 900
+  },
+  "htmlCode": {
+    "mimeType": "text/html",
+    "name": "projects/14193097608986504913/files/node_16589590378450483408"
+  }
+}

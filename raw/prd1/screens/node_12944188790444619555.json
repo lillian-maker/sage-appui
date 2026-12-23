@@ -1,0 +1,19 @@
+{
+  "id": "node_12944188790444619555",
+  "title": "App端 · A10a 会话 Side-Chat 侧边追问抽屉",
+  "width": 1440,
+  "height": 900,
+  "deviceType": "DESKTOP",
+  "screenType": "DESIGN",
+  "sourceUri": "screens/app-session-side-chat/index.html",
+  "canvasPosition": {
+    "x": 3600,
+    "y": 15624,
+    "width": 1440,
+    "height": 900
+  },
+  "htmlCode": {
+    "mimeType": "text/html",
+    "name": "projects/14193097608986504913/files/node_12944188790444619555"
+  }
+}

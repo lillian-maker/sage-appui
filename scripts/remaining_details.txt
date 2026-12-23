@@ -1,0 +1,111 @@
+=== 1. SENTIMENT + COMPLIANCE GATE USAGE ACROSS ALL FILES ===
+  apps/sage-shell/test/wave-h1-dto-and-surfaces.spec.ts:224: complianceGate: { reviewedByLvheng: false, onReplaceSafe: () => undefined },
+  apps/sage-shell/src/product/app/desktop/session/content-review-card.tsx:98: readonly reviewedByLvheng: boolean
+  apps/sage-shell/src/product/app/desktop/session/content-review-card.tsx:103: export function ContentReviewCard({ report, onApplyAll, baselineDocument, title = '内容审核报告', complianceGate }: {
+  apps/sage-shell/src/product/app/desktop/session/content-review-card.tsx:108: readonly complianceGate?: ContentReviewComplianceGate
+  apps/sage-shell/src/product/app/desktop/session/content-review-card.tsx:124: const exportLocked = complianceGate !== undefined && !complianceGate.reviewedByLvheng && complianceGate.safeReplaced !==
+  apps/sage-shell/src/product/app/desktop/session/content-review-card.tsx:217: {exportLocked && complianceGate?.onReplaceSafe !== undefined
+  apps/sage-shell/src/product/app/desktop/session/content-review-card.tsx:219: onClick={complianceGate.onReplaceSafe}>一键替换为安全表达</button>
+
+=== 2. MAP ALL 22 [待新增] MATRIX ENTRIES TO ACTUAL FILES ===
+  01b: hint=startup-security-gate-modal -> ['product/app/desktop/ui/startup-security-gate-modal.tsx']
+  A05c: hint=sentiment -> ['product/app/desktop/session/session-sentiment-workflow-card.tsx']
+  A07d: hint=subrun -> ['product/app/desktop/session/session-parallel-subruns.tsx']
+  A07e: hint=guide -> ['product/app/desktop/settings/home-guide.ts', 'product/app/desktop/composer/first-connect-guide.tsx']
+  A08b: hint=action-dock -> ['product/app/desktop/session/session-action-dock-helpers.tsx', 'product/app/desktop/session/session-action-dock.tsx']
+  A08c: hint=CommerceDiagnostics -> ['product/app/desktop/session/CommerceDiagnosticsCard.tsx']
+  A08d: hint=MarketInsights -> ['product/app/desktop/session/MarketInsightsCard.tsx']
+  A08e: hint=sentiment -> ['product/app/desktop/session/session-sentiment-workflow-card.tsx']
+  A08f: hint=DeterministicCalculator -> ['product/app/desktop/session/DeterministicCalculatorCard.tsx']
+  A11: hint=companion -> ['product/app/desktop/settings/settings-sandbox-companions-pane.tsx', 'product/app/desktop/session/session-companion-browser.tsx']
+  A12: hint=offline -> ['product/app/desktop/session/session-offline-banner.tsx']
+  21: hint=orchestration -> ['product/app/desktop/experts/orchestration-step-inspector.tsx', 'product/app/desktop/experts/orchestration-page.tsx', 'product/app/desktop/experts/orchestration-evolution-section.tsx']
+  48b: hint=inbox-channels-drawer -> ['product/app/desktop/inbox/inbox-channels-drawer.tsx']
+  55b: hint=excel-diff -> ['product/app/desktop/composer/excel-diff.ts', 'product/app/desktop/composer/excel-diff-copy.ts', 'product/app/desktop/windows/excel-diff-panel.tsx', 'product/app/desktop/windows/styles-excel-diff.ts']
+  16c: hint=undo-writeback -> ['product/app/desktop/workspace/undo-writeback-stack.tsx']
+  32b: hint=expert -> ['product/app/desktop/ui/expert-avatar.tsx', 'product/app/desktop/composer/composer-expert-picker.tsx', 'product/app/desktop/experts/orchestration-step-inspector.tsx', 'product/app/desktop/experts/experts.tsx', 'product/app/desktop/experts/expert-teams-page.tsx', 'product/app/desktop/experts/expert-runtime-state.ts', 'product/app/desktop/experts/expert-profile-view.tsx', 'product/app/desktop/experts/expert-knowledge-panel.tsx', 'product/app/desktop/experts/orchestration-page.tsx', 'product/app/desktop/experts/playbook-actions.ts', 'product/app/desktop/experts/expert-kb-bridge.ts', 'product/app/desktop/experts/evolution-clusters.ts', 'product/app/desktop/experts/orchestration-evolution-section.tsx', 'product/app/desktop/experts/new-expert-wizard-page.tsx', 'product/app/desktop/experts/expert-directory.ts']
+  39b: hint=external-kb -> ['product/app/desktop/knowledge/external-kb-scope-edit.tsx', 'product/app/desktop/knowledge/external-kb-detail.tsx']
+  56: hint=deliverable-to-automation-modal -> ['product/app/desktop/automation/deliverable-to-automation-modal.tsx']
+  A16b: hint=uninstall -> []
+  A20c: hint=access-plan -> ['product/app/desktop/extensions/access-plan-pairing-drawer.tsx', 'product/app/desktop/extensions/access-plan-client.ts', 'product/app/desktop/extensions/use-access-plan-deeplink.ts']
+  A18b: hint=mcp-form-v2 -> ['product/app/desktop/extensions/mcp-form-v2.tsx']
+  77: hint=enterprise-governance -> ['product/app/desktop/settings/enterprise-governance-views.tsx']
+
+=== 3. VERSION CHECK IN SETTINGS / ABOUT (73, 78) ===
+  settings-diagnostics-pane.tsx:36: const signingNote = diagnostics?.build?.notarized ? 'Apple 公证最新 · Developer ID: KUCMBTLGS8' : summarizeBuildPosture(diag
+  settings-embedding-card.tsx:5: import { explainRefusal } from '../ui/reason-copy.js'
+  settings-embedding-card.tsx:39: setNotice(explainRefusal('保存 Embedding 配置未成功', outcome.code ?? 'knowledge-store-unavailable'))
+  topup-confirm-modal.tsx:17: import { explainRefusal } from '../ui/reason-copy.js'
+  topup-confirm-modal.tsx:43: setNotice({ text: explainRefusal('官网加购页未能打开', outcome.code), reason: outcome.code })
+  settings-sandbox-companions-pane.tsx:2: * Wave 7 B02 + B03 (ADR-0526): Security, Process Sandbox & 0.2.2 Native Capabilities Pane.
+  settings-sandbox-companions-pane.tsx:19: import { explainRefusal } from '../ui/reason-copy.js'
+  settings-sandbox-companions-pane.tsx:143: setGrantNote(explainRefusal('撤销自动放行授权未生效', result.code ?? 'unknown'))
+  settings-sandbox-companions-pane.tsx:172: setNote(explainRefusal('安全与基座策略更新未生效', outcome.code ?? 'knowledge-store-unavailable'))
+  usage-billing-page.tsx:23: import { explainRefusal } from '../ui/reason-copy.js'
+  usage-billing-page.tsx:401: text: explainRefusal('官网计费页面未能打开', outcome.code),
+  usage-billing-page.tsx:415: const text = explainRefusal('切换计费账户未完成', outcome.code)
+  usage-billing-page.tsx:446: text: explainRefusal('回退提示未能确认清除', outcome.code),
+  settings-models-controls.tsx:8: import { explainRefusal } from '../ui/reason-copy.js'
+  settings-models-controls.tsx:52: : explainRefusal('密钥状态没读到', read.code)
+  settings-models-controls.tsx:70: default: return explainRefusal('保存没完成', outcome.code)
+  settings-models-controls.tsx:115: setNotice(explainRefusal('连接验证没完成', outcome.kind === 'refused' ? outcome.code : 'unreachable'))
+  settings-models-controls.tsx:213: default: return explainRefusal(`${what}没保存成功`, outcome.code ?? 'unrecognised')
+  settings-models-controls.tsx:339: onNotice(explainRefusal('设为默认模型没成功', res?.kind === 'refused' ? res.code : 'unreachable'))
+  settings-models-controls.tsx:352: onNotice(explainRefusal('设为默认模型未完成', res?.kind === 'refused' ? res.code : 'unreachable'))
+  cloud-account-section.tsx:2: import { explainRefusal, recordRefusal } from '../ui/reason-copy.js'
+  cloud-account-section.tsx:34: return explainRefusal('云账号读取失败', code)
+  cloud-account-section.tsx:81: : explainRefusal('网站未能打开', refusalCode(body) ?? 'cloud-response-invalid'))
+  diagnostics-export-section.tsx:6: import { explainRefusal } from '../ui/reason-copy.js'
+  diagnostics-export-section.tsx:133: setCrashDumpNote(explainRefusal(copy.settings.diagnosticsOpenCrashDumpsFailedPrefix, reason))
+  diagnostics-export-section.tsx:135: setCrashDumpNote(explainRefusal(copy.settings.diagnosticsOpenCrashDumpsFailedPrefix, 'crash-dumps-open-request-failed'))
+  diagnostics-export-section.tsx:224: ? <p className="workspace-note" role="status" data-reason={outcome.reason}>{explainRefusal('诊断包导出失败', outcome.reason)}</
+  recent-refusals-section.tsx:5: *  in-memory log `explainRefusal` writes — this session only, newest first, never persisted. */
+  billing-estimate-section.tsx:13: import { explainRefusal } from '../ui/reason-copy.js'
+  billing-estimate-section.tsx:90: setNotice(result.message ?? explainRefusal('写入未保存', result.code ?? result.state))
+  enterprise-pane.tsx:16: import { explainRefusal, recentRefusals, subscribeRefusals } from '../ui/reason-copy.js'
+  enterprise-pane.tsx:112: text: explainRefusal('官网企业控制台未能打开', outcome.code),
+  settings-memory-pane.tsx:12: import { explainRefusal } from '../ui/reason-copy.js'
+  settings-memory-pane.tsx:65: setNotice(result.message ?? explainRefusal('写入未保存', result.code ?? result.state))
+  settings-updater-section.tsx:76: { id: 'beta', title: '先行体验通道 (Beta)', description: '提前体验新工作台组件与实验性多专家编排能力。' },
+  settings-profile-pane.tsx:21: import { explainRefusal } from '../ui/reason-copy.js'
+  settings-profile-pane.tsx:181: setAccountSwitchNote({ text: explainRefusal('切换计费账户未完成', outcome.code), reason: outcome.code })
+  settings-profile-pane.tsx:526: {diagnostics.dataRoot !== '' ? `0600 已封印 · Sage v${diagnostics.appVersion ?? '0.2.11'}` : '待核验'}
+  settings-profile-pane.tsx:530: {`Sage v${diagnostics.appVersion ?? '0.2.11'} · ${diagnostics.build?.notarized === true ? '已公证正式发行版' : '本机权限与安全启动保护已启用'}
+  settings-models-pane.tsx:26: import { explainRefusal } from '../ui/reason-copy.js'
+  settings-models-pane.tsx:254: setNotice(explainRefusal('测试未能发起', outcome.kind === 'refused' ? outcome.code : 'unreachable'))
+  settings-models-pane.tsx:266: setNotice(explainRefusal('设为默认模型未完成', res.kind === 'refused' ? res.code : 'unreachable'))
+
+=== 4. CHECK 01b AND 16c FOR /Users/ PATHS OR TECH JARGON IN RENDERED TEXT OR CODE ===
+  prd1 01b: /Users/=True, has_v0211=False, has_v02=False
+  prd2 01b: /Users/=False, has_v0211=True, has_v02=True
+  prd1 16c: /Users/=True, has_v0211=False, has_v02=False
+  prd2 16c: /Users/=False, has_v0211=False, has_v02=False
+  prd1 73: /Users/=False, has_v0211=False, has_v02=True
+  prd2 73: /Users/=False, has_v0211=True, has_v02=True
+  prd1 78: /Users/=False, has_v0211=False, has_v02=False
+  prd2 78: /Users/=False, has_v0211=True, has_v02=True
+
+=== 5. BOX-IN-BOX & MULTI-PRIMARY-CTA AUDIT IN DESKTOP TSX ===
+  primary-button in enterprise-governance-views.tsx: 3 -> ['75:className="primary-button"', '119:className="primary-button"', '158:className="primary-button"']
+  primary-button in inbox-decision-workbench.tsx: 3 -> ['248:className="primary-button"', "285:className={activeApproval === null ? 'primary-button' : 'text-button'}", "331:className={activeApproval === null && !hasAcceptanceCandidate ? 'prima"]
+  primary-button in inbox-channels-section.tsx: 3 -> ['284:<button type="button" className="primary-button" disabled={credBusy ||', '323:<button type="button" className="primary-button" disabled={wecomCredBu', '410:<button type="button" className="primary-button"']
+  primary-button in inbox-messages-section.tsx: 2 -> ['229:<button type="button" className="primary-button" disabled={busy}', '249:<button type="button" className="primary-button" disabled={busy || rep']
+  primary-button in inbox-extra-platform-credentials.tsx: 2 -> ['119:<button type="button" className="primary-button" disabled={dtBusy || d', '148:<button type="button" className="primary-button" disabled={tgBusy || !']
+  primary-button in installed-plugins-section.tsx: 1 -> ['205:<button type="button" className="primary-button" disabled={actionBusy}']
+  primary-button in market-plugin-drawer.tsx: 1 -> ["137:className={disabled ? 'plugin-uninstall-locked' : 'primary-button'}"]
+  primary-button in access-plan-pairing-drawer.tsx: 5 -> ["250:className={pullDisabled ? 'plugin-uninstall-locked' : 'primary-button'", '279:className="primary-button"', "463:className={confirmDisabled ? 'plugin-uninstall-locked' : 'primary-butt", "511:className={flushBusy ? 'plugin-uninstall-locked' : 'primary-button'}", '569:<button type="button" className="primary-button" onClick={onClose}>完成并']
+
+=== 6. CHECK DESKTOP CSS BOX-IN-BOX CANDIDATES ===
+  border CSS product/app/desktop/styles-ui.ts:155: .sage-desktop .inbox-decision-pane { display: flex; flex-direction: column; gap: 10px; padding: 14px; border: 1px solid 
+  border CSS product/app/desktop/styles-shell.ts:341: .sage-desktop .appearance-preview-stage { display: flex; flex-direction: column; gap: 12px; padding: 16px; border: 1px s
+  border CSS product/app/desktop/styles-shell.ts:349: .sage-desktop .appearance-preview-card { display: flex; align-items: center; gap: 8px; padding: 10px; border: 1px solid 
+  border CSS product/app/desktop/styles-shell.ts:354: .sage-desktop .appearance-preview-sample { display: flex; align-items: center; justify-content: space-between; gap: 12px
+  border CSS product/app/desktop/styles-shell.ts:360: .sage-desktop .appearance-preview-chip-secondary { border: 1px solid var(--sage-border); }
+  border CSS product/app/desktop/ui/styles-static-surface.ts:202: `.sage-desktop .inbox-decision-approval { display: flex; flex-direction: column; gap: 8px; padding: 12px 16px; border: 1
+  border CSS product/app/desktop/extensions/styles-plugin-drawer.ts:27: .sage-desktop .access-plan-code-input { flex: 1; min-width: 0; min-height: 32px; padding: 6px 10px; border-radius: 6px; 
+  border CSS product/app/desktop/extensions/styles-plugin-drawer.ts:28: .sage-desktop .access-plan-freeze-banner { padding: 8px 10px; border-radius: 6px; border: 1px solid var(--sage-border); 
+  border CSS product/app/desktop/extensions/styles-plugin-drawer.ts:29: .sage-desktop .access-plan-notice { display: flex; flex-direction: column; gap: 6px; padding: 10px 12px; border-radius: 
+  border CSS product/app/desktop/extensions/styles-plugin-drawer.ts:38: .sage-desktop .access-plan-bucket { display: flex; flex-direction: column; gap: 6px; padding: 8px 10px; border: 1px soli
+  border CSS product/app/desktop/extensions/styles-plugin-drawer.ts:45: .sage-desktop .access-plan-sync-bar { display: flex; align-items: center; justify-content: space-between; gap: 8px; padd
+  border CSS product/app/desktop/extensions/styles-plugin-drawer.ts:47: .sage-desktop .access-plan-receipt-card { display: flex; flex-direction: column; gap: 6px; padding: 8px 10px; border-rad
+  border CSS product/app/desktop/extensions/styles-plugin-drawer.ts:54: .sage-desktop .access-plan-dim-chip { padding: 2px 6px; border-radius: 4px; font-size: var(--sage-fs-xs); border: 1px so

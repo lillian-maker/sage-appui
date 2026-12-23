@@ -1,0 +1,1069 @@
+{
+  "opacity": [
+    {
+      "file": "apps/sage-shell/src/product/app/desktop/extensions/access-plan-pairing-drawer.tsx",
+      "line": 6,
+      "text": "*   zero `opacity: 0.4/0.5`, `tabular-nums` on every version, count, and credit figure."
+    },
+    {
+      "file": "apps/sage-shell/src/product/app/desktop/session/styles-session.ts",
+      "line": 86,
+      "text": "`@keyframes sage-status-pulse { 0%, 100% { opacity: 1; } 50% { opacity: 0.35; } }`,"
+    },
+    {
+      "file": "apps/sage-shell/src/product/app/desktop/session/styles-session.ts",
+      "line": 152,
+      "text": "`.sage-desktop .user-message-actions { opacity: 0.42; margin-top: 4px; transition: opacity var(--sage-motion); }`,"
+    },
+    {
+      "file": "apps/sage-shell/src/product/app/desktop/session/styles-session.ts",
+      "line": 176,
+      "text": "`.sage-desktop .reply-actions { opacity: 0.62; transition: opacity var(--sage-motion); }`,"
+    },
+    {
+      "file": "apps/sage-shell/src/product/app/desktop/styles-overhaul.ts",
+      "line": 527,
+      "text": ".sage-desktop .review-finding-applied, .sage-desktop .review-finding-dismissed { opacity: 0.72; }"
+    },
+    {
+      "file": "apps/sage-shell/src/product/app/desktop/ui/styles-craft.ts",
+      "line": 92,
+      "text": "`.sage-desktop .pending-send-echo { opacity: 0.82; border: 1px dashed var(--sage-border); display: flex; flex-direction: column; align-items"
+    },
+    {
+      "file": "apps/sage-shell/src/product/app/desktop/ui/styles-craft.ts",
+      "line": 96,
+      "text": "`.sage-desktop [data-pending=\"true\"] { opacity: 0.72; cursor: progress; }`,"
+    },
+    {
+      "file": "apps/sage-shell/src/product/app/desktop/ui/styles-static-surface.ts",
+      "line": 80,
+      "text": "`.sage-desktop .usage-sparkline-bar { fill: var(--sage-brand); opacity: 0.85; }`,"
+    },
+    {
+      "file": "apps/sage-shell/src/product/app/desktop/ui/styles-v2-foundation.ts",
+      "line": 147,
+      "text": ".sage-desktop .kg-edge-collab { stroke: var(--sage-accent); stroke-dasharray: 4 3; opacity: .55; }"
+    },
+    {
+      "file": "apps/sage-shell/src/product/app/desktop/ui/styles-v2-foundation.ts",
+      "line": 148,
+      "text": ".sage-desktop .kg-edge-handoff { stroke: var(--sage-warning); stroke-dasharray: 2 3; opacity: .7; }"
+    },
+    {
+      "file": "apps/sage-shell/src/product/app/desktop/ui/styles-v2-foundation.ts",
+      "line": 159,
+      "text": ".sage-desktop .kg-node-superseded { opacity: .45; }"
+    },
+    {
+      "file": "apps/sage-shell/src/product/app/desktop/ui/styles-v2-foundation.ts",
+      "line": 172,
+      "text": ".sage-desktop .kg-fact-superseded { opacity: .55; }"
+    }
+  ],
+  "textBox": [
+    {
+      "file": "apps/sage-shell/src/product/app/desktop/styles-shell.ts",
+      "line": 221,
+      "text": ".sage-desktop :is(.sg-page-header h1, .sg-count-badge, .sg-badge-brand, .sidebar-badge, .control-item-badge, .market-badge, .sage-tone-badge"
+    },
+    {
+      "file": "apps/sage-shell/src/product/app/desktop/ui/styles-craft.ts",
+      "line": 16,
+      "text": "`.sage-desktop :is(.sidebar-row, .shell-status, .composer-entry, .composer-mode-chip, .composer-queue-badge, .composer-steer-button, .sg-men"
+    }
+  ],
+  "accountLabel": [
+    {
+      "file": "apps/sage-shell/src/product/app/desktop/composer/command-score.ts",
+      "line": 174,
+      "text": "{ id: 'page-账号与设置', label: '账号与设置', pinyin: 'zhanghaoyushezhi', initials: 'zhysz', keywords: ['settings', 'account'], page: '账号与设置' },"
+    },
+    {
+      "file": "apps/sage-shell/src/product/app/desktop/desktop-home-content.tsx",
+      "line": 22,
+      "text": "export type Page = '新任务' | '搜索' | '工作流' | '工作区' | '专家' | '知识中心' | '协作' | '自动化' | '扩展' | '账号与设置' | '收件' | '进行中' | '成果' | '全部任务' | '通知中心' | '用"
+    },
+    {
+      "file": "apps/sage-shell/src/product/app/desktop/extensions/extensions-failure-surfaces.tsx",
+      "line": 158,
+      "text": "<p>建议操作：点击「重试」重新读取；若持续失败，请前往「账号与设置 › 帮助与诊断」导出脱敏诊断包。</p>"
+    },
+    {
+      "file": "apps/sage-shell/src/product/app/desktop/inbox/notification-center-page.tsx",
+      "line": 208,
+      "text": "<button type=\"button\" className=\"text-button\" aria-label=\"通知设置\" onClick={() => navigate('账号与设置', 'notifications')}>通知设置</button>"
+    },
+    {
+      "file": "apps/sage-shell/src/product/app/desktop/login-page.tsx",
+      "line": 77,
+      "text": "? '已切换为本机密钥模式；可在账号与设置里填写并验证模型密钥。'"
+    },
+    {
+      "file": "apps/sage-shell/src/product/app/desktop/page.tsx",
+      "line": 411,
+      "text": "onConfigureModels: () => navigate('账号与设置', 'models'),"
+    },
+    {
+      "file": "apps/sage-shell/src/product/app/desktop/page.tsx",
+      "line": 436,
+      "text": "onFinished={() => { setOnboardingFinished(true); setOnboardingGate('hide') }} onConfigureModels={() => navigate('账号与设置', 'models')} /></Desk"
+    },
+    {
+      "file": "apps/sage-shell/src/product/app/desktop/page.tsx",
+      "line": 457,
+      "text": "onOpenAbout={() => { setSettingsInitialPane('about'); setPage('账号与设置') }}"
+    },
+    {
+      "file": "apps/sage-shell/src/product/app/desktop/page.tsx",
+      "line": 458,
+      "text": "onOpenDiagnostics={() => { setSettingsInitialPane('diagnostics'); setPage('账号与设置') }}"
+    },
+    {
+      "file": "apps/sage-shell/src/product/app/desktop/page.tsx",
+      "line": 479,
+      "text": "<Sidebar page={page} navigate={navigate} account={{ read: accountRead, busy: accountBusy, onAction: actOnAccount, onRefresh: refreshAccount "
+    },
+    {
+      "file": "apps/sage-shell/src/product/app/desktop/page.tsx",
+      "line": 573,
+      "text": "onConfigureModels={() => navigate('账号与设置', 'models')} onStopExecution={() => { void actOnSession('stop') }}"
+    },
+    {
+      "file": "apps/sage-shell/src/product/app/desktop/page.tsx",
+      "line": 656,
+      "text": "expertLocked={expertLocked} modelRoutesController={modelRoutesController} onConfigureModels={() => navigate('账号与设置', 'models')}"
+    },
+    {
+      "file": "apps/sage-shell/src/product/app/desktop/session/session-controller.ts",
+      "line": 490,
+      "text": "? '请先登录后再发送：在左下角「账号与设置」登录，草稿已为你保留。'"
+    },
+    {
+      "file": "apps/sage-shell/src/product/app/desktop/styles-lifecycle.ts",
+      "line": 194,
+      "text": "256px sidebar never lights a 工作 item for a page that lives under 账号与设置. */"
+    },
+    {
+      "file": "apps/sage-shell/src/product/app/desktop/ui/copy-catalog.ts",
+      "line": 55,
+      "text": "statusSignedOutHint: '登录后才能同步状态，请在左下角「账号与设置」登录。',"
+    },
+    {
+      "file": "apps/sage-shell/src/product/app/desktop/ui/desktop-shell-overlays.tsx",
+      "line": 208,
+      "text": "const pageOwnsFallbackBanner = currentPage === '工作流' || currentPage === '用量与账单' || currentPage === '账号与设置'"
+    },
+    {
+      "file": "apps/sage-shell/src/product/app/desktop/ui/page-secondary-views.tsx",
+      "line": 497,
+      "text": "case '账号与设置':"
+    },
+    {
+      "file": "apps/sage-shell/src/product/app/desktop/ui/reason-copy.ts",
+      "line": 14,
+      "text": "const SIGN_IN: ReasonCopy = { title: '需要先登录', detail: '登录后才能读取这部分内容。可以在左下角的「账号与设置」里登录。' }"
+    },
+    {
+      "file": "apps/sage-shell/src/product/app/desktop/ui/sidebar-account-entry.tsx",
+      "line": 56,
+      "text": "/** T-W1-04 A1: settings subpages all highlight 账号与设置 in the rail. */"
+    },
+    {
+      "file": "apps/sage-shell/src/product/app/desktop/ui/sidebar-account-entry.tsx",
+      "line": 183,
+      "text": "<button className={`account-row${currentPage === '账号与设置' ? ' active' : ''}`} ref={opener} aria-label=\"账号与设置\" title=\"账号与设置\" aria-haspopup=\"di"
+    },
+    {
+      "file": "apps/sage-shell/src/product/app/desktop/ui/sidebar-account-entry.tsx",
+      "line": 184,
+      "text": "aria-current={currentPage === '账号与设置' ? 'page' : undefined}"
+    },
+    {
+      "file": "apps/sage-shell/src/product/app/desktop/ui/sidebar-account-entry.tsx",
+      "line": 187,
+      "text": "<span className=\"avatar\" aria-hidden=\"true\">账</span><span><strong>账号与设置</strong><small className=\"sidebar-credits-num\">{footerSummary}</smal"
+    },
+    {
+      "file": "apps/sage-shell/src/product/app/desktop/ui/sidebar-account-entry.tsx",
+      "line": 309,
+      "text": "else navigate('账号与设置')"
+    },
+    {
+      "file": "apps/sage-shell/src/product/app/desktop/ui/sidebar-account-entry.tsx",
+      "line": 315,
+      "text": "else navigate('账号与设置')"
+    },
+    {
+      "file": "apps/sage-shell/src/product/app/desktop/ui/sidebar-account-entry.tsx",
+      "line": 319,
+      "text": "<button type=\"button\" className=\"sg-menu-item\" aria-label=\"账号与设置页\" onClick={() => { close(); navigate('账号与设置') }}>"
+    },
+    {
+      "file": "apps/sage-shell/src/product/app/desktop/ui/sidebar-account-entry.tsx",
+      "line": 320,
+      "text": "<Icon name=\"settings\" size={18} />账号与设置<kbd className=\"sidebar-kbd\">⌘,</kbd>"
+    },
+    {
+      "file": "apps/sage-shell/src/product/app/desktop/ui/use-desktop-global-shortcuts.ts",
+      "line": 39,
+      "text": "openSettings: () => { setSettingsInitialPane('appearance'); setPage('账号与设置') },"
+    },
+    {
+      "file": "apps/sage-shell/src/product/app/desktop/ui/use-desktop-global-shortcuts.ts",
+      "line": 40,
+      "text": "openShortcuts: () => { setSettingsInitialPane('shortcuts'); setPage('账号与设置') },"
+    },
+    {
+      "file": "apps/sage-shell/src/product/app/desktop/ui/use-desktop-global-shortcuts.ts",
+      "line": 69,
+      "text": "setPage('账号与设置')"
+    },
+    {
+      "file": "apps/sage-shell/src/product/app/desktop/ui/use-desktop-global-shortcuts.ts",
+      "line": 77,
+      "text": "setPage('账号与设置')"
+    },
+    {
+      "file": "apps/sage-shell/src/product/app/desktop/ui/use-desktop-global-shortcuts.ts",
+      "line": 85,
+      "text": "setPage('账号与设置')"
+    }
+  ],
+  "ledger": [
+    {
+      "file": "apps/sage-shell/src/product/app/desktop/extensions/store-workflow-section.tsx",
+      "line": 657,
+      "text": "export const STORE_SECTION_FORBIDDEN_LABEL = '查看执行台账'"
+    }
+  ],
+  "agentTerm": [],
+  "budgetLimit": [
+    {
+      "file": "apps/sage-shell/src/product/app/desktop/extensions/store-run-contract.ts",
+      "line": 141,
+      "text": "readonly maxCredits: number"
+    },
+    {
+      "file": "apps/sage-shell/src/product/app/desktop/extensions/store-run-contract.ts",
+      "line": 219,
+      "text": "readonly maxCredits?: number"
+    },
+    {
+      "file": "apps/sage-shell/src/product/app/desktop/extensions/store-run-contract.ts",
+      "line": 323,
+      "text": "const { quote_id: quoteId, workflow, summary, unit_price: unitPrice, max_credits: maxCredits, beta } = input"
+    },
+    {
+      "file": "apps/sage-shell/src/product/app/desktop/extensions/store-run-contract.ts",
+      "line": 325,
+      "text": "if (typeof unitPrice !== 'number' || typeof maxCredits !== 'number' || typeof beta !== 'boolean') return null"
+    },
+    {
+      "file": "apps/sage-shell/src/product/app/desktop/extensions/store-run-contract.ts",
+      "line": 342,
+      "text": "maxCredits,"
+    },
+    {
+      "file": "apps/sage-shell/src/product/app/desktop/extensions/store-run-contract.ts",
+      "line": 499,
+      "text": "...(isSafeCount(input.max_credits) ? { maxCredits: input.max_credits } : {}),"
+    },
+    {
+      "file": "apps/sage-shell/src/product/app/desktop/extensions/store-run-contract.ts",
+      "line": 535,
+      "text": "const heldBaseline = run.maxCredits ?? run.reserved ?? 0"
+    },
+    {
+      "file": "apps/sage-shell/src/product/app/desktop/extensions/store-run-lifecycle-cards.tsx",
+      "line": 136,
+      "text": "detail: `企业账户可用额度不足（需 ${String(quote.maxCredits)} credits，当前可用 ${availableText} credits），请联系企业管理员加购或切换个人计费账户。`,"
+    },
+    {
+      "file": "apps/sage-shell/src/product/app/desktop/extensions/store-run-lifecycle-cards.tsx",
+      "line": 142,
+      "text": "detail: `企业账户可用额度不足（需 ${String(quote.maxCredits)} credits，当前可用 ${availableText} credits），请前往官网加购 Credits 后重新报价。`,"
+    },
+    {
+      "file": "apps/sage-shell/src/product/app/desktop/extensions/store-run-lifecycle-cards.tsx",
+      "line": 154,
+      "text": "detail: `当前计费账户可用额度不足（需 ${String(quote.maxCredits)} credits，当前可用 ${availableText} credits），请先加购 Credits 或切换其他计费账户。`,"
+    },
+    {
+      "file": "apps/sage-shell/src/product/app/desktop/extensions/store-run-lifecycle-cards.tsx",
+      "line": 194,
+      "text": "{quote.beta ? '内测白名单：本次不扣费' : `最多 ${String(quote.maxCredits)} credits`}"
+    },
+    {
+      "file": "apps/sage-shell/src/product/app/desktop/session/session-sentiment-workflow-card.tsx",
+      "line": 60,
+      "text": "charged: sampleTierMode === 'insufficient' || betaEligible ? 0 : (card.charged ?? card.maxCredits),"
+    }
+  ],
+  "tabularNums": [
+    {
+      "file": "apps/sage-shell/src/product/app/desktop/composer/styles-downloads-pill.ts",
+      "line": 4,
+      "text": "* (importing) state is solid theme tokens instead of transparency, every readout is `tabular-nums`,"
+    },
+    {
+      "file": "apps/sage-shell/src/product/app/desktop/composer/styles-downloads-pill.ts",
+      "line": 14,
+      "text": ".sage-desktop .downloads-report-pill-age { flex: none; font-size: var(--sage-fs-xs); color: var(--sage-faint); font-variant-numeric: tabular"
+    },
+    {
+      "file": "apps/sage-shell/src/product/app/desktop/composer/styles-downloads-pill.ts",
+      "line": 18,
+      "text": ".sage-desktop .downloads-report-pill-note { flex: none; max-width: 22ch; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; fon"
+    },
+    {
+      "file": "apps/sage-shell/src/product/app/desktop/extensions/access-plan-pairing-drawer.tsx",
+      "line": 6,
+      "text": "*   zero `opacity: 0.4/0.5`, `tabular-nums` on every version, count, and credit figure."
+    },
+    {
+      "file": "apps/sage-shell/src/product/app/desktop/extensions/effective-toolset-inspector.tsx",
+      "line": 5,
+      "text": "* and `免审直通` vs `需人工确认` counts (`tabular-nums`) for both ConnectorDrawer and matter footer pills."
+    },
+    {
+      "file": "apps/sage-shell/src/product/app/desktop/extensions/styles-mcp.ts",
+      "line": 53,
+      "text": ".sage-desktop .wf-tab-count { padding: 2px 8px; border-radius: 999px; background: var(--sage-raised); color: var(--sage-ink); font-size: var"
+    },
+    {
+      "file": "apps/sage-shell/src/product/app/desktop/extensions/styles-mcp.ts",
+      "line": 90,
+      "text": ".sage-desktop .wf-drawer-price-row strong { font-size: var(--sage-fs-section); color: var(--sage-ink); font-variant-numeric: tabular-nums; }"
+    },
+    {
+      "file": "apps/sage-shell/src/product/app/desktop/extensions/styles-mcp.ts",
+      "line": 118,
+      "text": ".sage-desktop .mcp-a18b-step-meta { font-size: var(--sage-fs-xs); color: var(--sage-muted); font-variant-numeric: tabular-nums; }"
+    },
+    {
+      "file": "apps/sage-shell/src/product/app/desktop/extensions/styles-plugin-drawer.ts",
+      "line": 22,
+      "text": ".sage-desktop .plugin-drawer-step-num { width: 20px; height: 20px; border-radius: 999px; background: var(--sage-primary); color: var(--sage-"
+    },
+    {
+      "file": "apps/sage-shell/src/product/app/desktop/extensions/styles-plugin-drawer.ts",
+      "line": 25,
+      "text": ".sage-desktop .access-plan-num { font-variant-numeric: tabular-nums; }"
+    },
+    {
+      "file": "apps/sage-shell/src/product/app/desktop/extensions/styles-plugin-drawer.ts",
+      "line": 33,
+      "text": ".sage-desktop .access-plan-badge { padding: 2px 8px; border-radius: 999px; background: var(--sage-raised); color: var(--sage-ink); font-size"
+    },
+    {
+      "file": "apps/sage-shell/src/product/app/desktop/extensions/styles-plugin-drawer.ts",
+      "line": 43,
+      "text": ".sage-desktop .access-plan-version { font-size: var(--sage-fs-xs); color: var(--sage-muted); font-weight: 500; flex-shrink: 0; font-variant-"
+    },
+    {
+      "file": "apps/sage-shell/src/product/app/desktop/extensions/styles-plugin-drawer.ts",
+      "line": 54,
+      "text": ".sage-desktop .access-plan-dim-chip { padding: 2px 6px; border-radius: 4px; font-size: var(--sage-fs-xs); border: 1px solid var(--sage-borde"
+    },
+    {
+      "file": "apps/sage-shell/src/product/app/desktop/session/styles-session-editorial.ts",
+      "line": 28,
+      "text": "`.sage-desktop .sage-plan-step-no { font-size: var(--sage-fs-sm); color: var(--sage-faint); font-variant-numeric: tabular-nums; flex: none; "
+    },
+    {
+      "file": "apps/sage-shell/src/product/app/desktop/session/styles-session-editorial.ts",
+      "line": 57,
+      "text": "`.sage-desktop .commerce-metric-value { font-size: var(--sage-fs-display); line-height: 1.15; color: var(--sage-ink); font-variant-numeric: "
+    },
+    {
+      "file": "apps/sage-shell/src/product/app/desktop/session/styles-session-editorial.ts",
+      "line": 59,
+      "text": "`.sage-desktop .commerce-metric-meta { font-size: var(--sage-fs-sm); color: var(--sage-faint); font-variant-numeric: tabular-nums; }`,"
+    },
+    {
+      "file": "apps/sage-shell/src/product/app/desktop/session/styles-session-editorial.ts",
+      "line": 98,
+      "text": "`.sage-desktop .market-ref-ordinal { font-size: var(--sage-fs-sm); color: var(--sage-ink); font-variant-numeric: tabular-nums; }`,"
+    },
+    {
+      "file": "apps/sage-shell/src/product/app/desktop/session/styles-session-editorial.ts",
+      "line": 101,
+      "text": "`.sage-desktop .market-ref-lines { font-size: var(--sage-fs-xs); color: var(--sage-faint); font-variant-numeric: tabular-nums; }`,"
+    },
+    {
+      "file": "apps/sage-shell/src/product/app/desktop/session/styles-session-editorial.ts",
+      "line": 105,
+      "text": "`.sage-desktop .content-review-meta { display: flex; align-items: baseline; flex-wrap: wrap; gap: 12px; padding-bottom: 8px; border-bottom: "
+    },
+    {
+      "file": "apps/sage-shell/src/product/app/desktop/session/styles-session-editorial.ts",
+      "line": 116,
+      "text": "`.sage-desktop .content-review-location { display: flex; flex-wrap: wrap; gap: 8px; font-size: var(--sage-fs-xs); color: var(--sage-faint); "
+    },
+    {
+      "file": "apps/sage-shell/src/product/app/desktop/session/styles-session-editorial.ts",
+      "line": 124,
+      "text": "`.sage-desktop .knowledge-coverage-title { font-size: var(--sage-fs-sm); color: var(--sage-ink); font-variant-numeric: tabular-nums; }`,"
+    },
+    {
+      "file": "apps/sage-shell/src/product/app/desktop/session/styles-session-editorial.ts",
+      "line": 136,
+      "text": "`.sage-desktop .knowledge-query-detail { font-size: var(--sage-fs-sm); color: var(--sage-faint); font-variant-numeric: tabular-nums; }`,"
+    },
+    {
+      "file": "apps/sage-shell/src/product/app/desktop/session/styles-session.ts",
+      "line": 29,
+      "text": "`.sage-desktop .sage-receipt-time { color: var(--sage-faint); font-size: var(--sage-fs-xs); font-variant-numeric: tabular-nums; }`,"
+    },
+    {
+      "file": "apps/sage-shell/src/product/app/desktop/session/styles-session.ts",
+      "line": 80,
+      "text": "`.sage-desktop .md-table-wrap table { width: 100%; border-collapse: collapse; font-variant-numeric: tabular-nums; font-size: var(--sage-fs-b"
+    },
+    {
+      "file": "apps/sage-shell/src/product/app/desktop/styles-lifecycle.ts",
+      "line": 16,
+      "text": ".sage-desktop .partition-row-note { color: var(--sage-faint); font-size: var(--sage-fs-sm); font-variant-numeric: tabular-nums; }"
+    },
+    {
+      "file": "apps/sage-shell/src/product/app/desktop/styles-lifecycle.ts",
+      "line": 20,
+      "text": ".sage-desktop .matter-expert-stack-more { display: inline-flex; align-items: center; justify-content: center; min-width: 20px; height: 20px;"
+    },
+    {
+      "file": "apps/sage-shell/src/product/app/desktop/styles-lifecycle.ts",
+      "line": 23,
+      "text": ".sage-desktop .usage-kpi-value, .sage-desktop .usage-kpi-sub, .sage-desktop .usage-table, .sage-desktop .usage-section-card .control-item-ba"
+    },
+    {
+      "file": "apps/sage-shell/src/product/app/desktop/styles-lifecycle.ts",
+      "line": 41,
+      "text": ".sage-desktop .usage-watermark-current { margin-left: auto; font-variant-numeric: tabular-nums; color: var(--sage-muted); }"
+    },
+    {
+      "file": "apps/sage-shell/src/product/app/desktop/styles-lifecycle.ts",
+      "line": 324,
+      "text": ".sage-desktop .automation-run-duration { font-size: var(--sage-fs-sm); color: var(--sage-muted); font-variant-numeric: tabular-nums; white-s"
+    },
+    {
+      "file": "apps/sage-shell/src/product/app/desktop/styles-lifecycle.ts",
+      "line": 343,
+      "text": ".sage-desktop .parameter-field-value { font-size: var(--sage-fs-body); font-weight: 600; font-variant-numeric: tabular-nums; color: var(--sa"
+    },
+    {
+      "file": "apps/sage-shell/src/product/app/desktop/styles-lifecycle.ts",
+      "line": 345,
+      "text": ".sage-desktop .parameter-field-input { font: inherit; font-size: var(--sage-fs-body); font-variant-numeric: tabular-nums; padding: 4px 4px; "
+    },
+    {
+      "file": "apps/sage-shell/src/product/app/desktop/styles-lifecycle.ts",
+      "line": 395,
+      "text": ".sage-desktop .artifact-versions-item { display: flex; align-items: center; justify-content: space-between; gap: 8px; flex-wrap: wrap; paddi"
+    },
+    {
+      "file": "apps/sage-shell/src/product/app/desktop/styles-lifecycle.ts",
+      "line": 401,
+      "text": ".sage-desktop .kb-engine-pill-num { font-variant-numeric: tabular-nums; color: var(--sage-ink); }"
+    },
+    {
+      "file": "apps/sage-shell/src/product/app/desktop/styles-lifecycle.ts",
+      "line": 403,
+      "text": ".sage-desktop .kb-layer-pill { min-height: 28px; padding: 4px 12px; border: 1px solid var(--sage-border); border-radius: 999px; background: "
+    },
+    {
+      "file": "apps/sage-shell/src/product/app/desktop/styles-lifecycle.ts",
+      "line": 419,
+      "text": ".sage-desktop .kb-auth-num { font-variant-numeric: tabular-nums; white-space: nowrap; }"
+    },
+    {
+      "file": "apps/sage-shell/src/product/app/desktop/styles-overhaul.ts",
+      "line": 135,
+      "text": "font-variant-numeric: tabular-nums;"
+    },
+    {
+      "file": "apps/sage-shell/src/product/app/desktop/styles-overhaul.ts",
+      "line": 203,
+      "text": "font-variant-numeric: tabular-nums;"
+    },
+    {
+      "file": "apps/sage-shell/src/product/app/desktop/styles-overhaul.ts",
+      "line": 666,
+      "text": ".sage-desktop:not([data-font-style=\"serif\"]) .sg-page-title, .sage-desktop:not([data-font-style=\"serif\"]) .page-header h1, .sage-desktop:not"
+    },
+    {
+      "file": "apps/sage-shell/src/product/app/desktop/styles-overhaul.ts",
+      "line": 667,
+      "text": ".sage-desktop[data-font-style=\"serif\"] :is(.sg-page-title, .page-header h1, .home-hero-title, .first-run-tagline, .expert-name, .sg-metric-c"
+    },
+    {
+      "file": "apps/sage-shell/src/product/app/desktop/styles-overhaul.ts",
+      "line": 678,
+      "text": ".sage-desktop .expert-metrics-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(112px, 1fr)); gap: 12px; margin: 0; font-"
+    },
+    {
+      "file": "apps/sage-shell/src/product/app/desktop/styles-overhaul.ts",
+      "line": 689,
+      "text": ".sage-desktop .usage-domain-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(120px, 1fr)); gap: 12px; margin: 0; font-va"
+    },
+    {
+      "file": "apps/sage-shell/src/product/app/desktop/styles-shell.ts",
+      "line": 61,
+      "text": ".sage-desktop time, .sage-desktop table, .sage-desktop .sidebar-badge, .sage-desktop .partition-count, .sage-desktop kbd { font-variant-nume"
+    },
+    {
+      "file": "apps/sage-shell/src/product/app/desktop/styles-shell.ts",
+      "line": 146,
+      "text": ".sage-desktop .onboarding-progress { margin-bottom: 28px; font-size: var(--sage-fs-sm); line-height: 20px; color: var(--sage-faint); font-va"
+    },
+    {
+      "file": "apps/sage-shell/src/product/app/desktop/styles-shell.ts",
+      "line": 271,
+      "text": ".sage-desktop .sage-store-result__filename { color: var(--sage-muted); font-size: var(--sage-fs-sm); font-variant-numeric: tabular-nums; }"
+    },
+    {
+      "file": "apps/sage-shell/src/product/app/desktop/styles-shell.ts",
+      "line": 296,
+      "text": ".sage-desktop .task-templates-cat { padding: 4px 12px; border: 1px solid var(--sage-border); border-radius: 999px; background: var(--sage-su"
+    },
+    {
+      "file": "apps/sage-shell/src/product/app/desktop/styles-shell.ts",
+      "line": 303,
+      "text": ".sage-desktop .task-template-time { font-size: var(--sage-fs-sm); color: var(--sage-faint); font-variant-numeric: tabular-nums; }"
+    },
+    {
+      "file": "apps/sage-shell/src/product/app/desktop/styles-shell.ts",
+      "line": 336,
+      "text": ".sage-desktop .usage-metric-val { font-size: var(--sage-fs-sm); font-weight: 600; color: var(--sage-ink); font-variant-numeric: tabular-nums"
+    },
+    {
+      "file": "apps/sage-shell/src/product/app/desktop/styles-shell.ts",
+      "line": 345,
+      "text": ".sage-desktop .appearance-preview-badge { padding: 4px 8px; border-radius: 999px; font-size: var(--sage-fs-xs); font-weight: 600; font-varia"
+    },
+    {
+      "file": "apps/sage-shell/src/product/app/desktop/styles-shell.ts",
+      "line": 365,
+      "text": ".sage-desktop .sg-toast-countdown { font-size: var(--sage-fs-xs); font-variant-numeric: tabular-nums; color: inherit; }"
+    },
+    {
+      "file": "apps/sage-shell/src/product/app/desktop/styles-shell.ts",
+      "line": 402,
+      "text": ".sage-desktop .experts-filter-count { display: inline-flex; align-items: center; justify-content: center; min-width: 18px; padding: 2px 6px;"
+    },
+    {
+      "file": "apps/sage-shell/src/product/app/desktop/styles-shell.ts",
+      "line": 429,
+      "text": ".sage-desktop .experts-group-count { display: inline-flex; align-items: center; padding: 2px 8px; border-radius: 999px; background: var(--sa"
+    },
+    {
+      "file": "apps/sage-shell/src/product/app/desktop/styles.ts",
+      "line": 262,
+      "text": ".sage-desktop .settings-row-text small { font-variant-numeric: tabular-nums; }"
+    },
+    {
+      "file": "apps/sage-shell/src/product/app/desktop/styles.ts",
+      "line": 300,
+      "text": ".sage-desktop .settings-notification-window { margin: 0; padding: 12px 16px; border: 1px solid var(--sage-border); border-radius: var(--sage"
+    },
+    {
+      "file": "apps/sage-shell/src/product/app/desktop/ui/styles-craft.ts",
+      "line": 18,
+      "text": "`.sage-desktop :is(.sage-tech-inline, .sage-tone-badge, .sg-count-badge, .composer-entry-badge, .composer-queue-badge, .composer-advanced-re"
+    },
+    {
+      "file": "apps/sage-shell/src/product/app/desktop/ui/styles-craft.ts",
+      "line": 93,
+      "text": "`.sage-desktop .pending-send-badge { font-size: var(--sage-fs-xs); color: var(--sage-muted); font-variant-numeric: tabular-nums; }`,"
+    },
+    {
+      "file": "apps/sage-shell/src/product/app/desktop/ui/styles-static-surface.ts",
+      "line": 73,
+      "text": "`.sage-desktop .usage-kpi-value { display: flex; align-items: baseline; gap: 8px; flex-wrap: wrap; font-variant-numeric: tabular-nums; }`,"
+    },
+    {
+      "file": "apps/sage-shell/src/product/app/desktop/ui/styles-static-surface.ts",
+      "line": 76,
+      "text": "`.sage-desktop .usage-kpi-sub { margin: 0; font-size: var(--sage-fs-sm); line-height: 18px; color: var(--sage-muted); font-variant-numeric: "
+    },
+    {
+      "file": "apps/sage-shell/src/product/app/desktop/ui/styles-static-surface.ts",
+      "line": 89,
+      "text": "`.sage-desktop .usage-limit-field input { height: 36px; min-height: 36px; padding: 4px 12px; border: 1px solid var(--sage-border); border-ra"
+    },
+    {
+      "file": "apps/sage-shell/src/product/app/desktop/ui/styles-static-surface.ts",
+      "line": 90,
+      "text": "`.sage-desktop .usage-table { width: 100%; border-collapse: collapse; font-size: var(--sage-fs-body-sm); font-variant-numeric: tabular-nums;"
+    },
+    {
+      "file": "apps/sage-shell/src/product/app/desktop/ui/styles-static-surface.ts",
+      "line": 105,
+      "text": "`.sage-desktop .usage-menu-kv { display: flex; align-items: center; justify-content: space-between; gap: 8px; font-size: var(--sage-fs-sm); "
+    },
+    {
+      "file": "apps/sage-shell/src/product/app/desktop/ui/styles-static-surface.ts",
+      "line": 156,
+      "text": "`.sage-desktop .sg-task-row-meta { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; font-size: var(--sage-fs-sm); color: var("
+    },
+    {
+      "file": "apps/sage-shell/src/product/app/desktop/ui/styles-static-surface.ts",
+      "line": 205,
+      "text": "`.sage-desktop .partition-filter-count { margin-left: 4px; font-size: var(--sage-fs-xs); color: var(--sage-faint); font-variant-numeric: tab"
+    },
+    {
+      "file": "apps/sage-shell/src/product/app/desktop/ui/styles-v2-ds1.ts",
+      "line": 4,
+      "text": ".sage-desktop .ds1-num { font-variant-numeric: tabular-nums; }"
+    },
+    {
+      "file": "apps/sage-shell/src/product/app/desktop/ui/styles-v2-ds1.ts",
+      "line": 10,
+      "text": ".sage-desktop .ds1-account-trigger-meta small { font-size: var(--sage-fs-sm); color: var(--sage-muted); font-variant-numeric: tabular-nums; "
+    },
+    {
+      "file": "apps/sage-shell/src/product/app/desktop/ui/styles-v2-ds1.ts",
+      "line": 17,
+      "text": ".sage-desktop .ds1-account-option-copy small { font-size: var(--sage-fs-xs); color: var(--sage-muted); font-variant-numeric: tabular-nums; }"
+    },
+    {
+      "file": "apps/sage-shell/src/product/app/desktop/ui/styles-v2-ds1.ts",
+      "line": 31,
+      "text": ".sage-desktop .ds1-modal-option-credits { flex: 0 0 auto; font-size: var(--sage-fs-sm); font-weight: 600; font-variant-numeric: tabular-nums"
+    },
+    {
+      "file": "apps/sage-shell/src/product/app/desktop/ui/styles-v2-ds1.ts",
+      "line": 36,
+      "text": ".sage-desktop .ds1-compare-cell small { font-size: var(--sage-fs-xs); color: var(--sage-muted); font-variant-numeric: tabular-nums; }"
+    },
+    {
+      "file": "apps/sage-shell/src/product/app/desktop/ui/styles-v2-ds1.ts",
+      "line": 52,
+      "text": ".sage-desktop .ds1-quote-row { display: flex; justify-content: space-between; gap: 12px; font-size: var(--sage-fs-body-sm); font-variant-num"
+    },
+    {
+      "file": "apps/sage-shell/src/product/app/desktop/ui/styles-v2-ds1.ts",
+      "line": 70,
+      "text": ".sage-desktop .m5-diagnostics-panel code { font-size: var(--sage-fs-xs); font-variant-numeric: tabular-nums; overflow-wrap: anywhere; }"
+    },
+    {
+      "file": "apps/sage-shell/src/product/app/desktop/ui/styles-v2-ds1.ts",
+      "line": 72,
+      "text": ".sage-desktop .m5-market-count { margin-left: 6px; font-size: var(--sage-fs-sm); color: var(--sage-faint); font-variant-numeric: tabular-num"
+    },
+    {
+      "file": "apps/sage-shell/src/product/app/desktop/ui/styles-v2-shell.ts",
+      "line": 21,
+      "text": ".sage-desktop .shell-topline .shell-status { height: 26px; min-height: 26px; padding: 0 10px; border-radius: 999px; font-size: var(--sage-fs"
+    },
+    {
+      "file": "apps/sage-shell/src/product/app/desktop/ui/styles-v2-shell.ts",
+      "line": 33,
+      "text": ".sage-desktop .session-header-zone0 .shell-status { height: 26px; min-height: 26px; padding: 0 10px; border-radius: 999px; font-size: var(--"
+    },
+    {
+      "file": "apps/sage-shell/src/product/app/desktop/ui/styles-v2-shell.ts",
+      "line": 36,
+      "text": ".sage-desktop .session-context-warning { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 6px 16px; b"
+    },
+    {
+      "file": "apps/sage-shell/src/product/app/desktop/ui/styles-v2-shell.ts",
+      "line": 68,
+      "text": ".sage-desktop .sidebar-credits-num { font-variant-numeric: tabular-nums; }"
+    },
+    {
+      "file": "apps/sage-shell/src/product/app/desktop/ui/styles-v2-shell.ts",
+      "line": 69,
+      "text": ".sage-desktop .usage-metric-val-pct { font-variant-numeric: tabular-nums; font-size: var(--sage-fs-xs); color: var(--sage-faint); }"
+    },
+    {
+      "file": "apps/sage-shell/src/product/app/desktop/ui/styles-v2-shell.ts",
+      "line": 104,
+      "text": ".sage-desktop .first-run-version { font-size: var(--sage-fs-sm); color: var(--sage-faint); font-variant-numeric: tabular-nums; }"
+    },
+    {
+      "file": "apps/sage-shell/src/product/app/desktop/ui/styles-wave-h1.ts",
+      "line": 6,
+      "text": "`.sage-desktop .det-calc-meta { font-size: var(--sage-fs-xs); color: var(--sage-muted); font-variant-numeric: tabular-nums; }`,"
+    },
+    {
+      "file": "apps/sage-shell/src/product/app/desktop/ui/styles-wave-h1.ts",
+      "line": 13,
+      "text": "`.sage-desktop .det-calc-value { color: var(--sage-ink); font-weight: 600; font-variant-numeric: tabular-nums; margin: 0; text-align: right;"
+    },
+    {
+      "file": "apps/sage-shell/src/product/app/desktop/ui/styles-wave-h1.ts",
+      "line": 14,
+      "text": "`.sage-desktop .det-calc-version { font-size: var(--sage-fs-xs); color: var(--sage-muted); font-variant-numeric: tabular-nums; }`,"
+    },
+    {
+      "file": "apps/sage-shell/src/product/app/desktop/ui/styles-wave-h1.ts",
+      "line": 17,
+      "text": "`.sage-desktop .det-calc-abstain-list { margin: 0; font-size: var(--sage-fs-xs); color: var(--sage-muted); font-variant-numeric: tabular-num"
+    },
+    {
+      "file": "apps/sage-shell/src/product/app/desktop/ui/styles-wave-h1.ts",
+      "line": 20,
+      "text": "`.sage-desktop .session-receipt-revision { font-size: var(--sage-fs-xs); color: var(--sage-muted); font-variant-numeric: tabular-nums; }`,"
+    },
+    {
+      "file": "apps/sage-shell/src/product/app/desktop/ui/styles-wave-h1.ts",
+      "line": 29,
+      "text": "`.sage-desktop .enterprise-num { font-variant-numeric: tabular-nums; }`,"
+    },
+    {
+      "file": "apps/sage-shell/src/product/app/desktop/ui/styles-wave-h2.ts",
+      "line": 13,
+      "text": "`.sage-desktop .sage-sentiment-metric-num { font-size: var(--sage-fs-body-sm); color: var(--sage-ink); font-weight: 500; font-variant-numeri"
+    },
+    {
+      "file": "apps/sage-shell/src/product/app/desktop/ui/styles-wave-h2.ts",
+      "line": 20,
+      "text": "`.sage-desktop .sage-subrun-duration { font-size: var(--sage-fs-xs); color: var(--sage-muted); font-variant-numeric: tabular-nums; white-spa"
+    },
+    {
+      "file": "apps/sage-shell/src/product/app/desktop/ui/styles-wave-h2.ts",
+      "line": 26,
+      "text": "`.sage-desktop .sage-offline-countdown { font-size: var(--sage-fs-sm); color: var(--sage-muted); font-variant-numeric: tabular-nums; white-s"
+    },
+    {
+      "file": "apps/sage-shell/src/product/app/desktop/ui/styles-wave-h2.ts",
+      "line": 29,
+      "text": "`.sage-desktop .sage-idempotency-diff-list > li { display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: "
+    },
+    {
+      "file": "apps/sage-shell/src/product/app/desktop/ui/styles-wave-h2.ts",
+      "line": 33,
+      "text": "`.sage-desktop .ws-undo-meta { font-variant-numeric: tabular-nums; overflow-wrap: anywhere; }`,"
+    },
+    {
+      "file": "apps/sage-shell/src/product/app/desktop/ui/styles-wave-h2.ts",
+      "line": 52,
+      "text": "`.sage-desktop .sage-storefront-chip { background: var(--sage-raised); color: var(--sage-ink); border-radius: 999px; padding: 4px 10px; font"
+    },
+    {
+      "file": "apps/sage-shell/src/product/app/desktop/ui/styles-wave-h2.ts",
+      "line": 53,
+      "text": "`.sage-desktop .sage-storefront-verdict { border-radius: 999px; padding: 4px 10px; font-size: var(--sage-fs-sm); font-variant-numeric: tabul"
+    },
+    {
+      "file": "apps/sage-shell/src/product/app/desktop/ui/styles-wave-h2.ts",
+      "line": 71,
+      "text": "`.sage-desktop .sage-storefront-sha { font-size: var(--sage-fs-sm); font-variant-numeric: tabular-nums; }`,"
+    },
+    {
+      "file": "apps/sage-shell/src/product/app/desktop/ui/styles-wave-h2.ts",
+      "line": 85,
+      "text": "`.sage-desktop .sage-kbd-dock-diff-row { display: flex; justify-content: space-between; align-items: center; gap: 12px; font-size: var(--sag"
+    },
+    {
+      "file": "apps/sage-shell/src/product/app/desktop/ui/styles-wave-h2.ts",
+      "line": 87,
+      "text": "`.sage-desktop .sage-kbd-dock-diff-val { color: var(--sage-muted); font-variant-numeric: tabular-nums; }`,"
+    },
+    {
+      "file": "apps/sage-shell/src/product/app/desktop/ui/styles-wave-h2.ts",
+      "line": 92,
+      "text": "`.sage-desktop .sage-kbd-dock-btn { border-radius: 10px; padding: 6px 12px; font-size: var(--sage-fs-body-sm); border: 1px solid var(--sage-"
+    },
+    {
+      "file": "apps/sage-shell/src/product/app/desktop/ui/styles-wave-h2.ts",
+      "line": 102,
+      "text": "`.sage-desktop .sage-toolset-pruned-badge { background: var(--sage-raised); color: var(--sage-muted); border-radius: 999px; padding: 4px 10p"
+    },
+    {
+      "file": "apps/sage-shell/src/product/app/desktop/ui/styles-wave-h2.ts",
+      "line": 103,
+      "text": "`.sage-desktop .sage-toolset-metrics { display: flex; gap: 8px; flex-wrap: wrap; font-size: var(--sage-fs-sm); font-variant-numeric: tabular"
+    },
+    {
+      "file": "apps/sage-shell/src/product/app/desktop/ui/styles-wave-h2.ts",
+      "line": 104,
+      "text": "`.sage-desktop .sage-toolset-pill { border-radius: 999px; padding: 4px 10px; font-size: var(--sage-fs-sm); font-variant-numeric: tabular-num"
+    },
+    {
+      "file": "apps/sage-shell/src/product/app/desktop/ui/styles-wave-h2.ts",
+      "line": 114,
+      "text": "`.sage-desktop .sage-toolset-item-right { display: flex; align-items: center; gap: 8px; font-variant-numeric: tabular-nums; }`,"
+    },
+    {
+      "file": "apps/sage-shell/src/product/app/desktop/ui/styles-wave-h2.ts",
+      "line": 115,
+      "text": "`.sage-desktop .sage-toolset-item-tokens { color: var(--sage-muted); font-size: var(--sage-fs-sm); font-variant-numeric: tabular-nums; }`,"
+    },
+    {
+      "file": "apps/sage-shell/src/product/app/desktop/windows/styles-excel-diff.ts",
+      "line": 4,
+      "text": "* every number is `tabular-nums`; disabled controls use solid theme tokens (no opacity)."
+    },
+    {
+      "file": "apps/sage-shell/src/product/app/desktop/windows/styles-excel-diff.ts",
+      "line": 11,
+      "text": ".sage-desktop .excel-diff-meta { margin-top: 4px; display: flex; align-items: center; gap: 8px; flex-wrap: wrap; font-size: var(--sage-fs-sm"
+    },
+    {
+      "file": "apps/sage-shell/src/product/app/desktop/windows/styles-excel-diff.ts",
+      "line": 12,
+      "text": ".sage-desktop .excel-diff-sha-badge { display: inline-flex; align-items: center; padding: 2px 8px; border: 1px solid var(--sage-border); bor"
+    },
+    {
+      "file": "apps/sage-shell/src/product/app/desktop/windows/styles-excel-diff.ts",
+      "line": 14,
+      "text": ".sage-desktop .excel-diff-count { font-size: var(--sage-fs-sm); color: var(--sage-muted); font-variant-numeric: tabular-nums; white-space: n"
+    },
+    {
+      "file": "apps/sage-shell/src/product/app/desktop/windows/styles-excel-diff.ts",
+      "line": 20,
+      "text": ".sage-desktop .excel-diff-redline-value { color: var(--sage-muted); font-variant-numeric: tabular-nums; white-space: nowrap; }"
+    },
+    {
+      "file": "apps/sage-shell/src/product/app/desktop/windows/styles-excel-diff.ts",
+      "line": 28,
+      "text": ".sage-desktop .excel-diff-table { width: 100%; border-collapse: collapse; font-size: var(--sage-fs-body-sm); font-variant-numeric: tabular-n"
+    },
+    {
+      "file": "apps/sage-shell/src/product/app/desktop/windows/styles-excel-diff.ts",
+      "line": 35,
+      "text": ".sage-desktop .excel-diff-value { color: var(--sage-ink); overflow-wrap: anywhere; max-width: 280px; text-align: start; font-variant-numeric"
+    },
+    {
+      "file": "apps/sage-shell/src/product/app/desktop/windows/styles-excel-diff.ts",
+      "line": 39,
+      "text": ".sage-desktop .excel-diff-delta { text-align: end; font-variant-numeric: tabular-nums; white-space: nowrap; font-weight: 600; color: var(--s"
+    },
+    {
+      "file": "apps/sage-shell/src/product/app/desktop/windows/styles-matter-clipper.ts",
+      "line": 6,
+      "text": "* corner is on the 6 / 10 / 14 / 999 scale, every number is `tabular-nums`."
+    },
+    {
+      "file": "apps/sage-shell/src/product/app/desktop/windows/styles-matter-clipper.ts",
+      "line": 20,
+      "text": ".sage-desktop .matter-clipper-metric-value { margin: 0; font-size: var(--sage-fs-body); font-weight: 600; line-height: 1.3; color: var(--sag"
+    },
+    {
+      "file": "apps/sage-shell/src/product/app/desktop/windows/styles-matter-clipper.ts",
+      "line": 24,
+      "text": ".sage-desktop .matter-clipper-skipped { margin: 0; font-size: var(--sage-fs-xs); color: var(--sage-faint); line-height: 1.5; font-variant-nu"
+    },
+    {
+      "file": "apps/sage-shell/src/product/app/desktop/workspace/styles-workspace.ts",
+      "line": 65,
+      "text": "`.sage-desktop .ws-undo-badge { padding: 4px 8px; border-radius: 999px; border: 1px solid var(--sage-border); background: var(--sage-raised)"
+    },
+    {
+      "file": "apps/sage-shell/src/product/app/desktop/workspace/styles-workspace.ts",
+      "line": 79,
+      "text": "`.sage-desktop .ws-xlsx-preview-table { width: 100%; border-collapse: collapse; font-size: var(--sage-fs-xs); font-variant-numeric: tabular-"
+    }
+  ],
+  "usersPath": [],
+  "univer": [],
+  "visibleBannedWords": [
+    {
+      "file": "apps/sage-shell/src/product/app/desktop/extensions/plugin-market.tsx",
+      "line": 140,
+      "literal": "（版本记录 #${installState.generation.slice(0, 8)}）"
+    },
+    {
+      "file": "apps/sage-shell/src/product/app/desktop/session/governance.ts",
+      "line": 219,
+      "literal": " || requestId.length > 128) return { kind: "
+    },
+    {
+      "file": "apps/sage-shell/src/product/app/desktop/session/session-action-dock.tsx",
+      "line": 271,
+      "literal": "requestId:${card.requestId} · intent:${action.intent}"
+    },
+    {
+      "file": "apps/sage-shell/src/product/app/desktop/session/session-action-dock.tsx",
+      "line": 726,
+      "literal": "requestId:${item.requestId} · tool:${item.toolName}"
+    },
+    {
+      "file": "apps/sage-shell/src/product/app/desktop/session/session-rail-sections.tsx",
+      "line": 245,
+      "literal": "已发到侧聊 ${sideChatId}（回执 ${outcome.requestId}）。"
+    },
+    {
+      "file": "apps/sage-shell/src/product/app/desktop/ui/sidebar-attention.tsx",
+      "line": 204,
+      "literal": "${item.kind}:${item.matterRef}:${item.requestId ?? String(idx)}"
+    }
+  ],
+  "buttonAndCraftCss": {
+    "product/app/desktop/extensions/styles-plugin-drawer.ts": [
+      "16: .sage-desktop .plugin-uninstall-locked { align-self: flex-start; padding: 8px 14px; border: 0; border-radius: 10px; background: var(--sage-r"
+    ],
+    "product/app/desktop/session/styles-session.ts": [
+      "86: `@keyframes sage-status-pulse { 0%, 100% { opacity: 1; } 50% { opacity: 0.35; } }`,",
+      "87: `@keyframes sage-cursor-blink { 0%, 100% { opacity: 1; } 50% { opacity: 0; } }`,",
+      "152: `.sage-desktop .user-message-actions { opacity: 0.42; margin-top: 4px; transition: opacity var(--sage-motion); }`,",
+      "153: `.sage-desktop .user-message:hover .user-message-actions, .sage-desktop .user-message:focus-within .user-message-actions { opacity: 1; }`,",
+      "176: `.sage-desktop .reply-actions { opacity: 0.62; transition: opacity var(--sage-motion); }`,",
+      "177: `.sage-desktop .assistant-message:hover .reply-actions, .sage-desktop .assistant-message:focus-within .reply-actions { opacity: 1; }`,"
+    ],
+    "product/app/desktop/styles-lifecycle.ts": [
+      "192: .sage-desktop .product-sidebar .account-row { min-height: 44px; padding: 0 8px; }",
+      "195: .sage-desktop .product-sidebar .account-row.active { background: var(--sage-overlay); color: var(--sage-ink); }",
+      "196: .sage-desktop .product-sidebar .account-row[aria-current=\"page\"] strong { color: var(--sage-ink); }",
+      "226: .sage-desktop .product-sidebar .account-row > span:not(.avatar),",
+      "227: .sage-desktop .product-sidebar .account-row > svg { display: none; }",
+      "228: .sage-desktop .product-sidebar .account-row { justify-content: center; padding: 0 4px; }",
+      "239: .sage-desktop .product-sidebar.mobile-expanded .account-row { justify-content: flex-start; padding: 0 8px; }",
+      "240: .sage-desktop .product-sidebar.mobile-expanded .account-row > span:not(.avatar),",
+      "241: .sage-desktop .product-sidebar.mobile-expanded .account-row > svg { display: block; }",
+      "278: .sage-desktop .delivery-card-actions .text-button { min-height: 28px; padding: 4px 8px; font-size: var(--sage-fs-sm); }",
+      "281: .sage-desktop .delivery-card-reason .text-button { justify-self: start; min-height: 28px; padding: 4px 12px; font-size: var(--sage-fs-sm); }",
+      "332: .sage-desktop .diagnostics-export .sg-row-actions > .text-button { border: 1px solid var(--sage-border); background: var(--sage-surface); co",
+      "333: .sage-desktop .diagnostics-export .sg-row-actions > .text-button:hover:not(:disabled) { background: var(--sage-raised); border-color: var(--",
+      "379: .sage-desktop .notifications-page .partition-row-actions > .text-button { border: 1px solid var(--sage-border); background: var(--sage-surfa",
+      "380: .sage-desktop .notifications-page .partition-row-actions > .text-button:hover:not(:disabled) { background: var(--sage-raised); border-color:"
+    ],
+    "product/app/desktop/styles-overhaul.ts": [
+      "65: .sage-desktop .workspace-rename .text-button { border: 1px solid var(--sage-border-tertiary); }",
+      "110: :root[data-sage-density=\"compact\"] .sage-desktop .text-button, :root[data-sage-density=\"compact\"] .sage-desktop .sg-button, :root[data-sage-",
+      "205: .sage-desktop .composer-chips[aria-label=\"跨境电商确定性核算工具箱\"] > button.text-button {",
+      "337: .sage-desktop .automation-page .matter-row button.text-button {",
+      "361: .sage-desktop .settings-models-modelid > .text-button {",
+      "365: .sage-desktop .settings-models .composer-chips > .text-button {",
+      "453: .sage-desktop .user-message-version-nav .text-button { padding: 0 4px; line-height: 1.2; }",
+      "487: .sage-desktop .matter-admin-actions .text-button { border: 1px solid var(--sage-border-tertiary); border-radius: 6px; padding: 8px 12px; }",
+      "527: .sage-desktop .review-finding-applied, .sage-desktop .review-finding-dismissed { opacity: 0.72; }",
+      "568: .sage-desktop .composer-bindings .model-selector .text-button { display: inline-flex; align-items: center; gap: 4px; padding: 4px 8px; borde",
+      "569: .sage-desktop .composer-bindings .model-selector .text-button:hover { background: var(--sage-overlay); color: var(--sage-ink); }"
+    ],
+    "product/app/desktop/styles-shell.ts": [
+      "32: `.sage-desktop .expert-card .expert-actions .sg-button { background: var(--sage-surface); color: var(--sage-ink); box-shadow: inset 0 0 0 1p",
+      "33: .sage-desktop .expert-card:hover .expert-actions .sg-button:not(:disabled), .sage-desktop .expert-card .expert-actions .sg-button:focus-visi",
+      "34: .sage-desktop .expert-card .expert-actions .sg-button:disabled { background: var(--sage-disabled); color: var(--sage-disabled-text); box-sha",
+      "46: .sage-desktop .diagnostics-export > .text-button { min-height: 36px; padding: 0 16px; border: 1px solid var(--sage-border); border-radius: 6",
+      "47: .sage-desktop .diagnostics-export > .text-button:hover:not(:disabled) { background: var(--sage-raised); }`,",
+      "62: .sage-desktop .primary-button, .sage-desktop .sg-button, .sage-desktop .send-button, .sage-desktop .text-button, .sage-desktop .icon-button,",
+      "63: .sage-desktop .primary-button:active:not(:disabled), .sage-desktop .sg-button:active:not(:disabled), .sage-desktop .send-button:active:not(:",
+      "64: @keyframes sageDialogEnter { from { opacity: 0; transform: translateY(4px) scale(0.97); } to { opacity: 1; transform: translateY(0) scale(1)",
+      "99: .sage-desktop .sg-credential-form .primary-button { min-height: 36px; border-radius: 6px; flex-shrink: 0; }",
+      "100: .sage-desktop .sg-credential-form .primary-button:disabled { background: var(--sage-surface); color: var(--sage-faint); box-shadow: inset 0 ",
+      "106: .sage-desktop .sg-kickoff-actions .primary-button { min-height: 36px; padding: 8px 20px; border-radius: 6px; }`,",
+      "115: .sage-desktop .state-panel-actions .sg-button, .sage-desktop .state-panel-actions .sg-button-secondary { min-height: 36px; border-radius: 6p",
+      "116: .sage-desktop .state-panel-actions .sg-button-secondary { background: var(--sage-surface); color: var(--sage-ink); border-color: var(--sage-",
+      "117: .sage-desktop .state-panel-actions .sg-button-secondary:hover:not(:disabled) { background: var(--sage-raised); }`,",
+      "163: .sage-desktop .onboarding-actions .sg-button, .sage-desktop .onboarding-actions .sg-button-secondary { min-height: 40px; padding: 0 20px; bo",
+      "164: .sage-desktop .onboarding-actions .sg-button-secondary { border-color: var(--sage-border); background: var(--sage-surface); color: var(--sag",
+      "165: .sage-desktop .onboarding-actions .sg-button-secondary:hover:not(:disabled) { background: var(--sage-raised); }",
+      "177: .sage-desktop .onboarding-alt .text-button { padding: 0; }",
+      "221: .sage-desktop :is(.sg-page-header h1, .sg-count-badge, .sg-badge-brand, .sidebar-badge, .control-item-badge, .market-badge, .sage-tone-badge",
+      "393: .sage-desktop .experts-header-actions .text-button { min-height: 30px; padding: 4px 8px; font-size: var(--sage-fs-body-sm); color: var(--sag",
+      "449: .sage-desktop .expert-card .expert-actions .sg-button, .sage-desktop .expert-card .expert-actions .expert-chat-button { flex: none; width: a",
+      "450: .sage-desktop .expert-card .expert-actions .sg-button svg { width: 14px; height: 14px; }",
+      "451: .sage-desktop .expert-card:hover .expert-actions .sg-button:not(:disabled), .sage-desktop .expert-card .expert-actions .sg-button:focus-visi",
+      "452: .sage-desktop .expert-card .expert-actions .sg-button:disabled { background: var(--sage-disabled); color: var(--sage-disabled-text); border-"
+    ],
+    "product/app/desktop/styles-sidebar.ts": [
+      "24: .sage-desktop .sidebar-ws-actions .primary-button[data-danger=\"true\"] { background: var(--sage-danger); color: var(--sage-surface); }",
+      "25: .sage-desktop .sidebar-ws-actions .primary-button[data-danger=\"true\"]:hover:not(:disabled) { filter: brightness(0.92); }"
+    ],
+    "product/app/desktop/styles-ui.ts": [
+      "2: *  buttons and the dialog shell reuse `.sg-button` / `.sg-button-secondary` / `.text-button` /",
+      "13: .sage-desktop .sg-button, .sage-desktop .text-button, .sage-desktop .danger-button { white-space: nowrap; }",
+      "16: .sage-desktop .sg-checkbox input { position: absolute; width: 1px; height: 1px; margin: 0; opacity: 0; }"
+    ],
+    "product/app/desktop/styles.ts": [
+      "71: .sage-desktop .account-row { display: flex; align-items: center; gap: 12px; width: 100%; min-height: 44px; padding: 0 8px; border-radius: 10",
+      "72: .sage-desktop .account-row:hover:not(:disabled), .sage-desktop .account-row[aria-expanded=\"true\"] { background: var(--sage-overlay); }",
+      "73: .sage-desktop .account-row strong { font-size: var(--sage-fs-body); font-weight: 500; display: block; color: var(--sage-ink); }",
+      "74: .sage-desktop .account-row small { font-size: var(--sage-fs-sm); color: var(--sage-faint); display: block; margin-top: 4px; }",
+      "75: .sage-desktop .account-row > svg { margin-left: auto; color: var(--sage-muted); }",
+      "76: .sage-desktop .avatar { height: 28px; width: 28px; flex-shrink: 0; display: grid; place-items: center; background: var(--sage-raised); color",
+      "81: .sage-desktop .text-button { display: inline-flex; align-items: center; gap: 8px; min-height: 32px; padding: 8px 12px; border-radius: 6px; f",
+      "82: .sage-desktop .primary-button, .sage-desktop .sg-button { display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-",
+      "83: .sage-desktop .primary-button:hover:not(:disabled), .sage-desktop .sg-button:hover:not(:disabled) { background: var(--sage-action-hover); co",
+      "84: .sage-desktop .primary-button:active:not(:disabled), .sage-desktop .sg-button:active:not(:disabled) { background: var(--sage-action-pressed)",
+      "85: .sage-desktop .primary-button:disabled, .sage-desktop .sg-button:disabled { background: var(--sage-disabled); color: var(--sage-disabled-tex",
+      "86: .sage-desktop .sg-button-secondary { border: 1px solid var(--sage-border-tertiary); border-radius: 6px; background: transparent; color: var(",
+      "170: .sage-desktop .search-page > .text-button { align-self: flex-start; border: 1px solid var(--sage-border-tertiary); padding: 8px 16px; border",
+      "238: .sage-desktop .settings-nav > .text-button { justify-content: flex-start; font-weight: 600; color: var(--sage-brand); background: var(--sage",
+      "268: .sage-desktop .settings-observed-row > .text-button { border: 1px solid var(--sage-border-tertiary); background: var(--sage-surface); color:",
+      "269: .sage-desktop .settings-observed-row > .text-button:hover:not(:disabled) { background: var(--sage-action); color: var(--sage-action-text); b",
+      "271: .sage-desktop .settings-inline-input .text-button { border: 1px solid var(--sage-border-tertiary); background: var(--sage-action); color: va",
+      "289: .sage-desktop .settings-observed-note-bar > .text-button { flex: 0 0 auto; }",
+      "368: .sage-desktop .expert-card .expert-actions .sg-button { width: auto; min-height: 32px; padding: 4px 8px; margin-left: auto; }",
+      "384: .sage-desktop .expert-actions .sg-button { width: 100%; }",
+      "398: .sage-desktop .sg-profile-hero > .sg-button { min-width: 124px; }",
+      "411: .sage-desktop .sg-assignment-card > .sg-button { width: 100%; margin-bottom: 16px; }",
+      "431: .sage-desktop .account-row { padding: 4px; gap: 4px; }",
+      "441: .sage-desktop .sidebar-label, .sage-desktop .workspace-row, .sage-desktop .usage-root, .sage-desktop .account-row, .sage-desktop .sidebar-di",
+      "444: .sage-desktop .account-row { padding: 4px 8px; }"
+    ],
+    "product/app/desktop/ui/styles-craft.ts": [
+      "16: `.sage-desktop :is(.sidebar-row, .shell-status, .composer-entry, .composer-mode-chip, .composer-queue-badge, .composer-steer-button, .sg-men",
+      "17: `.sage-desktop :is(.avatar, .settings-profile-avatar, .expert-avatar-initial) { line-height: 1; }`,",
+      "27: `.sage-desktop :is(.primary-button, .sg-button, .sg-button-secondary, .text-button):has(> svg:first-child) { padding-inline-start: 12px; }`,",
+      "30: `.sage-desktop :is(.primary-button, .sg-button, .login-primary, .send-button):hover:not(:disabled) { background: var(--sage-primary); backgr",
+      "31: `.sage-desktop :is(.primary-button, .sg-button, .login-primary, .send-button):active:not(:disabled) { background: var(--sage-primary); backg",
+      "39: `.sage-desktop :is(.primary-button, .sg-button, .sg-button-secondary, .text-button, .icon-button, .send-button, .sidebar-row, .sg-segmented-",
+      "42: `.sage-desktop :is(.icon-button, .composer-mode-chip button, .user-message-version-nav .text-button) { position: relative; }`,",
+      "43: `.sage-desktop :is(.icon-button, .sg-dialog-close, .composer-mode-chip button, .user-message-version-nav .text-button)::before { content: \"\"",
+      "48: `@starting-style { .sage-desktop :is(.sg-dialog, .automation-dialog, .knowledge-dialog, .settings-modal, .small-menu, .composer-slash-menu, ",
+      "50: `@media (pointer: coarse) { .sage-desktop :is(.icon-button, .sg-dialog-close, .send-button) { min-width: 44px; min-height: 44px; } .sage-des",
+      "78: `:root .sage-desktop .home-page:has(.welcome-content.sg-home) .composer textarea, :root .sage-desktop .expert-card .expert-mission, :root .s",
+      "79: `:root .sage-desktop :is(.workspace-row, .text-button, .primary-button, .sg-button, .sg-button-secondary, .sg-page-header-subtitle, .page-ta",
+      "80: `:root .sage-desktop .expert-card .expert-runtime-tag, :root .sage-desktop :is(.page-note, .control-note, .workspace-note, .sg-task-row-meta",
+      "86: `:root:is([data-sage-text-scale=\"large\"], [data-sage-text-scale=\"x-large\"]) .sage-desktop :is(.sg-toolbar input, .sg-toolbar select, .expert",
+      "90: `@media (prefers-contrast: more) { .sage-desktop :is(.sg-button-secondary, .text-button, .sidebar-row.active, .sg-task-row, .sage-chat-card-",
+      "92: `.sage-desktop .pending-send-echo { opacity: 0.82; border: 1px dashed var(--sage-border); display: flex; flex-direction: column; align-items",
+      "96: `.sage-desktop [data-pending=\"true\"] { opacity: 0.72; cursor: progress; }`,",
+      "110: `:root[data-sage-style=\"sharp-electric\"] .sage-desktop :is(.sg-field, .sg-select, .sg-segmented, .sg-segmented-item, .sg-checkbox-box, .sg-k",
+      "114: `:root[data-sage-style=\"minimal-focus\"] .sage-desktop :is(.sg-field, .sg-select, .sg-segmented, .sg-segmented-item, .sg-checkbox-box, .sg-kb"
+    ],
+    "product/app/desktop/ui/styles-static-surface.ts": [
+      "38: `.sage-desktop .settings-nav > .text-button { border: 1px solid var(--sage-border); background: var(--sage-surface); color: var(--sage-ink);",
+      "80: `.sage-desktop .usage-sparkline-bar { fill: var(--sage-brand); opacity: 0.85; }`,",
+      "119: `.sage-desktop .settings-models-row-actions > .text-button { min-height: 28px; padding: 4px 8px; border: 1px solid var(--sage-border); borde",
+      "120: `.sage-desktop .settings-models-row-actions > .text-button:hover:not(:disabled) { background: var(--sage-raised); }`,",
+      "197: `.sage-desktop .market-add:hover { opacity: 0.9; }`,",
+      "215: `@keyframes sageDialogEnter { from { opacity: 0; transform: translateY(4px) scale(0.97); } to { opacity: 1; transform: translateY(0) scale(1"
+    ],
+    "product/app/desktop/ui/styles-v2-ds1.ts": [
+      "5: .sage-desktop .ds1-solid-disabled, .sage-desktop .ds1-solid-disabled:disabled { background: var(--sage-disabled); color: var(--sage-disabled",
+      "14: .sage-desktop .ds1-account-option.is-disabled, .sage-desktop .ds1-account-option.is-disabled:disabled { background: var(--sage-disabled); co",
+      "65: .sage-desktop .plugin-uninstall-locked, .sage-desktop .plugin-uninstall-locked:disabled { background: var(--sage-disabled); color: var(--sag"
+    ],
+    "product/app/desktop/ui/styles-v2-foundation.ts": [
+      "17: .sage-desktop .side-chats-section > .text-button, .sage-desktop .session-drawer-body > .text-button { align-self: flex-start; border: 1px so",
+      "20: .sage-desktop .archive-head .text-button { border: 1px solid var(--sage-border-tertiary); border-radius: 6px; padding: 4px 8px; }",
+      "84: .sage-desktop .market-search-slot .text-button[data-hidden=\"true\"] { visibility: hidden; }",
+      "147: .sage-desktop .kg-edge-collab { stroke: var(--sage-accent); stroke-dasharray: 4 3; opacity: .55; }",
+      "148: .sage-desktop .kg-edge-handoff { stroke: var(--sage-warning); stroke-dasharray: 2 3; opacity: .7; }",
+      "159: .sage-desktop .kg-node-superseded { opacity: .45; }",
+      "172: .sage-desktop .kg-fact-superseded { opacity: .55; }",
+      "214: .sage-desktop .collaboration-draft .primary-button { align-self: flex-start; }",
+      "256: .sage-desktop .artifact-versions-entry > .text-button { padding: 0; }"
+    ],
+    "product/app/desktop/ui/styles-v2-shell.ts": [
+      "11: .sage-desktop .account-row { height: 44px; min-height: 44px; padding: 0 10px; border-radius: 0; gap: 10px; }",
+      "12: .sage-desktop .account-row small { margin-top: 2px; line-height: 1.2; }",
+      "144: .sage-desktop .settings-nav > .text-button, .sage-desktop .settings-nav .settings-search, .sage-desktop .settings-nav-group-label { display:"
+    ]
+  },
+  "screens148Count": 148,
+  "m61OverlayScenarios": [
+    "01",
+    "01b",
+    "02",
+    "82",
+    "83",
+    "98-S5",
+    "A06b"
+  ],
+  "mainOverrideScenarios": [
+    "16c",
+    "55b",
+    "68",
+    "68b",
+    "A06",
+    "A08",
+    "A11",
+    "A20c"
+  ]
+}

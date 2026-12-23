@@ -1,0 +1,444 @@
+{
+  "viewport": {
+    "vw": 1440,
+    "vh": 900,
+    "scrollW": 1440,
+    "scrollH": 900,
+    "rootH": 900
+  },
+  "tokens": {
+    "bodyBg": "rgb(251, 250, 247)",
+    "bodyColor": "rgb(17, 17, 17)",
+    "bodyFont": "Manrope, \"Noto Sans SC\", -apple-system, \"system-ui\", sans-serif",
+    "bodyFs": "16px",
+    "rootBg": "rgb(251, 250, 247)",
+    "h1Text": "Q1 竞品监控与价格带重估",
+    "h1Font": "Manrope, sans-serif",
+    "h1Fs": "16px",
+    "sidebarBg": "rgb(243, 240, 234)",
+    "sidebarW": 256,
+    "primaryBtnBg": "rgb(17, 17, 17)"
+  },
+  "sidebar": {
+    "itemCount": 13,
+    "items": [
+      {
+        "text": "新任务 ⌘N",
+        "h": 36,
+        "bg": "rgba(0, 0, 0, 0)",
+        "cls": "h-[36px] flex items-center justify-between px-md rounded-[10px] text-muted hover:bg-overlay font-body text-body-sm"
+      },
+      {
+        "text": "搜索 ⌘K",
+        "h": 32,
+        "bg": "rgba(0, 0, 0, 0)",
+        "cls": "h-[32px] flex items-center justify-between px-md rounded-control text-muted hover:bg-overlay font-body text-body-sm"
+      },
+      {
+        "text": "工作流",
+        "h": 27,
+        "bg": "rgba(0, 0, 0, 0)",
+        "cls": "flex items-center gap-sm px-md py-xs rounded-control text-muted hover:bg-overlay font-body text-body-sm shrink-0"
+      },
+      {
+        "text": "进行中 6",
+        "h": 27,
+        "bg": "rgba(0, 0, 0, 0)",
+        "cls": "flex items-center justify-between px-md py-xs rounded-control text-muted hover:bg-overlay font-body text-body-sm shrink-0"
+      },
+      {
+        "text": "收件 9",
+        "h": 27,
+        "bg": "rgba(0, 0, 0, 0)",
+        "cls": "flex items-center justify-between px-md py-xs rounded-control text-muted hover:bg-overlay font-body text-body-sm shrink-0"
+      },
+      {
+        "text": "成果",
+        "h": 27,
+        "bg": "rgba(0, 0, 0, 0)",
+        "cls": "flex items-center gap-sm px-md py-xs rounded-control text-muted hover:bg-overlay font-body text-body-sm shrink-0"
+      },
+      {
+        "text": "专家",
+        "h": 27,
+        "bg": "rgba(0, 0, 0, 0)",
+        "cls": "flex items-center gap-sm px-md py-xs rounded-control text-muted hover:bg-overlay font-body text-body-sm shrink-0"
+      },
+      {
+        "text": "知识中心",
+        "h": 27,
+        "bg": "rgba(0, 0, 0, 0)",
+        "cls": "flex items-center gap-sm px-md py-xs rounded-control text-muted hover:bg-overlay font-body text-body-sm shrink-0"
+      },
+      {
+        "text": "扩展",
+        "h": 27,
+        "bg": "rgba(0, 0, 0, 0)",
+        "cls": "flex items-center gap-sm px-md py-xs rounded-control text-muted hover:bg-overlay font-body text-body-sm shrink-0"
+      },
+      {
+        "text": "自动化",
+        "h": 27,
+        "bg": "rgba(0, 0, 0, 0)",
+        "cls": "flex items-center gap-sm px-md py-xs rounded-control text-muted hover:bg-overlay font-body text-body-sm shrink-0"
+      },
+      {
+        "text": "全部任务",
+        "h": 25,
+        "bg": "rgba(0, 0, 0, 0)",
+        "cls": "px-md py-xs rounded-control text-muted hover:bg-overlay font-caption text-caption-sm truncate shrink-0"
+      },
+      {
+        "text": "Q1 竞品监控与价格带重估",
+        "h": 25,
+        "bg": "rgb(236, 232, 224)",
+        "cls": "px-md py-xs rounded-control bg-overlay text-ink font-caption text-caption-sm truncate shrink-0"
+      },
+      {
+        "text": "吸奶器主图合规审核",
+        "h": 25,
+        "bg": "rgba(0, 0, 0, 0)",
+        "cls": "px-md py-xs rounded-control text-muted hover:bg-overlay font-caption text-caption-sm truncate shrink-0"
+      }
+    ],
+    "activeHighlights": [
+      {
+        "text": "搜索 ⌘K",
+        "bg": "rgba(0, 0, 0, 0)",
+        "cls": "h-[32px] flex items-center justify-between px-md rounded-control text-muted hover:bg-overlay font-body text-body-sm"
+      },
+      {
+        "text": "工作流",
+        "bg": "rgba(0, 0, 0, 0)",
+        "cls": "flex items-center gap-sm px-md py-xs rounded-control text-muted hover:bg-overlay font-body text-body-sm shrink-0"
+      },
+      {
+        "text": "进行中 6",
+        "bg": "rgba(0, 0, 0, 0)",
+        "cls": "flex items-center justify-between px-md py-xs rounded-control text-muted hover:bg-overlay font-body text-body-sm shrink-0"
+      },
+      {
+        "text": "收件 9",
+        "bg": "rgba(0, 0, 0, 0)",
+        "cls": "flex items-center justify-between px-md py-xs rounded-control text-muted hover:bg-overlay font-body text-body-sm shrink-0"
+      },
+      {
+        "text": "成果",
+        "bg": "rgba(0, 0, 0, 0)",
+        "cls": "flex items-center gap-sm px-md py-xs rounded-control text-muted hover:bg-overlay font-body text-body-sm shrink-0"
+      },
+      {
+        "text": "专家",
+        "bg": "rgba(0, 0, 0, 0)",
+        "cls": "flex items-center gap-sm px-md py-xs rounded-control text-muted hover:bg-overlay font-body text-body-sm shrink-0"
+      },
+      {
+        "text": "知识中心",
+        "bg": "rgba(0, 0, 0, 0)",
+        "cls": "flex items-center gap-sm px-md py-xs rounded-control text-muted hover:bg-overlay font-body text-body-sm shrink-0"
+      },
+      {
+        "text": "扩展",
+        "bg": "rgba(0, 0, 0, 0)",
+        "cls": "flex items-center gap-sm px-md py-xs rounded-control text-muted hover:bg-overlay font-body text-body-sm shrink-0"
+      },
+      {
+        "text": "自动化",
+        "bg": "rgba(0, 0, 0, 0)",
+        "cls": "flex items-center gap-sm px-md py-xs rounded-control text-muted hover:bg-overlay font-body text-body-sm shrink-0"
+      },
+      {
+        "text": "全部任务",
+        "bg": "rgba(0, 0, 0, 0)",
+        "cls": "px-md py-xs rounded-control text-muted hover:bg-overlay font-caption text-caption-sm truncate shrink-0"
+      },
+      {
+        "text": "Q1 竞品监控与价格带重估",
+        "bg": "rgb(236, 232, 224)",
+        "cls": "px-md py-xs rounded-control bg-overlay text-ink font-caption text-caption-sm truncate shrink-0"
+      },
+      {
+        "text": "吸奶器主图合规审核",
+        "bg": "rgba(0, 0, 0, 0)",
+        "cls": "px-md py-xs rounded-control text-muted hover:bg-overlay font-caption text-caption-sm truncate shrink-0"
+      }
+    ],
+    "leftBorderBars": 0,
+    "workflowHasRedDot": false,
+    "accountEntry": null
+  },
+  "zone0": {
+    "present": false,
+    "readyText": false,
+    "hasBell": false,
+    "topbarHeight": null
+  },
+  "buttons": {
+    "total": 15,
+    "wrappedButtons": 0,
+    "flattenedButtons": 14,
+    "sample": [
+      {
+        "text": "[本次不用]",
+        "w": 57.9,
+        "h": 8.6,
+        "fs": "12px",
+        "lh": "16.8px",
+        "textBoxTrim": "trim-both",
+        "bg": "rgba(0, 0, 0, 0)",
+        "radius": "0px",
+        "whiteSpace": "normal",
+        "top": 209,
+        "left": 994
+      },
+      {
+        "text": "+ 添加步骤",
+        "w": 88.1,
+        "h": 19.4,
+        "fs": "13px",
+        "lh": "18.85px",
+        "textBoxTrim": "trim-both",
+        "bg": "rgb(255, 255, 255)",
+        "radius": "6px",
+        "whiteSpace": "normal",
+        "top": 237,
+        "left": 977
+      },
+      {
+        "text": "编辑",
+        "w": 40.3,
+        "h": 12.6,
+        "fs": "12px",
+        "lh": "16.8px",
+        "textBoxTrim": "trim-both",
+        "bg": "rgba(0, 0, 0, 0)",
+        "radius": "6px",
+        "whiteSpace": "normal",
+        "top": 292,
+        "left": 1012
+      },
+      {
+        "text": "编辑",
+        "w": 40.3,
+        "h": 12.6,
+        "fs": "12px",
+        "lh": "16.8px",
+        "textBoxTrim": "trim-both",
+        "bg": "rgba(0, 0, 0, 0)",
+        "radius": "6px",
+        "whiteSpace": "normal",
+        "top": 350,
+        "left": 1012
+      },
+      {
+        "text": "删除",
+        "w": 40.3,
+        "h": 12.6,
+        "fs": "12px",
+        "lh": "16.8px",
+        "textBoxTrim": "trim-both",
+        "bg": "rgba(0, 0, 0, 0)",
+        "radius": "6px",
+        "whiteSpace": "normal",
+        "top": 400,
+        "left": 1016
+      },
+      {
+        "text": "保存步骤",
+        "w": 74.5,
+        "h": 18.6,
+        "fs": "12px",
+        "lh": "16.8px",
+        "textBoxTrim": "trim-both",
+        "bg": "rgb(244, 240, 232)",
+        "radius": "6px",
+        "whiteSpace": "normal",
+        "top": 425,
+        "left": 982
+      },
+      {
+        "text": "编辑",
+        "w": 40.3,
+        "h": 12.6,
+        "fs": "12px",
+        "lh": "16.8px",
+        "textBoxTrim": "trim-both",
+        "bg": "rgba(0, 0, 0, 0)",
+        "radius": "6px",
+        "whiteSpace": "normal",
+        "top": 482,
+        "left": 1012
+      },
+      {
+        "text": "存为工作流模板",
+        "w": 107,
+        "h": 17.4,
+        "fs": "13px",
+        "lh": "18.85px",
+        "textBoxTrim": "trim-both",
+        "bg": "rgba(0, 0, 0, 0)",
+        "radius": "6px",
+        "whiteSpace": "normal",
+        "top": 529,
+        "left": 331
+      },
+      {
+        "text": "重新拆解",
+        "w": 68,
+        "h": 17.4,
+        "fs": "13px",
+        "lh": "18.85px",
+        "textBoxTrim": "trim-both",
+        "bg": "rgba(0, 0, 0, 0)",
+        "radius": "6px",
+        "whiteSpace": "normal",
+        "top": 529,
+        "left": 446
+      },
+      {
+        "text": "暂存草稿",
+        "w": 78,
+        "h": 19.4,
+        "fs": "13px",
+        "lh": "18.85px",
+        "textBoxTrim": "trim-both",
+        "bg": "rgb(255, 255, 255)",
+        "radius": "6px",
+        "whiteSpace": "normal",
+        "top": 528,
+        "left": 895
+      },
+      {
+        "text": "确认执行",
+        "w": 84,
+        "h": 17.4,
+        "fs": "13px",
+        "lh": "18.85px",
+        "textBoxTrim": "trim-both",
+        "bg": "rgb(17, 17, 17)",
+        "radius": "6px",
+        "whiteSpace": "normal",
+        "top": 529,
+        "left": 981
+      },
+      {
+        "text": "资料",
+        "w": 50.3,
+        "h": 18.6,
+        "fs": "12px",
+        "lh": "16.8px",
+        "textBoxTrim": "trim-both",
+        "bg": "rgb(244, 240, 232)",
+        "radius": "999px",
+        "whiteSpace": "normal",
+        "top": 854,
+        "left": 335
+      },
+      {
+        "text": "专家",
+        "w": 50.3,
+        "h": 18.6,
+        "fs": "12px",
+        "lh": "16.8px",
+        "textBoxTrim": "trim-both",
+        "bg": "rgb(244, 240, 232)",
+        "radius": "999px",
+        "whiteSpace": "normal",
+        "top": 854,
+        "left": 389
+      },
+      {
+        "text": "技能",
+        "w": 50.3,
+        "h": 18.6,
+        "fs": "12px",
+        "lh": "16.8px",
+        "textBoxTrim": "trim-both",
+        "bg": "rgb(244, 240, 232)",
+        "radius": "999px",
+        "whiteSpace": "normal",
+        "top": 854,
+        "left": 444
+      },
+      {
+        "text": "",
+        "w": 32,
+        "h": 32,
+        "fs": "16px",
+        "lh": "24px",
+        "textBoxTrim": "trim-both",
+        "bg": "rgb(17, 17, 17)",
+        "radius": "10px",
+        "whiteSpace": "normal",
+        "top": 847,
+        "left": 1029
+      }
+    ]
+  },
+  "footerSymmetry": [
+    {
+      "pt": "8px",
+      "pb": "8px",
+      "parentPb": "0px",
+      "parentPt": "0px",
+      "text": "帮我抓取德国站便携咖啡机 Top 20 竞品近 30 天价格与评论痛点，输出定价"
+    },
+    {
+      "pt": "4px",
+      "pb": "4px",
+      "parentPb": "12px",
+      "parentPt": "12px",
+      "text": "已沿用 2 条长期记忆（德国站 EUR 含税口径 · 禁医疗功效宣称） [本次不"
+    },
+    {
+      "pt": "8px",
+      "pb": "8px",
+      "parentPb": "0px",
+      "parentPt": "0px",
+      "text": "01 · 抓取 Amazon.de Top 20 便携咖啡机详情与 30 天价格"
+    },
+    {
+      "pt": "8px",
+      "pb": "8px",
+      "parentPb": "0px",
+      "parentPt": "0px",
+      "text": "02 · 聚类 1,840 条差评与退货高频原因 知识库：欧洲小家电售后库 ~1"
+    },
+    {
+      "pt": "8px",
+      "pb": "8px",
+      "parentPb": "0px",
+      "parentPt": "0px",
+      "text": "04 · 生成定价建议报告并归档至工作区知识库 成果输出：Markdown + "
+    },
+    {
+      "pt": "4px",
+      "pb": "0px",
+      "parentPb": "12px",
+      "parentPt": "12px",
+      "text": "存为工作流模板 重新拆解 暂存草稿 确认执行"
+    },
+    {
+      "pt": "16px",
+      "pb": "0px",
+      "parentPb": "16px",
+      "parentPt": "16px",
+      "text": "参与者 · 4 枢 枢衡 主责 · 跨专家编排 望 望野 竞品情报采集 听 听澜"
+    }
+  ],
+  "switches": [],
+  "pressedChips": [],
+  "drawerInfo": null,
+  "redlines": {
+    "opacityAbuse": 0,
+    "boxInBox": 0,
+    "solidPrimarySpanBadges": 0
+  },
+  "visibleText": "Sage\n新任务\n⌘N\n搜索\n⌘K\n工作\n工作流\n进行中\n6\n收件\n9\n成果\n资源\n专家\n知识中心\n扩展\n自动化\n工作区\n全部任务\nQ1 竞品监控与价格带重估\n吸奶器主图合规审核\n李\n账号与设置\n本期已用 1,180 credits\nQ1 竞品监控与价格带重估\n欧洲 Q1 上新\n计划待确认 · 4 步\n枢\n望\n听\n明\n编排\n帮我抓取德国站便携咖啡机 Top 20 竞品近 30 天价格与评论痛点，输出定价建议表并同步到知识库。\n枢\n枢衡\n主责\n跨专家编排 · 05:35\n\n已拆解为 4 个可执行步骤并分配对应专家。你可以直接修改步骤顺序、补充约束或增删节点，确认后立即开始运行。\n\n已沿用 2 条长期记忆（德国站 EUR 含税口径 · 禁医疗功效宣称）\n[本次不用]\n执行计划 · 4 步\n·\n预估 320 credits · ~6 分钟\n+ 添加步骤\n01 ·\n抓取 Amazon.de Top 20 便携咖啡机详情与 30 天价格曲线\n工具：伴生浏览器 · 网页抓取\n~1.5m\n望野\n编辑\n02 ·\n聚类 1,840 条差评与退货高频原因\n知识库：欧洲小家电售后库\n~1.5m\n听澜\n编辑\n03 ·\n对比我司 BOM 成本与 EUR 含税毛利区间\n~2.0m\n明镜\n删除\n保存步骤\n04 ·\n生成定价建议报告并归档至工作区知识库\n成果输出：Markdown + XLSX 对比表\n~1.0m\n枢衡\n编辑\n存为工作流模板\n重新拆解\n暂存草稿\n确认执行\n资料\n专家\n技能\n主责：枢衡 · 计划待确认\n进度\n成果 0 · 资料 3\n确认执行计划\n待 Lillian 确认\n抓取与痛点聚类\n望野 · 听澜\n毛利重估与报告归档\n明镜 · 枢衡\n参与者 · 4\n枢\n枢衡\n主责 · 跨专家编排\n望\n望野\n竞品情报采集\n听\n听澜\n评论与痛点聚类\n明\n明镜\n经营分析与定价核算",
+  "id": "node_9112274483468860209",
+  "title": "App端 · A06 会话 Plan Card 计划与步骤编辑态",
+  "declaredViewport": {
+    "width": 1440,
+    "height": 900
+  }
+}

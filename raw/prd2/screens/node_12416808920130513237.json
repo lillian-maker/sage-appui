@@ -1,0 +1,19 @@
+{
+  "id": "node_12416808920130513237",
+  "title": "App端 · A17 扩展管理 › 连接器",
+  "width": 1440,
+  "height": 1024,
+  "deviceType": "DESKTOP",
+  "screenType": "DESIGN",
+  "sourceUri": "screens/app-extensions-connectors/index.html",
+  "canvasPosition": {
+    "x": 9000,
+    "y": 9732,
+    "width": 1440,
+    "height": 1024
+  },
+  "htmlCode": {
+    "mimeType": "text/html",
+    "name": "projects/11167952065278097692/files/node_12416808920130513237"
+  }
+}

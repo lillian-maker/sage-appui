@@ -1,0 +1,530 @@
+{
+  "viewport": {
+    "vw": 1440,
+    "vh": 900,
+    "scrollW": 1440,
+    "scrollH": 900,
+    "rootH": 900
+  },
+  "tokens": {
+    "bodyBg": "rgb(251, 250, 247)",
+    "bodyColor": "rgb(17, 17, 17)",
+    "bodyFont": "Manrope, \"Noto Sans SC\", -apple-system, \"system-ui\", sans-serif",
+    "bodyFs": "16px",
+    "rootBg": "rgb(251, 250, 247)",
+    "h1Text": "知识中心",
+    "h1Font": "Manrope, sans-serif",
+    "h1Fs": "28px",
+    "sidebarBg": "rgb(243, 240, 234)",
+    "sidebarW": 256,
+    "primaryBtnBg": "rgb(17, 17, 17)"
+  },
+  "sidebar": {
+    "itemCount": 13,
+    "items": [
+      {
+        "text": "新任务 ⌘N",
+        "h": 27,
+        "bg": "rgba(0, 0, 0, 0)",
+        "cls": "flex items-center justify-between px-md py-xs rounded-control text-muted hover:bg-overlay font-body text-body-sm"
+      },
+      {
+        "text": "搜索 ⌘K",
+        "h": 27,
+        "bg": "rgba(0, 0, 0, 0)",
+        "cls": "flex items-center justify-between px-md py-xs rounded-control text-muted hover:bg-overlay font-body text-body-sm"
+      },
+      {
+        "text": "工作流",
+        "h": 27,
+        "bg": "rgba(0, 0, 0, 0)",
+        "cls": "flex items-center gap-sm px-md py-xs rounded-control text-muted hover:bg-overlay font-body text-body-sm"
+      },
+      {
+        "text": "进行中 6",
+        "h": 27,
+        "bg": "rgba(0, 0, 0, 0)",
+        "cls": "flex items-center justify-between px-md py-xs rounded-control text-muted hover:bg-overlay font-body text-body-sm"
+      },
+      {
+        "text": "收件 9",
+        "h": 27,
+        "bg": "rgba(0, 0, 0, 0)",
+        "cls": "flex items-center justify-between px-md py-xs rounded-control text-muted hover:bg-overlay font-body text-body-sm"
+      },
+      {
+        "text": "成果",
+        "h": 27,
+        "bg": "rgba(0, 0, 0, 0)",
+        "cls": "flex items-center gap-sm px-md py-xs rounded-control text-muted hover:bg-overlay font-body text-body-sm"
+      },
+      {
+        "text": "专家",
+        "h": 27,
+        "bg": "rgba(0, 0, 0, 0)",
+        "cls": "flex items-center gap-sm px-md py-xs rounded-control text-muted hover:bg-overlay font-body text-body-sm"
+      },
+      {
+        "text": "知识中心",
+        "h": 27,
+        "bg": "rgb(236, 232, 224)",
+        "cls": "flex items-center gap-sm px-md py-xs rounded-control bg-overlay text-ink font-body text-body-sm"
+      },
+      {
+        "text": "扩展",
+        "h": 27,
+        "bg": "rgba(0, 0, 0, 0)",
+        "cls": "flex items-center gap-sm px-md py-xs rounded-control text-muted hover:bg-overlay font-body text-body-sm"
+      },
+      {
+        "text": "自动化",
+        "h": 27,
+        "bg": "rgba(0, 0, 0, 0)",
+        "cls": "flex items-center gap-sm px-md py-xs rounded-control text-muted hover:bg-overlay font-body text-body-sm"
+      },
+      {
+        "text": "全部任务",
+        "h": 25,
+        "bg": "rgba(0, 0, 0, 0)",
+        "cls": "px-md py-xs rounded-control text-muted hover:bg-overlay font-caption text-caption-sm truncate"
+      },
+      {
+        "text": "德国站 Listing 批量发布与同步",
+        "h": 25,
+        "bg": "rgba(0, 0, 0, 0)",
+        "cls": "px-md py-xs rounded-control text-muted hover:bg-overlay font-caption text-caption-sm truncate"
+      },
+      {
+        "text": "吸奶器主图合规审核",
+        "h": 25,
+        "bg": "rgba(0, 0, 0, 0)",
+        "cls": "px-md py-xs rounded-control text-muted hover:bg-overlay font-caption text-caption-sm truncate"
+      }
+    ],
+    "activeHighlights": [
+      {
+        "text": "搜索 ⌘K",
+        "bg": "rgba(0, 0, 0, 0)",
+        "cls": "flex items-center justify-between px-md py-xs rounded-control text-muted hover:bg-overlay font-body text-body-sm"
+      },
+      {
+        "text": "工作流",
+        "bg": "rgba(0, 0, 0, 0)",
+        "cls": "flex items-center gap-sm px-md py-xs rounded-control text-muted hover:bg-overlay font-body text-body-sm"
+      },
+      {
+        "text": "进行中 6",
+        "bg": "rgba(0, 0, 0, 0)",
+        "cls": "flex items-center justify-between px-md py-xs rounded-control text-muted hover:bg-overlay font-body text-body-sm"
+      },
+      {
+        "text": "收件 9",
+        "bg": "rgba(0, 0, 0, 0)",
+        "cls": "flex items-center justify-between px-md py-xs rounded-control text-muted hover:bg-overlay font-body text-body-sm"
+      },
+      {
+        "text": "成果",
+        "bg": "rgba(0, 0, 0, 0)",
+        "cls": "flex items-center gap-sm px-md py-xs rounded-control text-muted hover:bg-overlay font-body text-body-sm"
+      },
+      {
+        "text": "专家",
+        "bg": "rgba(0, 0, 0, 0)",
+        "cls": "flex items-center gap-sm px-md py-xs rounded-control text-muted hover:bg-overlay font-body text-body-sm"
+      },
+      {
+        "text": "知识中心",
+        "bg": "rgb(236, 232, 224)",
+        "cls": "flex items-center gap-sm px-md py-xs rounded-control bg-overlay text-ink font-body text-body-sm"
+      },
+      {
+        "text": "扩展",
+        "bg": "rgba(0, 0, 0, 0)",
+        "cls": "flex items-center gap-sm px-md py-xs rounded-control text-muted hover:bg-overlay font-body text-body-sm"
+      },
+      {
+        "text": "自动化",
+        "bg": "rgba(0, 0, 0, 0)",
+        "cls": "flex items-center gap-sm px-md py-xs rounded-control text-muted hover:bg-overlay font-body text-body-sm"
+      },
+      {
+        "text": "全部任务",
+        "bg": "rgba(0, 0, 0, 0)",
+        "cls": "px-md py-xs rounded-control text-muted hover:bg-overlay font-caption text-caption-sm truncate"
+      },
+      {
+        "text": "德国站 Listing 批量发布与同步",
+        "bg": "rgba(0, 0, 0, 0)",
+        "cls": "px-md py-xs rounded-control text-muted hover:bg-overlay font-caption text-caption-sm truncate"
+      },
+      {
+        "text": "吸奶器主图合规审核",
+        "bg": "rgba(0, 0, 0, 0)",
+        "cls": "px-md py-xs rounded-control text-muted hover:bg-overlay font-caption text-caption-sm truncate"
+      }
+    ],
+    "leftBorderBars": 0,
+    "workflowHasRedDot": false,
+    "accountEntry": {
+      "tag": "BUTTON",
+      "type": "button",
+      "ariaHaspopup": "menu",
+      "text": "L 账户与设置 本期已用 1,180 credits",
+      "avatarText": "L",
+      "height": 44
+    }
+  },
+  "zone0": {
+    "present": false,
+    "readyText": false,
+    "hasBell": false,
+    "topbarHeight": null
+  },
+  "buttons": {
+    "total": 20,
+    "wrappedButtons": 11,
+    "flattenedButtons": 0,
+    "sample": [
+      {
+        "text": "L 账户与设置 本期已用 1,180 credits",
+        "w": 231,
+        "h": 44,
+        "fs": "16px",
+        "lh": "24px",
+        "textBoxTrim": "trim-both",
+        "bg": "rgba(0, 0, 0, 0)",
+        "radius": "6px",
+        "whiteSpace": "normal",
+        "top": 844,
+        "left": 12
+      },
+      {
+        "text": "接入外部库",
+        "w": 91,
+        "h": 32,
+        "fs": "13px",
+        "lh": "18.85px",
+        "textBoxTrim": "trim-both",
+        "bg": "rgb(255, 255, 255)",
+        "radius": "6px",
+        "whiteSpace": "nowrap",
+        "top": 96,
+        "left": 496
+      },
+      {
+        "text": "添加资料",
+        "w": 84,
+        "h": 36,
+        "fs": "13px",
+        "lh": "18.85px",
+        "textBoxTrim": "trim-both",
+        "bg": "rgb(17, 17, 17)",
+        "radius": "6px",
+        "whiteSpace": "nowrap",
+        "top": 94,
+        "left": 595
+      },
+      {
+        "text": "已就绪",
+        "w": 64.4,
+        "h": 26.8,
+        "fs": "12px",
+        "lh": "16.8px",
+        "textBoxTrim": "trim-both",
+        "bg": "rgb(255, 255, 255)",
+        "radius": "999px",
+        "whiteSpace": "nowrap",
+        "top": 98,
+        "left": 687
+      },
+      {
+        "text": "",
+        "w": 32,
+        "h": 32,
+        "fs": "16px",
+        "lh": "24px",
+        "textBoxTrim": "trim-both",
+        "bg": "rgb(255, 255, 255)",
+        "radius": "6px",
+        "whiteSpace": "normal",
+        "top": 96,
+        "left": 759
+      },
+      {
+        "text": "收起",
+        "w": 42.3,
+        "h": 32,
+        "fs": "12px",
+        "lh": "16.8px",
+        "textBoxTrim": "trim-both",
+        "bg": "rgb(251, 250, 247)",
+        "radius": "6px",
+        "whiteSpace": "nowrap",
+        "top": 226,
+        "left": 949
+      },
+      {
+        "text": "我的",
+        "w": 42.3,
+        "h": 32,
+        "fs": "12px",
+        "lh": "16.8px",
+        "textBoxTrim": "trim-both",
+        "bg": "rgb(251, 250, 247)",
+        "radius": "6px",
+        "whiteSpace": "nowrap",
+        "top": 302,
+        "left": 654
+      },
+      {
+        "text": "组织",
+        "w": 42.3,
+        "h": 32,
+        "fs": "12px",
+        "lh": "16.8px",
+        "textBoxTrim": "trim-both",
+        "bg": "rgb(251, 250, 247)",
+        "radius": "6px",
+        "whiteSpace": "nowrap",
+        "top": 302,
+        "left": 700
+      },
+      {
+        "text": "业务域",
+        "w": 54.4,
+        "h": 32,
+        "fs": "12px",
+        "lh": "16.8px",
+        "textBoxTrim": "trim-both",
+        "bg": "rgb(244, 240, 232)",
+        "radius": "6px",
+        "whiteSpace": "nowrap",
+        "top": 302,
+        "left": 747
+      },
+      {
+        "text": "业务场景",
+        "w": 66.5,
+        "h": 32,
+        "fs": "12px",
+        "lh": "16.8px",
+        "textBoxTrim": "trim-both",
+        "bg": "rgb(251, 250, 247)",
+        "radius": "6px",
+        "whiteSpace": "nowrap",
+        "top": 302,
+        "left": 805
+      },
+      {
+        "text": "公司",
+        "w": 42.3,
+        "h": 32,
+        "fs": "12px",
+        "lh": "16.8px",
+        "textBoxTrim": "trim-both",
+        "bg": "rgb(251, 250, 247)",
+        "radius": "6px",
+        "whiteSpace": "nowrap",
+        "top": 302,
+        "left": 875
+      },
+      {
+        "text": "Sage 知识包（只读·内测未定稿）",
+        "w": 197.5,
+        "h": 32,
+        "fs": "12px",
+        "lh": "16.8px",
+        "textBoxTrim": "trim-both",
+        "bg": "rgb(251, 250, 247)",
+        "radius": "6px",
+        "whiteSpace": "nowrap",
+        "top": 338,
+        "left": 654
+      },
+      {
+        "text": "整个连接",
+        "w": 78,
+        "h": 32,
+        "fs": "13px",
+        "lh": "18.85px",
+        "textBoxTrim": "trim-both",
+        "bg": "rgb(251, 250, 247)",
+        "radius": "6px",
+        "whiteSpace": "nowrap",
+        "top": 428,
+        "left": 305
+      },
+      {
+        "text": "指定文档或容器",
+        "w": 117,
+        "h": 32,
+        "fs": "13px",
+        "lh": "18.85px",
+        "textBoxTrim": "trim-both",
+        "bg": "rgb(244, 240, 232)",
+        "radius": "6px",
+        "whiteSpace": "nowrap",
+        "top": 428,
+        "left": 391
+      },
+      {
+        "text": "保存外部库登记",
+        "w": 123,
+        "h": 32,
+        "fs": "13px",
+        "lh": "18.85px",
+        "textBoxTrim": "trim-both",
+        "bg": "rgb(17, 17, 17)",
+        "radius": "6px",
+        "whiteSpace": "nowrap",
+        "top": 518,
+        "left": 305
+      },
+      {
+        "text": "本地库详情",
+        "w": 169.5,
+        "h": 32,
+        "fs": "12px",
+        "lh": "16.8px",
+        "textBoxTrim": "trim-both",
+        "bg": "rgb(255, 255, 255)",
+        "radius": "6px",
+        "whiteSpace": "nowrap",
+        "top": 29,
+        "left": 1070
+      },
+      {
+        "text": "外部连接详情",
+        "w": 167.5,
+        "h": 32,
+        "fs": "12px",
+        "lh": "16.8px",
+        "textBoxTrim": "trim-both",
+        "bg": "rgba(0, 0, 0, 0)",
+        "radius": "6px",
+        "whiteSpace": "nowrap",
+        "top": 29,
+        "left": 1244
+      },
+      {
+        "text": "添加资料",
+        "w": 66.5,
+        "h": 32,
+        "fs": "12px",
+        "lh": "16.8px",
+        "textBoxTrim": "trim-both",
+        "bg": "rgb(255, 255, 255)",
+        "radius": "6px",
+        "whiteSpace": "nowrap",
+        "top": 158,
+        "left": 1350
+      },
+      {
+        "text": "",
+        "w": 36,
+        "h": 22,
+        "fs": "16px",
+        "lh": "24px",
+        "textBoxTrim": "trim-both",
+        "bg": "rgb(17, 17, 17)",
+        "radius": "999px",
+        "whiteSpace": "normal",
+        "top": 476,
+        "left": 1380
+      },
+      {
+        "text": "生成 Repo Wiki 增量索引",
+        "w": 351,
+        "h": 32,
+        "fs": "13px",
+        "lh": "18.85px",
+        "textBoxTrim": "trim-both",
+        "bg": "rgb(255, 255, 255)",
+        "radius": "6px",
+        "whiteSpace": "nowrap",
+        "top": 621,
+        "left": 1065
+      }
+    ]
+  },
+  "footerSymmetry": [
+    {
+      "pt": "12px",
+      "pb": "0px",
+      "parentPb": "12px",
+      "parentPt": "12px",
+      "text": "L 账户与设置 本期已用 1,180 credits"
+    },
+    {
+      "pt": "8px",
+      "pb": "0px",
+      "parentPb": "16px",
+      "parentPt": "16px",
+      "text": "资料范围（与归属正交：整连 / 指定动态容器，按需查询不自动同步） 整个连接 指"
+    },
+    {
+      "pt": "16px",
+      "pb": "0px",
+      "parentPb": "16px",
+      "parentPt": "16px",
+      "text": "若连接授权失效或容器不可访问，范围状态将标为“无法访问”或“失效”，不会静默扩大"
+    },
+    {
+      "pt": "4px",
+      "pb": "4px",
+      "parentPb": "24px",
+      "parentPt": "24px",
+      "text": "本地库详情 外部连接详情"
+    },
+    {
+      "pt": "12px",
+      "pb": "0px",
+      "parentPb": "0px",
+      "parentPt": "0px",
+      "text": "访问与引用 归属层级 业务域库 · 德国市场进入 共享范围 工作区全体 · 可引"
+    },
+    {
+      "pt": "12px",
+      "pb": "0px",
+      "parentPb": "0px",
+      "parentPt": "0px",
+      "text": "结构感知分块与 Repo Wiki 184 个结构分块 已启用 #–######"
+    }
+  ],
+  "switches": [
+    {
+      "w": 36,
+      "h": 22,
+      "border": "1px",
+      "knobW": 14,
+      "knobH": 14
+    }
+  ],
+  "pressedChips": [
+    {
+      "text": "部分结果",
+      "bg": "rgb(236, 232, 224)",
+      "color": "rgb(17, 17, 17)",
+      "border": "rgb(17, 17, 17)"
+    }
+  ],
+  "drawerInfo": {
+    "tag": "ASIDE",
+    "w": 400,
+    "h": 900,
+    "radius": "0px",
+    "shadow": "none"
+  },
+  "redlines": {
+    "opacityAbuse": 0,
+    "boxInBox": 0,
+    "solidPrimarySpanBadges": 0
+  },
+  "visibleText": "Sage\n新任务\n⌘N\n搜索\n⌘K\n工作\n工作流\n进行中\n6\n收件\n9\n成果\n资源\n专家\n知识中心\n扩展\n自动化\n工作区\n全部任务\n德国站 Listing 批量发布与同步\n吸奶器主图合规审核\nL\n账户与设置\n本期已用 1,180 credits\n知识中心\n\n专家只会在你授权的范围内引用这些资料\n\n搜索资料名称或正文\n接入外部库\n添加资料\n已就绪\n知识库\n24\n知识图谱\n18\n授权范围\n混合语义与关键词检索\n范围：本地库 + 外部按需查询\n接入外部知识库与范围设置\n按需查询 · 不自动同步\n\n外部资料为动态容器，仅在任务触发时按当前范围实时查询，不生成本地静态快照。\n\n收起\n连接实例\nAmazon Seller Central · Lillian EU Store (运行已验证)\n飞书 · 华东运营团队 (授权已过期 · 需先重新授权)\n资料归属（单选 · 权限不向上冒）\n我的\n组织\n业务域\n业务场景\n公司\nSage 知识包（只读·内测未定稿）\n资料范围（与归属正交：整连 / 指定动态容器，按需查询不自动同步）\n整个连接\n指定文档或容器\n外部容器 / 文档标识（未知文档数统一显示“未知”）\n范围已验证\n若连接授权失效或容器不可访问，范围状态将标为“无法访问”或“失效”，不会静默扩大查询；Sage 知识包上架仅定稿知识。\n保存外部库登记\n德国市场法规库\n本地库\n归属：业务域 · 德国市场进入 · 权限不向上冒\n8 份\n1 份处理中\n10 分钟前\n飞书 · 产品合规讨论区\n外部连接\n按需查询\n归属：业务域 · 范围：指定知识空间（动态容器） · 阻塞原因：连接授权已过期\n未知\n无法访问\n昨天\n品牌手册 2026\n本地库\n归属：我的 · 仅本人维护与引用\n12 份\n全部就绪\n昨天\n竞品研究资料\n本地库\n归属：公司 · 全员可按授权引用\n24 份\n全部就绪\n10月30日\n跨境平台通用合规包\nSage 知识包\n内测未定稿\n归属：Sage 知识包（平台官方只读） · 正式上架仅提供定稿知识\n16 份\n全部就绪\n10月28日\n本地库详情\n外部连接详情\n德国市场法规库\n业务域库 · 工作区 · 德国市场进入 · 8 份资料\n资料列表\n添加资料\n德国 EPR 法规摘要.pdf\n就绪\nWEEE 注册指南 2026.pdf\n就绪\n包装法 LUCID 操作手册.pdf\n处理中\nCE 认证清单.xlsx\n就绪\n查看全部 8 份\n访问与引用\n归属层级\n业务域库 · 德国市场进入\n共享范围\n工作区全体 · 可引用\n允许专家引用\n编辑权限\nLillian Li、Chen Yu\n结构感知分块与 Repo Wiki\n184 个结构分块\n\n已启用 #–###### 标题面包屑切片，围栏代码块与表格不断裂；离线时自动降级为纯 BM25。\n\n生成 Repo Wiki 增量索引",
+  "id": "node_11378458243446537301",
+  "title": "App端 · 39 知识中心",
+  "declaredViewport": {
+    "width": 1440,
+    "height": 900
+  }
+}

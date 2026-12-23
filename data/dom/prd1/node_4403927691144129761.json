@@ -1,0 +1,80 @@
+{
+  "viewport": {
+    "vw": 1440,
+    "vh": 900,
+    "scrollW": 1440,
+    "scrollH": 900,
+    "rootH": 900
+  },
+  "tokens": {
+    "bodyBg": "rgb(251, 250, 247)",
+    "bodyColor": "rgb(17, 17, 17)",
+    "bodyFont": "Manrope, \"Noto Sans SC\", -apple-system, \"system-ui\", sans-serif",
+    "bodyFs": "16px",
+    "rootBg": "rgb(251, 250, 247)",
+    "h1Text": "Store 权限与环境异常状态",
+    "h1Font": "Manrope, sans-serif",
+    "h1Fs": "20px",
+    "sidebarBg": null,
+    "sidebarW": null,
+    "primaryBtnBg": null
+  },
+  "sidebar": {
+    "itemCount": 0,
+    "items": [],
+    "activeHighlights": [],
+    "leftBorderBars": 0,
+    "workflowHasRedDot": false,
+    "accountEntry": null
+  },
+  "zone0": {
+    "present": false,
+    "readyText": false,
+    "hasBell": false,
+    "topbarHeight": null
+  },
+  "buttons": {
+    "total": 1,
+    "wrappedButtons": 0,
+    "flattenedButtons": 0,
+    "sample": [
+      {
+        "text": "换个账户登录",
+        "w": 112,
+        "h": 32,
+        "fs": "13px",
+        "lh": "20px",
+        "textBoxTrim": "trim-both",
+        "bg": "rgb(255, 255, 255)",
+        "radius": "6px",
+        "whiteSpace": "nowrap",
+        "top": 617,
+        "left": 664
+      }
+    ]
+  },
+  "footerSymmetry": [
+    {
+      "pt": "24px",
+      "pb": "24px",
+      "parentPb": "0px",
+      "parentPt": "0px",
+      "text": "内部环境 本机还没有配置云端 Store 地址 当前仅内部环境可见，请先完成服务"
+    }
+  ],
+  "switches": [],
+  "pressedChips": [],
+  "drawerInfo": null,
+  "redlines": {
+    "opacityAbuse": 0,
+    "boxInBox": 0,
+    "solidPrimarySpanBadges": 0
+  },
+  "visibleText": "Sage\nStore 权限与环境异常状态\n无 Store 权限\n这个 Sage 账户没有使用云端 Store 的权限\n\nSage Store 正在内测，暂未对这个账户开放。\n\n登录被拒\n这个账户暂未开通 Sage Store 内测\n\n当前版本仅对已开通内测名单开放，暂时不能使用这个账户登录。\n\n换个账户登录\n内部环境\n本机还没有配置云端 Store 地址\n\n当前仅内部环境可见，请先完成服务端地址配置后重启应用。",
+  "id": "node_4403927691144129761",
+  "title": "App端 · DS1-B3b Store 权限与环境异常（未开内测 · 登录被拒 · 未配置）",
+  "declaredViewport": {
+    "width": 1440,
+    "height": 900
+  }
+}

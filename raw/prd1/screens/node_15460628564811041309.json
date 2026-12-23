@@ -1,0 +1,19 @@
+{
+  "id": "node_15460628564811041309",
+  "title": "App端 · 03b 首页未配置模型凭证引导态（CredentialGuideCard）",
+  "width": 1440,
+  "height": 900,
+  "deviceType": "DESKTOP",
+  "screenType": "DESIGN",
+  "sourceUri": "screens/app-home-credential-guide/index.html",
+  "canvasPosition": {
+    "x": 1810,
+    "y": 11667,
+    "width": 1440,
+    "height": 900
+  },
+  "htmlCode": {
+    "mimeType": "text/html",
+    "name": "projects/14193097608986504913/files/node_15460628564811041309"
+  }
+}

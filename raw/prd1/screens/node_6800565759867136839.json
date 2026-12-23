@@ -1,0 +1,19 @@
+{
+  "id": "node_6800565759867136839",
+  "title": "App端 · A07c 会话 ActionDock 高危审批与澄清提问态",
+  "width": 1440,
+  "height": 900,
+  "deviceType": "DESKTOP",
+  "screenType": "DESIGN",
+  "sourceUri": "screens/app-session-action-dock/index.html",
+  "canvasPosition": {
+    "x": 3667,
+    "y": 6770,
+    "width": 1440,
+    "height": 900
+  },
+  "htmlCode": {
+    "mimeType": "text/html",
+    "name": "projects/14193097608986504913/files/node_6800565759867136839"
+  }
+}

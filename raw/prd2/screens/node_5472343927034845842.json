@@ -1,0 +1,19 @@
+{
+  "id": "node_5472343927034845842",
+  "title": "App端 · 33 专家资料与协作网络",
+  "width": 1440,
+  "height": 900,
+  "deviceType": "DESKTOP",
+  "screenType": "DESIGN",
+  "sourceUri": "screens/app-expert-profile/index.html",
+  "canvasPosition": {
+    "x": 7200,
+    "y": 4996,
+    "width": 1440,
+    "height": 900
+  },
+  "htmlCode": {
+    "mimeType": "text/html",
+    "name": "projects/11167952065278097692/files/node_5472343927034845842"
+  }
+}

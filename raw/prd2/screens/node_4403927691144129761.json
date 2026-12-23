@@ -1,0 +1,19 @@
+{
+  "id": "node_4403927691144129761",
+  "title": "App端 · DS1-B3b Store 权限与环境异常（未开内测 · 登录被拒 · 未配置）",
+  "width": 1440,
+  "height": 900,
+  "deviceType": "DESKTOP",
+  "screenType": "DESIGN",
+  "sourceUri": "screens/app-auth-account-errors-b/index.html",
+  "canvasPosition": {
+    "x": 10800,
+    "y": 30835,
+    "width": 1440,
+    "height": 900
+  },
+  "htmlCode": {
+    "mimeType": "text/html",
+    "name": "projects/11167952065278097692/files/node_4403927691144129761"
+  }
+}

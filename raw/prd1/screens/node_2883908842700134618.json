@@ -1,0 +1,19 @@
+{
+  "id": "node_2883908842700134618",
+  "title": "App端 · A03 详情抽屉（筹备中 · 商品分镜）",
+  "width": 1440,
+  "height": 900,
+  "deviceType": "DESKTOP",
+  "screenType": "DESIGN",
+  "sourceUri": "screens/app-workflow-upcoming-drawer/index.html",
+  "canvasPosition": {
+    "x": 5400,
+    "y": 13448,
+    "width": 1440,
+    "height": 900
+  },
+  "htmlCode": {
+    "mimeType": "text/html",
+    "name": "projects/14193097608986504913/files/node_2883908842700134618"
+  }
+}

@@ -1,0 +1,146 @@
+{
+  "vw": 1440,
+  "vh": 900,
+  "scrollWidth": 1440,
+  "clientWidth": 1440,
+  "scrollHeight": 900,
+  "rootStyle": "fashion-editorial",
+  "rootMode": "light",
+  "rootScale": "standard",
+  "cssRadiusVar": "10px",
+  "canvasBg": "rgb(251, 250, 247)",
+  "sidebar": {
+    "width": 256,
+    "height": 900,
+    "activeRows": [
+      "新任务 ⌘N"
+    ],
+    "activeCount": 1,
+    "wfHasBadge": false,
+    "accountEntry": {
+      "tag": "BUTTON",
+      "type": null,
+      "ariaHaspopup": "dialog",
+      "text": "账 账号与设置 已登录 · 本期 5,400",
+      "avatarText": "账",
+      "height": 44
+    },
+    "navLabels": [
+      "新任务",
+      "搜索",
+      "工作流",
+      "进行中",
+      "收件",
+      "成果",
+      "专家",
+      "知识中心",
+      "扩展",
+      "自动化",
+      "用量"
+    ]
+  },
+  "zone0": {
+    "hasToplineBar": false,
+    "toplineHeight": 0,
+    "toplineTop": null,
+    "statusText": "更新已就绪 v0.2.12",
+    "statusInPageHeader": false,
+    "bellInPageHeader": false
+  },
+  "btnBuckets": {
+    "total": 27,
+    "h36": 1,
+    "h32": 10,
+    "h28": 6,
+    "flat": 3,
+    "other": 7,
+    "wrapped": 0
+  },
+  "flatSamples": [
+    {
+      "txt": "演示剧本 · 25-updater-ready-ac",
+      "h": 19,
+      "w": 296,
+      "cls": "session-title-edit"
+    },
+    {
+      "txt": "压缩历史摘要并新开任务",
+      "h": 19,
+      "w": 158,
+      "cls": "sage-suggestion-chip"
+    },
+    {
+      "txt": "导出退货原因核验表",
+      "h": 19,
+      "w": 134,
+      "cls": "sage-suggestion-chip"
+    }
+  ],
+  "hExamples": [
+    {
+      "txt": "演示剧本 · 25-updater-read",
+      "h": 19,
+      "cls": "session-title-edit"
+    },
+    {
+      "txt": "对话",
+      "h": 26,
+      "cls": "sage-session-mode-tab"
+    },
+    {
+      "txt": "编排",
+      "h": 26,
+      "cls": "sage-session-mode-tab"
+    },
+    {
+      "txt": "侧面板",
+      "h": 32,
+      "cls": "text-button side-panel-toggle"
+    },
+    {
+      "txt": "更新已就绪 v0.2.12",
+      "h": 26,
+      "cls": "shell-status"
+    },
+    {
+      "txt": "已就绪",
+      "h": 26,
+      "cls": "shell-status"
+    },
+    {
+      "txt": "通知中心",
+      "h": 28,
+      "cls": "icon-button"
+    },
+    {
+      "txt": "编辑",
+      "h": 40,
+      "cls": "text-button"
+    }
+  ],
+  "wrappedSamples": [],
+  "dimDisabled": [],
+  "dimVisible": [],
+  "footerChecks": [
+    {
+      "pt": 8,
+      "pb": 0,
+      "parentPb": 12,
+      "symmetric": false,
+      "cls": "composer-bindings"
+    }
+  ],
+  "switches": [],
+  "drawer": null,
+  "modal": null,
+  "settingsNav": null,
+  "code": "25",
+  "screenId": "node_5737321475447876505",
+  "label": "侧栏账号浮层与菜单",
+  "readyOk": true,
+  "consoleErrors": [],
+  "pageErrors": [],
+  "ghosts": [],
+  "banned": [],
+  "visibleTextLen": 472
+}

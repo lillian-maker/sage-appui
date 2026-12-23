@@ -1,0 +1,19 @@
+{
+  "id": "node_14072270191307377621",
+  "title": "App端 · A10b 会话 · 申诉中",
+  "width": 1440,
+  "height": 900,
+  "deviceType": "DESKTOP",
+  "screenType": "DESIGN",
+  "sourceUri": "screens/app-session-appealing/index.html",
+  "canvasPosition": {
+    "x": 3600,
+    "y": 43220,
+    "width": 1440,
+    "height": 900
+  },
+  "htmlCode": {
+    "mimeType": "text/html",
+    "name": "projects/14193097608986504913/files/node_14072270191307377621"
+  }
+}

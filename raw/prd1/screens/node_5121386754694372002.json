@@ -1,0 +1,19 @@
+{
+  "id": "node_5121386754694372002",
+  "title": "App端 · 68 设置与外观",
+  "width": 1440,
+  "height": 900,
+  "deviceType": "DESKTOP",
+  "screenType": "DESIGN",
+  "sourceUri": "screens/app-settings-appearance/index.html",
+  "canvasPosition": {
+    "x": 10800,
+    "y": 11752,
+    "width": 1440,
+    "height": 900
+  },
+  "htmlCode": {
+    "mimeType": "text/html",
+    "name": "projects/14193097608986504913/files/node_5121386754694372002"
+  }
+}

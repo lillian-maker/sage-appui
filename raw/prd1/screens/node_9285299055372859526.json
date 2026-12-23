@@ -1,0 +1,19 @@
+{
+  "id": "node_9285299055372859526",
+  "title": "App端 · A07 会话运行中",
+  "width": 1440,
+  "height": 900,
+  "deviceType": "DESKTOP",
+  "screenType": "DESIGN",
+  "sourceUri": "screens/app-session-running/index.html",
+  "canvasPosition": {
+    "x": 3680,
+    "y": 3377,
+    "width": 1440,
+    "height": 900
+  },
+  "htmlCode": {
+    "mimeType": "text/html",
+    "name": "projects/14193097608986504913/files/node_9285299055372859526"
+  }
+}

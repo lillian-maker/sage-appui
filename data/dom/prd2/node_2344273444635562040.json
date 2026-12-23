@@ -1,0 +1,152 @@
+{
+  "viewport": {
+    "vw": 800,
+    "vh": 900,
+    "scrollW": 800,
+    "scrollH": 900,
+    "rootH": 900
+  },
+  "tokens": {
+    "bodyBg": "rgb(251, 250, 247)",
+    "bodyColor": "rgb(17, 17, 17)",
+    "bodyFont": "Manrope, \"Noto Sans SC\", -apple-system, \"system-ui\", sans-serif",
+    "bodyFs": "16px",
+    "rootBg": "rgb(251, 250, 247)",
+    "h1Text": "德国站 Listing 批量发布",
+    "h1Font": "Manrope, sans-serif",
+    "h1Fs": "16px",
+    "sidebarBg": "rgb(243, 240, 234)",
+    "sidebarW": 52,
+    "primaryBtnBg": "rgb(17, 17, 17)"
+  },
+  "sidebar": {
+    "itemCount": 0,
+    "items": [],
+    "activeHighlights": [],
+    "leftBorderBars": 0,
+    "workflowHasRedDot": false,
+    "accountEntry": null
+  },
+  "zone0": {
+    "present": false,
+    "readyText": false,
+    "hasBell": false,
+    "topbarHeight": null
+  },
+  "buttons": {
+    "total": 6,
+    "wrappedButtons": 0,
+    "flattenedButtons": 5,
+    "sample": [
+      {
+        "text": "",
+        "w": 36,
+        "h": 36,
+        "fs": "16px",
+        "lh": "24px",
+        "textBoxTrim": "trim-both",
+        "bg": "rgba(0, 0, 0, 0)",
+        "radius": "6px",
+        "whiteSpace": "normal",
+        "top": 448,
+        "left": 8
+      },
+      {
+        "text": "侧边追问",
+        "w": 74.5,
+        "h": 18.6,
+        "fs": "12px",
+        "lh": "16.8px",
+        "textBoxTrim": "trim-both",
+        "bg": "rgb(255, 255, 255)",
+        "radius": "6px",
+        "whiteSpace": "normal",
+        "top": 13,
+        "left": 632
+      },
+      {
+        "text": "进度 2/4",
+        "w": 69.7,
+        "h": 16.6,
+        "fs": "12px",
+        "lh": "16.8px",
+        "textBoxTrim": "trim-both",
+        "bg": "rgb(17, 17, 17)",
+        "radius": "6px",
+        "whiteSpace": "normal",
+        "top": 14,
+        "left": 714
+      },
+      {
+        "text": "拒绝",
+        "w": 52,
+        "h": 19.4,
+        "fs": "13px",
+        "lh": "18.85px",
+        "textBoxTrim": "trim-both",
+        "bg": "rgb(255, 255, 255)",
+        "radius": "6px",
+        "whiteSpace": "normal",
+        "top": 848,
+        "left": 87
+      },
+      {
+        "text": "差异预览",
+        "w": 78,
+        "h": 19.4,
+        "fs": "13px",
+        "lh": "18.85px",
+        "textBoxTrim": "trim-both",
+        "bg": "rgb(255, 255, 255)",
+        "radius": "6px",
+        "whiteSpace": "normal",
+        "top": 848,
+        "left": 584
+      },
+      {
+        "text": "批准并执行",
+        "w": 97,
+        "h": 17.4,
+        "fs": "13px",
+        "lh": "18.85px",
+        "textBoxTrim": "trim-both",
+        "bg": "rgb(17, 17, 17)",
+        "radius": "6px",
+        "whiteSpace": "normal",
+        "top": 849,
+        "left": 670
+      }
+    ]
+  },
+  "footerSymmetry": [
+    {
+      "pt": "12px",
+      "pb": "12px",
+      "parentPb": "16px",
+      "parentPt": "16px",
+      "text": "仅允许本次写入 Amazon.de 指定 48 个 SKU 写入前自动导出线上原"
+    },
+    {
+      "pt": "12px",
+      "pb": "0px",
+      "parentPb": "16px",
+      "parentPt": "16px",
+      "text": "拒绝 差异预览 批准并执行"
+    }
+  ],
+  "switches": [],
+  "pressedChips": [],
+  "drawerInfo": null,
+  "redlines": {
+    "opacityAbuse": 0,
+    "boxInBox": 0,
+    "solidPrimarySpanBadges": 1
+  },
+  "visibleText": "李\n德国站 Listing 批量发布\n待审批\n侧边追问\n进度 2/4\n望\n望野 · 竞品抓取\n20 条已完成\n完成\n律\n律衡 · 合规校验\n48/48 SKU 通过\n待审批\n\n已完成德语合规校验与 EUR 含税定价复算，等待你批准写入 Amazon.de 正式目录。\n\n需人工审批写操作\nAmazon.de 商品目录写入\n确认写入 48 条 SKU 更新？\n第 1 / 2 项\n阻塞等待\n仅允许本次写入 Amazon.de 指定 48 个 SKU\n写入前自动导出线上原数据快照\n拒绝\n差异预览\n批准并执行",
+  "id": "node_2344273444635562040",
+  "title": "App端 · 105 极窄窗口 800 ActionDock 与并行子运行",
+  "declaredViewport": {
+    "width": 800,
+    "height": 900
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "id": "node_3419772837765231388",
+  "title": "App端 · 25b 侧栏左下角实时用量浮层",
+  "width": 1440,
+  "height": 900,
+  "deviceType": "DESKTOP",
+  "screenType": "DESIGN",
+  "sourceUri": "screens/app-sidebar-usage-popover/index.html",
+  "canvasPosition": {
+    "x": 10800,
+    "y": 1444,
+    "width": 1440,
+    "height": 900
+  },
+  "htmlCode": {
+    "mimeType": "text/html",
+    "name": "projects/11167952065278097692/files/node_3419772837765231388"
+  }
+}

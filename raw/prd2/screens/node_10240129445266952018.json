@@ -1,0 +1,19 @@
+{
+  "id": "node_10240129445266952018",
+  "title": "App端 · 48 收件（待我决定）",
+  "width": 1440,
+  "height": 1024,
+  "deviceType": "DESKTOP",
+  "screenType": "DESIGN",
+  "sourceUri": "screens/app-inbox-decisions/index.html",
+  "canvasPosition": {
+    "x": 5400,
+    "y": 7364,
+    "width": 1440,
+    "height": 1024
+  },
+  "htmlCode": {
+    "mimeType": "text/html",
+    "name": "projects/11167952065278097692/files/node_10240129445266952018"
+  }
+}

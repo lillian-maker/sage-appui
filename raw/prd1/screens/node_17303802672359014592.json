@@ -1,0 +1,19 @@
+{
+  "id": "node_17303802672359014592",
+  "title": "App端 · 04 新任务模板库",
+  "width": 1440,
+  "height": 900,
+  "deviceType": "DESKTOP",
+  "screenType": "DESIGN",
+  "sourceUri": "screens/app-task-templates/index.html",
+  "canvasPosition": {
+    "x": 1766,
+    "y": 7427,
+    "width": 1440,
+    "height": 900
+  },
+  "htmlCode": {
+    "mimeType": "text/html",
+    "name": "projects/14193097608986504913/files/node_17303802672359014592"
+  }
+}

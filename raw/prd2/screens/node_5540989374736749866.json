@@ -1,0 +1,19 @@
+{
+  "id": "node_5540989374736749866",
+  "title": "App端 · A08d 市场洞察证据分级与来源高亮",
+  "width": 1440,
+  "height": 1024,
+  "deviceType": "DESKTOP",
+  "screenType": "DESIGN",
+  "sourceUri": "screens/app-session-market-insights/index.html",
+  "canvasPosition": {
+    "x": 3600,
+    "y": 18085,
+    "width": 1440,
+    "height": 1024
+  },
+  "htmlCode": {
+    "mimeType": "text/html",
+    "name": "projects/11167952065278097692/files/node_5540989374736749866"
+  }
+}

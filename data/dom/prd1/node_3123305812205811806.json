@@ -1,0 +1,167 @@
+{
+  "viewport": {
+    "vw": 1440,
+    "vh": 900,
+    "scrollW": 1440,
+    "scrollH": 900,
+    "rootH": 467
+  },
+  "tokens": {
+    "bodyBg": "rgb(251, 250, 247)",
+    "bodyColor": "rgb(17, 17, 17)",
+    "bodyFont": "Manrope, \"Noto Sans SC\", -apple-system, \"system-ui\", sans-serif",
+    "bodyFs": "16px",
+    "rootBg": "rgba(0, 0, 0, 0)",
+    "h1Text": "启动安全门控 · 数据目录归属校验",
+    "h1Font": "Manrope, sans-serif",
+    "h1Fs": "20px",
+    "sidebarBg": null,
+    "sidebarW": null,
+    "primaryBtnBg": "rgb(17, 17, 17)"
+  },
+  "sidebar": {
+    "itemCount": 0,
+    "items": [],
+    "activeHighlights": [],
+    "leftBorderBars": 0,
+    "workflowHasRedDot": false,
+    "accountEntry": null
+  },
+  "zone0": {
+    "present": false,
+    "readyText": false,
+    "hasBell": false,
+    "topbarHeight": null
+  },
+  "buttons": {
+    "total": 5,
+    "wrappedButtons": 0,
+    "flattenedButtons": 0,
+    "sample": [
+      {
+        "text": "取消并退出",
+        "w": 89,
+        "h": 32,
+        "fs": "13px",
+        "lh": "18.85px",
+        "textBoxTrim": "trim-both",
+        "bg": "rgba(0, 0, 0, 0)",
+        "radius": "6px",
+        "whiteSpace": "nowrap",
+        "top": 617,
+        "left": 359
+      },
+      {
+        "text": "选择新空目录",
+        "w": 104,
+        "h": 32,
+        "fs": "13px",
+        "lh": "18.85px",
+        "textBoxTrim": "trim-both",
+        "bg": "rgb(255, 255, 255)",
+        "radius": "6px",
+        "whiteSpace": "nowrap",
+        "top": 617,
+        "left": 456
+      },
+      {
+        "text": "确认归属并绑定",
+        "w": 115,
+        "h": 32,
+        "fs": "13px",
+        "lh": "18.85px",
+        "textBoxTrim": "trim-both",
+        "bg": "rgb(17, 17, 17)",
+        "radius": "6px",
+        "whiteSpace": "nowrap",
+        "top": 617,
+        "left": 568
+      },
+      {
+        "text": "退出 Sage",
+        "w": 85.6,
+        "h": 32,
+        "fs": "13px",
+        "lh": "18.85px",
+        "textBoxTrim": "trim-both",
+        "bg": "rgb(255, 255, 255)",
+        "radius": "6px",
+        "whiteSpace": "nowrap",
+        "top": 626,
+        "left": 1079
+      },
+      {
+        "text": "切换数据目录",
+        "w": 102,
+        "h": 32,
+        "fs": "13px",
+        "lh": "18.85px",
+        "textBoxTrim": "trim-both",
+        "bg": "rgb(17, 17, 17)",
+        "radius": "6px",
+        "whiteSpace": "nowrap",
+        "top": 626,
+        "left": 1173
+      }
+    ]
+  },
+  "footerSymmetry": [
+    {
+      "pt": "12px",
+      "pb": "0px",
+      "parentPb": "24px",
+      "parentPt": "24px",
+      "text": "本地数据目录绝对路径 /Users/lillian/Library/Applic"
+    },
+    {
+      "pt": "8px",
+      "pb": "8px",
+      "parentPb": "0px",
+      "parentPt": "12px",
+      "text": "/Users/lillian/Library/Application Suppo"
+    },
+    {
+      "pt": "12px",
+      "pb": "0px",
+      "parentPb": "24px",
+      "parentPt": "24px",
+      "text": "安全承诺：确认绑定仅向系统钥匙串写入当前账户的目录归属签名，原数据零字节改动；若"
+    },
+    {
+      "pt": "24px",
+      "pb": "0px",
+      "parentPb": "24px",
+      "parentPt": "24px",
+      "text": "取消并退出 选择新空目录 确认归属并绑定"
+    },
+    {
+      "pt": "0px",
+      "pb": "0px",
+      "parentPb": "24px",
+      "parentPt": "24px",
+      "text": "01 检查系统钥匙串解锁与授权状态 请确认当前系统登录钥匙串处于解锁状态，且在系"
+    },
+    {
+      "pt": "24px",
+      "pb": "0px",
+      "parentPb": "24px",
+      "parentPt": "24px",
+      "text": "完整诊断信息已写入本机诊断包 退出 Sage 切换数据目录"
+    }
+  ],
+  "switches": [],
+  "pressedChips": [],
+  "drawerInfo": null,
+  "redlines": {
+    "opacityAbuse": 0,
+    "boxInBox": 0,
+    "solidPrimarySpanBadges": 0
+  },
+  "visibleText": "启动安全门控 · 数据目录归属校验\n\n登录完成、加载本地工作区前执行；左侧为首次检测非空旧目录的三选一确认，右侧为钥匙串解封失败时的硬拒绝兜底\n\n当前登录账户：lillian.li@sanbao-commerce.com\n首次绑定确认 · 三选一\n检测到已有本地数据目录\n\n以下目录已存在历史任务记录与本地知识索引，但尚未与当前账户建立归属绑定。为防止数据误读或跨账户混用，请确认下一步处理方式：\n\n本地数据目录绝对路径\n/Users/lillian/Library/Application Support/SageDesktop/data-root\n\n安全承诺：确认绑定仅向系统钥匙串写入当前账户的目录归属签名，原数据零字节改动；若目录不属于当前账户，请勿强行绑定。\n\n取消并退出\n选择新空目录\n确认归属并绑定\n硬拒绝 · 已阻止静默接管\n无法验证此数据目录归属\n\n系统钥匙串未能解封该目录的本地归属凭证。为避免未授权账户读取历史会话与本地知识库，Sage 已中止自动加载并保持原目录只读封存。\n\n01\n检查系统钥匙串解锁与授权状态\n请确认当前系统登录钥匙串处于解锁状态，且在系统弹窗中允许 Sage 访问对应凭证。\n02\n核对目录来源或切换全新目录\n若该目录拷贝自其他设备或属于其他账户，请点击下方「切换数据目录」重新选择空目录初始化。\n完整诊断信息已写入本机诊断包\n退出 Sage\n切换数据目录",
+  "id": "node_3123305812205811806",
+  "title": "App端 · 01b 启动安全门控（数据根归属维护与校验失败）",
+  "declaredViewport": {
+    "width": 1440,
+    "height": 900
+  }
+}

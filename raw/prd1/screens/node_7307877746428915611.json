@@ -1,0 +1,19 @@
+{
+  "id": "node_7307877746428915611",
+  "title": "App端 · 15b 全部任务列表",
+  "width": 1440,
+  "height": 900,
+  "deviceType": "DESKTOP",
+  "screenType": "DESIGN",
+  "sourceUri": "screens/app-all-tasks/index.html",
+  "canvasPosition": {
+    "x": 5400,
+    "y": 28276,
+    "width": 1440,
+    "height": 900
+  },
+  "htmlCode": {
+    "mimeType": "text/html",
+    "name": "projects/14193097608986504913/files/node_7307877746428915611"
+  }
+}

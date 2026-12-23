@@ -1,0 +1,19 @@
+{
+  "id": "node_1116639642667508246",
+  "title": "App端 · 106 极窄窗口 800 设置与企业管理",
+  "width": 800,
+  "height": 900,
+  "deviceType": "TABLET",
+  "screenType": "DESIGN",
+  "sourceUri": "screens/app-narrow-settings-800/index.html",
+  "canvasPosition": {
+    "x": 12600,
+    "y": 61831,
+    "width": 800,
+    "height": 900
+  },
+  "htmlCode": {
+    "mimeType": "text/html",
+    "name": "projects/14193097608986504913/files/node_1116639642667508246"
+  }
+}

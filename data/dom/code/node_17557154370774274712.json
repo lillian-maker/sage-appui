@@ -1,0 +1,162 @@
+{
+  "vw": 1440,
+  "vh": 900,
+  "scrollWidth": 1440,
+  "clientWidth": 1440,
+  "scrollHeight": 900,
+  "rootStyle": "fashion-editorial",
+  "rootMode": "light",
+  "rootScale": "standard",
+  "cssRadiusVar": "10px",
+  "canvasBg": "rgb(251, 250, 247)",
+  "sidebar": {
+    "width": 256,
+    "height": 900,
+    "activeRows": [
+      "收件 2"
+    ],
+    "activeCount": 1,
+    "wfHasBadge": false,
+    "accountEntry": {
+      "tag": "BUTTON",
+      "type": null,
+      "ariaHaspopup": "dialog",
+      "text": "账 账号与设置 已登录",
+      "avatarText": "账",
+      "height": 44
+    },
+    "navLabels": [
+      "新任务",
+      "搜索",
+      "工作流",
+      "进行中",
+      "收件",
+      "成果",
+      "专家",
+      "知识中心",
+      "扩展",
+      "自动化",
+      "用量"
+    ]
+  },
+  "zone0": {
+    "hasToplineBar": true,
+    "toplineHeight": 42,
+    "toplineTop": 0,
+    "statusText": "已就绪",
+    "statusInPageHeader": false,
+    "bellInPageHeader": false
+  },
+  "btnBuckets": {
+    "total": 43,
+    "h36": 25,
+    "h32": 13,
+    "h28": 2,
+    "flat": 0,
+    "other": 3,
+    "wrapped": 0
+  },
+  "flatSamples": [],
+  "hExamples": [
+    {
+      "txt": "已就绪",
+      "h": 26,
+      "cls": "shell-status"
+    },
+    {
+      "txt": "通知中心",
+      "h": 28,
+      "cls": "icon-button"
+    },
+    {
+      "txt": "待办事项",
+      "h": 32,
+      "cls": "active"
+    },
+    {
+      "txt": "消息与唤醒",
+      "h": 32,
+      "cls": ""
+    },
+    {
+      "txt": "渠道接入",
+      "h": 36,
+      "cls": "text-button"
+    },
+    {
+      "txt": "全部2",
+      "h": 32,
+      "cls": "active"
+    },
+    {
+      "txt": "需要我决定2",
+      "h": 32,
+      "cls": ""
+    },
+    {
+      "txt": "@ 与指派1",
+      "h": 32,
+      "cls": ""
+    }
+  ],
+  "wrappedSamples": [],
+  "dimDisabled": [],
+  "dimVisible": [],
+  "footerChecks": [
+    {
+      "pt": 6,
+      "pb": 0,
+      "parentPb": 12,
+      "symmetric": false,
+      "cls": "sg-task-row-trailing"
+    },
+    {
+      "pt": 6,
+      "pb": 0,
+      "parentPb": 12,
+      "symmetric": false,
+      "cls": "sg-task-row-trailing"
+    },
+    {
+      "pt": 12,
+      "pb": 12,
+      "parentPb": 14,
+      "symmetric": false,
+      "cls": "inbox-decision-approval"
+    },
+    {
+      "pt": 20,
+      "pb": 20,
+      "parentPb": 16,
+      "symmetric": false,
+      "cls": "usage-card inbox-wake-funnel"
+    },
+    {
+      "pt": 12,
+      "pb": 12,
+      "parentPb": 16,
+      "symmetric": false,
+      "cls": "inbox-platform-credential"
+    }
+  ],
+  "switches": [],
+  "drawer": {
+    "tag": "DIV",
+    "cls": "sg-dialog inbox-channels-drawer",
+    "w": 400,
+    "h": 900,
+    "radius": "0px",
+    "shadow": "none"
+  },
+  "modal": null,
+  "settingsNav": null,
+  "code": "48b",
+  "screenId": "node_17557154370774274712",
+  "label": "收件渠道配置抽屉（飞书/企微/文件通道）",
+  "readyOk": true,
+  "consoleErrors": [],
+  "pageErrors": [],
+  "ghosts": [],
+  "banned": [],
+  "visibleTextLen": 1965
+}

@@ -1,0 +1,19 @@
+{
+  "id": "node_11936957703899832161",
+  "title": "App端 · 02 首次引导",
+  "width": 1440,
+  "height": 900,
+  "deviceType": "DESKTOP",
+  "screenType": "DESIGN",
+  "sourceUri": "screens/app-onboarding/index.html",
+  "canvasPosition": {
+    "x": 1800,
+    "y": 2628,
+    "width": 1440,
+    "height": 900
+  },
+  "htmlCode": {
+    "mimeType": "text/html",
+    "name": "projects/11167952065278097692/files/node_11936957703899832161"
+  }
+}

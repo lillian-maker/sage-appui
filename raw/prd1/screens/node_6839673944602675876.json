@@ -1,0 +1,19 @@
+{
+  "id": "node_6839673944602675876",
+  "title": "App端 · DS3-A07f 会话 · 运行失败与重试",
+  "width": 1440,
+  "height": 900,
+  "deviceType": "DESKTOP",
+  "screenType": "DESIGN",
+  "sourceUri": "screens/app-session-failed-retry/index.html",
+  "canvasPosition": {
+    "x": 3612,
+    "y": 21739,
+    "width": 1440,
+    "height": 900
+  },
+  "htmlCode": {
+    "mimeType": "text/html",
+    "name": "projects/14193097608986504913/files/node_6839673944602675876"
+  }
+}

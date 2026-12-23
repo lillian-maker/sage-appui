@@ -1,0 +1,126 @@
+{
+  "viewport": {
+    "vw": 800,
+    "vh": 900,
+    "scrollW": 800,
+    "scrollH": 900,
+    "rootH": 900
+  },
+  "tokens": {
+    "bodyBg": "rgb(251, 250, 247)",
+    "bodyColor": "rgb(17, 17, 17)",
+    "bodyFont": "Manrope, \"Noto Sans SC\", -apple-system, \"system-ui\", sans-serif",
+    "bodyFs": "16px",
+    "rootBg": "rgb(251, 250, 247)",
+    "h1Text": "X1 德语 Listing 上架前审核",
+    "h1Font": "Manrope, sans-serif",
+    "h1Fs": "16px",
+    "sidebarBg": "rgb(243, 240, 234)",
+    "sidebarW": 52,
+    "primaryBtnBg": "rgb(17, 17, 17)"
+  },
+  "sidebar": {
+    "itemCount": 0,
+    "items": [],
+    "activeHighlights": [],
+    "leftBorderBars": 0,
+    "workflowHasRedDot": false,
+    "accountEntry": null
+  },
+  "zone0": {
+    "present": false,
+    "readyText": false,
+    "hasBell": false,
+    "topbarHeight": null
+  },
+  "buttons": {
+    "total": 4,
+    "wrappedButtons": 3,
+    "flattenedButtons": 0,
+    "sample": [
+      {
+        "text": "L",
+        "w": 28,
+        "h": 28,
+        "fs": "11px",
+        "lh": "15.4px",
+        "textBoxTrim": "trim-both",
+        "bg": "rgb(236, 232, 224)",
+        "radius": "999px",
+        "whiteSpace": "normal",
+        "top": 860,
+        "left": 12
+      },
+      {
+        "text": "采用全部",
+        "w": 72.5,
+        "h": 32,
+        "fs": "12px",
+        "lh": "16.8px",
+        "textBoxTrim": "trim-both",
+        "bg": "rgb(17, 17, 17)",
+        "radius": "6px",
+        "whiteSpace": "nowrap",
+        "top": 81,
+        "left": 699
+      },
+      {
+        "text": "提交定位替换",
+        "w": 98.7,
+        "h": 32,
+        "fs": "12px",
+        "lh": "16.8px",
+        "textBoxTrim": "trim-both",
+        "bg": "rgb(255, 255, 255)",
+        "radius": "6px",
+        "whiteSpace": "nowrap",
+        "top": 273,
+        "left": 81
+      },
+      {
+        "text": "复制",
+        "w": 50.3,
+        "h": 32,
+        "fs": "12px",
+        "lh": "16.8px",
+        "textBoxTrim": "trim-both",
+        "bg": "rgb(255, 255, 255)",
+        "radius": "6px",
+        "whiteSpace": "nowrap",
+        "top": 273,
+        "left": 184
+      }
+    ]
+  },
+  "footerSymmetry": [
+    {
+      "pt": "0px",
+      "pb": "0px",
+      "parentPb": "12px",
+      "parentPt": "12px",
+      "text": "- L14 Luftreiniger X1 - tötet 99,9 % all"
+    },
+    {
+      "pt": "0px",
+      "pb": "0px",
+      "parentPb": "12px",
+      "parentPt": "12px",
+      "text": "- L42 Du wirst die frische Luft lieben.."
+    }
+  ],
+  "switches": [],
+  "pressedChips": [],
+  "drawerInfo": null,
+  "redlines": {
+    "opacityAbuse": 0,
+    "boxInBox": 0,
+    "solidPrimarySpanBadges": 0
+  },
+  "visibleText": "L\nX1 德语 Listing 上架前审核\n800px · 防误报\n状态待核定\n内容审核结果\n发现 3 处风险\n·\n部分覆盖 4/5 维度\n·\n状态待核定\n·\n基线 rev_882a\n采用全部\n覆盖率提示：德国本土文化语境 未检查（部分覆盖仅显示“已检查范围内未发现”）；等待新版本号确认 → 待复核\n健康功效宣称超出允许范围\ntitle · L14 · rev_882a\n- L14\nLuftreiniger X1 - tötet 99,9 % aller Viren...\n+ L14\nLuftreiniger X1 - filtert bis zu 99,9 % der Partikel ab 0,3 µm\n提交定位替换\n复制\n品牌规范：应使用正式称谓 \"Sie\"\nbullets[1] · L42 · rev_882a\n- L42\nDu wirst die frische Luft lieben...\n+ L42\nSie werden die frische Luft lieben...",
+  "id": "node_12190861969561896338",
+  "title": "App端 · 110 极窄窗口 800 内容审核结果卡",
+  "declaredViewport": {
+    "width": 800,
+    "height": 900
+  }
+}

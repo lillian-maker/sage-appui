@@ -1,0 +1,19 @@
+{
+  "id": "node_1053840821837595999",
+  "title": "App端 · 61 通知中心",
+  "width": 1440,
+  "height": 900,
+  "deviceType": "DESKTOP",
+  "screenType": "DESIGN",
+  "sourceUri": "screens/app-notifications/index.html",
+  "canvasPosition": {
+    "x": 5400,
+    "y": 39397,
+    "width": 1440,
+    "height": 900
+  },
+  "htmlCode": {
+    "mimeType": "text/html",
+    "name": "projects/14193097608986504913/files/node_1053840821837595999"
+  }
+}

@@ -1,0 +1,106 @@
+{
+  "viewport": {
+    "vw": 800,
+    "vh": 900,
+    "scrollW": 800,
+    "scrollH": 900,
+    "rootH": 900
+  },
+  "tokens": {
+    "bodyBg": "rgb(251, 250, 247)",
+    "bodyColor": "rgb(17, 17, 17)",
+    "bodyFont": "Manrope, \"Noto Sans SC\", -apple-system, \"system-ui\", sans-serif",
+    "bodyFs": "16px",
+    "rootBg": "rgb(251, 250, 247)",
+    "h1Text": "设置 · 企业额度分配",
+    "h1Font": "Manrope, sans-serif",
+    "h1Fs": "20px",
+    "sidebarBg": "rgb(243, 240, 234)",
+    "sidebarW": 52,
+    "primaryBtnBg": "rgb(17, 17, 17)"
+  },
+  "sidebar": {
+    "itemCount": 0,
+    "items": [],
+    "activeHighlights": [],
+    "leftBorderBars": 0,
+    "workflowHasRedDot": false,
+    "accountEntry": null
+  },
+  "zone0": {
+    "present": false,
+    "readyText": false,
+    "hasBell": false,
+    "topbarHeight": null
+  },
+  "buttons": {
+    "total": 3,
+    "wrappedButtons": 1,
+    "flattenedButtons": 0,
+    "sample": [
+      {
+        "text": "",
+        "w": 36,
+        "h": 36,
+        "fs": "16px",
+        "lh": "24px",
+        "textBoxTrim": "trim-both",
+        "bg": "rgba(0, 0, 0, 0)",
+        "radius": "6px",
+        "whiteSpace": "normal",
+        "top": 448,
+        "left": 8
+      },
+      {
+        "text": "L",
+        "w": 28,
+        "h": 28,
+        "fs": "11px",
+        "lh": "15.4px",
+        "textBoxTrim": "trim-both",
+        "bg": "rgb(17, 17, 17)",
+        "radius": "999px",
+        "whiteSpace": "normal",
+        "top": 860,
+        "left": 12
+      },
+      {
+        "text": "保存策略",
+        "w": 76,
+        "h": 36,
+        "fs": "13px",
+        "lh": "18.85px",
+        "textBoxTrim": "trim-both",
+        "bg": "rgb(17, 17, 17)",
+        "radius": "6px",
+        "whiteSpace": "nowrap",
+        "top": 16,
+        "left": 708
+      }
+    ]
+  },
+  "footerSymmetry": [
+    {
+      "pt": "0px",
+      "pb": "0px",
+      "parentPb": "16px",
+      "parentPt": "16px",
+      "text": "欧洲增长业务部 · 6 人 已消耗 14,280 / 35,000 (40.8%"
+    }
+  ],
+  "switches": [],
+  "pressedChips": [],
+  "drawerInfo": null,
+  "redlines": {
+    "opacityAbuse": 0,
+    "boxInBox": 0,
+    "solidPrimarySpanBadges": 0
+  },
+  "visibleText": "L\n设置 · 企业额度分配\n\n窄窗口下分类导航折叠为顶部胶囊条\n\n保存策略\n个人资料\n通知\n工具目录\n安全\n成员角色\n额度分配\n策略与审计\n离职交接\n本月企业总额度池\n缓冲 18,000\n31,420 / 100,000 credits\n欧洲增长业务部 · 6 人\n已消耗 14,280 / 35,000 (40.8%)\n北美站运营组 · 5 人\n已消耗 11,640 / 28,000 (41.6%)\n供应链与品控 · 4 人\n已消耗 3,890 / 12,000 (32.4%)\n数据根归属与安全合规门控\n0600 已封印\n系统钥匙串加密保护校验通过 · 已启用已脱敏的拒绝说明与审计原因留痕\n强制开启",
+  "id": "node_1116639642667508246",
+  "title": "App端 · 106 极窄窗口 800 设置与企业管理",
+  "declaredViewport": {
+    "width": 800,
+    "height": 900
+  }
+}

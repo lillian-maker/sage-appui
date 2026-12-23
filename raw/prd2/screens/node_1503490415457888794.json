@@ -1,0 +1,19 @@
+{
+  "id": "node_1503490415457888794",
+  "title": "App端 · A21 市场扩展包详情抽屉（未安装）",
+  "width": 1440,
+  "height": 1024,
+  "deviceType": "DESKTOP",
+  "screenType": "DESIGN",
+  "sourceUri": "screens/app-market-plugin-detail-drawer/index.html",
+  "canvasPosition": {
+    "x": 9000,
+    "y": 16848,
+    "width": 1440,
+    "height": 1024
+  },
+  "htmlCode": {
+    "mimeType": "text/html",
+    "name": "projects/11167952065278097692/files/node_1503490415457888794"
+  }
+}

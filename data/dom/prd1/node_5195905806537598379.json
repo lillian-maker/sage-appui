@@ -1,0 +1,111 @@
+{
+  "viewport": {
+    "vw": 1440,
+    "vh": 900,
+    "scrollW": 1440,
+    "scrollH": 900,
+    "rootH": 900
+  },
+  "tokens": {
+    "bodyBg": "rgb(251, 250, 247)",
+    "bodyColor": "rgb(17, 17, 17)",
+    "bodyFont": "Manrope, \"Noto Sans SC\", -apple-system, \"system-ui\", sans-serif",
+    "bodyFs": "16px",
+    "rootBg": "rgb(251, 250, 247)",
+    "h1Text": "登录与账户异常状态",
+    "h1Font": "Manrope, sans-serif",
+    "h1Fs": "20px",
+    "sidebarBg": null,
+    "sidebarW": null,
+    "primaryBtnBg": "rgb(17, 17, 17)"
+  },
+  "sidebar": {
+    "itemCount": 0,
+    "items": [],
+    "activeHighlights": [],
+    "leftBorderBars": 0,
+    "workflowHasRedDot": false,
+    "accountEntry": null
+  },
+  "zone0": {
+    "present": false,
+    "readyText": false,
+    "hasBell": false,
+    "topbarHeight": null
+  },
+  "buttons": {
+    "total": 4,
+    "wrappedButtons": 0,
+    "flattenedButtons": 0,
+    "sample": [
+      {
+        "text": "登录",
+        "w": 58,
+        "h": 32,
+        "fs": "13px",
+        "lh": "20px",
+        "textBoxTrim": "trim-both",
+        "bg": "rgb(17, 17, 17)",
+        "radius": "6px",
+        "whiteSpace": "nowrap",
+        "top": 617,
+        "left": 259
+      },
+      {
+        "text": "重新登录",
+        "w": 84,
+        "h": 32,
+        "fs": "13px",
+        "lh": "20px",
+        "textBoxTrim": "trim-both",
+        "bg": "rgb(17, 17, 17)",
+        "radius": "6px",
+        "whiteSpace": "nowrap",
+        "top": 617,
+        "left": 678
+      },
+      {
+        "text": "去网站登录 ↗",
+        "w": 112.6,
+        "h": 32,
+        "fs": "13px",
+        "lh": "20px",
+        "textBoxTrim": "trim-both",
+        "bg": "rgb(17, 17, 17)",
+        "radius": "6px",
+        "whiteSpace": "nowrap",
+        "top": 617,
+        "left": 1062
+      },
+      {
+        "text": "重试",
+        "w": 60,
+        "h": 32,
+        "fs": "13px",
+        "lh": "20px",
+        "textBoxTrim": "trim-both",
+        "bg": "rgb(255, 255, 255)",
+        "radius": "6px",
+        "whiteSpace": "nowrap",
+        "top": 617,
+        "left": 1182
+      }
+    ]
+  },
+  "footerSymmetry": [],
+  "switches": [],
+  "pressedChips": [],
+  "drawerInfo": null,
+  "redlines": {
+    "opacityAbuse": 0,
+    "boxInBox": 0,
+    "solidPrimarySpanBadges": 0
+  },
+  "visibleText": "Sage\n登录与账户异常状态\n未登录\n需要先登录 Sage 账户\n\n登录后即可使用云端工作流、同步可用 credits 并查看交付记录。\n\n登录\n登录已失效\n登录状态已失效，请重新登录 Sage 账户\n\n当前会话凭证已过期，请重新登录以恢复工作流与账户信息。\n\n重新登录\n未关联网站\n这个 Sage 账户还没和网站关联\n\n请先在浏览器用同一个账户登录一次网站，再回来重试。\n\n去网站登录 ↗\n重试",
+  "id": "node_5195905806537598379",
+  "title": "App端 · DS1-B3a 登录与账户关联异常（未登录 · 失效 · 未关联网站）",
+  "declaredViewport": {
+    "width": 1440,
+    "height": 900
+  }
+}

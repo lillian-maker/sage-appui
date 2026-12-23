@@ -1,0 +1,134 @@
+{
+  "vw": 1440,
+  "vh": 900,
+  "scrollWidth": 1440,
+  "clientWidth": 1440,
+  "scrollHeight": 900,
+  "rootStyle": "fashion-editorial",
+  "rootMode": "light",
+  "rootScale": "standard",
+  "cssRadiusVar": "10px",
+  "canvasBg": "rgb(251, 250, 247)",
+  "sidebar": {
+    "width": 256,
+    "height": 900,
+    "activeRows": [
+      "新任务 ⌘N"
+    ],
+    "activeCount": 1,
+    "wfHasBadge": false,
+    "accountEntry": {
+      "tag": "BUTTON",
+      "type": null,
+      "ariaHaspopup": "dialog",
+      "text": "账 账号与设置 已登录",
+      "avatarText": "账",
+      "height": 44
+    },
+    "navLabels": [
+      "新任务",
+      "搜索",
+      "工作流",
+      "进行中",
+      "收件",
+      "成果",
+      "专家",
+      "知识中心",
+      "扩展",
+      "自动化",
+      "用量"
+    ]
+  },
+  "zone0": {
+    "hasToplineBar": false,
+    "toplineHeight": 0,
+    "toplineTop": null,
+    "statusText": "已就绪",
+    "statusInPageHeader": false,
+    "bellInPageHeader": false
+  },
+  "btnBuckets": {
+    "total": 19,
+    "h36": 2,
+    "h32": 6,
+    "h28": 6,
+    "flat": 1,
+    "other": 4,
+    "wrapped": 0
+  },
+  "flatSamples": [
+    {
+      "txt": "演示剧本 · m61-a05b-quote-low-",
+      "h": 19,
+      "w": 318,
+      "cls": "session-title-edit"
+    }
+  ],
+  "hExamples": [
+    {
+      "txt": "演示剧本 · m61-a05b-quote-",
+      "h": 19,
+      "cls": "session-title-edit"
+    },
+    {
+      "txt": "对话",
+      "h": 26,
+      "cls": "sage-session-mode-tab"
+    },
+    {
+      "txt": "编排",
+      "h": 26,
+      "cls": "sage-session-mode-tab"
+    },
+    {
+      "txt": "侧面板",
+      "h": 32,
+      "cls": "text-button side-panel-toggle"
+    },
+    {
+      "txt": "已就绪",
+      "h": 26,
+      "cls": "shell-status"
+    },
+    {
+      "txt": "通知中心",
+      "h": 28,
+      "cls": "icon-button"
+    },
+    {
+      "txt": "提醒管理员加购",
+      "h": 36,
+      "cls": "text-button"
+    },
+    {
+      "txt": "切换为个人计费账户",
+      "h": 36,
+      "cls": "primary-button"
+    }
+  ],
+  "wrappedSamples": [],
+  "dimDisabled": [],
+  "dimVisible": [],
+  "footerChecks": [
+    {
+      "pt": 12,
+      "pb": 12,
+      "parentPb": 12,
+      "symmetric": true,
+      "cls": "sage-estimate-panel"
+    }
+  ],
+  "switches": [],
+  "drawer": null,
+  "modal": null,
+  "settingsNav": null,
+  "code": "A05b",
+  "screenId": "node_6063321457949449389",
+  "label": "会话报价卡（余额不足）",
+  "readyOk": true,
+  "consoleErrors": [],
+  "pageErrors": [],
+  "ghosts": [],
+  "banned": [],
+  "visibleTextLen": 671
+}

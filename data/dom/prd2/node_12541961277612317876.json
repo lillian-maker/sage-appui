@@ -1,0 +1,490 @@
+{
+  "viewport": {
+    "vw": 1440,
+    "vh": 1024,
+    "scrollW": 1440,
+    "scrollH": 1024,
+    "rootH": 900
+  },
+  "tokens": {
+    "bodyBg": "rgb(251, 250, 247)",
+    "bodyColor": "rgb(17, 17, 17)",
+    "bodyFont": "Manrope, \"Noto Sans SC\", -apple-system, \"system-ui\", sans-serif",
+    "bodyFs": "16px",
+    "rootBg": "rgb(251, 250, 247)",
+    "h1Text": "吸奶器主图合规审核",
+    "h1Font": "Manrope, sans-serif",
+    "h1Fs": "16px",
+    "sidebarBg": "rgb(243, 240, 234)",
+    "sidebarW": 256,
+    "primaryBtnBg": "rgb(17, 17, 17)"
+  },
+  "sidebar": {
+    "itemCount": 13,
+    "items": [
+      {
+        "text": "新任务 ⌘N",
+        "h": 27,
+        "bg": "rgba(0, 0, 0, 0)",
+        "cls": "flex items-center justify-between px-md py-xs rounded-control text-muted hover:bg-overlay font-body text-body-sm"
+      },
+      {
+        "text": "搜索 ⌘K",
+        "h": 27,
+        "bg": "rgba(0, 0, 0, 0)",
+        "cls": "flex items-center justify-between px-md py-xs rounded-control text-muted hover:bg-overlay font-body text-body-sm"
+      },
+      {
+        "text": "工作流",
+        "h": 27,
+        "bg": "rgba(0, 0, 0, 0)",
+        "cls": "flex items-center gap-sm px-md py-xs rounded-control text-muted hover:bg-overlay font-body text-body-sm"
+      },
+      {
+        "text": "进行中 6",
+        "h": 27,
+        "bg": "rgba(0, 0, 0, 0)",
+        "cls": "flex items-center justify-between px-md py-xs rounded-control text-muted hover:bg-overlay font-body text-body-sm"
+      },
+      {
+        "text": "收件 9",
+        "h": 27,
+        "bg": "rgba(0, 0, 0, 0)",
+        "cls": "flex items-center justify-between px-md py-xs rounded-control text-muted hover:bg-overlay font-body text-body-sm"
+      },
+      {
+        "text": "成果",
+        "h": 27,
+        "bg": "rgba(0, 0, 0, 0)",
+        "cls": "flex items-center gap-sm px-md py-xs rounded-control text-muted hover:bg-overlay font-body text-body-sm"
+      },
+      {
+        "text": "专家",
+        "h": 27,
+        "bg": "rgba(0, 0, 0, 0)",
+        "cls": "flex items-center gap-sm px-md py-xs rounded-control text-muted hover:bg-overlay font-body text-body-sm"
+      },
+      {
+        "text": "知识中心",
+        "h": 27,
+        "bg": "rgba(0, 0, 0, 0)",
+        "cls": "flex items-center gap-sm px-md py-xs rounded-control text-muted hover:bg-overlay font-body text-body-sm"
+      },
+      {
+        "text": "扩展",
+        "h": 27,
+        "bg": "rgba(0, 0, 0, 0)",
+        "cls": "flex items-center gap-sm px-md py-xs rounded-control text-muted hover:bg-overlay font-body text-body-sm"
+      },
+      {
+        "text": "自动化",
+        "h": 27,
+        "bg": "rgba(0, 0, 0, 0)",
+        "cls": "flex items-center gap-sm px-md py-xs rounded-control text-muted hover:bg-overlay font-body text-body-sm"
+      },
+      {
+        "text": "全部任务",
+        "h": 25,
+        "bg": "rgb(236, 232, 224)",
+        "cls": "px-md py-xs rounded-control bg-overlay text-ink font-caption text-caption-sm truncate"
+      },
+      {
+        "text": "德国站 Listing 批量发布与同步",
+        "h": 25,
+        "bg": "rgb(236, 232, 224)",
+        "cls": "px-md py-xs rounded-control bg-overlay text-ink font-caption text-caption-sm truncate"
+      },
+      {
+        "text": "吸奶器主图合规审核",
+        "h": 25,
+        "bg": "rgba(0, 0, 0, 0)",
+        "cls": "px-md py-xs rounded-control text-muted hover:bg-overlay font-caption text-caption-sm truncate"
+      }
+    ],
+    "activeHighlights": [
+      {
+        "text": "搜索 ⌘K",
+        "bg": "rgba(0, 0, 0, 0)",
+        "cls": "flex items-center justify-between px-md py-xs rounded-control text-muted hover:bg-overlay font-body text-body-sm"
+      },
+      {
+        "text": "工作流",
+        "bg": "rgba(0, 0, 0, 0)",
+        "cls": "flex items-center gap-sm px-md py-xs rounded-control text-muted hover:bg-overlay font-body text-body-sm"
+      },
+      {
+        "text": "进行中 6",
+        "bg": "rgba(0, 0, 0, 0)",
+        "cls": "flex items-center justify-between px-md py-xs rounded-control text-muted hover:bg-overlay font-body text-body-sm"
+      },
+      {
+        "text": "收件 9",
+        "bg": "rgba(0, 0, 0, 0)",
+        "cls": "flex items-center justify-between px-md py-xs rounded-control text-muted hover:bg-overlay font-body text-body-sm"
+      },
+      {
+        "text": "成果",
+        "bg": "rgba(0, 0, 0, 0)",
+        "cls": "flex items-center gap-sm px-md py-xs rounded-control text-muted hover:bg-overlay font-body text-body-sm"
+      },
+      {
+        "text": "专家",
+        "bg": "rgba(0, 0, 0, 0)",
+        "cls": "flex items-center gap-sm px-md py-xs rounded-control text-muted hover:bg-overlay font-body text-body-sm"
+      },
+      {
+        "text": "知识中心",
+        "bg": "rgba(0, 0, 0, 0)",
+        "cls": "flex items-center gap-sm px-md py-xs rounded-control text-muted hover:bg-overlay font-body text-body-sm"
+      },
+      {
+        "text": "扩展",
+        "bg": "rgba(0, 0, 0, 0)",
+        "cls": "flex items-center gap-sm px-md py-xs rounded-control text-muted hover:bg-overlay font-body text-body-sm"
+      },
+      {
+        "text": "自动化",
+        "bg": "rgba(0, 0, 0, 0)",
+        "cls": "flex items-center gap-sm px-md py-xs rounded-control text-muted hover:bg-overlay font-body text-body-sm"
+      },
+      {
+        "text": "全部任务",
+        "bg": "rgb(236, 232, 224)",
+        "cls": "px-md py-xs rounded-control bg-overlay text-ink font-caption text-caption-sm truncate"
+      },
+      {
+        "text": "德国站 Listing 批量发布与同步",
+        "bg": "rgb(236, 232, 224)",
+        "cls": "px-md py-xs rounded-control bg-overlay text-ink font-caption text-caption-sm truncate"
+      },
+      {
+        "text": "吸奶器主图合规审核",
+        "bg": "rgba(0, 0, 0, 0)",
+        "cls": "px-md py-xs rounded-control text-muted hover:bg-overlay font-caption text-caption-sm truncate"
+      }
+    ],
+    "leftBorderBars": 0,
+    "workflowHasRedDot": false,
+    "accountEntry": null
+  },
+  "zone0": {
+    "present": false,
+    "readyText": false,
+    "hasBell": false,
+    "topbarHeight": null
+  },
+  "buttons": {
+    "total": 18,
+    "wrappedButtons": 0,
+    "flattenedButtons": 12,
+    "sample": [
+      {
+        "text": "下载汇总表",
+        "w": 91,
+        "h": 19.4,
+        "fs": "13px",
+        "lh": "18.85px",
+        "textBoxTrim": "trim-both",
+        "bg": "rgb(255, 255, 255)",
+        "radius": "6px",
+        "whiteSpace": "normal",
+        "top": 136,
+        "left": 970
+      },
+      {
+        "text": "主图-01.jpg 2 处",
+        "w": 138.8,
+        "h": 26.8,
+        "fs": "12px",
+        "lh": "16.8px",
+        "textBoxTrim": "trim-both",
+        "bg": "rgb(244, 240, 232)",
+        "radius": "6px",
+        "whiteSpace": "normal",
+        "top": 218,
+        "left": 335
+      },
+      {
+        "text": "主图-02.jpg 符合",
+        "w": 138.8,
+        "h": 26.8,
+        "fs": "12px",
+        "lh": "16.8px",
+        "textBoxTrim": "trim-both",
+        "bg": "rgb(251, 250, 247)",
+        "radius": "6px",
+        "whiteSpace": "normal",
+        "top": 218,
+        "left": 482
+      },
+      {
+        "text": "场景-03.jpg 1 处",
+        "w": 138.8,
+        "h": 26.8,
+        "fs": "12px",
+        "lh": "16.8px",
+        "textBoxTrim": "trim-both",
+        "bg": "rgb(251, 250, 247)",
+        "radius": "6px",
+        "whiteSpace": "normal",
+        "top": 218,
+        "left": 629
+      },
+      {
+        "text": "场景-04.jpg 符合",
+        "w": 138.8,
+        "h": 26.8,
+        "fs": "12px",
+        "lh": "16.8px",
+        "textBoxTrim": "trim-both",
+        "bg": "rgb(251, 250, 247)",
+        "radius": "6px",
+        "whiteSpace": "normal",
+        "top": 218,
+        "left": 775
+      },
+      {
+        "text": "细节-05.jpg 未计费",
+        "w": 138.8,
+        "h": 26.8,
+        "fs": "12px",
+        "lh": "16.8px",
+        "textBoxTrim": "trim-both",
+        "bg": "rgb(251, 250, 247)",
+        "radius": "6px",
+        "whiteSpace": "normal",
+        "top": 218,
+        "left": 922
+      },
+      {
+        "text": "展开符合的 21 项",
+        "w": 96,
+        "h": 9.4,
+        "fs": "13px",
+        "lh": "18.85px",
+        "textBoxTrim": "trim-both",
+        "bg": "rgba(0, 0, 0, 0)",
+        "radius": "0px",
+        "whiteSpace": "normal",
+        "top": 629,
+        "left": 335
+      },
+      {
+        "text": "申诉",
+        "w": 52,
+        "h": 19.4,
+        "fs": "13px",
+        "lh": "18.85px",
+        "textBoxTrim": "trim-both",
+        "bg": "rgb(255, 255, 255)",
+        "radius": "6px",
+        "whiteSpace": "normal",
+        "top": 699,
+        "left": 913
+      },
+      {
+        "text": "确认验收",
+        "w": 84,
+        "h": 17.4,
+        "fs": "13px",
+        "lh": "18.85px",
+        "textBoxTrim": "trim-both",
+        "bg": "rgb(17, 17, 17)",
+        "radius": "6px",
+        "whiteSpace": "normal",
+        "top": 700,
+        "left": 977
+      },
+      {
+        "text": "撤回这条新记忆",
+        "w": 84.8,
+        "h": 8.6,
+        "fs": "12px",
+        "lh": "16.8px",
+        "textBoxTrim": "trim-both",
+        "bg": "rgba(0, 0, 0, 0)",
+        "radius": "0px",
+        "whiteSpace": "normal",
+        "top": 776,
+        "left": 916
+      },
+      {
+        "text": "管理记忆",
+        "w": 48.5,
+        "h": 8.6,
+        "fs": "12px",
+        "lh": "16.8px",
+        "textBoxTrim": "trim-both",
+        "bg": "rgba(0, 0, 0, 0)",
+        "radius": "0px",
+        "whiteSpace": "normal",
+        "top": 776,
+        "left": 1013
+      },
+      {
+        "text": "拉起立言改写 →",
+        "w": 219.3,
+        "h": 8.6,
+        "fs": "12px",
+        "lh": "16.8px",
+        "textBoxTrim": "trim-both",
+        "bg": "rgba(0, 0, 0, 0)",
+        "radius": "0px",
+        "whiteSpace": "normal",
+        "top": 916,
+        "left": 331
+      },
+      {
+        "text": "生成返修清单 →",
+        "w": 219.3,
+        "h": 8.6,
+        "fs": "12px",
+        "lh": "16.8px",
+        "textBoxTrim": "trim-both",
+        "bg": "rgba(0, 0, 0, 0)",
+        "radius": "0px",
+        "whiteSpace": "normal",
+        "top": 916,
+        "left": 588
+      },
+      {
+        "text": "设为定期巡检 →",
+        "w": 219.3,
+        "h": 8.6,
+        "fs": "12px",
+        "lh": "16.8px",
+        "textBoxTrim": "trim-both",
+        "bg": "rgba(0, 0, 0, 0)",
+        "radius": "0px",
+        "whiteSpace": "normal",
+        "top": 916,
+        "left": 846
+      },
+      {
+        "text": "资料",
+        "w": 50.3,
+        "h": 18.6,
+        "fs": "12px",
+        "lh": "16.8px",
+        "textBoxTrim": "trim-both",
+        "bg": "rgb(244, 240, 232)",
+        "radius": "999px",
+        "whiteSpace": "normal",
+        "top": 848,
+        "left": 335
+      },
+      {
+        "text": "专家",
+        "w": 50.3,
+        "h": 18.6,
+        "fs": "12px",
+        "lh": "16.8px",
+        "textBoxTrim": "trim-both",
+        "bg": "rgb(244, 240, 232)",
+        "radius": "999px",
+        "whiteSpace": "normal",
+        "top": 848,
+        "left": 389
+      },
+      {
+        "text": "技能",
+        "w": 50.3,
+        "h": 18.6,
+        "fs": "12px",
+        "lh": "16.8px",
+        "textBoxTrim": "trim-both",
+        "bg": "rgb(244, 240, 232)",
+        "radius": "999px",
+        "whiteSpace": "normal",
+        "top": 848,
+        "left": 444
+      },
+      {
+        "text": "",
+        "w": 36,
+        "h": 36,
+        "fs": "16px",
+        "lh": "24px",
+        "textBoxTrim": "trim-both",
+        "bg": "rgb(17, 17, 17)",
+        "radius": "10px",
+        "whiteSpace": "normal",
+        "top": 839,
+        "left": 1025
+      }
+    ]
+  },
+  "footerSymmetry": [
+    {
+      "pt": "12px",
+      "pb": "0px",
+      "parentPb": "12px",
+      "parentPt": "12px",
+      "text": "李 账号与设置 本期已用 1,180 credits"
+    },
+    {
+      "pt": "0px",
+      "pb": "0px",
+      "parentPb": "16px",
+      "parentPt": "16px",
+      "text": "1. 主图出现“医用级”宣称，缺少资质依据 主图-01 · 依据：场景规则 LG"
+    },
+    {
+      "pt": "8px",
+      "pb": "0px",
+      "parentPb": "16px",
+      "parentPt": "16px",
+      "text": "来源引用核验 区分“已核验来源”与“模型外链” 内容审核规则库 v0.3 已核验"
+    },
+    {
+      "pt": "8px",
+      "pb": "8px",
+      "parentPb": "0px",
+      "parentPt": "0px",
+      "text": "内容审核规则库 v0.3 已核验来源 片段：“主图禁止出现未经备案的医用级宣称”"
+    },
+    {
+      "pt": "8px",
+      "pb": "8px",
+      "parentPb": "0px",
+      "parentPt": "0px",
+      "text": "FDA 510(k) 官网说明页 模型外链 未经本次知识库检索核验，仅作参考，请"
+    },
+    {
+      "pt": "4px",
+      "pb": "0px",
+      "parentPb": "16px",
+      "parentPt": "16px",
+      "text": "展开符合的 21 项 依据平台规则库，不构成法律意见"
+    },
+    {
+      "pt": "16px",
+      "pb": "0px",
+      "parentPb": "16px",
+      "parentPt": "16px",
+      "text": "成果 内容审核汇总表 v1"
+    },
+    {
+      "pt": "16px",
+      "pb": "0px",
+      "parentPb": "16px",
+      "parentPt": "16px",
+      "text": "参与者 · 1 律 律衡 主责专家"
+    }
+  ],
+  "switches": [],
+  "pressedChips": [],
+  "drawerInfo": null,
+  "redlines": {
+    "opacityAbuse": 0,
+    "boxInBox": 0,
+    "solidPrimarySpanBadges": 3
+  },
+  "visibleText": "Sage\n新任务\n⌘N\n搜索\n⌘K\n工作\n工作流\n进行中\n6\n收件\n9\n成果\n资源\n专家\n知识中心\n扩展\n自动化\n工作区\n全部任务\n德国站 Listing 批量发布与同步\n吸奶器主图合规审核\n李\n账号与设置\n本期已用 1,180 credits\n吸奶器主图合规审核\n北美上新 Q1\n已交付 · 可申诉\n律\n李\n编排\n律\n律衡\n主责\n内容与合规 · 10:42\n\n5 张图审核完了：主图-01 有 2 处不符合，场景-03 有 1 处无法判断；细节-05 图片过暗无法审核，不计费；其余符合。\n\n内容审核报告 · 5 张图\n工业级内容审核 · 12月2日 10:42 交付 · 不符合 2 · 无法判断 1 · 未计费 1\n下载汇总表\n法务合规 1\n措辞 1\n平台规则 0\n设计常识 1\n北美文化 · 本期未覆盖\n主图-01.jpg\n2 处\n主图-02.jpg\n符合\n场景-03.jpg\n1 处\n场景-04.jpg\n符合\n细节-05.jpg\n未计费\n1. 主图出现“医用级”宣称，缺少资质依据\n主图-01 · 依据：场景规则 LG-012 · 平台规则\n法务合规\n不符合\n2. “100% 无痛”属绝对化用语\n主图-01 · 依据：场景规则 WD-031\n措辞\n不符合\n3. 暖光灯与婴儿头部距离：画面无参照物，测不准\n场景-03 · 依据：场景规则 DS-V07 · 距离规则不小于 1 米\n设计常识\n无法判断\n4. 图片过暗，文字和细节无法辨认，本张不出审核结论\n细节-05 · 运行后发现图片不合格\n输入\n不合格 · 未计费\n来源引用核验\n区分“已核验来源”与“模型外链”\n内容审核规则库 v0.3\n已核验来源\n片段：“主图禁止出现未经备案的医用级宣称”\nkb://rules-v03#4.2 · 10:34 · v0.3\nFDA 510(k) 官网说明页\n模型外链\n未经本次知识库检索核验，仅作参考，请人工复核。\n外部参考链接 · 非本任务命中\n展开符合的 21 项\n依据平台规则库，不构成法律意见\n交付与申诉\n首次免费试用 · 未扣 credits · 12月5日 10:42 前可申诉\n4 张图各交付一份审核报告；细节-05 不合格，未计费 · 确认验收后申诉期提前结束\n申诉\n确认验收\n已引用记忆「禁用未经备案的医用级宣称」· 本次新记住：吸奶器主图需核查婴幼儿年龄警示标识\n撤回这条新记忆\n管理记忆\n基于本次审核结果 · 下一轮动作\n立言 · 文案改写\n把主图-01「医用级」「100% 无痛」替换为安全表达\n拉起立言改写 →\n绘影 · 返修清单\n为细节-05 补光、场景-03 补比例参照物生成返修单\n生成返修清单 →\n自动化 · 上新巡检\n将这套 5 项审核规则设为新品上架前自动巡检\n设为定期巡检 →\n资料\n专家\n技能\n主责：律衡 · 模型：自动\n进度\n成果 1 · 资料 5\n已交付，3 天内可申诉\n上传资料\n李琳\n确认报价\n李琳\n逐张审核\n律衡 · 1 分钟\n交付与验收\n等你验收\n成果\n内容审核汇总表\nv1\n参与者 · 1\n律\n律衡\n主责专家",
+  "id": "node_12541961277612317876",
+  "title": "App端 · A08 会话审核报告与交付",
+  "declaredViewport": {
+    "width": 1440,
+    "height": 1024
+  }
+}

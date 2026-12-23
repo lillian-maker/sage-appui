@@ -1,0 +1,70 @@
+{
+  "vw": 1440,
+  "vh": 900,
+  "scrollWidth": 1440,
+  "clientWidth": 1440,
+  "scrollHeight": 900,
+  "rootStyle": "fashion-editorial",
+  "rootMode": "light",
+  "rootScale": "standard",
+  "cssRadiusVar": "10px",
+  "canvasBg": "rgb(251, 250, 247)",
+  "sidebar": null,
+  "zone0": {
+    "hasToplineBar": false,
+    "toplineHeight": 0,
+    "toplineTop": null,
+    "statusText": null,
+    "statusInPageHeader": false,
+    "bellInPageHeader": false
+  },
+  "btnBuckets": {
+    "total": 4,
+    "h36": 4,
+    "h32": 0,
+    "h28": 0,
+    "flat": 0,
+    "other": 0,
+    "wrapped": 0
+  },
+  "flatSamples": [],
+  "hExamples": [
+    {
+      "txt": "新建任务",
+      "h": 36,
+      "cls": "sg-button"
+    },
+    {
+      "txt": "重试",
+      "h": 36,
+      "cls": "sg-button"
+    },
+    {
+      "txt": "查看诊断",
+      "h": 36,
+      "cls": "sg-button sg-button-secondary"
+    },
+    {
+      "txt": "返回首页",
+      "h": 36,
+      "cls": "sg-button"
+    }
+  ],
+  "wrappedSamples": [],
+  "dimDisabled": [],
+  "dimVisible": [],
+  "footerChecks": [],
+  "switches": [],
+  "drawer": null,
+  "modal": null,
+  "settingsNav": null,
+  "code": "83",
+  "screenId": "node_17137084656745539887",
+  "label": "四类通用异常态",
+  "readyOk": true,
+  "consoleErrors": [],
+  "pageErrors": [],
+  "ghosts": [],
+  "banned": [],
+  "visibleTextLen": 206
+}

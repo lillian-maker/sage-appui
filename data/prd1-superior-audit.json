@@ -1,0 +1,1503 @@
+{
+  "generatedAt": "2026-12-23 19:08:12",
+  "scope": {
+    "prd1ProjectId": "14193097608986504913",
+    "prd2ProjectId": "11167952065278097692",
+    "exactMatched": 151,
+    "onlyInPrd1": 9,
+    "onlyInPrd2": 7
+  },
+  "dimension1_shrinkage": [
+    {
+      "code": "A17",
+      "title": "App端 · A17 扩展管理 › 连接器",
+      "prd1Id": "node_12416808920130513237",
+      "prd2Id": "node_12416808920130513237",
+      "btnsP1": 30,
+      "btnsP2": 30,
+      "formP1": 1,
+      "formP2": 1,
+      "linksP1": 0,
+      "linksP2": 0,
+      "pressedP1": 7,
+      "pressedP2": 0,
+      "lostBtns": [],
+      "lostLinks": [],
+      "inputsP1": [
+        "search(搜索连接器)"
+      ],
+      "inputsP2": [
+        "search(搜索连接器)"
+      ],
+      "selectOptDrop": false
+    },
+    {
+      "code": "03",
+      "title": "App端 · 03 新建任务",
+      "prd1Id": "node_7122358522196340610",
+      "prd2Id": "node_7122358522196340610",
+      "btnsP1": 16,
+      "btnsP2": 16,
+      "formP1": 3,
+      "formP2": 1,
+      "linksP1": 0,
+      "linksP2": 0,
+      "pressedP1": 1,
+      "pressedP2": 1,
+      "lostBtns": [],
+      "lostLinks": [],
+      "inputsP1": [
+        "textarea(描述你想完成的任务…)",
+        "text(市场进入评估报告 (Markdown + 竞品对比表))",
+        "select(select:3opts)"
+      ],
+      "inputsP2": [
+        "textarea(描述你想完成的任务…)"
+      ],
+      "selectOptDrop": false
+    },
+    {
+      "code": "39",
+      "title": "App端 · 39 知识中心",
+      "prd1Id": "node_11378458243446537301",
+      "prd2Id": "node_11378458243446537301",
+      "btnsP1": 27,
+      "btnsP2": 27,
+      "formP1": 3,
+      "formP2": 3,
+      "linksP1": 1,
+      "linksP2": 1,
+      "pressedP1": 5,
+      "pressedP2": 0,
+      "lostBtns": [
+        "Sage 知识包（只读·内测未定稿）",
+        "生成 Repo Wiki 增量索引"
+      ],
+      "lostLinks": [],
+      "inputsP1": [
+        "text(space_de_compliance_2026)",
+        "text(输入关键词试查…)",
+        "select(select:2opts)"
+      ],
+      "inputsP2": [
+        "text(space_de_compliance_2026)",
+        "text(输入关键词试查…)",
+        "select(select:2opts)"
+      ],
+      "selectOptDrop": false
+    },
+    {
+      "code": "68",
+      "title": "App端 · 68 设置与外观",
+      "prd1Id": "node_5121386754694372002",
+      "prd2Id": "node_5121386754694372002",
+      "btnsP1": 16,
+      "btnsP2": 16,
+      "formP1": 1,
+      "formP2": 1,
+      "linksP1": 0,
+      "linksP2": 0,
+      "pressedP1": 0,
+      "pressedP2": 0,
+      "lostBtns": [
+        "时尚 · 编辑 墨黑 + 暖石白 + 朱砂 · Manrope · 编辑拼贴头像 使用中",
+        "商务 · 稳重 （默认） Sage 蓝 · Manrope · 写实头像 使用中",
+        "新锐 · 电光 电光紫 + 青柠 · Space Grotesk · 等距体块头像 使用中",
+        "舒适 · 易读 深海青 + 暖纸 · Atkinson 易读体 · 平涂插画头像 使用中",
+        "极简 · 专注 黑白 + 电光橙 · Geist · 线性符号头像 使用中"
+      ],
+      "lostLinks": [],
+      "inputsP1": [
+        "select(select:4opts)"
+      ],
+      "inputsP2": [
+        "select(select:3opts)"
+      ],
+      "selectOptDrop": true
+    },
+    {
+      "code": "77",
+      "title": "App端 · 77 企业策略与审计",
+      "prd1Id": "node_802778235240470220",
+      "prd2Id": "node_802778235240470220",
+      "btnsP1": 13,
+      "btnsP2": 9,
+      "formP1": 3,
+      "formP2": 0,
+      "linksP1": 0,
+      "linksP2": 0,
+      "pressedP1": 9,
+      "pressedP2": 5,
+      "lostBtns": [
+        "成员与组织域",
+        "额度",
+        "支付",
+        "对外发布",
+        "安装第三方扩展",
+        "批量导出",
+        "调整额度",
+        "修改策略",
+        "审批",
+        "办理离职",
+        "导出近 90 天"
+      ],
+      "lostLinks": [],
+      "inputsP1": [
+        "select(原子层能力白名单:3opts)",
+        "select(自建专家的最大共享范围:3opts)",
+        "select(任务与成果保留时长:4opts)"
+      ],
+      "inputsP2": [],
+      "selectOptDrop": false
+    },
+    {
+      "code": "83",
+      "title": "App端 · 83 四类通用异常态",
+      "prd1Id": "node_17137084656745539887",
+      "prd2Id": "node_17137084656745539887",
+      "btnsP1": 10,
+      "btnsP2": 7,
+      "formP1": 0,
+      "formP2": 0,
+      "linksP1": 0,
+      "linksP2": 0,
+      "pressedP1": 0,
+      "pressedP2": 0,
+      "lostBtns": [
+        "聚焦输入框",
+        "返回"
+      ],
+      "lostLinks": [],
+      "inputsP1": [],
+      "inputsP2": [],
+      "selectOptDrop": false
+    },
+    {
+      "code": "73",
+      "title": "App端 · 73 设置 › 帮助与诊断",
+      "prd1Id": "node_10260211817254257464",
+      "prd2Id": "node_10260211817254257464",
+      "btnsP1": 7,
+      "btnsP2": 4,
+      "formP1": 0,
+      "formP2": 0,
+      "linksP1": 0,
+      "linksP2": 0,
+      "pressedP1": 0,
+      "pressedP2": 0,
+      "lostBtns": [
+        "关闭设置目录",
+        "设置目录",
+        "重新验证",
+        "生成诊断包"
+      ],
+      "lostLinks": [],
+      "inputsP1": [],
+      "inputsP2": [],
+      "selectOptDrop": false
+    },
+    {
+      "code": "79",
+      "title": "App端 · 79 设置 › 企业成员与角色",
+      "prd1Id": "node_2113004259566864398",
+      "prd2Id": "node_2113004259566864398",
+      "btnsP1": 9,
+      "btnsP2": 5,
+      "formP1": 7,
+      "formP2": 0,
+      "linksP1": 0,
+      "linksP2": 0,
+      "pressedP1": 4,
+      "pressedP2": 0,
+      "lostBtns": [
+        "关闭设置目录",
+        "设置目录",
+        "+ 邀请成员",
+        "取消",
+        "发送邀请",
+        "全部",
+        "管理员",
+        "业务负责人",
+        "普通成员"
+      ],
+      "lostLinks": [],
+      "inputsP1": [
+        "email(输入企业邮箱，例如 chenyu@sanbao-commerce)",
+        "search(搜索成员姓名、邮箱或组织域...)",
+        "select(邀请角色:3opts)",
+        "select(Lillian Li 角色:3opts)",
+        "select(王磊 角色:3opts)",
+        "select(张敏 角色:3opts)",
+        "select(赵雪 角色:3opts)"
+      ],
+      "inputsP2": [],
+      "selectOptDrop": false
+    },
+    {
+      "code": "80",
+      "title": "App端 · 80 设置 › 企业额度分配",
+      "prd1Id": "node_17750512257068555225",
+      "prd2Id": "node_17750512257068555225",
+      "btnsP1": 3,
+      "btnsP2": 5,
+      "formP1": 8,
+      "formP2": 0,
+      "linksP1": 0,
+      "linksP2": 0,
+      "pressedP1": 0,
+      "pressedP2": 0,
+      "lostBtns": [
+        "关闭设置目录",
+        "设置目录",
+        "保存分配策略"
+      ],
+      "lostLinks": [],
+      "inputsP1": [
+        "text(35,000)",
+        "text(28,000)",
+        "text(12,000)",
+        "text(7,000)",
+        "select(欧洲市场业务域超额策略:4opts)",
+        "select(北美运营业务域超额策略:4opts)",
+        "select(供应链品控域超额策略:4opts)",
+        "select(品牌合规业务域超额策略:4opts)"
+      ],
+      "inputsP2": [],
+      "selectOptDrop": false
+    },
+    {
+      "code": "81",
+      "title": "App端 · 81 设置 › 成员离职与资产交接",
+      "prd1Id": "node_877352763481513301",
+      "prd2Id": "node_877352763481513301",
+      "btnsP1": 4,
+      "btnsP2": 5,
+      "formP1": 4,
+      "formP2": 0,
+      "linksP1": 0,
+      "linksP2": 0,
+      "pressedP1": 0,
+      "pressedP2": 0,
+      "lostBtns": [
+        "关闭设置目录",
+        "设置目录",
+        "切换成员",
+        "冻结账号并移交全部资产"
+      ],
+      "lostLinks": [],
+      "inputsP1": [
+        "checkbox()",
+        "checkbox()",
+        "checkbox()",
+        "select(指定资产接收人:3opts)"
+      ],
+      "inputsP2": [],
+      "selectOptDrop": false
+    },
+    {
+      "code": "A04b",
+      "title": "App端 · A04b Composer 斜杠命令与高阶参数浮层",
+      "prd1Id": "node_17636792941153448861",
+      "prd2Id": "node_17636792941153448861",
+      "btnsP1": 3,
+      "btnsP2": 3,
+      "formP1": 0,
+      "formP2": 0,
+      "linksP1": 0,
+      "linksP2": 0,
+      "pressedP1": 1,
+      "pressedP2": 0,
+      "lostBtns": [],
+      "lostLinks": [],
+      "inputsP1": [],
+      "inputsP2": [],
+      "selectOptDrop": false
+    },
+    {
+      "code": "106",
+      "title": "App端 · 106 极窄窗口 800 设置与企业管理",
+      "prd1Id": "node_1116639642667508246",
+      "prd2Id": "node_1116639642667508246",
+      "btnsP1": 5,
+      "btnsP2": 4,
+      "formP1": 3,
+      "formP2": 0,
+      "linksP1": 4,
+      "linksP2": 4,
+      "pressedP1": 0,
+      "pressedP2": 0,
+      "lostBtns": [
+        "保存策略"
+      ],
+      "lostLinks": [],
+      "inputsP1": [
+        "text(35,000)",
+        "text(28,000)",
+        "text(12,000)"
+      ],
+      "inputsP2": [],
+      "selectOptDrop": false
+    },
+    {
+      "code": "23",
+      "title": "App端 · 23 内容审核结果卡",
+      "prd1Id": "node_14225144782582659285",
+      "prd2Id": "node_14225144782582659285",
+      "btnsP1": 18,
+      "btnsP2": 18,
+      "formP1": 0,
+      "formP2": 0,
+      "linksP1": 2,
+      "linksP2": 2,
+      "pressedP1": 5,
+      "pressedP2": 0,
+      "lostBtns": [],
+      "lostLinks": [],
+      "inputsP1": [],
+      "inputsP2": [],
+      "selectOptDrop": false
+    },
+    {
+      "code": "82",
+      "title": "App端 · 82 确认弹窗与撤销提示条",
+      "prd1Id": "node_9733762849727246509",
+      "prd2Id": "node_9733762849727246509",
+      "btnsP1": 17,
+      "btnsP2": 14,
+      "formP1": 0,
+      "formP2": 0,
+      "linksP1": 0,
+      "linksP2": 0,
+      "pressedP1": 0,
+      "pressedP2": 0,
+      "lostBtns": [
+        "归档",
+        "撤销",
+        "停止后续",
+        "核对结果",
+        "暂停访问",
+        "移除连接"
+      ],
+      "lostLinks": [],
+      "inputsP1": [],
+      "inputsP2": [],
+      "selectOptDrop": false
+    },
+    {
+      "code": "A03",
+      "title": "App端 · A03 详情抽屉（筹备中 · 商品分镜）",
+      "prd1Id": "node_2883908842700134618",
+      "prd2Id": "node_2883908842700134618",
+      "btnsP1": 11,
+      "btnsP2": 11,
+      "formP1": 1,
+      "formP2": 0,
+      "linksP1": 2,
+      "linksP2": 1,
+      "pressedP1": 0,
+      "pressedP2": 0,
+      "lostBtns": [
+        "查看详情",
+        "查看详情",
+        "查看详情",
+        "查看详情",
+        "×"
+      ],
+      "lostLinks": [
+        "TikTok 新品脚本"
+      ],
+      "inputsP1": [
+        "search(搜索工作流)"
+      ],
+      "inputsP2": [],
+      "selectOptDrop": false
+    },
+    {
+      "code": "A22",
+      "title": "App端 · A22/A22b 进行中 · 工作流任务与交付状态",
+      "prd1Id": "node_14072270191307376573",
+      "prd2Id": "node_14072270191307376573",
+      "btnsP1": 7,
+      "btnsP2": 2,
+      "formP1": 0,
+      "formP2": 0,
+      "linksP1": 1,
+      "linksP2": 1,
+      "pressedP1": 7,
+      "pressedP2": 0,
+      "lostBtns": [
+        "全部 5",
+        "待验收 2",
+        "申诉中 1",
+        "卡住 0",
+        "等你处理 3"
+      ],
+      "lostLinks": [],
+      "inputsP1": [],
+      "inputsP2": [],
+      "selectOptDrop": false
+    },
+    {
+      "code": "A06b",
+      "title": "App端 · A06b 会话内工作流上传与补充输入",
+      "prd1Id": "node_12399757663484004788",
+      "prd2Id": "node_12399757663484004788",
+      "btnsP1": 10,
+      "btnsP2": 9,
+      "formP1": 2,
+      "formP2": 2,
+      "linksP1": 0,
+      "linksP2": 0,
+      "pressedP1": 5,
+      "pressedP2": 5,
+      "lostBtns": [
+        "运行进度"
+      ],
+      "lostLinks": [],
+      "inputsP1": [
+        "text(重点检查德语标签合规与 CE / FDA 认证标识完整度)",
+        "textarea(也可以直接在这里继续补充审核要求或拖入图片…)"
+      ],
+      "inputsP2": [
+        "text(重点检查德语标签合规与 CE / FDA 认证标识完整度)",
+        "textarea(也可以直接在这里继续补充审核要求或拖入图片…)"
+      ],
+      "selectOptDrop": false
+    },
+    {
+      "code": "98-E4",
+      "title": "App端 · 98-E4 深色 · 技能详情抽屉",
+      "prd1Id": "node_10181055249037503041",
+      "prd2Id": "node_10181055249037503041",
+      "btnsP1": 1,
+      "btnsP2": 2,
+      "formP1": 1,
+      "formP2": 1,
+      "linksP1": 0,
+      "linksP2": 0,
+      "pressedP1": 1,
+      "pressedP2": 0,
+      "lostBtns": [],
+      "lostLinks": [],
+      "inputsP1": [
+        "search(搜索技能)"
+      ],
+      "inputsP2": [
+        "search(搜索技能)"
+      ],
+      "selectOptDrop": false
+    },
+    {
+      "code": "03",
+      "title": "App端 · 03 新建任务（默认 · 商务蓝）",
+      "prd1Id": "node_14815701862067649235",
+      "prd2Id": "node_14815701862067649235",
+      "btnsP1": 16,
+      "btnsP2": 16,
+      "formP1": 3,
+      "formP2": 1,
+      "linksP1": 0,
+      "linksP2": 0,
+      "pressedP1": 1,
+      "pressedP2": 1,
+      "lostBtns": [],
+      "lostLinks": [],
+      "inputsP1": [
+        "textarea(描述你想完成的任务…)",
+        "text(市场进入评估报告 (Markdown + 竞品对比表))",
+        "select(select:3opts)"
+      ],
+      "inputsP2": [
+        "textarea(描述你想完成的任务…)"
+      ],
+      "selectOptDrop": false
+    },
+    {
+      "code": "68b",
+      "title": "App端 · 68b 切换主题页（已切换为 时尚 · 编辑）",
+      "prd1Id": "node_17833792154872234352",
+      "prd2Id": "node_17833792154872234352",
+      "btnsP1": 16,
+      "btnsP2": 16,
+      "formP1": 1,
+      "formP2": 1,
+      "linksP1": 0,
+      "linksP2": 0,
+      "pressedP1": 0,
+      "pressedP2": 0,
+      "lostBtns": [
+        "时尚 · 编辑（Sage 2.7 当前） 墨黑 + 暖石白 + 朱砂 · Manrope · 编辑拼贴头像 使用中",
+        "标准 · 稳重 （默认） Sage 蓝 · Manrope · 写实头像 使用中",
+        "新锐 · 电光 电光紫 + 青柠 · Space Grotesk · 等距体块头像 使用中",
+        "舒适 · 易读 深海青 + 暖纸 · Atkinson 易读体 · 平涂插画头像 使用中",
+        "极简 · 专注 黑白 + 电光橙 · Geist · 线性符号头像 使用中"
+      ],
+      "lostLinks": [],
+      "inputsP1": [
+        "select(select:4opts)"
+      ],
+      "inputsP2": [
+        "select(select:3opts)"
+      ],
+      "selectOptDrop": true
+    },
+    {
+      "code": "DS1-A2",
+      "title": "App端 · DS1-A2 当前计费账户选择器（展开态）",
+      "prd1Id": "node_3413191178452574397",
+      "prd2Id": "node_3413191178452574397",
+      "btnsP1": 8,
+      "btnsP2": 4,
+      "formP1": 0,
+      "formP2": 0,
+      "linksP1": 0,
+      "linksP2": 1,
+      "pressedP1": 0,
+      "pressedP2": 0,
+      "lostBtns": [
+        "当前计费账户：Lillian Li · 个人",
+        "设置 ⌘,",
+        "帮助与反馈",
+        "检查更新 v0.1.0",
+        "退出登录",
+        "Lillian Li · 个人 所有者 可用 1,180 credits",
+        "众妙之门 · 企业 计费管理员 可用 6,420 credits（企业共享）",
+        "海外品牌事业部 · 企业 成员 额度未读取"
+      ],
+      "lostLinks": [],
+      "inputsP1": [],
+      "inputsP2": [],
+      "selectOptDrop": false
+    },
+    {
+      "code": "DS1-A5a",
+      "title": "App端 · DS1-A5a 计费账户失效（已回退个人账户）",
+      "prd1Id": "node_13744553329406948605",
+      "prd2Id": "node_13744553329406948605",
+      "btnsP1": 33,
+      "btnsP2": 31,
+      "formP1": 1,
+      "formP2": 1,
+      "linksP1": 0,
+      "linksP2": 0,
+      "pressedP1": 14,
+      "pressedP2": 12,
+      "lostBtns": [
+        "Lillian Li · 个人 · 可用 1,180 credits",
+        "老客复购与会员",
+        "出海准备与政策",
+        "详情",
+        "详情",
+        "详情",
+        "详情",
+        "详情",
+        "清空搜索"
+      ],
+      "lostLinks": [],
+      "inputsP1": [
+        "search(搜索工作流)"
+      ],
+      "inputsP2": [
+        "search(搜索工作流)"
+      ],
+      "selectOptDrop": false
+    }
+  ],
+  "dimension2_creditsCaps": [
+    {
+      "code": "A13",
+      "id": "node_13479630322728804461",
+      "p1Caps": 0,
+      "p2Caps": 1,
+      "samples": [
+        "s/席/月） 加购 Credits 本期已用（本地估算"
+      ]
+    },
+    {
+      "code": "98",
+      "id": "node_2837468642973585779",
+      "p1Caps": 0,
+      "p2Caps": 1,
+      "samples": [
+        "只读查询 约 40 Credits · 仅本次任务 望"
+      ]
+    },
+    {
+      "code": "65",
+      "id": "node_3577048563965316957",
+      "p1Caps": 0,
+      "p2Caps": 2,
+      "samples": [
+        "s/席/月） 加购 Credits 本期已用（本地估算",
+        "redits 加购 Credits × 当前计费账户 "
+      ]
+    },
+    {
+      "code": "82",
+      "id": "node_9733762849727246509",
+      "p1Caps": 0,
+      "p2Caps": 2,
+      "samples": [
+        "工具授权 约 40 Credits 批准使用 Jung",
+        "销量估算，约 40 Credits。仅本次任务有效。 "
+      ]
+    },
+    {
+      "code": "A05b",
+      "id": "node_6063321457949449389",
+      "p1Caps": 0,
+      "p2Caps": 1,
+      "samples": [
+        "可运行 取消 加购 Credits 资料 专家 技能 "
+      ]
+    },
+    {
+      "code": "DS1-A4",
+      "id": "node_15596539714661900507",
+      "p1Caps": 0,
+      "p2Caps": 1,
+      "samples": [
+        "its/月） 加购 Credits 确认切换默认计费账"
+      ]
+    }
+  ],
+  "dimension3_a11yNav": {
+    "dualHighlightPrd1": [],
+    "dualHighlightPrd2": [
+      {
+        "code": "A08",
+        "id": "node_12541961277612317876",
+        "prd1Active": [
+          "德国站 Listing 批量发布与同步"
+        ],
+        "prd2Active": [
+          "全部任务",
+          "德国站 Listing 批量发布与同步"
+        ]
+      },
+      {
+        "code": "A09",
+        "id": "node_10628344987167959900",
+        "prd1Active": [
+          "德国站 Listing 批量发布与同步"
+        ],
+        "prd2Active": [
+          "全部任务",
+          "德国站 Listing 批量发布与同步"
+        ]
+      },
+      {
+        "code": "16",
+        "id": "node_18230488464774649683",
+        "prd1Active": [
+          "德国站 Listing 批量发布与同步"
+        ],
+        "prd2Active": [
+          "全部任务",
+          "德国站 Listing 批量发布与同步"
+        ]
+      },
+      {
+        "code": "21",
+        "id": "node_10885075140697103321",
+        "prd1Active": [
+          "德国站 Listing 批量发布与同步"
+        ],
+        "prd2Active": [
+          "全部任务",
+          "德国站 Listing 批量发布与同步"
+        ]
+      },
+      {
+        "code": "A10a",
+        "id": "node_12944188790444619555",
+        "prd1Active": [
+          "吸奶器主图合规审核"
+        ],
+        "prd2Active": [
+          "全部任务",
+          "德国站 Listing 批量发布与同步"
+        ]
+      },
+      {
+        "code": "A11",
+        "id": "node_5420138608378656218",
+        "prd1Active": [
+          "德国站 Listing 批量发布与同步"
+        ],
+        "prd2Active": [
+          "全部任务",
+          "德国站 Listing 批量发布与同步"
+        ]
+      },
+      {
+        "code": "T01",
+        "id": "node_17258961242807656587",
+        "prd1Active": [
+          "德国站 Listing 批量发布与同步"
+        ],
+        "prd2Active": [
+          "全部任务",
+          "德国站 Listing 批量发布与同步"
+        ]
+      },
+      {
+        "code": "T02",
+        "id": "node_16753618787873932216",
+        "prd1Active": [
+          "德国站 Listing 批量发布与同步"
+        ],
+        "prd2Active": [
+          "全部任务",
+          "德国站 Listing 批量发布与同步"
+        ]
+      },
+      {
+        "code": "T03",
+        "id": "node_4095843250991807627",
+        "prd1Active": [
+          "德国站 Listing 批量发布与同步"
+        ],
+        "prd2Active": [
+          "全部任务",
+          "德国站 Listing 批量发布与同步"
+        ]
+      },
+      {
+        "code": "T04",
+        "id": "node_5952037108854074072",
+        "prd1Active": [
+          "德国站 Listing 批量发布与同步"
+        ],
+        "prd2Active": [
+          "全部任务",
+          "德国站 Listing 批量发布与同步"
+        ]
+      },
+      {
+        "code": "T06",
+        "id": "node_17037796009839463434",
+        "prd1Active": [
+          "德国站 Listing 批量发布与同步"
+        ],
+        "prd2Active": [
+          "全部任务",
+          "德国站 Listing 批量发布与同步"
+        ]
+      },
+      {
+        "code": "T07",
+        "id": "node_1366577412977359955",
+        "prd1Active": [
+          "德国站 Listing 批量发布与同步"
+        ],
+        "prd2Active": [
+          "全部任务",
+          "德国站 Listing 批量发布与同步"
+        ]
+      },
+      {
+        "code": "T08",
+        "id": "node_12793020925077369010",
+        "prd1Active": [
+          "德国站 Listing 批量发布与同步"
+        ],
+        "prd2Active": [
+          "全部任务",
+          "德国站 Listing 批量发布与同步"
+        ]
+      },
+      {
+        "code": "T09",
+        "id": "node_12583455702560583680",
+        "prd1Active": [
+          "德国站 Listing 批量发布与同步"
+        ],
+        "prd2Active": [
+          "全部任务",
+          "德国站 Listing 批量发布与同步"
+        ]
+      },
+      {
+        "code": "A12",
+        "id": "node_6023778055279502451",
+        "prd1Active": [
+          "德国站 Listing 批量发布与同步"
+        ],
+        "prd2Active": [
+          "全部任务",
+          "德国站 Listing 批量发布与同步"
+        ]
+      },
+      {
+        "code": "23",
+        "id": "node_14225144782582659285",
+        "prd1Active": [
+          "X1 德语 Listing 上架前审核"
+        ],
+        "prd2Active": [
+          "全部任务",
+          "X1 德语 Listing 上架前审核"
+        ]
+      },
+      {
+        "code": "A10b",
+        "id": "node_14072270191307377621",
+        "prd1Active": [
+          "吸奶器主图合规审核"
+        ],
+        "prd2Active": [
+          "全部任务",
+          "吸奶器主图合规审核"
+        ]
+      },
+      {
+        "code": "A08b",
+        "id": "node_4083787565358078263",
+        "prd1Active": [
+          "北美独立站运费与库存巡检"
+        ],
+        "prd2Active": [
+          "全部任务",
+          "北美独立站运费与库存巡检"
+        ]
+      },
+      {
+        "code": "A08c",
+        "id": "node_15704219337797919791",
+        "prd1Active": [
+          "独立站北美站周度经营诊断"
+        ],
+        "prd2Active": [
+          "全部任务",
+          "独立站北美站周度经营诊断"
+        ]
+      },
+      {
+        "code": "A08d",
+        "id": "node_5540989374736749866",
+        "prd1Active": [
+          "德国站竞品格局调研"
+        ],
+        "prd2Active": [
+          "全部任务",
+          "德国站竞品格局调研"
+        ]
+      },
+      {
+        "code": "98-S1",
+        "id": "node_10599607239555614605",
+        "prd1Active": [
+          "德国站 Listing 批量发布与同步"
+        ],
+        "prd2Active": [
+          "全部任务",
+          "德国站 Listing 批量发布与同步"
+        ]
+      },
+      {
+        "code": "98-S2",
+        "id": "node_9300534118453260936",
+        "prd1Active": [
+          "德国站 Listing 批量发布与同步"
+        ],
+        "prd2Active": [
+          "全部任务",
+          "德国站 Listing 批量发布与同步"
+        ]
+      },
+      {
+        "code": "98-S3",
+        "id": "node_7755926201400737356",
+        "prd1Active": [
+          "德国站 Listing 批量发布与同步"
+        ],
+        "prd2Active": [
+          "全部任务",
+          "德国站 Listing 批量发布与同步"
+        ]
+      },
+      {
+        "code": "98-S4",
+        "id": "node_17596985140878073932",
+        "prd1Active": [
+          "德国站 Listing 批量发布与同步"
+        ],
+        "prd2Active": [
+          "全部任务",
+          "德国站 Listing 批量发布与同步"
+        ]
+      }
+    ],
+    "accP1MenuCount": 124,
+    "accP2MenuScreens": [
+      "15",
+      "68",
+      "A09",
+      "A16",
+      "DS1-B1a",
+      "DS1-B1b",
+      "DS1-B2a",
+      "DS1-B2b",
+      "DS1-B4",
+      "DS1-B5",
+      "T05",
+      "T06"
+    ],
+    "accP2BtnNoMenuScreens": [
+      "25",
+      "25b",
+      "65"
+    ],
+    "accP2NonBtnScreens": [
+      "03",
+      "03",
+      "03b",
+      "04",
+      "101",
+      "14",
+      "15b",
+      "16",
+      "16b",
+      "16c",
+      "21",
+      "23",
+      "26",
+      "27",
+      "28",
+      "32",
+      "32b",
+      "33",
+      "39",
+      "39b",
+      "41",
+      "42",
+      "48",
+      "48b",
+      "54",
+      "55",
+      "55b",
+      "56",
+      "57",
+      "58",
+      "61",
+      "68b",
+      "69",
+      "70",
+      "71",
+      "72",
+      "73",
+      "74",
+      "75",
+      "76",
+      "77",
+      "78",
+      "79",
+      "80",
+      "81",
+      "98",
+      "98-E1",
+      "98-E2",
+      "98-E3",
+      "98-E4",
+      "98-S1",
+      "98-S2",
+      "98-S3",
+      "98-S4",
+      "98-S5",
+      "98b",
+      "A01",
+      "A01b",
+      "A01c",
+      "A01p",
+      "A02",
+      "A02b",
+      "A02c",
+      "A03",
+      "A04",
+      "A04b",
+      "A05",
+      "A05b",
+      "A05c",
+      "A06",
+      "A06b",
+      "A07",
+      "A07b",
+      "A07c",
+      "A07d",
+      "A07e",
+      "A08",
+      "A08b",
+      "A08c",
+      "A08d",
+      "A08e",
+      "A10a",
+      "A10b",
+      "A11",
+      "A12",
+      "A13",
+      "A14",
+      "A14b",
+      "A14c",
+      "A15",
+      "A17",
+      "A18",
+      "A18b",
+      "A20",
+      "A20b",
+      "A21",
+      "A21b",
+      "A22",
+      "DS1-A4",
+      "DS1-A5a",
+      "DS1-A6a",
+      "DS1-A6b",
+      "DS1-A6c",
+      "SPEC-COMPOSER",
+      "SPEC-DIALOG",
+      "T01",
+      "T04",
+      "T07",
+      "T08",
+      "T09"
+    ],
+    "swP2_36x20": [
+      "39",
+      "57",
+      "98-E2",
+      "A14",
+      "A14c",
+      "A15"
+    ],
+    "swP2_40x24": [
+      "42",
+      "48b",
+      "69",
+      "70",
+      "71",
+      "72",
+      "75",
+      "SPEC-NAV-CONTROLS"
+    ],
+    "swCountMismatch": [],
+    "pressedLost": [
+      {
+        "code": "A17",
+        "id": "node_12416808920130513237",
+        "p1Total": 7,
+        "p2Total": 0,
+        "p1Active": 1,
+        "p2Active": 0,
+        "p1Texts": [
+          "全部"
+        ]
+      },
+      {
+        "code": "39",
+        "id": "node_11378458243446537301",
+        "p1Total": 5,
+        "p2Total": 0,
+        "p1Active": 1,
+        "p2Active": 0,
+        "p1Texts": [
+          "部分结果"
+        ]
+      },
+      {
+        "code": "77",
+        "id": "node_802778235240470220",
+        "p1Total": 9,
+        "p2Total": 5,
+        "p1Active": 4,
+        "p2Active": 1,
+        "p1Texts": [
+          "支付",
+          "对外发布",
+          "安装第三方扩展",
+          "全部"
+        ]
+      },
+      {
+        "code": "79",
+        "id": "node_2113004259566864398",
+        "p1Total": 4,
+        "p2Total": 0,
+        "p1Active": 1,
+        "p2Active": 0,
+        "p1Texts": [
+          "全部"
+        ]
+      },
+      {
+        "code": "A04b",
+        "id": "node_17636792941153448861",
+        "p1Total": 1,
+        "p2Total": 0,
+        "p1Active": 1,
+        "p2Active": 0,
+        "p1Texts": [
+          "高阶参数 · 3"
+        ]
+      },
+      {
+        "code": "23",
+        "id": "node_14225144782582659285",
+        "p1Total": 5,
+        "p2Total": 0,
+        "p1Active": 1,
+        "p2Active": 0,
+        "p1Texts": [
+          "全部 3"
+        ]
+      },
+      {
+        "code": "A22",
+        "id": "node_14072270191307376573",
+        "p1Total": 7,
+        "p2Total": 0,
+        "p1Active": 2,
+        "p2Active": 0,
+        "p1Texts": [
+          "交付状态总览",
+          "全部 5"
+        ]
+      },
+      {
+        "code": "98-E4",
+        "id": "node_10181055249037503041",
+        "p1Total": 1,
+        "p2Total": 0,
+        "p1Active": 1,
+        "p2Active": 0,
+        "p1Texts": [
+          "全部"
+        ]
+      },
+      {
+        "code": "DS1-A5a",
+        "id": "node_13744553329406948605",
+        "p1Total": 14,
+        "p2Total": 12,
+        "p1Active": 2,
+        "p2Active": 2,
+        "p1Texts": [
+          "全部",
+          "全部"
+        ]
+      }
+    ],
+    "drawerAsideToSection": [
+      {
+        "code": "A18",
+        "id": "node_3160054960252460928",
+        "title": "App端 · A18 连接器详情抽屉",
+        "p1Tag": "ASIDE",
+        "p2Tag": "SECTION",
+        "p2AriaLabel": null
+      },
+      {
+        "code": "39",
+        "id": "node_11378458243446537301",
+        "title": "App端 · 39 知识中心",
+        "p1Tag": "ASIDE",
+        "p2Tag": "SECTION",
+        "p2AriaLabel": null
+      },
+      {
+        "code": "A21",
+        "id": "node_1503490415457888794",
+        "title": "App端 · A21 市场扩展包详情抽屉（未安装）",
+        "p1Tag": "ASIDE",
+        "p2Tag": "SECTION",
+        "p2AriaLabel": null
+      },
+      {
+        "code": "45",
+        "id": "node_18357848653277011433",
+        "title": "App端 · 45 技能详情抽屉",
+        "p1Tag": "ASIDE",
+        "p2Tag": "SECTION",
+        "p2AriaLabel": null
+      },
+      {
+        "code": "A04",
+        "id": "node_14742076851742436615",
+        "title": "App端 · A04 详情抽屉浮层（1024 窄窗口）",
+        "p1Tag": "ASIDE",
+        "p2Tag": "SECTION",
+        "p2AriaLabel": null
+      },
+      {
+        "code": "A16",
+        "id": "node_7596196978219764986",
+        "title": "App端 · A16 扩展包详情抽屉（已安装）",
+        "p1Tag": "ASIDE",
+        "p2Tag": "SECTION",
+        "p2AriaLabel": null
+      },
+      {
+        "code": "98-E1",
+        "id": "node_16024185483537330122",
+        "title": "App端 · 98-E1 深色 · 工作流详情抽屉（展开全部）",
+        "p1Tag": "ASIDE",
+        "p2Tag": "SECTION",
+        "p2AriaLabel": null
+      },
+      {
+        "code": "98-E2",
+        "id": "node_11512468671362175200",
+        "title": "App端 · 98-E2 深色 · 扩展包详情抽屉（已安装）",
+        "p1Tag": "ASIDE",
+        "p2Tag": "SECTION",
+        "p2AriaLabel": null
+      },
+      {
+        "code": "98-E3",
+        "id": "node_7741730816714966489",
+        "title": "App端 · 98-E3 深色 · 连接器详情抽屉",
+        "p1Tag": "ASIDE",
+        "p2Tag": "SECTION",
+        "p2AriaLabel": null
+      },
+      {
+        "code": "98-E4",
+        "id": "node_10181055249037503041",
+        "title": "App端 · 98-E4 深色 · 技能详情抽屉",
+        "p1Tag": "ASIDE",
+        "p2Tag": "SECTION",
+        "p2AriaLabel": null
+      },
+      {
+        "code": "A21b",
+        "id": "node_16001313776044792327",
+        "title": "App端 · A21b 市场扩展包详情抽屉 · 安装失败",
+        "p1Tag": "ASIDE",
+        "p2Tag": "SECTION",
+        "p2AriaLabel": null
+      }
+    ]
+  },
+  "dimension4_geometry": {
+    "buttons": {
+      "prd1": {
+        "h36": 64,
+        "h32": 805,
+        "h28": 85,
+        "flat": 167,
+        "wrapped": 6
+      },
+      "prd2": {
+        "h36": 77,
+        "h32": 254,
+        "h28": 127,
+        "flat": 739,
+        "wrapped": 6
+      },
+      "code": {
+        "total": 5806,
+        "h36": 2606,
+        "h32": 1523,
+        "h28": 919,
+        "flat": 103,
+        "other": 655,
+        "wrapped": 9
+      }
+    },
+    "footerSymmetry": {
+      "prd1": {
+        "symmetric": 267,
+        "total": 522,
+        "pct": 51.1
+      },
+      "prd2": {
+        "symmetric": 150,
+        "total": 506,
+        "pct": 29.6
+      },
+      "code": {
+        "symmetric": 14,
+        "total": 1203,
+        "pct": 1.2
+      }
+    },
+    "switches": {
+      "prd1": {
+        "36x22(b=1px,k=14x14)": 40
+      },
+      "prd2": {
+        "36x20(b=0px,k=16x16)": 14,
+        "36x20(b=1px,k=16x16)": 1,
+        "36x22(b=1px,k=14x14)": 3,
+        "40x24(b=0px,k=16x16)": 18,
+        "40x24(b=1px,k=16x16)": 2,
+        "36x20(b=0px,k=14x14)": 2
+      },
+      "code": {
+        "36x22(b=1)": 30
+      }
+    },
+    "chipPrimaryAbuse": {
+      "prd1": 21,
+      "prd2": 17
+    }
+  },
+  "dimension5_closedLoop": [
+    {
+      "code": "A13b",
+      "id": "node_2630340089568833988",
+      "title": "App端 · A13b 账户与设置 › 用量明细与退款记录",
+      "viewport": "1440x900",
+      "upstreamCount": 2,
+      "upstreamHits": [
+        "A13(用量详情)",
+        "DS1-A2(用量详情)"
+      ]
+    },
+    {
+      "code": "DS2-A10d",
+      "id": "node_5635380553256720892",
+      "title": "App端 · DS2-A10d 会话 · 申诉补充材料弹窗",
+      "viewport": "1440x900",
+      "upstreamCount": 4,
+      "upstreamHits": [
+        "A09(补充材料)",
+        "A10b(补充材料)",
+        "W08(补充材料)",
+        "W09(补充材料)"
+      ]
+    },
+    {
+      "code": "DS3-A05d",
+      "id": "node_1785787116044335279",
+      "title": "App端 · DS3-A05d 会话报价卡（报价过期与原账户报价）",
+      "viewport": "1440x900",
+      "upstreamCount": 3,
+      "upstreamHits": [
+        "A05(30 分钟)",
+        "A05c(30 分钟)",
+        "W39(30 分钟)"
+      ]
+    },
+    {
+      "code": "DS3-A05e",
+      "id": "node_17167767466874318746",
+      "title": "App端 · DS3-A05e 会话报价卡（充值到账后继续运行）",
+      "viewport": "1440x900",
+      "upstreamCount": 6,
+      "upstreamHits": [
+        "14(加购后)",
+        "A05b(加购后/余额不足)",
+        "A10a(继续运行)",
+        "DS1-A6b(余额不足)",
+        "DS1-A6c(余额不足)",
+        "W39(充值后/余额不足)"
+      ]
+    },
+    {
+      "code": "DS3-A07f",
+      "id": "node_6839673944602675876",
+      "title": "App端 · DS3-A07f 会话 · 运行失败与重试",
+      "viewport": "1440x900",
+      "upstreamCount": 5,
+      "upstreamHits": [
+        "32b(重新运行)",
+        "57(运行失败)",
+        "A07(不扣 credits)",
+        "A07b(不扣 credits)",
+        "W06b(运行失败)"
+      ]
+    },
+    {
+      "code": "DS3-A08f",
+      "id": "node_11676933387352942975",
+      "title": "App端 · DS3-A08f 会话 · 部分交付与按合格计费",
+      "viewport": "1440x900",
+      "upstreamCount": 9,
+      "upstreamHits": [
+        "98-E1(按合格)",
+        "A02b(按合格)",
+        "A07b(没审的/按合格)",
+        "A08(未计费)",
+        "A08e(未计费)",
+        "A10b(未计费)",
+        "A22(没审的)",
+        "W06b(按合格/部分交付)",
+        "W08(未计费)"
+      ]
+    },
+    {
+      "code": "DS3-A10c",
+      "id": "node_10971631830819866857",
+      "title": "App端 · DS3-A10c 会话 · 申诉判定结果（成立与不成立）",
+      "viewport": "1440x900",
+      "upstreamCount": 14,
+      "upstreamHits": [
+        "98-E1(可申诉)",
+        "A01b(可申诉)",
+        "A01c(可申诉)",
+        "A02(可申诉)",
+        "A02b(可申诉)",
+        "A02c(可申诉)",
+        "A03(可申诉)",
+        "A04(可申诉)",
+        "A08(可申诉)",
+        "A09(可申诉)",
+        "A10b(申诉中/工作日内判定)",
+        "A22(申诉中/工作日内判定/可申诉)",
+        "W08(工作日内判定/可申诉)",
+        "W09(申诉中/工作日内判定)"
+      ]
+    },
+    {
+      "code": "S2-24",
+      "id": "node_2384931907179490598",
+      "title": "App端 · S2-24 按钮、列表与同步加载态规范标本",
+      "viewport": "1440x900",
+      "upstreamCount": 2,
+      "upstreamHits": [
+        "83(仍在加载)",
+        "DS1-B4(仍在加载)"
+      ]
+    },
+    {
+      "code": "DS2-Cards",
+      "id": "node_4242299482738317937",
+      "title": "App端 · DS2-Cards 会话内工作流卡片全状态规范板",
+      "viewport": "1440x900",
+      "upstreamCount": 31,
+      "upstreamHits": [
+        "61(等你验收)",
+        "98-E1(工业级内容审核)",
+        "98-S5(工业级内容审核)",
+        "A01(工业级内容审核)",
+        "A02(工业级内容审核)",
+        "A02b(工业级内容审核)",
+        "A02c(工业级内容审核)",
+        "A03(工业级内容审核)",
+        "A04(工业级内容审核)",
+        "A04b(工业级内容审核)",
+        "A05(工业级内容审核)",
+        "A05b(工业级内容审核)",
+        "A06b(工业级内容审核)",
+        "A07(工业级内容审核)",
+        "A07b(等你验收/工业级内容审核)",
+        "A08(等你验收/工业级内容审核)",
+        "A09(工业级内容审核)",
+        "A10a(工业级内容审核)",
+        "A10b(工业级内容审核)",
+        "A22(等你验收/工业级内容审核)",
+        "DS1-A5a(工业级内容审核)",
+        "DS1-A6a(工业级内容审核)",
+        "DS1-A6b(工业级内容审核)",
+        "DS1-A6c(工业级内容审核)",
+        "DS1-B1b(工业级内容审核)",
+        "DS1-B2a(工业级内容审核)",
+        "W03b(工业级内容审核)",
+        "W06b(工业级内容审核)",
+        "W08(工业级内容审核)",
+        "W09(工业级内容审核)",
+        "W39(工业级内容审核)"
+      ]
+    }
+  ]
+}

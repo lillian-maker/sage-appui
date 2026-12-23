@@ -1,0 +1,19 @@
+{
+  "id": "node_1256867964204695381",
+  "title": "App端 · A01p 扩展管理 › 市场空态占位（四期前）",
+  "width": 1440,
+  "height": 900,
+  "deviceType": "DESKTOP",
+  "screenType": "DESIGN",
+  "sourceUri": "screens/app-market-empty-placeholder/index.html",
+  "canvasPosition": {
+    "x": 9000,
+    "y": 11072,
+    "width": 1440,
+    "height": 900
+  },
+  "htmlCode": {
+    "mimeType": "text/html",
+    "name": "projects/14193097608986504913/files/node_1256867964204695381"
+  }
+}

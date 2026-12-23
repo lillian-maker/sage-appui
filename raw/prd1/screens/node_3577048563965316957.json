@@ -1,0 +1,19 @@
+{
+  "id": "node_3577048563965316957",
+  "title": "App端 · 65 加购（跳转官网）",
+  "width": 1440,
+  "height": 1024,
+  "deviceType": "DESKTOP",
+  "screenType": "DESIGN",
+  "sourceUri": "screens/app-billing-topup-modal/index.html",
+  "canvasPosition": {
+    "x": 10921,
+    "y": 6257,
+    "width": 1440,
+    "height": 1024
+  },
+  "htmlCode": {
+    "mimeType": "text/html",
+    "name": "projects/14193097608986504913/files/node_3577048563965316957"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "id": "node_4095843250991807627",
+  "title": "App端 · T03 主题对照 › 舒适 · 易读 (comfortable-legible)",
+  "width": 1440,
+  "height": 1024,
+  "deviceType": "DESKTOP",
+  "screenType": "DESIGN",
+  "sourceUri": "screens/app-theme-comfortable-legible/index.html",
+  "canvasPosition": {
+    "x": 12600,
+    "y": 41127,
+    "width": 1440,
+    "height": 1024
+  },
+  "htmlCode": {
+    "mimeType": "text/html",
+    "name": "projects/14193097608986504913/files/node_4095843250991807627"
+  }
+}

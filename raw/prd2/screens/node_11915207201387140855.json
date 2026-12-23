@@ -1,0 +1,19 @@
+{
+  "id": "node_11915207201387140855",
+  "title": "App端 · 75 设置 › 通知与勿扰",
+  "width": 1440,
+  "height": 1024,
+  "deviceType": "DESKTOP",
+  "screenType": "DESIGN",
+  "sourceUri": "screens/app-settings-notifications/index.html",
+  "canvasPosition": {
+    "x": 10800,
+    "y": 13323,
+    "width": 1440,
+    "height": 1024
+  },
+  "htmlCode": {
+    "mimeType": "text/html",
+    "name": "projects/11167952065278097692/files/node_11915207201387140855"
+  }
+}

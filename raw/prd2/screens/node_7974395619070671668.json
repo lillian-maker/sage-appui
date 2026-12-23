@@ -1,0 +1,19 @@
+{
+  "id": "node_7974395619070671668",
+  "title": "App端 · 16c 工作区文件下钻与撤销写回堆栈",
+  "width": 1440,
+  "height": 900,
+  "deviceType": "DESKTOP",
+  "screenType": "DESIGN",
+  "sourceUri": "screens/app-workspace-files-undo/index.html",
+  "canvasPosition": {
+    "x": 5400,
+    "y": 4996,
+    "width": 1440,
+    "height": 900
+  },
+  "htmlCode": {
+    "mimeType": "text/html",
+    "name": "projects/11167952065278097692/files/node_7974395619070671668"
+  }
+}

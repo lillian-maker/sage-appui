@@ -1,0 +1,300 @@
+{
+  "viewport": {
+    "vw": 1440,
+    "vh": 900,
+    "scrollW": 1440,
+    "scrollH": 900,
+    "rootH": 900
+  },
+  "tokens": {
+    "bodyBg": "rgb(15, 21, 28)",
+    "bodyColor": "rgb(240, 244, 248)",
+    "bodyFont": "Manrope, \"Noto Sans SC\", sans-serif",
+    "bodyFs": "16px",
+    "rootBg": "rgb(15, 21, 28)",
+    "h1Text": "德国站 Listing 批量发布与价格同步",
+    "h1Font": "Manrope, \"Noto Sans SC\", sans-serif",
+    "h1Fs": "16px",
+    "sidebarBg": "rgb(21, 29, 38)",
+    "sidebarW": 256,
+    "primaryBtnBg": "rgb(122, 163, 217)"
+  },
+  "sidebar": {
+    "itemCount": 13,
+    "items": [
+      {
+        "text": "新任务 ⌘N",
+        "h": 36,
+        "bg": "rgb(26, 35, 46)",
+        "cls": "h-9 px-md rounded-block bg-surface border border-border hover:bg-raised font-medium text-ink text-body-md flex items-center justify-between"
+      },
+      {
+        "text": "搜索 ⌘K",
+        "h": 34,
+        "bg": "rgba(0, 0, 0, 0)",
+        "cls": "h-[34px] px-[10px] rounded-control text-muted hover:bg-overlay hover:text-ink font-body text-body-md flex items-center justify-between"
+      },
+      {
+        "text": "工作流",
+        "h": 34,
+        "bg": "rgba(0, 0, 0, 0)",
+        "cls": "h-[34px] px-[10px] rounded-control text-muted hover:bg-overlay hover:text-ink font-body text-body-md flex items-center gap-sm"
+      },
+      {
+        "text": "进行中 6",
+        "h": 34,
+        "bg": "rgba(0, 0, 0, 0)",
+        "cls": "h-[34px] px-[10px] rounded-control text-muted hover:bg-overlay hover:text-ink font-body text-body-md flex items-center justify-between"
+      },
+      {
+        "text": "收件 9",
+        "h": 34,
+        "bg": "rgba(0, 0, 0, 0)",
+        "cls": "h-[34px] px-[10px] rounded-control text-muted hover:bg-overlay hover:text-ink font-body text-body-md flex items-center justify-between"
+      },
+      {
+        "text": "成果",
+        "h": 34,
+        "bg": "rgba(0, 0, 0, 0)",
+        "cls": "h-[34px] px-[10px] rounded-control text-muted hover:bg-overlay hover:text-ink font-body text-body-md flex items-center gap-sm"
+      },
+      {
+        "text": "专家",
+        "h": 34,
+        "bg": "rgba(0, 0, 0, 0)",
+        "cls": "h-[34px] px-[10px] rounded-control text-muted hover:bg-overlay hover:text-ink font-body text-body-md flex items-center gap-sm"
+      },
+      {
+        "text": "知识中心",
+        "h": 34,
+        "bg": "rgba(0, 0, 0, 0)",
+        "cls": "h-[34px] px-[10px] rounded-control text-muted hover:bg-overlay hover:text-ink font-body text-body-md flex items-center gap-sm"
+      },
+      {
+        "text": "扩展",
+        "h": 34,
+        "bg": "rgba(0, 0, 0, 0)",
+        "cls": "h-[34px] px-[10px] rounded-control text-muted hover:bg-overlay hover:text-ink font-body text-body-md flex items-center gap-sm"
+      },
+      {
+        "text": "自动化",
+        "h": 34,
+        "bg": "rgba(0, 0, 0, 0)",
+        "cls": "h-[34px] px-[10px] rounded-control text-muted hover:bg-overlay hover:text-ink font-body text-body-md flex items-center gap-sm"
+      },
+      {
+        "text": "全部任务",
+        "h": 30,
+        "bg": "rgba(0, 0, 0, 0)",
+        "cls": "h-[30px] px-[10px] rounded-control text-muted hover:bg-overlay hover:text-ink font-body text-body-sm flex items-center truncate"
+      },
+      {
+        "text": "德国站 Listing 批量发布与同步",
+        "h": 30,
+        "bg": "rgb(43, 56, 73)",
+        "cls": "h-[30px] px-[10px] rounded-control bg-overlay text-ink font-body text-body-sm flex items-center truncate"
+      },
+      {
+        "text": "吸奶器主图合规审核",
+        "h": 30,
+        "bg": "rgba(0, 0, 0, 0)",
+        "cls": "h-[30px] px-[10px] rounded-control text-muted hover:bg-overlay hover:text-ink font-body text-body-sm flex items-center truncate"
+      }
+    ],
+    "activeHighlights": [
+      {
+        "text": "搜索 ⌘K",
+        "bg": "rgba(0, 0, 0, 0)",
+        "cls": "h-[34px] px-[10px] rounded-control text-muted hover:bg-overlay hover:text-ink font-body text-body-md flex items-center justify-between"
+      },
+      {
+        "text": "工作流",
+        "bg": "rgba(0, 0, 0, 0)",
+        "cls": "h-[34px] px-[10px] rounded-control text-muted hover:bg-overlay hover:text-ink font-body text-body-md flex items-center gap-sm"
+      },
+      {
+        "text": "进行中 6",
+        "bg": "rgba(0, 0, 0, 0)",
+        "cls": "h-[34px] px-[10px] rounded-control text-muted hover:bg-overlay hover:text-ink font-body text-body-md flex items-center justify-between"
+      },
+      {
+        "text": "收件 9",
+        "bg": "rgba(0, 0, 0, 0)",
+        "cls": "h-[34px] px-[10px] rounded-control text-muted hover:bg-overlay hover:text-ink font-body text-body-md flex items-center justify-between"
+      },
+      {
+        "text": "成果",
+        "bg": "rgba(0, 0, 0, 0)",
+        "cls": "h-[34px] px-[10px] rounded-control text-muted hover:bg-overlay hover:text-ink font-body text-body-md flex items-center gap-sm"
+      },
+      {
+        "text": "专家",
+        "bg": "rgba(0, 0, 0, 0)",
+        "cls": "h-[34px] px-[10px] rounded-control text-muted hover:bg-overlay hover:text-ink font-body text-body-md flex items-center gap-sm"
+      },
+      {
+        "text": "知识中心",
+        "bg": "rgba(0, 0, 0, 0)",
+        "cls": "h-[34px] px-[10px] rounded-control text-muted hover:bg-overlay hover:text-ink font-body text-body-md flex items-center gap-sm"
+      },
+      {
+        "text": "扩展",
+        "bg": "rgba(0, 0, 0, 0)",
+        "cls": "h-[34px] px-[10px] rounded-control text-muted hover:bg-overlay hover:text-ink font-body text-body-md flex items-center gap-sm"
+      },
+      {
+        "text": "自动化",
+        "bg": "rgba(0, 0, 0, 0)",
+        "cls": "h-[34px] px-[10px] rounded-control text-muted hover:bg-overlay hover:text-ink font-body text-body-md flex items-center gap-sm"
+      },
+      {
+        "text": "全部任务",
+        "bg": "rgba(0, 0, 0, 0)",
+        "cls": "h-[30px] px-[10px] rounded-control text-muted hover:bg-overlay hover:text-ink font-body text-body-sm flex items-center truncate"
+      },
+      {
+        "text": "德国站 Listing 批量发布与同步",
+        "bg": "rgb(43, 56, 73)",
+        "cls": "h-[30px] px-[10px] rounded-control bg-overlay text-ink font-body text-body-sm flex items-center truncate"
+      },
+      {
+        "text": "吸奶器主图合规审核",
+        "bg": "rgba(0, 0, 0, 0)",
+        "cls": "h-[30px] px-[10px] rounded-control text-muted hover:bg-overlay hover:text-ink font-body text-body-sm flex items-center truncate"
+      }
+    ],
+    "leftBorderBars": 0,
+    "workflowHasRedDot": false,
+    "accountEntry": {
+      "tag": "BUTTON",
+      "type": "button",
+      "ariaHaspopup": "menu",
+      "text": "L 账户与设置 本期已用 1,180 credits",
+      "avatarText": "L",
+      "height": 44
+    }
+  },
+  "zone0": {
+    "present": false,
+    "readyText": false,
+    "hasBell": false,
+    "topbarHeight": null
+  },
+  "buttons": {
+    "total": 5,
+    "wrappedButtons": 0,
+    "flattenedButtons": 0,
+    "sample": [
+      {
+        "text": "L 账户与设置 本期已用 1,180 credits",
+        "w": 231,
+        "h": 44,
+        "fs": "16px",
+        "lh": "24px",
+        "textBoxTrim": "trim-both",
+        "bg": "rgba(0, 0, 0, 0)",
+        "radius": "6px",
+        "whiteSpace": "normal",
+        "top": 844,
+        "left": 12
+      },
+      {
+        "text": "拒绝执行",
+        "w": 78,
+        "h": 32,
+        "fs": "13px",
+        "lh": "20px",
+        "textBoxTrim": "trim-both",
+        "bg": "rgb(34, 45, 59)",
+        "radius": "6px",
+        "whiteSpace": "nowrap",
+        "top": 374,
+        "left": 730
+      },
+      {
+        "text": "查看差异预览",
+        "w": 104,
+        "h": 32,
+        "fs": "13px",
+        "lh": "20px",
+        "textBoxTrim": "trim-both",
+        "bg": "rgb(34, 45, 59)",
+        "radius": "6px",
+        "whiteSpace": "nowrap",
+        "top": 374,
+        "left": 816
+      },
+      {
+        "text": "批准并执行写入",
+        "w": 123,
+        "h": 32,
+        "fs": "13px",
+        "lh": "20px",
+        "textBoxTrim": "trim-both",
+        "bg": "rgb(122, 163, 217)",
+        "radius": "6px",
+        "whiteSpace": "nowrap",
+        "top": 374,
+        "left": 928
+      },
+      {
+        "text": "导出回执",
+        "w": 78,
+        "h": 32,
+        "fs": "13px",
+        "lh": "20px",
+        "textBoxTrim": "trim-both",
+        "bg": "rgb(34, 45, 59)",
+        "radius": "6px",
+        "whiteSpace": "nowrap",
+        "top": 852,
+        "left": 1346
+      }
+    ]
+  },
+  "footerSymmetry": [
+    {
+      "pt": "12px",
+      "pb": "0px",
+      "parentPb": "12px",
+      "parentPt": "12px",
+      "text": "L 账户与设置 本期已用 1,180 credits"
+    },
+    {
+      "pt": "12px",
+      "pb": "12px",
+      "parentPb": "0px",
+      "parentPt": "0px",
+      "text": "待变更 SKU 48 条 价格调整幅度 -4.2% ~ +6.8% 受影响站点 "
+    },
+    {
+      "pt": "16px",
+      "pb": "0px",
+      "parentPb": "16px",
+      "parentPt": "16px",
+      "text": "深色色阶：Midnight Navy + Slate Blue Focus 拒绝"
+    },
+    {
+      "pt": "16px",
+      "pb": "0px",
+      "parentPb": "16px",
+      "parentPt": "16px",
+      "text": "完成后可导出回执 导出回执"
+    }
+  ],
+  "switches": [],
+  "pressedChips": [],
+  "drawerInfo": null,
+  "redlines": {
+    "opacityAbuse": 0,
+    "boxInBox": 0,
+    "solidPrimarySpanBadges": 1
+  },
+  "visibleText": "Sage\n稳重 · 深色\n新任务\n⌘N\n搜索\n⌘K\n工作\n工作流\n进行中\n6\n收件\n9\n成果\n资源\n专家\n知识中心\n扩展\n自动化\n工作区\n全部任务\n德国站 Listing 批量发布与同步\n吸奶器主图合规审核\nL\n账户与设置\n本期已用 1,180 credits\n德国站 Listing 批量发布与价格同步\n商务 · 稳重 (Dark)\n待我决定 · 1/2\nMidnight Navy · Manrope · 14px\n把校验通过的 48 个德国站咖啡器具 SKU 同步更新标题、五点描述和 EUR 含税价格。\n林\n林溪\n主责\n欧洲跨境运营 · 05:31\n\n已完成 48 个 SKU 的德语合规校验与 EUR 含税毛利复算。接下来需要调用外部连接器写入 Amazon.de 正式目录，已按企业策略暂停等待你的高危写入审批。\n\n待变更 SKU\n48 条\n价格调整幅度\n-4.2% ~ +6.8%\n受影响站点\nAmazon.de\n高危工具审批\namazon_store.update_listings\n确认向 Amazon.de 正式目录写入 48 条 SKU 更新？\n阻塞等待中\n深色色阶：Midnight Navy + Slate Blue Focus\n拒绝执行\n查看差异预览\n批准并执行写入\n进度\n成果 1 · 资料 4\n✓\n德语文案合规校验\n48/48 通过\n✓\nEUR 含税定价复算\n毛利率 ≥ 24%\n●\n高危写入审批\n等待 Lillian 确认\n完成后可导出回执\n导出回执",
+  "id": "node_17037796009839463434",
+  "title": "App端 · T06 深色对照 › 标准 · 稳重 (sage dark)",
+  "declaredViewport": {
+    "width": 1440,
+    "height": 900
+  }
+}

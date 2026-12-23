@@ -1,0 +1,19 @@
+{
+  "id": "node_1768052018873767049",
+  "title": "App端 · 104 极窄窗口 800 任务详情",
+  "width": 800,
+  "height": 900,
+  "deviceType": "TABLET",
+  "screenType": "DESIGN",
+  "sourceUri": "screens/app-narrow-session-800/index.html",
+  "canvasPosition": {
+    "x": 12600,
+    "y": 15404,
+    "width": 800,
+    "height": 900
+  },
+  "htmlCode": {
+    "mimeType": "text/html",
+    "name": "projects/11167952065278097692/files/node_1768052018873767049"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "id": "node_10260211817254257464",
+  "title": "App端 · 73 设置 › 帮助与诊断",
+  "width": 1440,
+  "height": 900,
+  "deviceType": "DESKTOP",
+  "screenType": "DESIGN",
+  "sourceUri": "screens/app-settings-diagnostics/index.html",
+  "canvasPosition": {
+    "x": 10800,
+    "y": 46848,
+    "width": 1440,
+    "height": 900
+  },
+  "htmlCode": {
+    "mimeType": "text/html",
+    "name": "projects/14193097608986504913/files/node_10260211817254257464"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "id": "node_18010786260163985697",
+  "title": "App端 · 32b 新建专家向导（能力组装与第 6 步测试验证）",
+  "width": 1440,
+  "height": 900,
+  "deviceType": "DESKTOP",
+  "screenType": "DESIGN",
+  "sourceUri": "screens/app-create-expert-assembly/index.html",
+  "canvasPosition": {
+    "x": 7200,
+    "y": 35601,
+    "width": 1440,
+    "height": 900
+  },
+  "htmlCode": {
+    "mimeType": "text/html",
+    "name": "projects/14193097608986504913/files/node_18010786260163985697"
+  }
+}

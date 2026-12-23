@@ -1,0 +1,19 @@
+{
+  "id": "node_8414691721539336194",
+  "title": "App端 · 72 设置 › 快捷键配置",
+  "width": 1440,
+  "height": 900,
+  "deviceType": "DESKTOP",
+  "screenType": "DESIGN",
+  "sourceUri": "screens/app-settings-shortcuts/index.html",
+  "canvasPosition": {
+    "x": 10800,
+    "y": 29022,
+    "width": 1440,
+    "height": 900
+  },
+  "htmlCode": {
+    "mimeType": "text/html",
+    "name": "projects/14193097608986504913/files/node_8414691721539336194"
+  }
+}

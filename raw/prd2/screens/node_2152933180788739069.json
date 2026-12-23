@@ -1,0 +1,19 @@
+{
+  "id": "node_2152933180788739069",
+  "title": "App端 · DS1-A6c 企业报价卡（管理员余额不足与无席位共享）",
+  "width": 1440,
+  "height": 900,
+  "deviceType": "DESKTOP",
+  "screenType": "DESIGN",
+  "sourceUri": "screens/app-session-quote-admin-insufficient/index.html",
+  "canvasPosition": {
+    "x": 3600,
+    "y": 29925,
+    "width": 1440,
+    "height": 900
+  },
+  "htmlCode": {
+    "mimeType": "text/html",
+    "name": "projects/11167952065278097692/files/node_2152933180788739069"
+  }
+}

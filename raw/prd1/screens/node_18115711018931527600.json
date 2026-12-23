@@ -1,0 +1,19 @@
+{
+  "id": "node_18115711018931527600",
+  "title": "App端 · A02 详情抽屉（工业级内容审核）",
+  "width": 1440,
+  "height": 900,
+  "deviceType": "DESKTOP",
+  "screenType": "DESIGN",
+  "sourceUri": "screens/app-workflow-detail-drawer/index.html",
+  "canvasPosition": {
+    "x": 5509,
+    "y": 6295,
+    "width": 1440,
+    "height": 900
+  },
+  "htmlCode": {
+    "mimeType": "text/html",
+    "name": "projects/14193097608986504913/files/node_18115711018931527600"
+  }
+}

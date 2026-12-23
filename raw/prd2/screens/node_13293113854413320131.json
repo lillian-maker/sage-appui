@@ -1,0 +1,19 @@
+{
+  "id": "node_13293113854413320131",
+  "title": "App端 · DS1-B2b 工作流目录无法读取（无缓存整板）",
+  "width": 1440,
+  "height": 1024,
+  "deviceType": "DESKTOP",
+  "screenType": "DESIGN",
+  "sourceUri": "screens/app-workflows-catalog-unavailable/index.html",
+  "canvasPosition": {
+    "x": 9000,
+    "y": 22396,
+    "width": 1440,
+    "height": 1024
+  },
+  "htmlCode": {
+    "mimeType": "text/html",
+    "name": "projects/11167952065278097692/files/node_13293113854413320131"
+  }
+}

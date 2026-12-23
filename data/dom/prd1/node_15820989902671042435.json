@@ -1,0 +1,172 @@
+{
+  "viewport": {
+    "vw": 1440,
+    "vh": 900,
+    "scrollW": 1440,
+    "scrollH": 900,
+    "rootH": 578
+  },
+  "tokens": {
+    "bodyBg": "rgb(251, 250, 247)",
+    "bodyColor": "rgb(17, 17, 17)",
+    "bodyFont": "Manrope, \"Noto Sans SC\", -apple-system, \"system-ui\", sans-serif",
+    "bodyFs": "16px",
+    "rootBg": "rgba(0, 0, 0, 0)",
+    "h1Text": "扩展包卸载影响确认与单步操作恢复",
+    "h1Font": "Manrope, sans-serif",
+    "h1Fs": "20px",
+    "sidebarBg": "rgb(255, 255, 255)",
+    "sidebarW": 400,
+    "primaryBtnBg": "rgb(17, 17, 17)"
+  },
+  "sidebar": {
+    "itemCount": 2,
+    "items": [
+      {
+        "text": "单步重试",
+        "h": 32,
+        "bg": "rgb(17, 17, 17)",
+        "cls": "h-8 px-md inline-flex items-center justify-center rounded-control bg-primary hover:bg-primary-hover text-on-primary font-body text-body-sm whitespace-nowrap transition-colors"
+      },
+      {
+        "text": "核对结果",
+        "h": 32,
+        "bg": "rgb(255, 255, 255)",
+        "cls": "h-8 px-md inline-flex items-center justify-center rounded-control bg-surface border border-border hover:bg-raised text-ink font-body text-body-sm whitespace-nowrap transition-colors"
+      }
+    ],
+    "activeHighlights": [
+      {
+        "text": "单步重试",
+        "bg": "rgb(17, 17, 17)",
+        "cls": "h-8 px-md inline-flex items-center justify-center rounded-control bg-primary hover:bg-primary-hover text-on-primary font-body text-body-sm whitespace-nowrap transition-colors"
+      }
+    ],
+    "leftBorderBars": 0,
+    "workflowHasRedDot": false,
+    "accountEntry": null
+  },
+  "zone0": {
+    "present": false,
+    "readyText": false,
+    "hasBell": false,
+    "topbarHeight": null
+  },
+  "buttons": {
+    "total": 5,
+    "wrappedButtons": 0,
+    "flattenedButtons": 0,
+    "sample": [
+      {
+        "text": "随内核集成 · 不可卸载",
+        "w": 151.3,
+        "h": 32,
+        "fs": "13px",
+        "lh": "18.85px",
+        "textBoxTrim": "trim-both",
+        "bg": "rgb(244, 240, 232)",
+        "radius": "6px",
+        "whiteSpace": "nowrap",
+        "top": 448,
+        "left": 610
+      },
+      {
+        "text": "取消",
+        "w": 52,
+        "h": 32,
+        "fs": "13px",
+        "lh": "18.85px",
+        "textBoxTrim": "trim-both",
+        "bg": "rgb(255, 255, 255)",
+        "radius": "6px",
+        "whiteSpace": "nowrap",
+        "top": 521,
+        "left": 526
+      },
+      {
+        "text": "确认卸载（重启后生效）",
+        "w": 175,
+        "h": 32,
+        "fs": "13px",
+        "lh": "18.85px",
+        "textBoxTrim": "trim-both",
+        "bg": "rgb(168, 62, 62)",
+        "radius": "6px",
+        "whiteSpace": "nowrap",
+        "top": 521,
+        "left": 586
+      },
+      {
+        "text": "单步重试",
+        "w": 76,
+        "h": 32,
+        "fs": "13px",
+        "lh": "18.85px",
+        "textBoxTrim": "trim-both",
+        "bg": "rgb(17, 17, 17)",
+        "radius": "6px",
+        "whiteSpace": "nowrap",
+        "top": 265,
+        "left": 1227
+      },
+      {
+        "text": "核对结果",
+        "w": 78,
+        "h": 32,
+        "fs": "13px",
+        "lh": "18.85px",
+        "textBoxTrim": "trim-both",
+        "bg": "rgb(255, 255, 255)",
+        "radius": "6px",
+        "whiteSpace": "nowrap",
+        "top": 399,
+        "left": 1225
+      }
+    ]
+  },
+  "footerSymmetry": [
+    {
+      "pt": "0px",
+      "pb": "0px",
+      "parentPb": "24px",
+      "parentPt": "24px",
+      "text": "一并停用的技能 (2) Amazon 竞品销量抓取 · 类目榜单实时追踪 一并停"
+    },
+    {
+      "pt": "12px",
+      "pb": "0px",
+      "parentPb": "24px",
+      "parentPt": "24px",
+      "text": "系统内置扩展包（如 PPT 生成、表格处理）随内核集成： 随内核集成 · 不可卸"
+    },
+    {
+      "pt": "24px",
+      "pb": "0px",
+      "parentPb": "24px",
+      "parentPt": "24px",
+      "text": "取消 确认卸载（重启后生效）"
+    },
+    {
+      "pt": "16px",
+      "pb": "16px",
+      "parentPb": "0px",
+      "parentPt": "0px",
+      "text": "最近操作收据 对象内单步恢复 · 400px 贴边抽屉 单步恢复 态 1：部分成"
+    }
+  ],
+  "switches": [],
+  "pressedChips": [],
+  "drawerInfo": null,
+  "redlines": {
+    "opacityAbuse": 0,
+    "boxInBox": 0,
+    "solidPrimarySpanBadges": 0
+  },
+  "visibleText": "扩展包卸载影响确认与单步操作恢复\n\n左侧为 14px 高危卸载影响确认弹窗（含内置包不可卸载对照）；右侧为 400px 贴边抽屉内「最近操作收据」三态恢复\n\n真实状态分离 · 禁止盲目重建\n高危操作确认 · 市场扩展包\n停用并卸载「Nexscope 数据采集」？\nv2.1.0\n\n卸载后将同步移除该扩展包提供的能力入口。请核对以下受影响范围：\n\n一并停用的技能 (2)\nAmazon 竞品销量抓取 · 类目榜单实时追踪\n一并停用的连接器 (1)\nNexscope 数据接口（ops-eu）\n受影响的知识库 (1)\n德国站竞品监测动态库（将转为无法访问）\n\n远端业务资料不受影响，已生成的任务成果与本地知识快照保留；修改将在重启后生效。\n\n系统内置扩展包（如 PPT 生成、表格处理）随内核集成：\n随内核集成 · 不可卸载\n取消\n确认卸载（重启后生效）\n最近操作收据\n对象内单步恢复 · 400px 贴边抽屉\n单步恢复\n态 1：部分成功\n1 步失败\n✓ 已生效：停用 2 项关联技能（保留成果）\n✕ 失败步：撤销连接器本地凭据（钥匙串忙碌）\n已生效项不回滚\n单步重试\n态 2：超时未知\n结果待核对\n\n卸载清理请求超时，暂未收到本地守护进程回执。请先核对真实状态，严禁重复提交或盲目重建扩展包。\n\n核对结果\n\n关闭面板不取消后台步骤：抽屉关闭后已派发的后台步骤仍会继续执行，收据将持久保留，下次打开可继续核对或单步重试。",
+  "id": "node_15820989902671042435",
+  "title": "App端 · A16b 扩展包卸载影响确认与对象内单步操作恢复（UI-11）",
+  "declaredViewport": {
+    "width": 1440,
+    "height": 900
+  }
+}

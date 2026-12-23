@@ -1,0 +1,19 @@
+{
+  "id": "node_6063321457949449389",
+  "title": "App端 · A05b 会话报价卡（余额不足）",
+  "width": 1440,
+  "height": 900,
+  "deviceType": "DESKTOP",
+  "screenType": "DESIGN",
+  "sourceUri": "screens/app-session-quote-insufficient/index.html",
+  "canvasPosition": {
+    "x": 3600,
+    "y": 3812,
+    "width": 1440,
+    "height": 900
+  },
+  "htmlCode": {
+    "mimeType": "text/html",
+    "name": "projects/11167952065278097692/files/node_6063321457949449389"
+  }
+}

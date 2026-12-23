@@ -1,0 +1,20 @@
+[
+  {
+    "key": "prd1",
+    "id": "14193097608986504913",
+    "expectedScreens": 160,
+    "htmlOk": 160,
+    "jsonOk": 160,
+    "textFilesFetched": 31,
+    "missing": []
+  },
+  {
+    "key": "prd2",
+    "id": "11167952065278097692",
+    "expectedScreens": 158,
+    "htmlOk": 158,
+    "jsonOk": 158,
+    "textFilesFetched": 32,
+    "missing": []
+  }
+]

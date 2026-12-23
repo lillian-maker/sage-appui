@@ -1,0 +1,498 @@
+{
+  "vw": 1440,
+  "vh": 900,
+  "scrollWidth": 1440,
+  "clientWidth": 1440,
+  "scrollHeight": 900,
+  "rootStyle": "fashion-editorial",
+  "rootMode": "light",
+  "rootScale": "standard",
+  "cssRadiusVar": "10px",
+  "canvasBg": "rgb(251, 250, 247)",
+  "sidebar": {
+    "width": 256,
+    "height": 900,
+    "activeRows": [
+      "专家"
+    ],
+    "activeCount": 1,
+    "wfHasBadge": false,
+    "accountEntry": {
+      "tag": "BUTTON",
+      "type": null,
+      "ariaHaspopup": "dialog",
+      "text": "账 账号与设置 已登录",
+      "avatarText": "账",
+      "height": 44
+    },
+    "navLabels": [
+      "新任务",
+      "搜索",
+      "工作流",
+      "进行中",
+      "收件",
+      "成果",
+      "专家",
+      "知识中心",
+      "扩展",
+      "自动化",
+      "用量"
+    ]
+  },
+  "zone0": {
+    "hasToplineBar": true,
+    "toplineHeight": 42,
+    "toplineTop": 0,
+    "statusText": "已就绪",
+    "statusInPageHeader": false,
+    "bellInPageHeader": false
+  },
+  "btnBuckets": {
+    "total": 117,
+    "h36": 0,
+    "h32": 58,
+    "h28": 58,
+    "flat": 0,
+    "other": 1,
+    "wrapped": 0
+  },
+  "flatSamples": [],
+  "hExamples": [
+    {
+      "txt": "已就绪",
+      "h": 26,
+      "cls": "shell-status"
+    },
+    {
+      "txt": "通知中心",
+      "h": 28,
+      "cls": "icon-button"
+    },
+    {
+      "txt": "协作网络",
+      "h": 30,
+      "cls": "text-button"
+    },
+    {
+      "txt": "新建专家",
+      "h": 30,
+      "cls": "sg-create"
+    },
+    {
+      "txt": "全部 53",
+      "h": 34,
+      "cls": "experts-filter-tab"
+    },
+    {
+      "txt": "管理身份 3",
+      "h": 34,
+      "cls": "experts-filter-tab"
+    },
+    {
+      "txt": "岗位专家 50",
+      "h": 34,
+      "cls": "experts-filter-tab"
+    },
+    {
+      "txt": "我创建的 0",
+      "h": 34,
+      "cls": "experts-filter-tab"
+    }
+  ],
+  "wrappedSamples": [],
+  "dimDisabled": [],
+  "dimVisible": [],
+  "footerChecks": [
+    {
+      "pt": 16,
+      "pb": 16,
+      "parentPb": 32,
+      "symmetric": false,
+      "cls": "sg-assistant-card"
+    },
+    {
+      "pt": 12,
+      "pb": 0,
+      "parentPb": 16,
+      "symmetric": false,
+      "cls": "expert-actions"
+    },
+    {
+      "pt": 12,
+      "pb": 0,
+      "parentPb": 16,
+      "symmetric": false,
+      "cls": "expert-actions"
+    },
+    {
+      "pt": 12,
+      "pb": 0,
+      "parentPb": 16,
+      "symmetric": false,
+      "cls": "expert-actions"
+    },
+    {
+      "pt": 12,
+      "pb": 0,
+      "parentPb": 16,
+      "symmetric": false,
+      "cls": "expert-actions"
+    },
+    {
+      "pt": 12,
+      "pb": 0,
+      "parentPb": 16,
+      "symmetric": false,
+      "cls": "expert-actions"
+    },
+    {
+      "pt": 12,
+      "pb": 0,
+      "parentPb": 16,
+      "symmetric": false,
+      "cls": "expert-actions"
+    },
+    {
+      "pt": 12,
+      "pb": 0,
+      "parentPb": 16,
+      "symmetric": false,
+      "cls": "expert-actions"
+    },
+    {
+      "pt": 12,
+      "pb": 0,
+      "parentPb": 16,
+      "symmetric": false,
+      "cls": "expert-actions"
+    },
+    {
+      "pt": 12,
+      "pb": 0,
+      "parentPb": 16,
+      "symmetric": false,
+      "cls": "expert-actions"
+    },
+    {
+      "pt": 12,
+      "pb": 0,
+      "parentPb": 16,
+      "symmetric": false,
+      "cls": "expert-actions"
+    },
+    {
+      "pt": 12,
+      "pb": 0,
+      "parentPb": 16,
+      "symmetric": false,
+      "cls": "expert-actions"
+    },
+    {
+      "pt": 12,
+      "pb": 0,
+      "parentPb": 16,
+      "symmetric": false,
+      "cls": "expert-actions"
+    },
+    {
+      "pt": 12,
+      "pb": 0,
+      "parentPb": 16,
+      "symmetric": false,
+      "cls": "expert-actions"
+    },
+    {
+      "pt": 12,
+      "pb": 0,
+      "parentPb": 16,
+      "symmetric": false,
+      "cls": "expert-actions"
+    },
+    {
+      "pt": 12,
+      "pb": 0,
+      "parentPb": 16,
+      "symmetric": false,
+      "cls": "expert-actions"
+    },
+    {
+      "pt": 12,
+      "pb": 0,
+      "parentPb": 16,
+      "symmetric": false,
+      "cls": "expert-actions"
+    },
+    {
+      "pt": 12,
+      "pb": 0,
+      "parentPb": 16,
+      "symmetric": false,
+      "cls": "expert-actions"
+    },
+    {
+      "pt": 12,
+      "pb": 0,
+      "parentPb": 16,
+      "symmetric": false,
+      "cls": "expert-actions"
+    },
+    {
+      "pt": 12,
+      "pb": 0,
+      "parentPb": 16,
+      "symmetric": false,
+      "cls": "expert-actions"
+    },
+    {
+      "pt": 12,
+      "pb": 0,
+      "parentPb": 16,
+      "symmetric": false,
+      "cls": "expert-actions"
+    },
+    {
+      "pt": 12,
+      "pb": 0,
+      "parentPb": 16,
+      "symmetric": false,
+      "cls": "expert-actions"
+    },
+    {
+      "pt": 12,
+      "pb": 0,
+      "parentPb": 16,
+      "symmetric": false,
+      "cls": "expert-actions"
+    },
+    {
+      "pt": 12,
+      "pb": 0,
+      "parentPb": 16,
+      "symmetric": false,
+      "cls": "expert-actions"
+    },
+    {
+      "pt": 12,
+      "pb": 0,
+      "parentPb": 16,
+      "symmetric": false,
+      "cls": "expert-actions"
+    },
+    {
+      "pt": 12,
+      "pb": 0,
+      "parentPb": 16,
+      "symmetric": false,
+      "cls": "expert-actions"
+    },
+    {
+      "pt": 12,
+      "pb": 0,
+      "parentPb": 16,
+      "symmetric": false,
+      "cls": "expert-actions"
+    },
+    {
+      "pt": 12,
+      "pb": 0,
+      "parentPb": 16,
+      "symmetric": false,
+      "cls": "expert-actions"
+    },
+    {
+      "pt": 12,
+      "pb": 0,
+      "parentPb": 16,
+      "symmetric": false,
+      "cls": "expert-actions"
+    },
+    {
+      "pt": 12,
+      "pb": 0,
+      "parentPb": 16,
+      "symmetric": false,
+      "cls": "expert-actions"
+    },
+    {
+      "pt": 12,
+      "pb": 0,
+      "parentPb": 16,
+      "symmetric": false,
+      "cls": "expert-actions"
+    },
+    {
+      "pt": 12,
+      "pb": 0,
+      "parentPb": 16,
+      "symmetric": false,
+      "cls": "expert-actions"
+    },
+    {
+      "pt": 12,
+      "pb": 0,
+      "parentPb": 16,
+      "symmetric": false,
+      "cls": "expert-actions"
+    },
+    {
+      "pt": 12,
+      "pb": 0,
+      "parentPb": 16,
+      "symmetric": false,
+      "cls": "expert-actions"
+    },
+    {
+      "pt": 12,
+      "pb": 0,
+      "parentPb": 16,
+      "symmetric": false,
+      "cls": "expert-actions"
+    },
+    {
+      "pt": 12,
+      "pb": 0,
+      "parentPb": 16,
+      "symmetric": false,
+      "cls": "expert-actions"
+    },
+    {
+      "pt": 12,
+      "pb": 0,
+      "parentPb": 16,
+      "symmetric": false,
+      "cls": "expert-actions"
+    },
+    {
+      "pt": 12,
+      "pb": 0,
+      "parentPb": 16,
+      "symmetric": false,
+      "cls": "expert-actions"
+    },
+    {
+      "pt": 12,
+      "pb": 0,
+      "parentPb": 16,
+      "symmetric": false,
+      "cls": "expert-actions"
+    },
+    {
+      "pt": 12,
+      "pb": 0,
+      "parentPb": 16,
+      "symmetric": false,
+      "cls": "expert-actions"
+    },
+    {
+      "pt": 12,
+      "pb": 0,
+      "parentPb": 16,
+      "symmetric": false,
+      "cls": "expert-actions"
+    },
+    {
+      "pt": 12,
+      "pb": 0,
+      "parentPb": 16,
+      "symmetric": false,
+      "cls": "expert-actions"
+    },
+    {
+      "pt": 12,
+      "pb": 0,
+      "parentPb": 16,
+      "symmetric": false,
+      "cls": "expert-actions"
+    },
+    {
+      "pt": 12,
+      "pb": 0,
+      "parentPb": 16,
+      "symmetric": false,
+      "cls": "expert-actions"
+    },
+    {
+      "pt": 12,
+      "pb": 0,
+      "parentPb": 16,
+      "symmetric": false,
+      "cls": "expert-actions"
+    },
+    {
+      "pt": 12,
+      "pb": 0,
+      "parentPb": 16,
+      "symmetric": false,
+      "cls": "expert-actions"
+    },
+    {
+      "pt": 12,
+      "pb": 0,
+      "parentPb": 16,
+      "symmetric": false,
+      "cls": "expert-actions"
+    },
+    {
+      "pt": 12,
+      "pb": 0,
+      "parentPb": 16,
+      "symmetric": false,
+      "cls": "expert-actions"
+    },
+    {
+      "pt": 12,
+      "pb": 0,
+      "parentPb": 16,
+      "symmetric": false,
+      "cls": "expert-actions"
+    },
+    {
+      "pt": 12,
+      "pb": 0,
+      "parentPb": 16,
+      "symmetric": false,
+      "cls": "expert-actions"
+    },
+    {
+      "pt": 12,
+      "pb": 0,
+      "parentPb": 16,
+      "symmetric": false,
+      "cls": "expert-actions"
+    },
+    {
+      "pt": 12,
+      "pb": 0,
+      "parentPb": 16,
+      "symmetric": false,
+      "cls": "expert-actions"
+    },
+    {
+      "pt": 12,
+      "pb": 0,
+      "parentPb": 16,
+      "symmetric": false,
+      "cls": "expert-actions"
+    },
+    {
+      "pt": 12,
+      "pb": 0,
+      "parentPb": 16,
+      "symmetric": false,
+      "cls": "expert-actions"
+    }
+  ],
+  "switches": [],
+  "drawer": null,
+  "modal": null,
+  "settingsNav": null,
+  "code": "27",
+  "screenId": "node_16841272954448933559",
+  "label": "专家目录",
+  "readyOk": true,
+  "consoleErrors": [],
+  "pageErrors": [],
+  "ghosts": [],
+  "banned": [],
+  "visibleTextLen": 4256
+}

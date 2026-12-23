@@ -1,0 +1,19 @@
+{
+  "id": "node_5635380553256720892",
+  "title": "App端 · DS2-A10d 会话 · 申诉补充材料弹窗",
+  "width": 1440,
+  "height": 900,
+  "deviceType": "DESKTOP",
+  "screenType": "DESIGN",
+  "sourceUri": "screens/app-session-appeal-supplement-modal/index.html",
+  "canvasPosition": {
+    "x": 3513,
+    "y": 68729,
+    "width": 1440,
+    "height": 900
+  },
+  "htmlCode": {
+    "mimeType": "text/html",
+    "name": "projects/14193097608986504913/files/node_5635380553256720892"
+  }
+}

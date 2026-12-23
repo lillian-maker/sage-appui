@@ -1,0 +1,98 @@
+{
+  "vw": 1440,
+  "vh": 900,
+  "scrollWidth": 1440,
+  "clientWidth": 1440,
+  "scrollHeight": 900,
+  "rootStyle": "fashion-editorial",
+  "rootMode": "unknown",
+  "rootScale": "standard",
+  "cssRadiusVar": "10px",
+  "canvasBg": "rgb(251, 250, 247)",
+  "sidebar": null,
+  "zone0": {
+    "hasToplineBar": false,
+    "toplineHeight": 0,
+    "toplineTop": null,
+    "statusText": null,
+    "statusInPageHeader": false,
+    "bellInPageHeader": false
+  },
+  "btnBuckets": {
+    "total": 26,
+    "h36": 23,
+    "h32": 0,
+    "h28": 0,
+    "flat": 0,
+    "other": 3,
+    "wrapped": 0
+  },
+  "flatSamples": [],
+  "hExamples": [
+    {
+      "txt": "亚马逊 · 美国 · 家电",
+      "h": 38,
+      "cls": "onboarding-chip is-preset"
+    },
+    {
+      "txt": "独立站 · 欧洲 · 个护",
+      "h": 38,
+      "cls": "onboarding-chip is-preset"
+    },
+    {
+      "txt": "TikTok Shop · 东南亚 · 3C",
+      "h": 38,
+      "cls": "onboarding-chip is-preset"
+    },
+    {
+      "txt": "美国",
+      "h": 38,
+      "cls": "onboarding-chip is-selected"
+    },
+    {
+      "txt": "德国",
+      "h": 38,
+      "cls": "onboarding-chip is-selected"
+    },
+    {
+      "txt": "英国",
+      "h": 38,
+      "cls": "onboarding-chip"
+    },
+    {
+      "txt": "法国",
+      "h": 38,
+      "cls": "onboarding-chip"
+    },
+    {
+      "txt": "日本",
+      "h": 38,
+      "cls": "onboarding-chip"
+    }
+  ],
+  "wrappedSamples": [],
+  "dimDisabled": [],
+  "dimVisible": [],
+  "footerChecks": [
+    {
+      "pt": 28,
+      "pb": 28,
+      "parentPb": 24,
+      "symmetric": false,
+      "cls": "onboarding-card"
+    }
+  ],
+  "switches": [],
+  "drawer": null,
+  "modal": null,
+  "settingsNav": null,
+  "code": "02",
+  "screenId": "node_11936957703899832161",
+  "label": "首次引导",
+  "readyOk": true,
+  "consoleErrors": [],
+  "pageErrors": [],
+  "ghosts": [],
+  "banned": [],
+  "visibleTextLen": 276
+}

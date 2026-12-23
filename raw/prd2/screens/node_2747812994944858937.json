@@ -1,0 +1,19 @@
+{
+  "id": "node_2747812994944858937",
+  "title": "App端 · A02b 详情抽屉（展开全部区块）",
+  "width": 1440,
+  "height": 1024,
+  "deviceType": "DESKTOP",
+  "screenType": "DESIGN",
+  "sourceUri": "screens/app-workflow-detail-expanded/index.html",
+  "canvasPosition": {
+    "x": 5400,
+    "y": 19204,
+    "width": 1440,
+    "height": 1024
+  },
+  "htmlCode": {
+    "mimeType": "text/html",
+    "name": "projects/11167952065278097692/files/node_2747812994944858937"
+  }
+}

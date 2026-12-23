@@ -1,0 +1,275 @@
+{
+  "viewport": {
+    "vw": 1440,
+    "vh": 1024,
+    "scrollW": 1440,
+    "scrollH": 1024,
+    "rootH": 65
+  },
+  "tokens": {
+    "bodyBg": "rgb(251, 250, 247)",
+    "bodyColor": "rgb(17, 17, 17)",
+    "bodyFont": "Manrope, \"Noto Sans SC\", -apple-system, \"system-ui\", sans-serif",
+    "bodyFs": "16px",
+    "rootBg": "rgba(251, 250, 247, 0.9)",
+    "h1Text": "工业级内容审核",
+    "h1Font": "Manrope, sans-serif",
+    "h1Fs": "20px",
+    "sidebarBg": null,
+    "sidebarW": null,
+    "primaryBtnBg": "rgb(17, 17, 17)"
+  },
+  "sidebar": {
+    "itemCount": 0,
+    "items": [],
+    "activeHighlights": [],
+    "leftBorderBars": 0,
+    "workflowHasRedDot": false,
+    "accountEntry": null
+  },
+  "zone0": {
+    "present": false,
+    "readyText": false,
+    "hasBell": false,
+    "topbarHeight": null
+  },
+  "buttons": {
+    "total": 15,
+    "wrappedButtons": 0,
+    "flattenedButtons": 10,
+    "sample": [
+      {
+        "text": "下载汇总表",
+        "w": 97,
+        "h": 25.4,
+        "fs": "13px",
+        "lh": "18.85px",
+        "textBoxTrim": "trim-both",
+        "bg": "rgb(17, 17, 17)",
+        "radius": "6px",
+        "whiteSpace": "normal",
+        "top": 193,
+        "left": 1182
+      },
+      {
+        "text": "",
+        "w": 32,
+        "h": 32,
+        "fs": "16px",
+        "lh": "24px",
+        "textBoxTrim": "trim-both",
+        "bg": "rgba(0, 0, 0, 0)",
+        "radius": "6px",
+        "whiteSpace": "normal",
+        "top": 241,
+        "left": 903
+      },
+      {
+        "text": "主图-01.jpg",
+        "w": 91.3,
+        "h": 18.6,
+        "fs": "12px",
+        "lh": "16.8px",
+        "textBoxTrim": "trim-both",
+        "bg": "rgb(244, 240, 232)",
+        "radius": "999px",
+        "whiteSpace": "normal",
+        "top": 352,
+        "left": 505
+      },
+      {
+        "text": "主图-02.jpg",
+        "w": 91.3,
+        "h": 18.6,
+        "fs": "12px",
+        "lh": "16.8px",
+        "textBoxTrim": "trim-both",
+        "bg": "rgb(244, 240, 232)",
+        "radius": "999px",
+        "whiteSpace": "normal",
+        "top": 352,
+        "left": 600
+      },
+      {
+        "text": "场景-03.jpg",
+        "w": 89.3,
+        "h": 18.6,
+        "fs": "12px",
+        "lh": "16.8px",
+        "textBoxTrim": "trim-both",
+        "bg": "rgb(17, 17, 17)",
+        "radius": "999px",
+        "whiteSpace": "normal",
+        "top": 352,
+        "left": 696
+      },
+      {
+        "text": "场景-04.jpg",
+        "w": 91.3,
+        "h": 18.6,
+        "fs": "12px",
+        "lh": "16.8px",
+        "textBoxTrim": "trim-both",
+        "bg": "rgb(244, 240, 232)",
+        "radius": "999px",
+        "whiteSpace": "normal",
+        "top": 352,
+        "left": 789
+      },
+      {
+        "text": "细节-05.jpg",
+        "w": 91.3,
+        "h": 18.6,
+        "fs": "12px",
+        "lh": "16.8px",
+        "textBoxTrim": "trim-both",
+        "bg": "rgb(244, 240, 232)",
+        "radius": "999px",
+        "whiteSpace": "normal",
+        "top": 375,
+        "left": 505
+      },
+      {
+        "text": "结论判错",
+        "w": 72.5,
+        "h": 18.6,
+        "fs": "12px",
+        "lh": "16.8px",
+        "textBoxTrim": "trim-both",
+        "bg": "rgb(17, 17, 17)",
+        "radius": "999px",
+        "whiteSpace": "normal",
+        "top": 432,
+        "left": 505
+      },
+      {
+        "text": "漏掉问题",
+        "w": 74.5,
+        "h": 18.6,
+        "fs": "12px",
+        "lh": "16.8px",
+        "textBoxTrim": "trim-both",
+        "bg": "rgb(244, 240, 232)",
+        "radius": "999px",
+        "whiteSpace": "normal",
+        "top": 432,
+        "left": 581
+      },
+      {
+        "text": "依据引用错误",
+        "w": 98.7,
+        "h": 18.6,
+        "fs": "12px",
+        "lh": "16.8px",
+        "textBoxTrim": "trim-both",
+        "bg": "rgb(244, 240, 232)",
+        "radius": "999px",
+        "whiteSpace": "normal",
+        "top": 432,
+        "left": 660
+      },
+      {
+        "text": "报告无法打开",
+        "w": 98.7,
+        "h": 18.6,
+        "fs": "12px",
+        "lh": "16.8px",
+        "textBoxTrim": "trim-both",
+        "bg": "rgb(244, 240, 232)",
+        "radius": "999px",
+        "whiteSpace": "normal",
+        "top": 432,
+        "left": 763
+      },
+      {
+        "text": "其他",
+        "w": 50.3,
+        "h": 18.6,
+        "fs": "12px",
+        "lh": "16.8px",
+        "textBoxTrim": "trim-both",
+        "bg": "rgb(244, 240, 232)",
+        "radius": "999px",
+        "whiteSpace": "normal",
+        "top": 432,
+        "left": 865
+      },
+      {
+        "text": "附图",
+        "w": 70,
+        "h": 28.8,
+        "fs": "13px",
+        "lh": "18.85px",
+        "textBoxTrim": "trim-both",
+        "bg": "rgb(255, 255, 255)",
+        "radius": "6px",
+        "whiteSpace": "normal",
+        "top": 580,
+        "left": 505
+      },
+      {
+        "text": "取消",
+        "w": 58,
+        "h": 25.4,
+        "fs": "13px",
+        "lh": "18.85px",
+        "textBoxTrim": "trim-both",
+        "bg": "rgba(0, 0, 0, 0)",
+        "radius": "6px",
+        "whiteSpace": "normal",
+        "top": 712,
+        "left": 785
+      },
+      {
+        "text": "提交申诉",
+        "w": 84,
+        "h": 25.4,
+        "fs": "13px",
+        "lh": "18.85px",
+        "textBoxTrim": "trim-both",
+        "bg": "rgb(17, 17, 17)",
+        "radius": "6px",
+        "whiteSpace": "normal",
+        "top": 712,
+        "left": 851
+      }
+    ]
+  },
+  "footerSymmetry": [
+    {
+      "pt": "12px",
+      "pb": "0px",
+      "parentPb": "24px",
+      "parentPt": "24px",
+      "text": "取消 提交申诉"
+    }
+  ],
+  "switches": [],
+  "pressedChips": [
+    {
+      "text": "场景-03.jpg",
+      "bg": "rgb(17, 17, 17)",
+      "color": "rgb(255, 255, 255)",
+      "border": "rgb(229, 231, 235)"
+    },
+    {
+      "text": "结论判错",
+      "bg": "rgb(17, 17, 17)",
+      "color": "rgb(255, 255, 255)",
+      "border": "rgb(229, 231, 235)"
+    }
+  ],
+  "drawerInfo": null,
+  "redlines": {
+    "opacityAbuse": 0,
+    "boxInBox": 0,
+    "solidPrimarySpanBadges": 1
+  },
+  "visibleText": "Sage\n产品\nAI 团队\n企业服务\n价格\n文档\n李\n李琳\n下载\nSage Store\n/\n工业级内容审核\n/\n结果\n工业级内容审核\n已扣 40 credits · 申诉期内\n内容审核报告 · 5 张图\n12月2日 10:42 交付 · 不符合 2 · 无法判断 1 · 未计费 1\n下载汇总表\n申诉这次交付\n\n运行编号 R20261202-0042 · 12月5日 10:42 前可申诉。同一次运行只能提交一次申诉，之后可补充材料。\n\n申诉哪些图\n主图-01.jpg\n主图-02.jpg\n场景-03.jpg\n场景-04.jpg\n细节-05.jpg\n没做到的结果定义\n结论判错\n漏掉问题\n依据引用错误\n报告无法打开\n其他\n理由\n附图\n本次申诉：场景-03.jpg · 结论判错\n提交后运营将在 2 个工作日内判定；申诉期间已扣 credits 先不动，成立则按图退回。\n取消\n提交申诉",
+  "id": "node_17725462980120498460",
+  "title": "网站端 · W08 申诉弹窗",
+  "declaredViewport": {
+    "width": 1440,
+    "height": 1024
+  }
+}

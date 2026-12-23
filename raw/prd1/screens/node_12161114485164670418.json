@@ -1,0 +1,19 @@
+{
+  "id": "node_12161114485164670418",
+  "title": "App端 · A01b 工作流 › 市场",
+  "width": 1440,
+  "height": 900,
+  "deviceType": "DESKTOP",
+  "screenType": "DESIGN",
+  "sourceUri": "screens/app-market-workflows/index.html",
+  "canvasPosition": {
+    "x": 5400,
+    "y": 1648,
+    "width": 1440,
+    "height": 900
+  },
+  "htmlCode": {
+    "mimeType": "text/html",
+    "name": "projects/14193097608986504913/files/node_12161114485164670418"
+  }
+}

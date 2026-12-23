@@ -1,0 +1,19 @@
+{
+  "id": "node_7741730816714966489",
+  "title": "App端 · 98-E3 深色 · 连接器详情抽屉",
+  "width": 1440,
+  "height": 900,
+  "deviceType": "DESKTOP",
+  "screenType": "DESIGN",
+  "sourceUri": "screens/app-dark-connector-detail-drawer/index.html",
+  "canvasPosition": {
+    "x": 12600,
+    "y": 32552,
+    "width": 1440,
+    "height": 900
+  },
+  "htmlCode": {
+    "mimeType": "text/html",
+    "name": "projects/14193097608986504913/files/node_7741730816714966489"
+  }
+}

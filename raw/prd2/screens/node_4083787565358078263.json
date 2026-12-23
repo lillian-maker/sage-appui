@@ -1,0 +1,19 @@
+{
+  "id": "node_4083787565358078263",
+  "title": "App端 · A08b 会话输出契约与行动接缝",
+  "width": 1440,
+  "height": 1024,
+  "deviceType": "DESKTOP",
+  "screenType": "DESIGN",
+  "sourceUri": "screens/app-session-output-contracts/index.html",
+  "canvasPosition": {
+    "x": 3600,
+    "y": 15717,
+    "width": 1440,
+    "height": 1024
+  },
+  "htmlCode": {
+    "mimeType": "text/html",
+    "name": "projects/11167952065278097692/files/node_4083787565358078263"
+  }
+}

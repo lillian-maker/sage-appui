@@ -1,0 +1,19 @@
+{
+  "id": "node_4450549049772811235",
+  "title": "App端 · DS1-A3 首次计费账户选择引导",
+  "width": 1440,
+  "height": 1024,
+  "deviceType": "DESKTOP",
+  "screenType": "DESIGN",
+  "sourceUri": "screens/app-billing-account-onboarding/index.html",
+  "canvasPosition": {
+    "x": 10800,
+    "y": 23979,
+    "width": 1440,
+    "height": 1024
+  },
+  "htmlCode": {
+    "mimeType": "text/html",
+    "name": "projects/11167952065278097692/files/node_4450549049772811235"
+  }
+}

@@ -1,0 +1,397 @@
+{
+  "viewport": {
+    "vw": 1440,
+    "vh": 900,
+    "scrollW": 1440,
+    "scrollH": 900,
+    "rootH": 509
+  },
+  "tokens": {
+    "bodyBg": "rgb(251, 250, 247)",
+    "bodyColor": "rgb(17, 17, 17)",
+    "bodyFont": "Manrope, \"Noto Sans SC\", -apple-system, \"system-ui\", sans-serif",
+    "bodyFs": "16px",
+    "rootBg": "rgb(255, 255, 255)",
+    "h1Text": "你的业务主要在哪里？",
+    "h1Font": "Manrope, sans-serif",
+    "h1Fs": "28px",
+    "sidebarBg": null,
+    "sidebarW": null,
+    "primaryBtnBg": "rgb(17, 17, 17)"
+  },
+  "sidebar": {
+    "itemCount": 0,
+    "items": [],
+    "activeHighlights": [],
+    "leftBorderBars": 0,
+    "workflowHasRedDot": false,
+    "accountEntry": null
+  },
+  "zone0": {
+    "present": false,
+    "readyText": false,
+    "hasBell": false,
+    "topbarHeight": null
+  },
+  "buttons": {
+    "total": 23,
+    "wrappedButtons": 0,
+    "flattenedButtons": 0,
+    "sample": [
+      {
+        "text": "美国",
+        "w": 52,
+        "h": 32,
+        "fs": "13px",
+        "lh": "18.85px",
+        "textBoxTrim": "trim-both",
+        "bg": "rgb(236, 232, 224)",
+        "radius": "999px",
+        "whiteSpace": "normal",
+        "top": 371,
+        "left": 433
+      },
+      {
+        "text": "德国",
+        "w": 52,
+        "h": 32,
+        "fs": "13px",
+        "lh": "18.85px",
+        "textBoxTrim": "trim-both",
+        "bg": "rgb(236, 232, 224)",
+        "radius": "999px",
+        "whiteSpace": "normal",
+        "top": 371,
+        "left": 493
+      },
+      {
+        "text": "英国",
+        "w": 52,
+        "h": 32,
+        "fs": "13px",
+        "lh": "18.85px",
+        "textBoxTrim": "trim-both",
+        "bg": "rgb(255, 255, 255)",
+        "radius": "999px",
+        "whiteSpace": "normal",
+        "top": 371,
+        "left": 553
+      },
+      {
+        "text": "法国",
+        "w": 52,
+        "h": 32,
+        "fs": "13px",
+        "lh": "18.85px",
+        "textBoxTrim": "trim-both",
+        "bg": "rgb(255, 255, 255)",
+        "radius": "999px",
+        "whiteSpace": "normal",
+        "top": 371,
+        "left": 613
+      },
+      {
+        "text": "日本",
+        "w": 52,
+        "h": 32,
+        "fs": "13px",
+        "lh": "18.85px",
+        "textBoxTrim": "trim-both",
+        "bg": "rgb(255, 255, 255)",
+        "radius": "999px",
+        "whiteSpace": "normal",
+        "top": 371,
+        "left": 673
+      },
+      {
+        "text": "东南亚",
+        "w": 65,
+        "h": 32,
+        "fs": "13px",
+        "lh": "18.85px",
+        "textBoxTrim": "trim-both",
+        "bg": "rgb(255, 255, 255)",
+        "radius": "999px",
+        "whiteSpace": "normal",
+        "top": 371,
+        "left": 733
+      },
+      {
+        "text": "中东",
+        "w": 52,
+        "h": 32,
+        "fs": "13px",
+        "lh": "18.85px",
+        "textBoxTrim": "trim-both",
+        "bg": "rgb(255, 255, 255)",
+        "radius": "999px",
+        "whiteSpace": "normal",
+        "top": 371,
+        "left": 806
+      },
+      {
+        "text": "其他",
+        "w": 52,
+        "h": 32,
+        "fs": "13px",
+        "lh": "18.85px",
+        "textBoxTrim": "trim-both",
+        "bg": "rgb(255, 255, 255)",
+        "radius": "999px",
+        "whiteSpace": "normal",
+        "top": 371,
+        "left": 866
+      },
+      {
+        "text": "Amazon",
+        "w": 75,
+        "h": 32,
+        "fs": "13px",
+        "lh": "18.85px",
+        "textBoxTrim": "trim-both",
+        "bg": "rgb(236, 232, 224)",
+        "radius": "999px",
+        "whiteSpace": "normal",
+        "top": 461,
+        "left": 433
+      },
+      {
+        "text": "独立站",
+        "w": 65,
+        "h": 32,
+        "fs": "13px",
+        "lh": "18.85px",
+        "textBoxTrim": "trim-both",
+        "bg": "rgb(255, 255, 255)",
+        "radius": "999px",
+        "whiteSpace": "normal",
+        "top": 461,
+        "left": 516
+      },
+      {
+        "text": "TikTok Shop",
+        "w": 99.1,
+        "h": 32,
+        "fs": "13px",
+        "lh": "18.85px",
+        "textBoxTrim": "trim-both",
+        "bg": "rgb(236, 232, 224)",
+        "radius": "999px",
+        "whiteSpace": "normal",
+        "top": 461,
+        "left": 589
+      },
+      {
+        "text": "Temu",
+        "w": 59.4,
+        "h": 32,
+        "fs": "13px",
+        "lh": "18.85px",
+        "textBoxTrim": "trim-both",
+        "bg": "rgb(255, 255, 255)",
+        "radius": "999px",
+        "whiteSpace": "normal",
+        "top": 461,
+        "left": 696
+      },
+      {
+        "text": "线下零售",
+        "w": 78,
+        "h": 32,
+        "fs": "13px",
+        "lh": "18.85px",
+        "textBoxTrim": "trim-both",
+        "bg": "rgb(255, 255, 255)",
+        "radius": "999px",
+        "whiteSpace": "normal",
+        "top": 461,
+        "left": 764
+      },
+      {
+        "text": "B2B 批发",
+        "w": 78.2,
+        "h": 32,
+        "fs": "13px",
+        "lh": "18.85px",
+        "textBoxTrim": "trim-both",
+        "bg": "rgb(255, 255, 255)",
+        "radius": "999px",
+        "whiteSpace": "normal",
+        "top": 461,
+        "left": 850
+      },
+      {
+        "text": "家用小家电",
+        "w": 91,
+        "h": 32,
+        "fs": "13px",
+        "lh": "18.85px",
+        "textBoxTrim": "trim-both",
+        "bg": "rgb(236, 232, 224)",
+        "radius": "999px",
+        "whiteSpace": "normal",
+        "top": 551,
+        "left": 433
+      },
+      {
+        "text": "个护美妆",
+        "w": 78,
+        "h": 32,
+        "fs": "13px",
+        "lh": "18.85px",
+        "textBoxTrim": "trim-both",
+        "bg": "rgb(255, 255, 255)",
+        "radius": "999px",
+        "whiteSpace": "normal",
+        "top": 551,
+        "left": 532
+      },
+      {
+        "text": "母婴",
+        "w": 52,
+        "h": 32,
+        "fs": "13px",
+        "lh": "18.85px",
+        "textBoxTrim": "trim-both",
+        "bg": "rgb(255, 255, 255)",
+        "radius": "999px",
+        "whiteSpace": "normal",
+        "top": 551,
+        "left": 618
+      },
+      {
+        "text": "户外运动",
+        "w": 78,
+        "h": 32,
+        "fs": "13px",
+        "lh": "18.85px",
+        "textBoxTrim": "trim-both",
+        "bg": "rgb(255, 255, 255)",
+        "radius": "999px",
+        "whiteSpace": "normal",
+        "top": 551,
+        "left": 678
+      },
+      {
+        "text": "家居",
+        "w": 52,
+        "h": 32,
+        "fs": "13px",
+        "lh": "18.85px",
+        "textBoxTrim": "trim-both",
+        "bg": "rgb(255, 255, 255)",
+        "radius": "999px",
+        "whiteSpace": "normal",
+        "top": 551,
+        "left": 764
+      },
+      {
+        "text": "3C 配件",
+        "w": 71.3,
+        "h": 32,
+        "fs": "13px",
+        "lh": "18.85px",
+        "textBoxTrim": "trim-both",
+        "bg": "rgb(255, 255, 255)",
+        "radius": "999px",
+        "whiteSpace": "normal",
+        "top": 551,
+        "left": 824
+      },
+      {
+        "text": "跳过",
+        "w": 50,
+        "h": 32,
+        "fs": "13px",
+        "lh": "18.85px",
+        "textBoxTrim": "trim-both",
+        "bg": "rgba(0, 0, 0, 0)",
+        "radius": "6px",
+        "whiteSpace": "nowrap",
+        "top": 640,
+        "left": 433
+      },
+      {
+        "text": "上一步",
+        "w": 65,
+        "h": 32,
+        "fs": "13px",
+        "lh": "18.85px",
+        "textBoxTrim": "trim-both",
+        "bg": "rgb(255, 255, 255)",
+        "radius": "6px",
+        "whiteSpace": "nowrap",
+        "top": 640,
+        "left": 780
+      },
+      {
+        "text": "下一步：选择主题风格",
+        "w": 154,
+        "h": 32,
+        "fs": "13px",
+        "lh": "18.85px",
+        "textBoxTrim": "trim-both",
+        "bg": "rgb(17, 17, 17)",
+        "radius": "6px",
+        "whiteSpace": "nowrap",
+        "top": 640,
+        "left": 853
+      }
+    ]
+  },
+  "footerSymmetry": [
+    {
+      "pt": "32px",
+      "pb": "0px",
+      "parentPb": "32px",
+      "parentPt": "32px",
+      "text": "跳过 上一步 下一步：选择主题风格"
+    }
+  ],
+  "switches": [],
+  "pressedChips": [
+    {
+      "text": "美国",
+      "bg": "rgb(236, 232, 224)",
+      "color": "rgb(17, 17, 17)",
+      "border": "rgb(17, 17, 17)"
+    },
+    {
+      "text": "德国",
+      "bg": "rgb(236, 232, 224)",
+      "color": "rgb(17, 17, 17)",
+      "border": "rgb(17, 17, 17)"
+    },
+    {
+      "text": "Amazon",
+      "bg": "rgb(236, 232, 224)",
+      "color": "rgb(17, 17, 17)",
+      "border": "rgb(17, 17, 17)"
+    },
+    {
+      "text": "TikTok Shop",
+      "bg": "rgb(236, 232, 224)",
+      "color": "rgb(17, 17, 17)",
+      "border": "rgb(17, 17, 17)"
+    },
+    {
+      "text": "家用小家电",
+      "bg": "rgb(236, 232, 224)",
+      "color": "rgb(17, 17, 17)",
+      "border": "rgb(17, 17, 17)"
+    }
+  ],
+  "drawerInfo": null,
+  "redlines": {
+    "opacityAbuse": 0,
+    "boxInBox": 0,
+    "solidPrimarySpanBadges": 2
+  },
+  "visibleText": "第 2 步，共 3 步\n你的业务主要在哪里？\n\n用于推荐专家和交办示例，之后可在“设置 › 个人资料”修改。可以跳过。\n\n目标市场\n美国\n德国\n英国\n法国\n日本\n东南亚\n中东\n其他\n主要渠道\nAmazon\n独立站\nTikTok Shop\nTemu\n线下零售\nB2B 批发\n品类\n家用小家电\n个护美妆\n母婴\n户外运动\n家居\n3C 配件\n跳过\n上一步\n下一步：选择主题风格",
+  "id": "node_11936957703899832161",
+  "title": "App端 · 02 首次引导",
+  "declaredViewport": {
+    "width": 1440,
+    "height": 900
+  }
+}

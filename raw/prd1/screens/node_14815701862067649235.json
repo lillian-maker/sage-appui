@@ -1,0 +1,19 @@
+{
+  "id": "node_14815701862067649235",
+  "title": "App端 · 03 新建任务（默认 · 商务蓝）",
+  "width": 1440,
+  "height": 900,
+  "deviceType": "DESKTOP",
+  "screenType": "DESIGN",
+  "sourceUri": "screens/app-new-task-sage/index.html",
+  "canvasPosition": {
+    "x": 1818,
+    "y": 3522,
+    "width": 1440,
+    "height": 900
+  },
+  "htmlCode": {
+    "mimeType": "text/html",
+    "name": "projects/14193097608986504913/files/node_14815701862067649235"
+  }
+}

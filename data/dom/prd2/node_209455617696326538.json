@@ -1,0 +1,197 @@
+{
+  "viewport": {
+    "vw": 1440,
+    "vh": 900,
+    "scrollW": 1440,
+    "scrollH": 900,
+    "rootH": 900
+  },
+  "tokens": {
+    "bodyBg": "rgb(251, 250, 247)",
+    "bodyColor": "rgb(17, 17, 17)",
+    "bodyFont": "Manrope, \"Noto Sans SC\", -apple-system, \"system-ui\", sans-serif",
+    "bodyFs": "16px",
+    "rootBg": "rgb(251, 250, 247)",
+    "h1Text": "登录 Sage",
+    "h1Font": "Manrope, sans-serif",
+    "h1Fs": "28px",
+    "sidebarBg": null,
+    "sidebarW": null,
+    "primaryBtnBg": "rgb(17, 17, 17)"
+  },
+  "sidebar": {
+    "itemCount": 0,
+    "items": [],
+    "activeHighlights": [],
+    "leftBorderBars": 0,
+    "workflowHasRedDot": false,
+    "accountEntry": null
+  },
+  "zone0": {
+    "present": false,
+    "readyText": false,
+    "hasBell": false,
+    "topbarHeight": null
+  },
+  "buttons": {
+    "total": 10,
+    "wrappedButtons": 2,
+    "flattenedButtons": 6,
+    "sample": [
+      {
+        "text": "使用 Sage 账号登录",
+        "w": 374,
+        "h": 36.8,
+        "fs": "13px",
+        "lh": "18.85px",
+        "textBoxTrim": "trim-both",
+        "bg": "rgb(255, 255, 255)",
+        "radius": "6px",
+        "whiteSpace": "normal",
+        "top": 351,
+        "left": 533
+      },
+      {
+        "text": "使用企业 SSO 继续",
+        "w": 374,
+        "h": 36.8,
+        "fs": "13px",
+        "lh": "18.85px",
+        "textBoxTrim": "trim-both",
+        "bg": "rgb(255, 255, 255)",
+        "radius": "6px",
+        "whiteSpace": "normal",
+        "top": 396,
+        "left": 533
+      },
+      {
+        "text": "发送登录验证码",
+        "w": 374,
+        "h": 25.4,
+        "fs": "13px",
+        "lh": "18.85px",
+        "textBoxTrim": "trim-both",
+        "bg": "rgb(17, 17, 17)",
+        "radius": "6px",
+        "whiteSpace": "normal",
+        "top": 567,
+        "left": 533
+      },
+      {
+        "text": "01 登录",
+        "w": 38.4,
+        "h": 8.6,
+        "fs": "12px",
+        "lh": "16px",
+        "textBoxTrim": "trim-both",
+        "bg": "rgba(0, 0, 0, 0)",
+        "radius": "0px",
+        "whiteSpace": "nowrap",
+        "top": 869,
+        "left": 1029
+      },
+      {
+        "text": "A14 扩展",
+        "w": 45.8,
+        "h": 8.6,
+        "fs": "12px",
+        "lh": "16px",
+        "textBoxTrim": "trim-both",
+        "bg": "rgba(0, 0, 0, 0)",
+        "radius": "0px",
+        "whiteSpace": "nowrap",
+        "top": 869,
+        "left": 1076
+      },
+      {
+        "text": "39 知识",
+        "w": 40.5,
+        "h": 8.6,
+        "fs": "12px",
+        "lh": "16px",
+        "textBoxTrim": "trim-both",
+        "bg": "rgba(0, 0, 0, 0)",
+        "radius": "0px",
+        "whiteSpace": "nowrap",
+        "top": 869,
+        "left": 1130
+      },
+      {
+        "text": "A20c 计划",
+        "w": 54.8,
+        "h": 8.6,
+        "fs": "12px",
+        "lh": "16px",
+        "textBoxTrim": "trim-both",
+        "bg": "rgba(0, 0, 0, 0)",
+        "radius": "0px",
+        "whiteSpace": "nowrap",
+        "top": 869,
+        "left": 1178
+      },
+      {
+        "text": "A08f 核算",
+        "w": 52.5,
+        "h": 8.6,
+        "fs": "12px",
+        "lh": "16px",
+        "textBoxTrim": "trim-both",
+        "bg": "rgba(0, 0, 0, 0)",
+        "radius": "0px",
+        "whiteSpace": "nowrap",
+        "top": 869,
+        "left": 1241
+      },
+      {
+        "text": "DS1 计费",
+        "w": 46.5,
+        "h": 8.6,
+        "fs": "12px",
+        "lh": "16px",
+        "textBoxTrim": "trim-both",
+        "bg": "rgba(0, 0, 0, 0)",
+        "radius": "0px",
+        "whiteSpace": "nowrap",
+        "top": 869,
+        "left": 1301
+      },
+      {
+        "text": "回到起点",
+        "w": 48,
+        "h": 8.6,
+        "fs": "12px",
+        "lh": "16px",
+        "textBoxTrim": "trim-both",
+        "bg": "rgba(0, 0, 0, 0)",
+        "radius": "0px",
+        "whiteSpace": "nowrap",
+        "top": 869,
+        "left": 1367
+      }
+    ]
+  },
+  "footerSymmetry": [
+    {
+      "pt": "12px",
+      "pb": "0px",
+      "parentPb": "32px",
+      "parentPt": "32px",
+      "text": "继续即表示同意《服务条款》与《隐私政策》。 想先体验？以本机试用身份进入（数据只"
+    }
+  ],
+  "switches": [],
+  "pressedChips": [],
+  "drawerInfo": null,
+  "redlines": {
+    "opacityAbuse": 0,
+    "boxInBox": 0,
+    "solidPrimarySpanBadges": 0
+  },
+  "visibleText": "登录 Sage\n\n出海品牌的 AI 数字同事与多专家协作工作台\n\n使用 Sage 账号登录\n使用企业 SSO 继续\n或使用邮箱\n工作邮箱\n发送登录验证码\n\n继续即表示同意《服务条款》与《隐私政策》。\n\n想先体验？以本机试用身份进入（数据只保存在本机）\n01 登录\n|\n01 登录\nA14 扩展\n39 知识\nA20c 计划\nA08f 核算\nDS1 计费\n|\n回到起点",
+  "id": "node_209455617696326538",
+  "title": "Prototype · SageOS 启动门控与扩展知识库联调原型",
+  "declaredViewport": {
+    "width": 1440,
+    "height": 900
+  }
+}

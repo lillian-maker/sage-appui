@@ -1,0 +1,19 @@
+{
+  "id": "node_4242299482738317937",
+  "title": "App端 · DS2-Cards 会话内工作流卡片全状态规范板",
+  "width": 1440,
+  "height": 900,
+  "deviceType": "DESKTOP",
+  "screenType": "DESIGN",
+  "sourceUri": "screens/app-session-workflow-cards-states/index.html",
+  "canvasPosition": {
+    "x": 3617,
+    "y": 70241,
+    "width": 1440,
+    "height": 900
+  },
+  "htmlCode": {
+    "mimeType": "text/html",
+    "name": "projects/14193097608986504913/files/node_4242299482738317937"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "id": "node_16531025927211659089",
+  "title": "App端 · DS1-B1a 云端 Store 连不上（首次进入整板）",
+  "width": 1440,
+  "height": 1024,
+  "deviceType": "DESKTOP",
+  "screenType": "DESIGN",
+  "sourceUri": "screens/app-store-unreachable/index.html",
+  "canvasPosition": {
+    "x": 9000,
+    "y": 19216,
+    "width": 1440,
+    "height": 1024
+  },
+  "htmlCode": {
+    "mimeType": "text/html",
+    "name": "projects/11167952065278097692/files/node_16531025927211659089"
+  }
+}

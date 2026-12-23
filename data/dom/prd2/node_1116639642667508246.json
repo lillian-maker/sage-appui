@@ -1,0 +1,80 @@
+{
+  "viewport": {
+    "vw": 800,
+    "vh": 900,
+    "scrollW": 800,
+    "scrollH": 900,
+    "rootH": 900
+  },
+  "tokens": {
+    "bodyBg": "rgb(251, 250, 247)",
+    "bodyColor": "rgb(17, 17, 17)",
+    "bodyFont": "Manrope, \"Noto Sans SC\", -apple-system, \"system-ui\", sans-serif",
+    "bodyFs": "16px",
+    "rootBg": "rgb(251, 250, 247)",
+    "h1Text": "设置 · 企业额度分配",
+    "h1Font": "Manrope, sans-serif",
+    "h1Fs": "20px",
+    "sidebarBg": "rgb(243, 240, 234)",
+    "sidebarW": 52,
+    "primaryBtnBg": null
+  },
+  "sidebar": {
+    "itemCount": 0,
+    "items": [],
+    "activeHighlights": [],
+    "leftBorderBars": 0,
+    "workflowHasRedDot": false,
+    "accountEntry": null
+  },
+  "zone0": {
+    "present": false,
+    "readyText": false,
+    "hasBell": false,
+    "topbarHeight": null
+  },
+  "buttons": {
+    "total": 1,
+    "wrappedButtons": 0,
+    "flattenedButtons": 0,
+    "sample": [
+      {
+        "text": "",
+        "w": 36,
+        "h": 36,
+        "fs": "16px",
+        "lh": "24px",
+        "textBoxTrim": "trim-both",
+        "bg": "rgba(0, 0, 0, 0)",
+        "radius": "6px",
+        "whiteSpace": "normal",
+        "top": 448,
+        "left": 8
+      }
+    ]
+  },
+  "footerSymmetry": [
+    {
+      "pt": "0px",
+      "pb": "0px",
+      "parentPb": "16px",
+      "parentPt": "16px",
+      "text": "欧洲增长业务部 · 6 人 已消耗 540 / 3,200 credits (1"
+    }
+  ],
+  "switches": [],
+  "pressedChips": [],
+  "drawerInfo": null,
+  "redlines": {
+    "opacityAbuse": 0,
+    "boxInBox": 0,
+    "solidPrimarySpanBadges": 0
+  },
+  "visibleText": "李\n设置 · 企业额度分配\n\n窄窗口下分类导航折叠为顶部横向滚动胶囊条\n\n只读视图\n个人资料\n用量与账单\n外观与语言\n模型\n工具目录\n安全\n策略与审计\n成员角色\n额度分配\n离职交接\n众妙之门 · 企业 · Teams 企业版\n已用 1,180 credits\n共享池可用 6,820 / 8,000 credits\n欧洲增长业务部 · 6 人\n已消耗 540 / 3,200 credits (16.9%)\n可用 2,660\n北美站运营组 · 5 人\n已消耗 420 / 2,800 credits (15.0%)\n可用 2,380\n供应链与品控 · 4 人\n已消耗 220 / 2,000 credits (11.0%)\n可用 1,780\n数据根归属与安全合规门控\n0600 已封印\n本地数据目录已加密封印（0600）· 系统钥匙串归属校验通过 · 越权请求拦截与审计留痕已启用\n强制开启",
+  "id": "node_1116639642667508246",
+  "title": "App端 · 106 极窄窗口 800 设置与企业管理",
+  "declaredViewport": {
+    "width": 800,
+    "height": 900
+  }
+}

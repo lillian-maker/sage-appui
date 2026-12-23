@@ -1,0 +1,210 @@
+{
+  "viewport": {
+    "vw": 1440,
+    "vh": 900,
+    "scrollW": 1440,
+    "scrollH": 900,
+    "rootH": 849
+  },
+  "tokens": {
+    "bodyBg": "rgb(251, 250, 247)",
+    "bodyColor": "rgb(17, 17, 17)",
+    "bodyFont": "Manrope, \"Noto Sans SC\", -apple-system, \"system-ui\", sans-serif",
+    "bodyFs": "16px",
+    "rootBg": "rgba(0, 0, 0, 0)",
+    "h1Text": "四类异常态 · 空 / 加载 / 错误 / 无权限",
+    "h1Font": "Manrope, sans-serif",
+    "h1Fs": "28px",
+    "sidebarBg": null,
+    "sidebarW": null,
+    "primaryBtnBg": "rgb(17, 17, 17)"
+  },
+  "sidebar": {
+    "itemCount": 0,
+    "items": [],
+    "activeHighlights": [],
+    "leftBorderBars": 0,
+    "workflowHasRedDot": false,
+    "accountEntry": null
+  },
+  "zone0": {
+    "present": false,
+    "readyText": false,
+    "hasBell": false,
+    "topbarHeight": null
+  },
+  "buttons": {
+    "total": 11,
+    "wrappedButtons": 11,
+    "flattenedButtons": 0,
+    "sample": [
+      {
+        "text": "新任务",
+        "w": 60.4,
+        "h": 32,
+        "fs": "12px",
+        "lh": "16.8px",
+        "textBoxTrim": "trim-both",
+        "bg": "rgb(17, 17, 17)",
+        "radius": "6px",
+        "whiteSpace": "nowrap",
+        "top": 283,
+        "left": 233
+      },
+      {
+        "text": "重试",
+        "w": 50.3,
+        "h": 32,
+        "fs": "12px",
+        "lh": "16.8px",
+        "textBoxTrim": "trim-both",
+        "bg": "rgb(255, 255, 255)",
+        "radius": "6px",
+        "whiteSpace": "nowrap",
+        "top": 283,
+        "left": 833
+      },
+      {
+        "text": "聚焦输入框",
+        "w": 84.6,
+        "h": 32,
+        "fs": "12px",
+        "lh": "16.8px",
+        "textBoxTrim": "trim-both",
+        "bg": "rgb(17, 17, 17)",
+        "radius": "6px",
+        "whiteSpace": "nowrap",
+        "top": 444,
+        "left": 233
+      },
+      {
+        "text": "重试",
+        "w": 50.3,
+        "h": 32,
+        "fs": "12px",
+        "lh": "16.8px",
+        "textBoxTrim": "trim-both",
+        "bg": "rgb(255, 255, 255)",
+        "radius": "6px",
+        "whiteSpace": "nowrap",
+        "top": 444,
+        "left": 833
+      },
+      {
+        "text": "申请加入",
+        "w": 74.5,
+        "h": 32,
+        "fs": "12px",
+        "lh": "16.8px",
+        "textBoxTrim": "trim-both",
+        "bg": "rgb(255, 255, 255)",
+        "radius": "6px",
+        "whiteSpace": "nowrap",
+        "top": 444,
+        "left": 1133
+      },
+      {
+        "text": "新建任务",
+        "w": 72.5,
+        "h": 32,
+        "fs": "12px",
+        "lh": "16.8px",
+        "textBoxTrim": "trim-both",
+        "bg": "rgb(17, 17, 17)",
+        "radius": "6px",
+        "whiteSpace": "nowrap",
+        "top": 605,
+        "left": 233
+      },
+      {
+        "text": "重试",
+        "w": 50.3,
+        "h": 32,
+        "fs": "12px",
+        "lh": "16.8px",
+        "textBoxTrim": "trim-both",
+        "bg": "rgb(255, 255, 255)",
+        "radius": "6px",
+        "whiteSpace": "nowrap",
+        "top": 605,
+        "left": 833
+      },
+      {
+        "text": "返回",
+        "w": 50.3,
+        "h": 32,
+        "fs": "12px",
+        "lh": "16.8px",
+        "textBoxTrim": "trim-both",
+        "bg": "rgb(255, 255, 255)",
+        "radius": "6px",
+        "whiteSpace": "nowrap",
+        "top": 605,
+        "left": 1133
+      },
+      {
+        "text": "接入外部库",
+        "w": 84.6,
+        "h": 32,
+        "fs": "12px",
+        "lh": "16.8px",
+        "textBoxTrim": "trim-both",
+        "bg": "rgb(17, 17, 17)",
+        "radius": "6px",
+        "whiteSpace": "nowrap",
+        "top": 765,
+        "left": 233
+      },
+      {
+        "text": "重新授权",
+        "w": 74.5,
+        "h": 32,
+        "fs": "12px",
+        "lh": "16.8px",
+        "textBoxTrim": "trim-both",
+        "bg": "rgb(255, 255, 255)",
+        "radius": "6px",
+        "whiteSpace": "nowrap",
+        "top": 765,
+        "left": 833
+      },
+      {
+        "text": "调整范围",
+        "w": 74.5,
+        "h": 32,
+        "fs": "12px",
+        "lh": "16.8px",
+        "textBoxTrim": "trim-both",
+        "bg": "rgb(255, 255, 255)",
+        "radius": "6px",
+        "whiteSpace": "nowrap",
+        "top": 765,
+        "left": 1133
+      }
+    ]
+  },
+  "footerSymmetry": [
+    {
+      "pt": "12px",
+      "pb": "12px",
+      "parentPb": "0px",
+      "parentPt": "0px",
+      "text": "规则：空 ≠ 读不到——服务不可用时绝不显示“还没有…”；数量/用量读不到时显示"
+    }
+  ],
+  "switches": [],
+  "pressedChips": [],
+  "drawerInfo": null,
+  "redlines": {
+    "opacityAbuse": 0,
+    "boxInBox": 0,
+    "solidPrimarySpanBadges": 0
+  },
+  "visibleText": "通用组件与状态规范\n四类异常态 · 空 / 加载 / 错误 / 无权限\n\n每类状态只写用户能看懂的原因，并给出唯一的下一步动作。空 ≠ 读不到——服务不可用时绝不显示“还没有…”。\n\n场景\n空（Empty）\n加载（Loading）\n错误 / 不可用\n无权限\n侧栏任务列表\n还没有任务\n试试在上方新建一个\n新任务\n加载超过 300ms 才显示骨架；超过 10 秒显示“仍在加载…”与取消\n任务列表暂时无法读取\n已加载的内容保留，不清空；错误码只在“帮助与诊断”中\n重试\n失权的任务直接移出列表\n不显示对象名称与内容，不泄露对象是否存在\n工作区\n这个工作区还没有任务\n在下方输入框描述目标，专家会开始工作\n聚焦输入框\n加载超过 300ms 才显示骨架；超过 10 秒显示“仍在加载…”与取消\n无法访问本机目录\n已加载的内容保留，不清空；错误码只在“帮助与诊断”中\n重试\n你还不是这个工作区的成员\n不显示对象名称与内容，不泄露对象是否存在\n申请加入\n成果\n还没有成果\n专家在任务中产出的文档、表格、网页会出现在这里\n新建任务\n加载超过 300ms 才显示骨架；超过 10 秒显示“仍在加载…”与取消\n成果暂时无法读取\n已加载的内容保留，不清空；错误码只在“帮助与诊断”中\n重试\n你没有查看此成果的权限\n不显示对象名称与内容，不泄露对象是否存在\n返回\n外部连接与知识库\n尚未登记外部知识库\n先在扩展中配置连接器，再按需登记指定容器\n接入外部库\n正在发起按需查询；超过 10 秒显示取消，不缓存未完成结果\n连接授权已过期，当前无法访问\n保留已选与阻塞原因，绝不静默回退全工作区\n重新授权\n目标容器无读取权限\n仅标明覆盖缺口与部分结果，不泄露无权容器名称\n调整范围\n规则：空 ≠ 读不到——服务不可用时绝不显示“还没有…”；数量/用量读不到时显示“数量未知”或“—”而不是 0；外部连接失效时保留已选与阻塞原因，绝不静默扩大查询范围。",
+  "id": "node_17137084656745539887",
+  "title": "App端 · 83 四类通用异常态",
+  "declaredViewport": {
+    "width": 1440,
+    "height": 900
+  }
+}

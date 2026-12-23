@@ -1,0 +1,119 @@
+=== 1. SENTIMENT WORKFLOW CARD & A08e / A08f WIRING ===
+  appservice/contracts.ts:14: DeterministicCalculatorCardDTO,
+  appservice/contracts.ts:4593: | { readonly kind: 'deterministic-calculator', readonly card: DeterministicCalculatorCardDTO }
+  product/app/desktop/session/session-sentiment-workflow-card.tsx:23: export function SessionSentimentWorkflowCard({
+  product/app/desktop/session/session-tool-results.ts:18: parseDeterministicCalculatorCard,
+  product/app/desktop/session/session-tool-results.ts:120: const card = parseDeterministicCalculatorCard(input.card)
+  product/app/desktop/session/DeterministicCalculatorCard.tsx:11: import type { DeterministicCalculatorCardDTO } from '../../../../domain/evo-contracts.js'
+  product/app/desktop/session/DeterministicCalculatorCard.tsx:68: export interface DeterministicCalculatorCardProps {
+  product/app/desktop/session/DeterministicCalculatorCard.tsx:69: readonly card: DeterministicCalculatorCardDTO
+  product/app/desktop/session/DeterministicCalculatorCard.tsx:72: export function DeterministicCalculatorCard({ card }: DeterministicCalculatorCardProps): ReactNode {
+  product/app/desktop/session/session-assembly-types.ts:2: import type { CommerceDiagnosticsDTO, ContentReviewReportDTO, DeterministicCalculatorCardDTO, DiagnosticAction, MarketInsightItemD
+  product/app/desktop/session/session-assembly-types.ts:136: readonly card: DeterministicCalculatorCardDTO
+  product/app/desktop/session/session-assembly-types.ts:209: readonly deterministicCalculator?: DeterministicCalculatorCardDTO | null
+  product/app/desktop/session/content-review-card.tsx:97: export interface ContentReviewComplianceGate {
+  product/app/desktop/session/content-review-card.tsx:98: readonly reviewedByLvheng: boolean
+  product/app/desktop/session/content-review-card.tsx:108: readonly complianceGate?: ContentReviewComplianceGate
+  product/app/desktop/session/content-review-card.tsx:124: const exportLocked = complianceGate !== undefined && !complianceGate.reviewedByLvheng && complianceGate.safeReplaced !== true
+  product/app/desktop/session/session-card-registry.tsx:15: import { DeterministicCalculatorCard } from './DeterministicCalculatorCard.js'
+  product/app/desktop/session/session-card-registry.tsx:16: import { SessionSentimentWorkflowCard } from './session-sentiment-workflow-card.js'
+  product/app/desktop/session/session-card-registry.tsx:195: return <DeterministicCalculatorCard card={node.card} />
+  product/app/desktop/session/session-card-registry.tsx:197: return <SessionSentimentWorkflowCard card={node.card}
+  main/session/tool-results.ts:30: parseDeterministicCalculatorCard,
+  main/session/tool-results.ts:140: const card = parseDeterministicCalculatorCard(raw.card ?? raw)
+  main/session/tool-results.ts:159: const card = parseDeterministicCalculatorCard(parsed)
+  domain/evo-contracts.ts:636: export interface DeterministicCalculatorCardDTO {
+  domain/evo-contracts.ts:643: export function parseDeterministicCalculatorCard(input: unknown): DeterministicCalculatorCardDTO | null {
+
+=== 2. PRD2 MATRIX [待新增] vs REAL FILES IN SANBAO ===
+Total [待新增] entries in PRD2 matrix: 22
+  **01b** 启动安全门控（数据根归属维护与校验失败） | expected=product/app/desktop/client/startup-security-gate-modal.tsx | exists_exact=False
+  **A05c** 工作流三步商品确认报价卡（用户情绪分析样板） | expected=product/app/desktop/session/sentiment-quote-card.tsx | exists_exact=False
+  **A07d** 会话多专家并行子运行态 | expected=product/app/desktop/session/parallel-subruns-panel.tsx | exists_exact=False
+  **A07e** 会话首次连接店铺跳转引导态（WP8.2） | expected=product/app/desktop/session/first-connector-guide-card.tsx | exists_exact=False
+  **A08b** 会话输出契约与行动接缝 | expected=product/app/desktop/session/output-contracts-panel.tsx | exists_exact=False
+  **A08c** 独立站经营诊断卡（查算分离） | expected=product/app/desktop/session/commerce-diagnostics-card.tsx | exists_exact=False
+  **A08d** 市场洞察证据分级与来源高亮 | expected=product/app/desktop/session/market-insights-card.tsx | exists_exact=False
+  **A08e** 工作流三件交付、样本三档与律衡复核门禁页 | expected=product/app/desktop/session/sentiment-delivery-gate.tsx | exists_exact=False
+  **A08f** 会话确定性业务核算卡（四大跨境核算器契约） | expected=product/app/desktop/session/deterministic-calculators-card.tsx | exists_exact=False
+  **A11** 会话伴生浏览器实时预览面板 | expected=product/app/desktop/session/companion-browser-pane.tsx | exists_exact=False
+  **A12** 会话断网只读、未落盘保底与重试态 | expected=product/app/desktop/session/offline-resilience-banner.tsx | exists_exact=False
+  **21** 多专家编排视图 | expected=product/app/desktop/session/multi-expert-orchestration-view.tsx | exists_exact=False
+  **48b** 收件渠道配置抽屉 | expected=product/app/desktop/inbox/inbox-channels-drawer.tsx | exists_exact=True
+  **55b** 内置表格交付隔离审查窗（单元格级 Diff 与红线核验） | expected=product/app/desktop/session/excel-diff-panel.tsx | exists_exact=False
+  **16c** 工作区文件下钻与撤销写回堆栈 | expected=product/app/desktop/workspace/workspace-files-undo-page.tsx | exists_exact=False
+  **32b** 新建专家向导（能力组装与第 6 步测试验证） | expected=product/app/desktop/experts/create-expert-assembly.tsx | exists_exact=False
+  **39b** 外部知识库创建与资料范围编辑弹窗 | expected=product/app/desktop/knowledge/external-knowledge-modal.tsx | exists_exact=False
+  **56** 成果沉淀为自动化规则 | expected=product/app/desktop/automation/deliverable-to-automation-modal.tsx | exists_exact=True
+  **A16b** 扩展包卸载影响确认与单步操作恢复 | expected=product/app/desktop/extensions/plugin-uninstall-recovery.tsx | exists_exact=False
+  **A20c** 扩展管理 › Store 接入计划核验与四态回执抽屉（ADR-0687） | expected=product/app/desktop/market/store-install-plan-drawer.tsx | exists_exact=False
+  **A18b** 连接配置、授权与分步反馈 | expected=product/app/desktop/extensions/connector-config-modal.tsx | exists_exact=False
+  **77 / 79 / 80 / 81** 企业策略 / 成员 / 额度 / 离职交接 | expected=enterprise-offboarding-page.tsx | exists_exact=False
+
+=== 3. PRD1 vs PRD2 ENGINEERING DOCS & MATRIX DIFF ===
+PRD1 files (31): ['.canvas/text/layer9-web-usage-enterprise.txt', '.canvas/text/text-02e1844a.txt', '.canvas/text/text-19eab9c7.txt', '.canvas/text/text-1ac52600.txt', '.canvas/text/text-1eab87bd.txt', '.canvas/text/text-1fc2650d.txt', '.canvas/text/text-5710e6b2.txt', '.canvas/text/text-8a2f44e7.txt', '.canvas/text/text-a62ac7e1.txt', '.canvas/text/text-b1677235.txt', '.canvas/text/text-be2b0d6b.txt', '.canvas/text/text-e2c2dfc5.txt', '.canvas/text/text-e657ba03.txt', '.canvas/text/text-fc982e1e.txt', 'DESIGN.md', 'docs/FRONTEND_ENGINEERING_ALIGNMENT.md', 'docs/SCREEN_TO_CODE_CONTRACT_MATRIX.md', 'sage-craft.css', 'tailwind.config.js', 'uploads/01-ui-presentation-proposal-c7b577.md', 'uploads/02-to-spec-6902e6.md', 'uploads/03-to-ticket-9b7455.md', 'uploads/04-uiux-prompts-838218.md', 'uploads/design-node_10779816516079940792.md', 'uploads/design-node_13107538904786091565.md', 'uploads/design-node_6465864095221638907.md', 'uploads/manifest-f27166.json', 'uploads/manifest-sha256-8431dc.json', 'uploads/readme-a1c884.md', 'uploads/sage-uiux-prompt-20261210-77dfbc.md', 'uploads/sageagenticuiux-553537.md']
+PRD2 files (32): ['.canvas/text/layer9-web-usage-enterprise.txt', '.canvas/text/text-02e1844a.txt', '.canvas/text/text-19eab9c7.txt', '.canvas/text/text-1ac52600.txt', '.canvas/text/text-1eab87bd.txt', '.canvas/text/text-1fc2650d.txt', '.canvas/text/text-4f021e3e.txt', '.canvas/text/text-5710e6b2.txt', '.canvas/text/text-8a2f44e7.txt', '.canvas/text/text-a62ac7e1.txt', '.canvas/text/text-b1677235.txt', '.canvas/text/text-be2b0d6b.txt', '.canvas/text/text-e2c2dfc5.txt', '.canvas/text/text-e657ba03.txt', '.canvas/text/text-fc982e1e.txt', 'DESIGN.md', 'docs/FRONTEND_ENGINEERING_ALIGNMENT.md', 'docs/SCREEN_TO_CODE_CONTRACT_MATRIX.md', 'sage-craft.css', 'tailwind.config.js', 'uploads/01-ui-presentation-proposal-c7b577.md', 'uploads/02-to-spec-6902e6.md', 'uploads/03-to-ticket-9b7455.md', 'uploads/04-uiux-prompts-838218.md', 'uploads/design-node_10779816516079940792.md', 'uploads/design-node_13107538904786091565.md', 'uploads/design-node_6465864095221638907.md', 'uploads/manifest-f27166.json', 'uploads/manifest-sha256-8431dc.json', 'uploads/readme-a1c884.md', 'uploads/sage-uiux-prompt-20261210-77dfbc.md', 'uploads/sageagenticuiux-553537.md']
+Only in PRD1 files: []
+Only in PRD2 files: ['.canvas/text/text-4f021e3e.txt']
+  prd1 .canvas files (14): ['text/layer9-web-usage-enterprise.txt', 'text/text-02e1844a.txt', 'text/text-19eab9c7.txt', 'text/text-1ac52600.txt', 'text/text-1eab87bd.txt', 'text/text-1fc2650d.txt', 'text/text-5710e6b2.txt', 'text/text-8a2f44e7.txt', 'text/text-a62ac7e1.txt', 'text/text-b1677235.txt', 'text/text-be2b0d6b.txt', 'text/text-e2c2dfc5.txt', 'text/text-e657ba03.txt', 'text/text-fc982e1e.txt']
+  prd2 .canvas files (15): ['text/layer9-web-usage-enterprise.txt', 'text/text-02e1844a.txt', 'text/text-19eab9c7.txt', 'text/text-1ac52600.txt', 'text/text-1eab87bd.txt', 'text/text-1fc2650d.txt', 'text/text-4f021e3e.txt', 'text/text-5710e6b2.txt', 'text/text-8a2f44e7.txt', 'text/text-a62ac7e1.txt', 'text/text-b1677235.txt', 'text/text-be2b0d6b.txt', 'text/text-e2c2dfc5.txt', 'text/text-e657ba03.txt', 'text/text-fc982e1e.txt']
+
+=== 4. DESIGN.md SECTIONS & C1-C9 RULINGS COMPARISON ===
+DESIGN.md headings count: prd1=23, prd2=23, repo=24
+Only in PRD2 DESIGN.md headings: []
+Only in PRD1 DESIGN.md headings: []
+
+=== 5. ELECTRON APP13 REGIONS & CONTROL RATIO REASONS ===
+  app13-new-task-1440x900 (新任务 -> node_7122358522196340610): candVsBase=14.211% | {"verdict": "invalid", "threshold": 0.9, "control": {"path": "/Users/ll/Documents/Sage/.audit/prd-code-diff/live-electron/app13/baseline-app13-workflow-1440x900.png", "alignmentRatio": 0.945, "regionsScored": 55}, "alignmentRatio": 0.909}
+  app13-search-1440x900 (搜索 -> node_14737326481006823184): candVsBase=15.413% | {"verdict": "invalid", "threshold": 0.9, "control": {"path": "/Users/ll/Documents/Sage/.audit/prd-code-diff/live-electron/app13/baseline-app13-new-task-1440x900.png", "alignmentRatio": 0.956, "regionsScored": 45}, "alignmentRatio": 0.808}
+  app13-workflow-1440x900 (工作流 -> node_8551278938256812716): candVsBase=16.974% | {"verdict": "invalid", "threshold": 0.9, "control": {"path": "/Users/ll/Documents/Sage/.audit/prd-code-diff/live-electron/app13/baseline-app13-new-task-1440x900.png", "alignmentRatio": 0.945, "regionsScored": 55}, "alignmentRatio": 0.921}
+  app13-experts-1440x900 (专家 -> node_16841272954448933559): candVsBase=14.718% | {"verdict": "failed", "threshold": 0.9, "control": {"path": "/Users/ll/Documents/Sage/.audit/prd-code-diff/live-electron/app13/baseline-app13-new-task-1440x900.png", "alignmentRatio": 0.877, "regionsScored": 65}, "alignmentRatio": 0.885}
+  app13-knowledge-1440x900 (知识中心 -> node_11378458243446537301): candVsBase=13.79% | {"verdict": "passed", "threshold": 0.9, "control": {"path": "/Users/ll/Documents/Sage/.audit/prd-code-diff/live-electron/app13/baseline-app13-new-task-1440x900.png", "alignmentRatio": 0.892, "regionsScored": 65}, "alignmentRatio": 0.921}
+  app13-extensions-1440x900 (扩展 -> node_10803004661731719531): candVsBase=14.017% | {"verdict": "passed", "threshold": 0.9, "control": {"path": "/Users/ll/Documents/Sage/.audit/prd-code-diff/live-electron/app13/baseline-app13-new-task-1440x900.png", "alignmentRatio": 0.868, "regionsScored": 38}, "alignmentRatio": 0.9}
+  app13-inbox-1440x900 (收件 -> node_10240129445266952018): candVsBase=10.314% | {"verdict": "invalid", "threshold": 0.9, "control": {"path": "/Users/ll/Documents/Sage/.audit/prd-code-diff/live-electron/app13/baseline-app13-new-task-1440x900.png", "alignmentRatio": 0.906, "regionsScored": 53}, "alignmentRatio": 0.872}
+  app13-artifacts-1440x900 (成果 -> node_9455389801435077729): candVsBase=6.971% | {"verdict": "passed", "threshold": 0.9, "control": {"path": "/Users/ll/Documents/Sage/.audit/prd-code-diff/live-electron/app13/baseline-app13-new-task-1440x900.png", "alignmentRatio": 0.913, "regionsScored": 46}, "alignmentRatio": 0.938}
+  app13-automations-1440x900 (自动化 -> node_15732003075981349621): candVsBase=15.422% | {"verdict": "passed", "threshold": 0.9, "control": {"path": "/Users/ll/Documents/Sage/.audit/prd-code-diff/live-electron/app13/baseline-app13-new-task-1440x900.png", "alignmentRatio": 0.955, "regionsScored": 44}, "alignmentRatio": 0.965}
+  app13-in-progress-1440x900 (进行中 -> node_8555411049583612665): candVsBase=7.674% | {"verdict": "passed", "threshold": 0.9, "control": {"path": "/Users/ll/Documents/Sage/.audit/prd-code-diff/live-electron/app13/baseline-app13-new-task-1440x900.png", "alignmentRatio": 0.957, "regionsScored": 46}, "alignmentRatio": 1}
+  app13-workspace-1440x900 (工作区 -> node_18230488464774649683): candVsBase=8.872% | {"verdict": "passed", "threshold": 0.9, "control": {"path": "/Users/ll/Documents/Sage/.audit/prd-code-diff/live-electron/app13/baseline-app13-new-task-1440x900.png", "alignmentRatio": 0.977, "regionsScored": 43}, "alignmentRatio": 1}
+  app13-all-tasks-1440x900 (全部任务 -> node_7307877746428915611): candVsBase=8.627% | {"verdict": "passed", "threshold": 0.9, "control": {"path": "/Users/ll/Documents/Sage/.audit/prd-code-diff/live-electron/app13/baseline-app13-experts-1440x900.png", "alignmentRatio": 0.965, "regionsScored": 57}, "alignmentRatio": 1}
+  app13-settings-billing-1440x900 (账号与设置 -> node_5121386754694372002): candVsBase=16.84% | {"verdict": "passed", "threshold": 0.9, "control": {"path": "/Users/ll/Documents/Sage/.audit/prd-code-diff/live-electron/app13/candidate-control-app-newtask-1440x900.png", "alignmentRatio": 0.979, "regionsScored": 94}, "alignmentRatio": 1}
+
+=== 6. BANNED OFFICIAL-SOURCE & JARGON SCAN IN PRODUCT CODE ===
+  term 'nexscope': 1 hits -> ['product/app/desktop/extensions/extensions-failure-surfaces.tsx:44']
+  term 'dsh-plugin': 6 hits -> ['product/contracts.ts:13', 'product/plugin-inventory-projection.ts:118', 'product/plugin-inventory-projection.ts:127', 'product/plugin-market-registry.generated.ts:35', 'product/plugin-market-registry.generated.ts:37', 'product/app/desktop/extensions/extensions-failure-surfaces.tsx:40']
+  term 'experimental-translator': 2 hits -> ['product/plugin-inventory-projection.ts:143', 'product/plugin-market-registry.generated.ts:36']
+  term '社区市场': 4 hits -> ['product/plugin-inventory-projection.ts:319', 'product/plugin-inventory-projection.ts:365', 'product/plugin-inventory-projection.ts:411', 'product/plugin-inventory-projection.ts:484']
+  term '社区扩展': 4 hits -> ['product/plugin-inventory-projection.ts:320', 'product/plugin-inventory-projection.ts:366', 'product/plugin-inventory-projection.ts:412', 'product/plugin-inventory-projection.ts:485']
+  term '社区已安装': 3 hits -> ['product/app/desktop/extensions/installed-plugins-section.tsx:269', 'product/app/desktop/extensions/installed-plugins-section.tsx:272', 'product/app/desktop/extensions/installed-plugins-section.tsx:279']
+  term 'ppt_generator': 0 hits -> []
+  term 'sheet_processor': 0 hits -> []
+  term 'mcp:github': 2 hits -> ['product/commerce/overseas-commerce-catalogs.ts:12', 'product/app/desktop/extensions/extension-items.tsx:45']
+  term 'mcp:shopify_admin': 2 hits -> ['product/commerce/overseas-commerce-catalogs.ts:16', 'product/app/desktop/extensions/extension-items.tsx:46']
+  term 'mcp:amazon_sp_api': 2 hits -> ['product/commerce/overseas-commerce-catalogs.ts:21', 'product/app/desktop/extensions/extension-items.tsx:47']
+  term 'mcp:exa_search': 2 hits -> ['product/commerce/overseas-commerce-catalogs.ts:25', 'product/app/desktop/extensions/extension-items.tsx:48']
+  term 'requestId': 193 hits -> ['product/app/desktop/page.tsx:534', 'product/app/desktop/page.tsx:535', 'product/app/desktop/page.tsx:538', 'product/app/desktop/page.tsx:654', 'product/app/desktop/ui/sidebar-attention.tsx:20', 'product/app/desktop/ui/sidebar-attention.tsx:59']
+  term 'Case Control': 1 hits -> ['product/expert-registry.generated.ts:32']
+  term 'Skills装配': 1 hits -> ['product/expert-registry.generated.ts:32']
+  term 'kb-agent-qa': 10 hits -> ['product/app/desktop/extensions/store-workflow-catalog.ts:97', 'product/app/desktop/extensions/store-workflow-catalog.ts:100', 'product/app/desktop/extensions/mcp-preset-templates.ts:34', 'product/app/desktop/extensions/mcp-preset-templates.ts:55', 'product/app/desktop/extensions/mcp-preset-templates.ts:60', 'product/app/desktop/extensions/mcp-preset-templates.ts:103']
+  term 'NativeAgent知识库': 2 hits -> ['product/app/desktop/extensions/mcp-preset-templates.ts:76', 'product/app/desktop/extensions/mcp-preset-templates.ts:81']
+  term 'JSON 导入': 1 hits -> ['product/app/desktop/extensions/mcp-form-v2.tsx:341']
+
+=== 7. ONLY_IN_PRD1 (9) & ONLY_IN_PRD2 (7) COMPONENT/ROUTE AUDIT ===
+  [onlyInPrd1]
+    S2-24 | node_2384931907179490598 | 1440x900 | App端 · S2-24 按钮、列表与同步加载态规范标本 | preview=Sage 新任务 ⌘N 搜索 ⌘K 工作 工作流 进行中 6 收件 9 成果 资源 专家 知识中心 扩展 自动化 工作区 全部任务 德国站 Listing 批量发布与同步 吸奶器主图合规审核 李 账户与设置 本期已用 1,180 credits 加载与同步状态标本 刷新 已就绪 按钮提交中与锁定等待 提交锁定 任务提交与表单确认 确认提交 提交中… 内容审核批量应用 正在应用 3 项修改… 提交期间自动锁定重复点击，完成后恢复操作状态。
+    A13b | node_2630340089568833988 | 1440x900 | App端 · A13b 账户与设置 › 用量明细与退款记录 | preview=Sage 新任务 ⌘N 搜索 ⌘K 工作 工作流 进行中 6 收件 9 成果 资源 专家 知识中心 扩展 自动化 工作区 全部任务 德国站 Listing 批量发布与同步 吸奶器主图合规审核 李 账户与设置 本期已用 1,180 credits 设置 个人资料 用量与账单 外观与语言 通知 记忆 快捷键 模型 扩展 安全 企业管理 帮助与诊断 ← 用量与账单 用量明细与退款记录 导出明细 CSV 当前计费账户： Lillian Li ·
+    DS3-A05d | node_1785787116044335279 | 1440x900 | App端 · DS3-A05d 会话报价卡（报价过期与原账户报价） | preview=Sage 新任务 ⌘N 搜索 ⌘K 工作 工作流 进行中 6 收件 9 成果 资源 专家 知识中心 扩展 自动化 工作区 全部任务 德国站 Listing 批量发布与同步 吸奶器主图合规审核 李 账户与设置 本期已用 1,180 credits 吸奶器主图合规审核 北美上新 Q1 报价需重新确认 林 李 编排 林 林溪 主责 内容与合规 · 11:04 报价已过期（有效期 30 分钟），请重新报价。 工业级内容审核 · 报价超时 已过期
+    DS3-A05e | node_17167767466874318746 | 1440x900 | App端 · DS3-A05e 会话报价卡（充值到账后继续运行） | preview=Sage 新任务 ⌘N 搜索 ⌘K 工作 工作流 进行中 6 收件 9 成果 资源 专家 知识中心 扩展 自动化 工作区 全部任务 德国站 Listing 批量发布与同步 吸奶器主图合规审核 L 账户与设置 本期已用 1,180 credits 吸奶器主图合规审核 北美上新 Q1 余额已到账 编排 Lillian Li 今天 10:31 帮我审核这 5 张吸奶器主图和场景图，看看能不能上 Amazon 北美站。 林 林溪 工作流报价 余
+    DS3-A07f | node_6839673944602675876 | 1440x900 | App端 · DS3-A07f 会话 · 运行失败与重试 | preview=Sage 新任务 ⌘N 搜索 ⌘K 工作 工作流 进行中 6 收件 9 成果 资源 专家 知识中心 扩展 自动化 工作区 全部任务 德国站 Listing 批量发布与同步 吸奶器主图合规审核 L 账户与设置 本期已用 1,180 credits 吸奶器主图合规审核 北美上新 Q1 运行失败 林 L 编排 已就绪 已确认报价 · 预留 50 credits（5 张 · 10 credits / 张） 可用 1,180 credits 用工
+    DS3-A08f | node_11676933387352942975 | 1440x900 | App端 · DS3-A08f 会话 · 部分交付与按合格计费 | preview=Sage 新任务 ⌘N 搜索 ⌘K 工作 工作流 进行中 6 收件 9 成果 资源 专家 知识中心 扩展 自动化 工作区 全部任务 德国站 Listing 批量发布与同步 吸奶器主图合规审核 L 账户与设置 本期已用 1,180 credits 吸奶器主图合规审核 北美上新 Q1 部分交付 2/5 林 李 编排 已就绪 林 林溪 主责 内容与合规 · 10:42 本次共提交 5 张图，已审完并交付 2 张（主图-01 含 1 处促销角标
+    DS3-A10c | node_10971631830819866857 | 1440x900 | App端 · DS3-A10c 会话 · 申诉判定结果（成立与不成立） | preview=Sage 新任务 ⌘N 搜索 ⌘K 工作 工作流 进行中 6 收件 9 成果 资源 专家 知识中心 扩展 自动化 工作区 全部任务 德国站 Listing 批量发布与同步 吸奶器主图合规审核 L 账户与设置 本期已用 1,180 credits 吸奶器主图合规审核 · 申诉判定结果 北美上新 Q1 申诉已判定 林 李 编排 已就绪 申诉对象 场景-03.jpg · 问题类型：结论判错 原审核结论：暖光灯与婴儿头部距离：画面无参照物，测不
+    DS2-A10d | node_5635380553256720892 | 1440x900 | App端 · DS2-A10d 会话 · 申诉补充材料弹窗 | preview=Sage 新任务 ⌘N 搜索 ⌘K 工作 工作流 进行中 6 收件 9 成果 资源 专家 知识中心 扩展 自动化 工作区 全部任务 德国站 Listing 批量发布与同步 吸奶器主图合规审核 L 账户与设置 本期已用 1,180 credits 吸奶器主图合规审核 北美上新 Q1 申诉中 编排 内容审核报告 · 5 张图 工业级内容审核 · 12月2日 10:42 交付 · 不符合 2 · 无法判断 1 · 未计费 1 下载汇总表 3 
+    DS2-Cards | node_4242299482738317937 | 1440x900 | App端 · DS2-Cards 会话内工作流卡片全状态规范板 | preview=Sage 新任务 ⌘N 搜索 ⌘K 工作 工作流 进行中 6 收件 9 成果 资源 专家 知识中心 扩展 自动化 工作区 全部任务 德国站 Listing 批量发布与同步 吸奶器主图合规审核 L 账户与设置 本期已用 1,180 credits 会话内工作流卡片 · 全状态对照 持久化于当前会话，关闭窗口后重开自动恢复最新进度与账单状态 共 8 态 01 用户情绪分析 · 90 天评论 排队中 已预留 200 credits · 队列第
+  [onlyInPrd2]
+    W08 | node_17725462980120498460 | 1440x1024 | 网站端 · W08 申诉弹窗 | preview=Sage 产品 AI 团队 企业服务 价格 文档 李 李琳 下载 Sage Store / 工业级内容审核 / 结果 工业级内容审核 已扣 40 credits · 申诉期内 内容审核报告 · 5 张图 12月2日 10:42 交付 · 不符合 2 · 无法判断 1 · 未计费 1 下载汇总表 申诉这次交付 运行编号 R20261202-0042 · 12月5日 10:42 前可申诉。同一次运行只能提交一次申诉，之后可补充材料。 申诉哪
+    W09 | node_13542800844105260424 | 1440x1024 | 网站端 · W09/W49 申诉中与判定结果 | preview=Sage 产品 AI 团队 企业服务 价格 文档 李 李琳 下载 待验收与申诉 / A1202-01 工业级内容审核 · 申诉详情 W09 申诉中 W49 申诉成立 W49 不成立 申诉中 已提交申诉，运营将在 2 个工作日内判定 申诉期间已扣的 40 credits 先不动；你可以补充材料，判定结果会写明理由。 补充材料 申诉成立 已退回 10 credits（场景-03.jpg） 理由：复核确认图内存在婴儿床比例参照物，可测量安全距
+    W39 | node_9733174585120973167 | 1440x1024 | 网站端 · W39 报价余额不足拦截 | preview=Sage 产品 AI 团队 企业服务 价格 文档 李 李琳 下载 Sage Store / 工业级内容审核 / 网页运行 工业级内容审核 付费运行 ✓ 上传资料 2 确认报价 · 余额不足 3 逐张审核 4 交付与验收 ! credits 余额不足，无法开始审核 本次预计消耗 50 credits（最多 50 credits），当前可用余额 20 credits，还差 30 credits。请先充值后再继续。 交付物 每张图一份审核报告
+    W06b | node_9468326815157927846 | 1440x1024 | 网站端 · W06b/W40/W48 取消、失败重试与部分交付 | preview=Sage 产品 AI 团队 企业服务 价格 文档 李 李琳 下载 Sage Store / 工业级内容审核 / 运行状态 工业级内容审核 · 异常与取消状态 W06b 取消后 W40 运行失败 W48 部分交付 已取消运行 · 完成 2/5 张 已审完的 2 张正常交付并按合格计费（20 credits）；未审的 3 张不计费，预留 30 credits 已退回。 已取消 主图-01.jpg 已交付 · 计 10 credits 主图-
+    W03b | node_11721504647448446700 | 1440x1024 | 网站端 · W03b 接入其他 AI 工具（一键复制） | preview=Sage 产品 AI 团队 企业服务 价格 文档 登录 下载 Sage Store / 工业级内容审核 工业级内容审核 已上架 按设计规范和合规规则逐张审核商品图：测安全距离，逐项判断法务合规、措辞、平台规则、设计常识是否符合。 接入其他 AI 工具 无需登录即可直接复制提示词，粘贴到 Claude、Cursor、ChatGPT 或扣子中即可安装调用。 已复制 请阅读 https://store.sagegogo.com/install
+    A20c | node_13241942479274263746 | 1440x1024 | App端 · A20c 扩展管理 › Store 接入计划核验与四态回执抽屉（ADR-0687） | preview=Sage 新任务 ⌘N 搜索 ⌘K 工作 工作流 进行中 6 收件 9 成果 资源 专家 知识中心 扩展 自动化 工作区 全部任务 德国站 Listing 批量发布与同步 吸奶器主图合规审核 李 账号与设置 本期已用 1,180 credits 扩展管理 Sage 官方源 导入 Store 接入计划 刷新 已就绪 市场 扩展包 3 连接器 4 技能 5 内置基础工具在「账号与设置 › 工具目录」查看策略，知识库在「知识中心」管理 市场 
+    A08f | node_3373369438450972353 | 1440x1024 | App端 · A08f 会话确定性业务核算卡（四大跨境核算器契约） | preview=Sage 新任务 ⌘N 搜索 ⌘K 工作 工作流 进行中 6 收件 9 成果 资源 专家 知识中心 扩展 自动化 工作区 全部任务 德国站便携吸奶器新品测算 · SYN0000101 吸奶器主图合规审核 李 账号与设置 本期已用 1,180 credits 德国站便携吸奶器新品测算 · SYN0000101 四大确定性核算器契约 明 知 后端直出十进制 · 禁前端自算 明 明镜 经营分析与利润核算 协同：知量 · 15:42 确定性业务

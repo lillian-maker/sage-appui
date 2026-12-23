@@ -1,0 +1,19 @@
+{
+  "id": "node_4683685695633947521",
+  "title": "App端 · 109 极窄窗口 800 市场洞察证据分级与来源高亮",
+  "width": 800,
+  "height": 900,
+  "deviceType": "TABLET",
+  "screenType": "DESIGN",
+  "sourceUri": "screens/app-narrow-session-market-insights-800/index.html",
+  "canvasPosition": {
+    "x": 12600,
+    "y": 66835,
+    "width": 800,
+    "height": 900
+  },
+  "htmlCode": {
+    "mimeType": "text/html",
+    "name": "projects/14193097608986504913/files/node_4683685695633947521"
+  }
+}

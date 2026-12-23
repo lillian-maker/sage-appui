@@ -1,0 +1,19 @@
+{
+  "id": "node_14448760317705818188",
+  "title": "App端 · A07b 会话运行中取消后",
+  "width": 1440,
+  "height": 900,
+  "deviceType": "DESKTOP",
+  "screenType": "DESIGN",
+  "sourceUri": "screens/app-session-cancelled/index.html",
+  "canvasPosition": {
+    "x": 3600,
+    "y": 11336,
+    "width": 1440,
+    "height": 900
+  },
+  "htmlCode": {
+    "mimeType": "text/html",
+    "name": "projects/14193097608986504913/files/node_14448760317705818188"
+  }
+}

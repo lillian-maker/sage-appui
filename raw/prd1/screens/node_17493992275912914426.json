@@ -1,0 +1,19 @@
+{
+  "id": "node_17493992275912914426",
+  "title": "App端 · A01c 市场工作流详情抽屉（多语言 Listing 本地化）",
+  "width": 1440,
+  "height": 900,
+  "deviceType": "DESKTOP",
+  "screenType": "DESIGN",
+  "sourceUri": "screens/app-market-workflow-detail-drawer/index.html",
+  "canvasPosition": {
+    "x": 5558,
+    "y": 4713,
+    "width": 1440,
+    "height": 900
+  },
+  "htmlCode": {
+    "mimeType": "text/html",
+    "name": "projects/14193097608986504913/files/node_17493992275912914426"
+  }
+}

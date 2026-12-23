@@ -1,0 +1,19 @@
+{
+  "id": "node_5195905806537598379",
+  "title": "App端 · DS1-B3a 登录与账户关联异常（未登录 · 失效 · 未关联网站）",
+  "width": 1440,
+  "height": 900,
+  "deviceType": "DESKTOP",
+  "screenType": "DESIGN",
+  "sourceUri": "screens/app-auth-account-errors-a/index.html",
+  "canvasPosition": {
+    "x": 1944,
+    "y": 49643,
+    "width": 1440,
+    "height": 900
+  },
+  "htmlCode": {
+    "mimeType": "text/html",
+    "name": "projects/14193097608986504913/files/node_5195905806537598379"
+  }
+}

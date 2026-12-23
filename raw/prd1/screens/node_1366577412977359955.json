@@ -1,0 +1,19 @@
+{
+  "id": "node_1366577412977359955",
+  "title": "App端 · T07 深色对照 › 新锐 · 电光 (sharp-electric dark)",
+  "width": 1440,
+  "height": 900,
+  "deviceType": "DESKTOP",
+  "screenType": "DESIGN",
+  "sourceUri": "screens/app-dark-theme-sharp-electric/index.html",
+  "canvasPosition": {
+    "x": 12635,
+    "y": 50716,
+    "width": 1440,
+    "height": 900
+  },
+  "htmlCode": {
+    "mimeType": "text/html",
+    "name": "projects/14193097608986504913/files/node_1366577412977359955"
+  }
+}

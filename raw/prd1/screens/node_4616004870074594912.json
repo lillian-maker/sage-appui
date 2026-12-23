@@ -1,0 +1,19 @@
+{
+  "id": "node_4616004870074594912",
+  "title": "App端 · 69 多端登录与权限安全设置",
+  "width": 1440,
+  "height": 900,
+  "deviceType": "DESKTOP",
+  "screenType": "DESIGN",
+  "sourceUri": "screens/app-settings-security/index.html",
+  "canvasPosition": {
+    "x": 10800,
+    "y": 37875,
+    "width": 1440,
+    "height": 900
+  },
+  "htmlCode": {
+    "mimeType": "text/html",
+    "name": "projects/14193097608986504913/files/node_4616004870074594912"
+  }
+}

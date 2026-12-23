@@ -1,0 +1,19 @@
+{
+  "id": "node_18230488464774649683",
+  "title": "App端 · 16 工作区总览",
+  "width": 1440,
+  "height": 900,
+  "deviceType": "DESKTOP",
+  "screenType": "DESIGN",
+  "sourceUri": "screens/app-workspace-overview/index.html",
+  "canvasPosition": {
+    "x": 5400,
+    "y": 44625,
+    "width": 1440,
+    "height": 900
+  },
+  "htmlCode": {
+    "mimeType": "text/html",
+    "name": "projects/14193097608986504913/files/node_18230488464774649683"
+  }
+}

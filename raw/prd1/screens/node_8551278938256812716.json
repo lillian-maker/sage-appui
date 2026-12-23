@@ -1,0 +1,19 @@
+{
+  "id": "node_8551278938256812716",
+  "title": "App端 · A01 工作流",
+  "width": 1440,
+  "height": 900,
+  "deviceType": "DESKTOP",
+  "screenType": "DESIGN",
+  "sourceUri": "screens/app-extensions-workflows/index.html",
+  "canvasPosition": {
+    "x": 5660,
+    "y": 3043,
+    "width": 1440,
+    "height": 900
+  },
+  "htmlCode": {
+    "mimeType": "text/html",
+    "name": "projects/14193097608986504913/files/node_8551278938256812716"
+  }
+}

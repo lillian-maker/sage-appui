@@ -1,0 +1,19 @@
+{
+  "id": "node_17167767466874318746",
+  "title": "App端 · DS3-A05e 会话报价卡（充值到账后继续运行）",
+  "width": 1440,
+  "height": 900,
+  "deviceType": "DESKTOP",
+  "screenType": "DESIGN",
+  "sourceUri": "screens/app-session-quote-topup-resumed/index.html",
+  "canvasPosition": {
+    "x": 3611,
+    "y": 17919,
+    "width": 1440,
+    "height": 900
+  },
+  "htmlCode": {
+    "mimeType": "text/html",
+    "name": "projects/14193097608986504913/files/node_17167767466874318746"
+  }
+}

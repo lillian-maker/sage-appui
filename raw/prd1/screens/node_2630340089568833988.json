@@ -1,0 +1,19 @@
+{
+  "id": "node_2630340089568833988",
+  "title": "App端 · A13b 账户与设置 › 用量明细与退款记录",
+  "width": 1440,
+  "height": 900,
+  "deviceType": "DESKTOP",
+  "screenType": "DESIGN",
+  "sourceUri": "screens/app-account-billing-details/index.html",
+  "canvasPosition": {
+    "x": 10826,
+    "y": 36156,
+    "width": 1440,
+    "height": 900
+  },
+  "htmlCode": {
+    "mimeType": "text/html",
+    "name": "projects/14193097608986504913/files/node_2630340089568833988"
+  }
+}

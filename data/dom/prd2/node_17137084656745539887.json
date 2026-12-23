@@ -1,0 +1,221 @@
+{
+  "viewport": {
+    "vw": 1440,
+    "vh": 1024,
+    "scrollW": 1440,
+    "scrollH": 1024,
+    "rootH": 900
+  },
+  "tokens": {
+    "bodyBg": "rgb(251, 250, 247)",
+    "bodyColor": "rgb(17, 17, 17)",
+    "bodyFont": "Manrope, \"Noto Sans SC\", -apple-system, \"system-ui\", sans-serif",
+    "bodyFs": "16px",
+    "rootBg": "rgb(251, 250, 247)",
+    "h1Text": "四类通用异常态 · 空 / 加载 / 错误 / 无权限",
+    "h1Font": "Manrope, sans-serif",
+    "h1Fs": "24px",
+    "sidebarBg": null,
+    "sidebarW": null,
+    "primaryBtnBg": "rgb(17, 17, 17)"
+  },
+  "sidebar": {
+    "itemCount": 0,
+    "items": [],
+    "activeHighlights": [],
+    "leftBorderBars": 0,
+    "workflowHasRedDot": false,
+    "accountEntry": null
+  },
+  "zone0": {
+    "present": false,
+    "readyText": false,
+    "hasBell": false,
+    "topbarHeight": null
+  },
+  "buttons": {
+    "total": 7,
+    "wrappedButtons": 0,
+    "flattenedButtons": 7,
+    "sample": [
+      {
+        "text": "新建任务",
+        "w": 72.5,
+        "h": 16.6,
+        "fs": "12px",
+        "lh": "16.8px",
+        "textBoxTrim": "trim-both",
+        "bg": "rgb(17, 17, 17)",
+        "radius": "6px",
+        "whiteSpace": "normal",
+        "top": 343,
+        "left": 62
+      },
+      {
+        "text": "接入外部库",
+        "w": 86.6,
+        "h": 18.6,
+        "fs": "12px",
+        "lh": "16.8px",
+        "textBoxTrim": "trim-both",
+        "bg": "rgb(255, 255, 255)",
+        "radius": "6px",
+        "whiteSpace": "normal",
+        "top": 341,
+        "left": 390
+      },
+      {
+        "text": "取消加载",
+        "w": 74.5,
+        "h": 18.6,
+        "fs": "12px",
+        "lh": "16.8px",
+        "textBoxTrim": "trim-both",
+        "bg": "rgb(255, 255, 255)",
+        "radius": "6px",
+        "whiteSpace": "normal",
+        "top": 347,
+        "left": 1084
+      },
+      {
+        "text": "重试",
+        "w": 50.3,
+        "h": 18.6,
+        "fs": "12px",
+        "lh": "16.8px",
+        "textBoxTrim": "trim-both",
+        "bg": "rgb(255, 255, 255)",
+        "radius": "6px",
+        "whiteSpace": "normal",
+        "top": 687,
+        "left": 62
+      },
+      {
+        "text": "重新授权",
+        "w": 74.5,
+        "h": 18.6,
+        "fs": "12px",
+        "lh": "16.8px",
+        "textBoxTrim": "trim-both",
+        "bg": "rgb(255, 255, 255)",
+        "radius": "6px",
+        "whiteSpace": "normal",
+        "top": 687,
+        "left": 390
+      },
+      {
+        "text": "申请加入",
+        "w": 74.5,
+        "h": 18.6,
+        "fs": "12px",
+        "lh": "16.8px",
+        "textBoxTrim": "trim-both",
+        "bg": "rgb(255, 255, 255)",
+        "radius": "6px",
+        "whiteSpace": "normal",
+        "top": 687,
+        "left": 756
+      },
+      {
+        "text": "调整范围",
+        "w": 74.5,
+        "h": 18.6,
+        "fs": "12px",
+        "lh": "16.8px",
+        "textBoxTrim": "trim-both",
+        "bg": "rgb(255, 255, 255)",
+        "radius": "6px",
+        "whiteSpace": "normal",
+        "top": 687,
+        "left": 1084
+      }
+    ]
+  },
+  "footerSymmetry": [
+    {
+      "pt": "12px",
+      "pb": "12px",
+      "parentPb": "0px",
+      "parentPt": "0px",
+      "text": "工作区还没有任务 在输入框描述目标，专家会开始工作 新建任务"
+    },
+    {
+      "pt": "12px",
+      "pb": "12px",
+      "parentPb": "0px",
+      "parentPt": "0px",
+      "text": "尚未登记外部知识库 先在扩展中配置连接器，再按需登记 接入外部库"
+    },
+    {
+      "pt": "8px",
+      "pb": "0px",
+      "parentPb": "16px",
+      "parentPt": "16px",
+      "text": "仅当接口明确返回为空时展示；给出单一明确的下一步行动。"
+    },
+    {
+      "pt": "12px",
+      "pb": "12px",
+      "parentPb": "0px",
+      "parentPt": "0px",
+      "text": "加载超过 300ms 显示骨架 避免瞬时闪烁"
+    },
+    {
+      "pt": "12px",
+      "pb": "12px",
+      "parentPb": "0px",
+      "parentPt": "0px",
+      "text": "仍在加载外部知识库… 超过 10 秒提供取消，不缓存未完成结果 取消加载"
+    },
+    {
+      "pt": "8px",
+      "pb": "0px",
+      "parentPb": "16px",
+      "parentPt": "16px",
+      "text": "超时后保留用户已输入上下文，支持随时中止并重试。"
+    },
+    {
+      "pt": "12px",
+      "pb": "12px",
+      "parentPb": "0px",
+      "parentPt": "0px",
+      "text": "任务列表暂时无法读取 已加载的内容保留在下方，错误码仅记入诊断包 重试"
+    },
+    {
+      "pt": "12px",
+      "pb": "12px",
+      "parentPb": "0px",
+      "parentPt": "0px",
+      "text": "连接授权已过期，无法访问 保留已选范围与阻塞原因，绝不静默回退全工作区 重新授权"
+    },
+    {
+      "pt": "8px",
+      "pb": "0px",
+      "parentPb": "16px",
+      "parentPt": "16px",
+      "text": "服务不可用时绝不显示“还没有…”；用量读不到时显示“—”而非 0。"
+    },
+    {
+      "pt": "12px",
+      "pb": "12px",
+      "parentPb": "0px",
+      "parentPt": "0px",
+      "text": "你还不是这个工作区的成员 失权任务直接移出列表，不显示对象内容 申请加入"
+    }
+  ],
+  "switches": [],
+  "pressedChips": [],
+  "drawerInfo": null,
+  "redlines": {
+    "opacityAbuse": 0,
+    "boxInBox": 0,
+    "solidPrimarySpanBadges": 0
+  },
+  "visibleText": "Sage 桌面端 · 通用异常态规范\nStatePanel 2×2 矩阵\n通用组件与状态规范\n四类通用异常态 · 空 / 加载 / 错误 / 无权限\n\n每类状态只写用户能看懂的原因，并给出唯一的下一步动作。空 ≠ 读不到——服务不可用时绝不显示“还没有…”。\n\n10px 圆角 · 零阴影卡片\n01 · 空状态\n还没有任务或成果\n正常空态\n工作区还没有任务\n在输入框描述目标，专家会开始工作\n新建任务\n尚未登记外部知识库\n先在扩展中配置连接器，再按需登记\n接入外部库\n\n仅当接口明确返回为空时展示；给出单一明确的下一步行动。\n\n02 · 加载与超时\n300ms 骨架 · 10 秒超时可取消\n10s 阈值\n加载超过 300ms 显示骨架\n避免瞬时闪烁\n仍在加载外部知识库…\n超过 10 秒提供取消，不缓存未完成结果\n取消加载\n\n超时后保留用户已输入上下文，支持随时中止并重试。\n\n03 · 读取失败\n保留已加载缓存，绝不清空\n非阻塞重试\n任务列表暂时无法读取\n已加载的内容保留在下方，错误码仅记入诊断包\n重试\n连接授权已过期，无法访问\n保留已选范围与阻塞原因，绝不静默回退全工作区\n重新授权\n\n服务不可用时绝不显示“还没有…”；用量读不到时显示“—”而非 0。\n\n04 · 无权限隔离\n不泄露无权对象名称与存在性\n最小暴露\n你还不是这个工作区的成员\n失权任务直接移出列表，不显示对象内容\n申请加入\n目标容器无读取权限\n仅标明覆盖缺口与部分结果，不泄露容器名称\n调整范围\n\n无权访问时提供“申请加入 / 调整范围 / 返回”，严禁暴露内部权限字段。\n\n统一准则：空 ≠ 读不到——服务不可用时绝不显示“还没有…”；数量读不到时显示“数量未知”或“—”而不是 0；外部连接失效时保留已选与阻塞原因，绝不静默扩大查询范围。",
+  "id": "node_17137084656745539887",
+  "title": "App端 · 83 四类通用异常态",
+  "declaredViewport": {
+    "width": 1440,
+    "height": 1024
+  }
+}

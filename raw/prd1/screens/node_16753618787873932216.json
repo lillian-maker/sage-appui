@@ -1,0 +1,19 @@
+{
+  "id": "node_16753618787873932216",
+  "title": "App端 · T02 主题对照 › 新锐 · 电光 (sharp-electric)",
+  "width": 1440,
+  "height": 1024,
+  "deviceType": "DESKTOP",
+  "screenType": "DESIGN",
+  "sourceUri": "screens/app-theme-sharp-electric/index.html",
+  "canvasPosition": {
+    "x": 12600,
+    "y": 39397,
+    "width": 1440,
+    "height": 1024
+  },
+  "htmlCode": {
+    "mimeType": "text/html",
+    "name": "projects/14193097608986504913/files/node_16753618787873932216"
+  }
+}

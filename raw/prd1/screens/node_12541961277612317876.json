@@ -1,0 +1,19 @@
+{
+  "id": "node_12541961277612317876",
+  "title": "App端 · A08 会话审核报告与交付",
+  "width": 1440,
+  "height": 900,
+  "deviceType": "DESKTOP",
+  "screenType": "DESIGN",
+  "sourceUri": "screens/app-session-audit-delivery/index.html",
+  "canvasPosition": {
+    "x": 3600,
+    "y": 33401,
+    "width": 1440,
+    "height": 900
+  },
+  "htmlCode": {
+    "mimeType": "text/html",
+    "name": "projects/14193097608986504913/files/node_12541961277612317876"
+  }
+}

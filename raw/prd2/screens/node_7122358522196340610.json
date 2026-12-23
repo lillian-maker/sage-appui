@@ -1,0 +1,19 @@
+{
+  "id": "node_7122358522196340610",
+  "title": "App端 · 03 新建任务",
+  "width": 1440,
+  "height": 900,
+  "deviceType": "DESKTOP",
+  "screenType": "DESIGN",
+  "sourceUri": "screens/app-new-task/index.html",
+  "canvasPosition": {
+    "x": 1800,
+    "y": 3812,
+    "width": 1440,
+    "height": 900
+  },
+  "htmlCode": {
+    "mimeType": "text/html",
+    "name": "projects/11167952065278097692/files/node_7122358522196340610"
+  }
+}

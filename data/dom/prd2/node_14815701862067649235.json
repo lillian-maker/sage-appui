@@ -1,0 +1,409 @@
+{
+  "viewport": {
+    "vw": 1440,
+    "vh": 900,
+    "scrollW": 1440,
+    "scrollH": 900,
+    "rootH": 900
+  },
+  "tokens": {
+    "bodyBg": "rgb(255, 255, 255)",
+    "bodyColor": "rgb(15, 21, 28)",
+    "bodyFont": "Manrope, \"Noto Sans SC\", sans-serif",
+    "bodyFs": "16px",
+    "rootBg": "rgb(255, 255, 255)",
+    "h1Text": "上午好",
+    "h1Font": "Manrope, \"Noto Sans SC\", sans-serif",
+    "h1Fs": "28px",
+    "sidebarBg": "rgb(244, 246, 249)",
+    "sidebarW": 256,
+    "primaryBtnBg": "rgb(57, 99, 151)"
+  },
+  "sidebar": {
+    "itemCount": 13,
+    "items": [
+      {
+        "text": "新任务 ⌘N",
+        "h": 36,
+        "bg": "rgb(255, 255, 255)",
+        "cls": "h-[36px] flex items-center justify-between px-sm rounded-[10px] bg-surface border border-border text-ink font-body text-body-sm font-medium transition-colors"
+      },
+      {
+        "text": "搜索 ⌘K",
+        "h": 32,
+        "bg": "rgba(0, 0, 0, 0)",
+        "cls": "h-[32px] flex items-center justify-between px-sm rounded-control text-muted hover:bg-overlay font-body text-body-sm transition-colors"
+      },
+      {
+        "text": "工作流",
+        "h": 32,
+        "bg": "rgba(0, 0, 0, 0)",
+        "cls": "h-[32px] flex items-center gap-sm px-sm rounded-control text-muted hover:bg-overlay font-body text-body-sm transition-colors"
+      },
+      {
+        "text": "进行中 6",
+        "h": 32,
+        "bg": "rgba(0, 0, 0, 0)",
+        "cls": "h-[32px] flex items-center justify-between px-sm rounded-control text-muted hover:bg-overlay font-body text-body-sm transition-colors"
+      },
+      {
+        "text": "收件 9",
+        "h": 32,
+        "bg": "rgba(0, 0, 0, 0)",
+        "cls": "h-[32px] flex items-center justify-between px-sm rounded-control text-muted hover:bg-overlay font-body text-body-sm transition-colors"
+      },
+      {
+        "text": "成果",
+        "h": 32,
+        "bg": "rgba(0, 0, 0, 0)",
+        "cls": "h-[32px] flex items-center gap-sm px-sm rounded-control text-muted hover:bg-overlay font-body text-body-sm transition-colors"
+      },
+      {
+        "text": "专家",
+        "h": 32,
+        "bg": "rgba(0, 0, 0, 0)",
+        "cls": "h-[32px] flex items-center gap-sm px-sm rounded-control text-muted hover:bg-overlay font-body text-body-sm transition-colors"
+      },
+      {
+        "text": "知识中心",
+        "h": 32,
+        "bg": "rgba(0, 0, 0, 0)",
+        "cls": "h-[32px] flex items-center gap-sm px-sm rounded-control text-muted hover:bg-overlay font-body text-body-sm transition-colors"
+      },
+      {
+        "text": "扩展",
+        "h": 32,
+        "bg": "rgba(0, 0, 0, 0)",
+        "cls": "h-[32px] flex items-center gap-sm px-sm rounded-control text-muted hover:bg-overlay font-body text-body-sm transition-colors"
+      },
+      {
+        "text": "自动化",
+        "h": 32,
+        "bg": "rgba(0, 0, 0, 0)",
+        "cls": "h-[32px] flex items-center gap-sm px-sm rounded-control text-muted hover:bg-overlay font-body text-body-sm transition-colors"
+      },
+      {
+        "text": "全部任务",
+        "h": 30,
+        "bg": "rgba(0, 0, 0, 0)",
+        "cls": "h-[30px] shrink-0 flex items-center px-sm rounded-control text-muted hover:bg-overlay font-caption text-caption-sm truncate transition-colors"
+      },
+      {
+        "text": "德国站 Listing 批量发布与同步",
+        "h": 30,
+        "bg": "rgba(0, 0, 0, 0)",
+        "cls": "h-[30px] shrink-0 flex items-center px-sm rounded-control text-muted hover:bg-overlay font-caption text-caption-sm truncate transition-colors"
+      },
+      {
+        "text": "吸奶器主图合规审核",
+        "h": 30,
+        "bg": "rgba(0, 0, 0, 0)",
+        "cls": "h-[30px] shrink-0 flex items-center px-sm rounded-control text-muted hover:bg-overlay font-caption text-caption-sm truncate transition-colors"
+      }
+    ],
+    "activeHighlights": [
+      {
+        "text": "搜索 ⌘K",
+        "bg": "rgba(0, 0, 0, 0)",
+        "cls": "h-[32px] flex items-center justify-between px-sm rounded-control text-muted hover:bg-overlay font-body text-body-sm transition-colors"
+      },
+      {
+        "text": "工作流",
+        "bg": "rgba(0, 0, 0, 0)",
+        "cls": "h-[32px] flex items-center gap-sm px-sm rounded-control text-muted hover:bg-overlay font-body text-body-sm transition-colors"
+      },
+      {
+        "text": "进行中 6",
+        "bg": "rgba(0, 0, 0, 0)",
+        "cls": "h-[32px] flex items-center justify-between px-sm rounded-control text-muted hover:bg-overlay font-body text-body-sm transition-colors"
+      },
+      {
+        "text": "收件 9",
+        "bg": "rgba(0, 0, 0, 0)",
+        "cls": "h-[32px] flex items-center justify-between px-sm rounded-control text-muted hover:bg-overlay font-body text-body-sm transition-colors"
+      },
+      {
+        "text": "成果",
+        "bg": "rgba(0, 0, 0, 0)",
+        "cls": "h-[32px] flex items-center gap-sm px-sm rounded-control text-muted hover:bg-overlay font-body text-body-sm transition-colors"
+      },
+      {
+        "text": "专家",
+        "bg": "rgba(0, 0, 0, 0)",
+        "cls": "h-[32px] flex items-center gap-sm px-sm rounded-control text-muted hover:bg-overlay font-body text-body-sm transition-colors"
+      },
+      {
+        "text": "知识中心",
+        "bg": "rgba(0, 0, 0, 0)",
+        "cls": "h-[32px] flex items-center gap-sm px-sm rounded-control text-muted hover:bg-overlay font-body text-body-sm transition-colors"
+      },
+      {
+        "text": "扩展",
+        "bg": "rgba(0, 0, 0, 0)",
+        "cls": "h-[32px] flex items-center gap-sm px-sm rounded-control text-muted hover:bg-overlay font-body text-body-sm transition-colors"
+      },
+      {
+        "text": "自动化",
+        "bg": "rgba(0, 0, 0, 0)",
+        "cls": "h-[32px] flex items-center gap-sm px-sm rounded-control text-muted hover:bg-overlay font-body text-body-sm transition-colors"
+      },
+      {
+        "text": "全部任务",
+        "bg": "rgba(0, 0, 0, 0)",
+        "cls": "h-[30px] shrink-0 flex items-center px-sm rounded-control text-muted hover:bg-overlay font-caption text-caption-sm truncate transition-colors"
+      },
+      {
+        "text": "德国站 Listing 批量发布与同步",
+        "bg": "rgba(0, 0, 0, 0)",
+        "cls": "h-[30px] shrink-0 flex items-center px-sm rounded-control text-muted hover:bg-overlay font-caption text-caption-sm truncate transition-colors"
+      },
+      {
+        "text": "吸奶器主图合规审核",
+        "bg": "rgba(0, 0, 0, 0)",
+        "cls": "h-[30px] shrink-0 flex items-center px-sm rounded-control text-muted hover:bg-overlay font-caption text-caption-sm truncate transition-colors"
+      }
+    ],
+    "leftBorderBars": 0,
+    "workflowHasRedDot": false,
+    "accountEntry": null
+  },
+  "zone0": {
+    "present": true,
+    "readyText": true,
+    "hasBell": true,
+    "topbarHeight": 42
+  },
+  "buttons": {
+    "total": 15,
+    "wrappedButtons": 0,
+    "flattenedButtons": 4,
+    "sample": [
+      {
+        "text": "已就绪",
+        "w": 64.4,
+        "h": 26.8,
+        "fs": "12px",
+        "lh": "16.8px",
+        "textBoxTrim": "trim-both",
+        "bg": "rgb(255, 255, 255)",
+        "radius": "999px",
+        "whiteSpace": "nowrap",
+        "top": 8,
+        "left": 1324
+      },
+      {
+        "text": "",
+        "w": 28,
+        "h": 28,
+        "fs": "16px",
+        "lh": "24px",
+        "textBoxTrim": "trim-both",
+        "bg": "rgb(255, 255, 255)",
+        "radius": "6px",
+        "whiteSpace": "normal",
+        "top": 7,
+        "left": 1396
+      },
+      {
+        "text": "资料",
+        "w": 61,
+        "h": 26.8,
+        "fs": "13px",
+        "lh": "18.85px",
+        "textBoxTrim": "trim-both",
+        "bg": "rgba(0, 0, 0, 0)",
+        "radius": "6px",
+        "whiteSpace": "nowrap",
+        "top": 378,
+        "left": 481
+      },
+      {
+        "text": "专家",
+        "w": 61,
+        "h": 26.8,
+        "fs": "13px",
+        "lh": "18.85px",
+        "textBoxTrim": "trim-both",
+        "bg": "rgba(0, 0, 0, 0)",
+        "radius": "6px",
+        "whiteSpace": "nowrap",
+        "top": 378,
+        "left": 546
+      },
+      {
+        "text": "技能",
+        "w": 61,
+        "h": 26.8,
+        "fs": "13px",
+        "lh": "18.85px",
+        "textBoxTrim": "trim-both",
+        "bg": "rgba(0, 0, 0, 0)",
+        "radius": "6px",
+        "whiteSpace": "nowrap",
+        "top": 378,
+        "left": 611
+      },
+      {
+        "text": "规划",
+        "w": 61,
+        "h": 26.8,
+        "fs": "13px",
+        "lh": "18.85px",
+        "textBoxTrim": "trim-both",
+        "bg": "rgba(0, 0, 0, 0)",
+        "radius": "6px",
+        "whiteSpace": "nowrap",
+        "top": 378,
+        "left": 676
+      },
+      {
+        "text": "",
+        "w": 32,
+        "h": 32,
+        "fs": "16px",
+        "lh": "24px",
+        "textBoxTrim": "trim-both",
+        "bg": "rgb(57, 99, 151)",
+        "radius": "6px",
+        "whiteSpace": "normal",
+        "top": 375,
+        "left": 1183
+      },
+      {
+        "text": "主责：Sage 助手（自动）",
+        "w": 156.3,
+        "h": 16.8,
+        "fs": "12px",
+        "lh": "16.8px",
+        "textBoxTrim": "trim-both",
+        "bg": "rgba(0, 0, 0, 0)",
+        "radius": "0px",
+        "whiteSpace": "normal",
+        "top": 424,
+        "left": 481
+      },
+      {
+        "text": "高级",
+        "w": 40.3,
+        "h": 16.8,
+        "fs": "12px",
+        "lh": "16.8px",
+        "textBoxTrim": "trim-both",
+        "bg": "rgba(0, 0, 0, 0)",
+        "radius": "0px",
+        "whiteSpace": "normal",
+        "top": 424,
+        "left": 1175
+      },
+      {
+        "text": "评估一个新市场的进入机会",
+        "w": 376,
+        "h": 36.8,
+        "fs": "16px",
+        "lh": "24px",
+        "textBoxTrim": "trim-both",
+        "bg": "rgb(255, 255, 255)",
+        "radius": "14px",
+        "whiteSpace": "normal",
+        "top": 495,
+        "left": 468
+      },
+      {
+        "text": "归纳竞品近 3 个月的差评",
+        "w": 376,
+        "h": 36.8,
+        "fs": "16px",
+        "lh": "24px",
+        "textBoxTrim": "trim-both",
+        "bg": "rgb(255, 255, 255)",
+        "radius": "14px",
+        "whiteSpace": "normal",
+        "top": 495,
+        "left": 852
+      },
+      {
+        "text": "生成本周 Amazon 经营周报",
+        "w": 376,
+        "h": 36.8,
+        "fs": "16px",
+        "lh": "24px",
+        "textBoxTrim": "trim-both",
+        "bg": "rgb(255, 255, 255)",
+        "radius": "14px",
+        "whiteSpace": "normal",
+        "top": 540,
+        "left": 468
+      },
+      {
+        "text": "为新品写一份达人合作 brief",
+        "w": 376,
+        "h": 36.8,
+        "fs": "16px",
+        "lh": "24px",
+        "textBoxTrim": "trim-both",
+        "bg": "rgb(255, 255, 255)",
+        "radius": "14px",
+        "whiteSpace": "normal",
+        "top": 540,
+        "left": 852
+      },
+      {
+        "text": "查看待处理（1）",
+        "w": 92.4,
+        "h": 8.6,
+        "fs": "12px",
+        "lh": "16.8px",
+        "textBoxTrim": "trim-both",
+        "bg": "rgba(0, 0, 0, 0)",
+        "radius": "0px",
+        "whiteSpace": "normal",
+        "top": 606,
+        "left": 1018
+      },
+      {
+        "text": "查看进行中（2）",
+        "w": 92.4,
+        "h": 8.6,
+        "fs": "12px",
+        "lh": "16.8px",
+        "textBoxTrim": "trim-both",
+        "bg": "rgba(0, 0, 0, 0)",
+        "radius": "0px",
+        "whiteSpace": "normal",
+        "top": 606,
+        "left": 1123
+      }
+    ]
+  },
+  "footerSymmetry": [
+    {
+      "pt": "8px",
+      "pb": "0px",
+      "parentPb": "8px",
+      "parentPt": "12px",
+      "text": "主责：Sage 助手（自动） 高级"
+    },
+    {
+      "pt": "0px",
+      "pb": "0px",
+      "parentPb": "8px",
+      "parentPt": "8px",
+      "text": "德国站 Listing 批量发布与价格同步 欧洲 Q1 上新 待我处理 等待高危"
+    }
+  ],
+  "switches": [],
+  "pressedChips": [],
+  "drawerInfo": null,
+  "redlines": {
+    "opacityAbuse": 0,
+    "boxInBox": 0,
+    "solidPrimarySpanBadges": 1
+  },
+  "visibleText": "Sage\n新任务\n⌘N\n搜索\n⌘K\n工作\n工作流\n进行中\n6\n收件\n9\n成果\n资源\n专家\n知识中心\n扩展\n自动化\n工作区\n全部任务\n德国站 Listing 批量发布与同步\n吸奶器主图合规审核\n李\n账号与设置\n本期已用 1,180 credits\n已就绪\n上午好\n\n今天先推进最重要的一件事。Sage 助手已准备好，随时可以开始。\n\n德国市场进入\n技能：/EUR 含税毛利试算\n德国市场法规库\n资料\n专家\n技能\n规划\n主责：Sage 助手（自动）\n高级\n试试这些\n评估一个新市场的进入机会\n归纳竞品近 3 个月的差评\n生成本周 Amazon 经营周报\n为新品写一份达人合作 brief\n待关注事项\n3\n查看待处理（1）\n查看进行中（2）\n德国站 Listing 批量发布与价格同步\n欧洲 Q1 上新\n待我处理\n等待高危写入审批\n10 分钟前\n吸奶器主图合规审核\n北美上新 Q1\n进行中\n刚刚\n首页文案 A/B 方案\n品牌重塑 2026\n进行中\n24 分钟前",
+  "id": "node_14815701862067649235",
+  "title": "App端 · 03c 新建任务（标准 · 稳重主题对照）",
+  "declaredViewport": {
+    "width": 1440,
+    "height": 900
+  }
+}

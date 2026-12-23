@@ -1,0 +1,19 @@
+{
+  "id": "node_13399113581861811938",
+  "title": "App端 · A20b 扩展管理 › 市场 › 扩展包 · 安装失败",
+  "width": 1440,
+  "height": 1024,
+  "deviceType": "DESKTOP",
+  "screenType": "DESIGN",
+  "sourceUri": "screens/app-market-plugins-install-failed/index.html",
+  "canvasPosition": {
+    "x": 9000,
+    "y": 14480,
+    "width": 1440,
+    "height": 1024
+  },
+  "htmlCode": {
+    "mimeType": "text/html",
+    "name": "projects/11167952065278097692/files/node_13399113581861811938"
+  }
+}

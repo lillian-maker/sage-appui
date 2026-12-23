@@ -1,0 +1,139 @@
+{
+  "vw": 1440,
+  "vh": 900,
+  "scrollWidth": 1440,
+  "clientWidth": 1440,
+  "scrollHeight": 900,
+  "rootStyle": "fashion-editorial",
+  "rootMode": "light",
+  "rootScale": "standard",
+  "cssRadiusVar": "10px",
+  "canvasBg": "rgb(251, 250, 247)",
+  "sidebar": {
+    "width": 256,
+    "height": 900,
+    "activeRows": [
+      "成果"
+    ],
+    "activeCount": 1,
+    "wfHasBadge": false,
+    "accountEntry": {
+      "tag": "BUTTON",
+      "type": null,
+      "ariaHaspopup": "dialog",
+      "text": "账 账号与设置 已登录",
+      "avatarText": "账",
+      "height": 44
+    },
+    "navLabels": [
+      "新任务",
+      "搜索",
+      "工作流",
+      "进行中",
+      "收件",
+      "成果",
+      "专家",
+      "知识中心",
+      "扩展",
+      "自动化",
+      "用量"
+    ]
+  },
+  "zone0": {
+    "hasToplineBar": true,
+    "toplineHeight": 42,
+    "toplineTop": 0,
+    "statusText": "已就绪",
+    "statusInPageHeader": false,
+    "bellInPageHeader": false
+  },
+  "btnBuckets": {
+    "total": 33,
+    "h36": 8,
+    "h32": 16,
+    "h28": 5,
+    "flat": 0,
+    "other": 4,
+    "wrapped": 0
+  },
+  "flatSamples": [],
+  "hExamples": [
+    {
+      "txt": "已就绪",
+      "h": 26,
+      "cls": "shell-status"
+    },
+    {
+      "txt": "通知中心",
+      "h": 28,
+      "cls": "icon-button"
+    },
+    {
+      "txt": "待验收事项",
+      "h": 32,
+      "cls": ""
+    },
+    {
+      "txt": "产物资产库",
+      "h": 32,
+      "cls": "active"
+    },
+    {
+      "txt": "当前任务",
+      "h": 32,
+      "cls": "active"
+    },
+    {
+      "txt": "跨任务全部",
+      "h": 32,
+      "cls": ""
+    },
+    {
+      "txt": "批量下载 0",
+      "h": 36,
+      "cls": "text-button"
+    },
+    {
+      "txt": "全部 1",
+      "h": 32,
+      "cls": "active"
+    }
+  ],
+  "wrappedSamples": [],
+  "dimDisabled": [],
+  "dimVisible": [],
+  "footerChecks": [
+    {
+      "pt": 20,
+      "pb": 20,
+      "parentPb": 54,
+      "symmetric": false,
+      "cls": "sg-dialog automation-dialog delivera"
+    },
+    {
+      "pt": 12,
+      "pb": 0,
+      "parentPb": 20,
+      "symmetric": false,
+      "cls": "mcp-form-footer"
+    }
+  ],
+  "switches": [],
+  "drawer": null,
+  "modal": {
+    "cls": "sg-dialog automation-dialog deliverable-auto-mod",
+    "w": 580,
+    "h": 852,
+    "radius": "14px"
+  },
+  "settingsNav": null,
+  "code": "56",
+  "screenId": "node_1862025252193715826",
+  "label": "成果沉淀为自动化规则",
+  "readyOk": true,
+  "consoleErrors": [],
+  "pageErrors": [],
+  "ghosts": [],
+  "banned": [],
+  "visibleTextLen": 793
+}

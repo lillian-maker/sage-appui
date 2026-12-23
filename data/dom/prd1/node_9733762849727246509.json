@@ -1,0 +1,351 @@
+{
+  "viewport": {
+    "vw": 1440,
+    "vh": 900,
+    "scrollW": 1440,
+    "scrollH": 900,
+    "rootH": 745
+  },
+  "tokens": {
+    "bodyBg": "rgb(251, 250, 247)",
+    "bodyColor": "rgb(17, 17, 17)",
+    "bodyFont": "Manrope, \"Noto Sans SC\", -apple-system, \"system-ui\", sans-serif",
+    "bodyFs": "16px",
+    "rootBg": "rgba(0, 0, 0, 0)",
+    "h1Text": "确认弹窗与撤销提示条",
+    "h1Font": "Manrope, sans-serif",
+    "h1Fs": "20px",
+    "sidebarBg": null,
+    "sidebarW": null,
+    "primaryBtnBg": "rgb(17, 17, 17)"
+  },
+  "sidebar": {
+    "itemCount": 0,
+    "items": [],
+    "activeHighlights": [],
+    "leftBorderBars": 0,
+    "workflowHasRedDot": false,
+    "accountEntry": null
+  },
+  "zone0": {
+    "present": false,
+    "readyText": false,
+    "hasBell": false,
+    "topbarHeight": null
+  },
+  "buttons": {
+    "total": 17,
+    "wrappedButtons": 2,
+    "flattenedButtons": 0,
+    "sample": [
+      {
+        "text": "取消",
+        "w": 52,
+        "h": 32,
+        "fs": "13px",
+        "lh": "18.85px",
+        "textBoxTrim": "trim-both",
+        "bg": "rgb(255, 255, 255)",
+        "radius": "6px",
+        "whiteSpace": "nowrap",
+        "top": 283,
+        "left": 374
+      },
+      {
+        "text": "归档",
+        "w": 50,
+        "h": 32,
+        "fs": "13px",
+        "lh": "18.85px",
+        "textBoxTrim": "trim-both",
+        "bg": "rgb(17, 17, 17)",
+        "radius": "6px",
+        "whiteSpace": "nowrap",
+        "top": 283,
+        "left": 434
+      },
+      {
+        "text": "取消",
+        "w": 52,
+        "h": 32,
+        "fs": "13px",
+        "lh": "18.85px",
+        "textBoxTrim": "trim-both",
+        "bg": "rgb(255, 255, 255)",
+        "radius": "6px",
+        "whiteSpace": "nowrap",
+        "top": 283,
+        "left": 741
+      },
+      {
+        "text": "移除工作区",
+        "w": 89,
+        "h": 32,
+        "fs": "13px",
+        "lh": "18.85px",
+        "textBoxTrim": "trim-both",
+        "bg": "rgb(168, 62, 62)",
+        "radius": "6px",
+        "whiteSpace": "nowrap",
+        "top": 283,
+        "left": 801
+      },
+      {
+        "text": "拒绝",
+        "w": 50,
+        "h": 32,
+        "fs": "13px",
+        "lh": "18.85px",
+        "textBoxTrim": "trim-both",
+        "bg": "rgba(0, 0, 0, 0)",
+        "radius": "6px",
+        "whiteSpace": "nowrap",
+        "top": 283,
+        "left": 1101
+      },
+      {
+        "text": "修改范围",
+        "w": 78,
+        "h": 32,
+        "fs": "13px",
+        "lh": "18.85px",
+        "textBoxTrim": "trim-both",
+        "bg": "rgb(255, 255, 255)",
+        "radius": "6px",
+        "whiteSpace": "nowrap",
+        "top": 283,
+        "left": 1159
+      },
+      {
+        "text": "批准",
+        "w": 50,
+        "h": 32,
+        "fs": "13px",
+        "lh": "18.85px",
+        "textBoxTrim": "trim-both",
+        "bg": "rgb(17, 17, 17)",
+        "radius": "6px",
+        "whiteSpace": "nowrap",
+        "top": 283,
+        "left": 1245
+      },
+      {
+        "text": "撤销",
+        "w": 48.3,
+        "h": 32,
+        "fs": "12px",
+        "lh": "16.8px",
+        "textBoxTrim": "trim-both",
+        "bg": "rgba(255, 255, 255, 0.15)",
+        "radius": "6px",
+        "whiteSpace": "nowrap",
+        "top": 429,
+        "left": 632
+      },
+      {
+        "text": "×",
+        "w": 7.8,
+        "h": 11.5,
+        "fs": "16px",
+        "lh": "24px",
+        "textBoxTrim": "trim-both",
+        "bg": "rgba(0, 0, 0, 0)",
+        "radius": "0px",
+        "whiteSpace": "normal",
+        "top": 439,
+        "left": 688
+      },
+      {
+        "text": "重试",
+        "w": 48.3,
+        "h": 32,
+        "fs": "12px",
+        "lh": "16.8px",
+        "textBoxTrim": "trim-both",
+        "bg": "rgba(255, 255, 255, 0.15)",
+        "radius": "6px",
+        "whiteSpace": "nowrap",
+        "top": 429,
+        "left": 1256
+      },
+      {
+        "text": "×",
+        "w": 7.8,
+        "h": 11.5,
+        "fs": "16px",
+        "lh": "24px",
+        "textBoxTrim": "trim-both",
+        "bg": "rgba(0, 0, 0, 0)",
+        "radius": "0px",
+        "whiteSpace": "normal",
+        "top": 439,
+        "left": 1312
+      },
+      {
+        "text": "关闭面板",
+        "w": 78,
+        "h": 32,
+        "fs": "13px",
+        "lh": "18.85px",
+        "textBoxTrim": "trim-both",
+        "bg": "rgb(255, 255, 255)",
+        "radius": "6px",
+        "whiteSpace": "nowrap",
+        "top": 672,
+        "left": 291
+      },
+      {
+        "text": "重试失败步骤",
+        "w": 102,
+        "h": 32,
+        "fs": "13px",
+        "lh": "18.85px",
+        "textBoxTrim": "trim-both",
+        "bg": "rgb(17, 17, 17)",
+        "radius": "6px",
+        "whiteSpace": "nowrap",
+        "top": 672,
+        "left": 377
+      },
+      {
+        "text": "停止后续",
+        "w": 78,
+        "h": 32,
+        "fs": "13px",
+        "lh": "18.85px",
+        "textBoxTrim": "trim-both",
+        "bg": "rgb(255, 255, 255)",
+        "radius": "6px",
+        "whiteSpace": "nowrap",
+        "top": 672,
+        "left": 733
+      },
+      {
+        "text": "核对结果",
+        "w": 76,
+        "h": 32,
+        "fs": "13px",
+        "lh": "18.85px",
+        "textBoxTrim": "trim-both",
+        "bg": "rgb(17, 17, 17)",
+        "radius": "6px",
+        "whiteSpace": "nowrap",
+        "top": 672,
+        "left": 819
+      },
+      {
+        "text": "暂停访问",
+        "w": 78,
+        "h": 32,
+        "fs": "13px",
+        "lh": "18.85px",
+        "textBoxTrim": "trim-both",
+        "bg": "rgb(255, 255, 255)",
+        "radius": "6px",
+        "whiteSpace": "nowrap",
+        "top": 672,
+        "left": 1149
+      },
+      {
+        "text": "移除连接",
+        "w": 76,
+        "h": 32,
+        "fs": "13px",
+        "lh": "18.85px",
+        "textBoxTrim": "trim-both",
+        "bg": "rgb(168, 62, 62)",
+        "radius": "6px",
+        "whiteSpace": "nowrap",
+        "top": 672,
+        "left": 1235
+      }
+    ]
+  },
+  "footerSymmetry": [
+    {
+      "pt": "24px",
+      "pb": "24px",
+      "parentPb": "0px",
+      "parentPt": "0px",
+      "text": "归档 6 个已完成任务？ 归档后不会出现在「进行中」列表，可在「全部任务」中恢复"
+    },
+    {
+      "pt": "24px",
+      "pb": "0px",
+      "parentPb": "24px",
+      "parentPt": "24px",
+      "text": "取消 归档"
+    },
+    {
+      "pt": "24px",
+      "pb": "24px",
+      "parentPb": "0px",
+      "parentPt": "0px",
+      "text": "移除工作区「品牌官网改版」？ 只解除 Sage 中的登记与关联，不会删除本机文件"
+    },
+    {
+      "pt": "24px",
+      "pb": "0px",
+      "parentPb": "24px",
+      "parentPt": "24px",
+      "text": "取消 移除工作区"
+    },
+    {
+      "pt": "24px",
+      "pb": "24px",
+      "parentPb": "0px",
+      "parentPt": "0px",
+      "text": "批准使用 Jungle Scout？ 望舒将只读读取 Amazon.de 小家电"
+    },
+    {
+      "pt": "24px",
+      "pb": "0px",
+      "parentPb": "24px",
+      "parentPt": "24px",
+      "text": "拒绝 修改范围 批准"
+    },
+    {
+      "pt": "8px",
+      "pb": "0px",
+      "parentPb": "16px",
+      "parentPt": "16px",
+      "text": "④ 撤销提示条 已归档「德国 EPR 合规清单」 撤销 × 右下角出现，停留 5"
+    },
+    {
+      "pt": "8px",
+      "pb": "0px",
+      "parentPb": "16px",
+      "parentPt": "16px",
+      "text": "⑥ 部分成功（仅重试失败步骤） 连接已保存 · 知识库登记失败 部分成功 「飞书"
+    },
+    {
+      "pt": "24px",
+      "pb": "0px",
+      "parentPb": "24px",
+      "parentPt": "24px",
+      "text": "关闭面板 重试失败步骤"
+    },
+    {
+      "pt": "24px",
+      "pb": "0px",
+      "parentPb": "24px",
+      "parentPt": "24px",
+      "text": "停止后续 核对结果"
+    }
+  ],
+  "switches": [],
+  "pressedChips": [],
+  "drawerInfo": null,
+  "redlines": {
+    "opacityAbuse": 0,
+    "boxInBox": 0,
+    "solidPrimarySpanBadges": 0
+  },
+  "visibleText": "通用组件 · 确认与撤销\n确认弹窗与撤销提示条\n\n可撤销的操作不弹确认，执行后显示撤销提示条；不可撤销或有外部影响的操作弹确认。\n\n① 普通确认（可恢复的操作）\n归档 6 个已完成任务？\n\n归档后不会出现在「进行中」列表，可在「全部任务」中恢复。\n\n取消\n归档\n\n按钮用具体动作词（归档），不用「确定」。Enter 执行主按钮。\n\n② 危险确认（不可撤销）\n移除工作区「品牌官网改版」？\n\n只解除 Sage 中的登记与关联，不会删除本机文件夹和已产生的任务成果。此操作不可撤销。\n\n取消\n移除工作区\n\n危险按钮用危险语义实心；默认焦点落在「取消」，按 Enter 不会误删。\n\n③ 有外部影响（重要授权）\n批准使用 Jungle Scout？\n\n望舒将只读读取 Amazon.de 小家电类目前 50 名竞品的销量估算，约 40 credits。仅本次任务有效。\n\n拒绝\n修改范围\n批准\n\n与任务中的确认卡内容一致；结果以服务器返回为准。\n\n④ 撤销提示条\n已归档「德国 EPR 合规清单」\n撤销\n×\n\n右下角出现，停留 5 秒并带倒计时；同一时间最多 1 条，新提示顶掉旧的。\n\n⑤ 失败提示条\n归档失败，任务保持原状\n重试\n×\n\n失败时不会自动消失，需要手动关闭；不会把界面状态改成「已归档」。\n\n⑥ 部分成功（仅重试失败步骤）\n连接已保存 · 知识库登记失败\n部分成功\n\n「飞书 · 华东运营团队」连接配置已保存，但同时登记为外部知识库失败。仅重试失败步骤，不会重复创建连接。\n\n关闭面板\n重试失败步骤\n⑦ 结果未知（先核对，不盲目重发）\n移除外部知识库超时\n结果待核对\n\n请求超时，后端是否已完成删除尚不明确。请先核对最新状态，避免重复提交或误判已成功。\n\n停止后续\n核对结果\n⑧ 生命周期动作确认（语义严格区分）\n移除连接「飞书 · 华东运营团队」？\n\n移除连接会同时解除 2 个外部知识库的可用状态；若仅需临时停用，建议改用「暂停访问」。\n\n暂停访问\n移除连接",
+  "id": "node_9733762849727246509",
+  "title": "App端 · 82 确认弹窗与撤销提示条",
+  "declaredViewport": {
+    "width": 1440,
+    "height": 900
+  }
+}

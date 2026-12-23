@@ -1,0 +1,19 @@
+{
+  "id": "node_5952037108854074072",
+  "title": "App端 · T04 主题对照 › 极简 · 专注 (minimal-focus)",
+  "width": 1440,
+  "height": 900,
+  "deviceType": "DESKTOP",
+  "screenType": "DESIGN",
+  "sourceUri": "screens/app-theme-minimal-focus/index.html",
+  "canvasPosition": {
+    "x": 12600,
+    "y": 42902,
+    "width": 1440,
+    "height": 900
+  },
+  "htmlCode": {
+    "mimeType": "text/html",
+    "name": "projects/14193097608986504913/files/node_5952037108854074072"
+  }
+}

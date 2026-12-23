@@ -1,0 +1,19 @@
+{
+  "id": "node_2323708994817056889",
+  "title": "App端 · 108 极窄窗口 800 独立站经营诊断卡",
+  "width": 800,
+  "height": 900,
+  "deviceType": "TABLET",
+  "screenType": "DESIGN",
+  "sourceUri": "screens/app-narrow-session-commerce-diagnostics-800/index.html",
+  "canvasPosition": {
+    "x": 12600,
+    "y": 65195,
+    "width": 800,
+    "height": 900
+  },
+  "htmlCode": {
+    "mimeType": "text/html",
+    "name": "projects/14193097608986504913/files/node_2323708994817056889"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "id": "node_15228504042203928016",
+  "title": "App端 · DS1-B4 云端 Store 连接加载中与超时取消",
+  "width": 1440,
+  "height": 1024,
+  "deviceType": "DESKTOP",
+  "screenType": "DESIGN",
+  "sourceUri": "screens/app-store-connecting-loading/index.html",
+  "canvasPosition": {
+    "x": 9000,
+    "y": 23456,
+    "width": 1440,
+    "height": 1024
+  },
+  "htmlCode": {
+    "mimeType": "text/html",
+    "name": "projects/11167952065278097692/files/node_15228504042203928016"
+  }
+}

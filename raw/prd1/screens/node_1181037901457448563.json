@@ -1,0 +1,19 @@
+{
+  "id": "node_1181037901457448563",
+  "title": "App端 · A20 扩展管理 › 市场 › 扩展包",
+  "width": 1440,
+  "height": 900,
+  "deviceType": "DESKTOP",
+  "screenType": "DESIGN",
+  "sourceUri": "screens/app-market-plugins/index.html",
+  "canvasPosition": {
+    "x": 9062,
+    "y": 6314,
+    "width": 1440,
+    "height": 900
+  },
+  "htmlCode": {
+    "mimeType": "text/html",
+    "name": "projects/14193097608986504913/files/node_1181037901457448563"
+  }
+}

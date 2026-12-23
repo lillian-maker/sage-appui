@@ -1,0 +1,19 @@
+{
+  "id": "node_15820989902671042435",
+  "title": "App端 · A16b 扩展包卸载影响确认与对象内单步操作恢复（UI-11）",
+  "width": 1440,
+  "height": 900,
+  "deviceType": "DESKTOP",
+  "screenType": "DESIGN",
+  "sourceUri": "screens/app-plugin-uninstall-recovery/index.html",
+  "canvasPosition": {
+    "x": 9118,
+    "y": 4713,
+    "width": 1440,
+    "height": 900
+  },
+  "htmlCode": {
+    "mimeType": "text/html",
+    "name": "projects/14193097608986504913/files/node_15820989902671042435"
+  }
+}

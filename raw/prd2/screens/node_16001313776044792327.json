@@ -1,0 +1,19 @@
+{
+  "id": "node_16001313776044792327",
+  "title": "App端 · A21b 市场扩展包详情抽屉 · 安装失败",
+  "width": 1440,
+  "height": 1024,
+  "deviceType": "DESKTOP",
+  "screenType": "DESIGN",
+  "sourceUri": "screens/app-market-plugin-detail-drawer-install-failed/index.html",
+  "canvasPosition": {
+    "x": 9000,
+    "y": 18032,
+    "width": 1440,
+    "height": 1024
+  },
+  "htmlCode": {
+    "mimeType": "text/html",
+    "name": "projects/11167952065278097692/files/node_16001313776044792327"
+  }
+}

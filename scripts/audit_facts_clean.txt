@@ -1,0 +1,322 @@
+=== A. PRD1 vs PRD2 DEEP AUDIT FILTERED SUMMARY ===
+[prd1]
+  totalScreens: 160
+  overflows900Count: 0
+  overflows900Titles: count=0 sample=[]
+  multiSidebarHighlights: count=148 sample=[['Sage 2.7 圆角模态对话框体系', ['新任务 ⌘N', '搜索 ⌘K', '工作流', '进行中 6', '收件 9', '成果', '专家', '知识中心', '扩展', '自动化', '德国站 Listing 批量发布与同步', '吸奶器主图合规审核']], ['Sage 2.7 圆角会话画布与输入区', ['新任务 ⌘N', '搜索 ⌘K', '工作流', '进行中 6', '收件 9', '成果', '专家', '知识中心', '扩展', '自动化', '德国站 Listing 批量发布与同步', '吸奶器主图合规审核']], ['App端 · A01 工作流', ['新任务 ⌘N', '搜索 ⌘K', '工作流', '进行中 6', '收件 9', '成果', '专家', '知识中心', '扩展', '自动化', '全部任务', '德国站 Listing 批量发布与同步', '吸奶器主图合规审核']], ['App端 · A02 详情抽屉（工业级内容审核）', ['新任务 ⌘N', '搜索 ⌘K', '工作流', '进行中 6', '收件 9', '成果', '专家', '知识中心', '扩展', '自动化', '全部任务', '德国站 Listing 批量发布与同步', '吸奶器主图合规审核']]]
+  leftBorderBarScreens: count=0 sample=[]
+  workflowRedDotScreens: count=0 sample=[]
+  accountTexts: {'L 账户与设置 本期已用 1,180 credits': 121, '李 账户与设置 本期已用 1,180 credits': 12, 'L 账户与设置 本期已用 1,180 credits 12%': 1, 'L 账户与设置 本地草稿 · 本期 1,180 credits': 1, 'L 账户与设置 本月额度已用完': 1, 'L 账户与设置 本期已用 0 credits': 1}
+  accountAvatars: {'账户与设置': 131, '李': 5, 'L': 1}
+  accountTags: {"('BUTTON', 'menu')": 137}
+  zone0Count: 27
+  btnH36Total: 64
+  btnH32Total: 805
+  btnH28Total: 85
+  btnFlatTotal: 167
+  btnWrappedTotal: 6
+  flatSampleScreens: count=15 sample=[['Sage 2.7 圆角模态对话框体系', [{'txt': '精选预设', 'h': 19, 'w': 86}, {'txt': '自定义地址', 'h': 17, 'w': 97}]], ['App端 · A01 工作流', [{'txt': '全部', 'h': 19, 'w': 50}, {'txt': '新市场进入与上架', 'h': 19, 'w': 123}, {'txt': '新品机会与老品改良', 'h': 19, 'w': 135}, {'txt': '店铺增长与促销', 'h': 19, 'w': 111}, {'txt': '客服售后与质量事件', 'h': 19, 'w': 135}, {'txt': '补货采购与履约', 'h': 19, 'w': 111}, {'txt': '经营复盘与财务', 'h': 19, 'w': 111}, {'txt': '品牌建设', 'h': 19, 'w': 74}]], ['App端 · A02 详情抽屉（工业级内容审核）', [{'txt': '查看详情', 'h': 22, 'w': 351}]], ['App端 · A05 会话报价卡（待确认）', [{'txt': '资料', 'h': 19, 'w': 50}, {'txt': '专家', 'h': 19, 'w': 50}, {'txt': '技能', 'h': 19, 'w': 50}]]]
+  wrappedSampleScreens: count=2 sample=[['App端 · 70 设置 › 模型与推理偏好', [{'txt': '平衡路由 推荐 日常问答用轻量模型，复杂调研自动切换深度', 'h': 84, 'w': 227}, {'txt': '深度优先 优先调用旗舰推理模型，确保高复杂度研究质量。', 'h': 84, 'w': 227}, {'txt': '极速省额 优先使用低延迟模型，单次额度消耗降低约 45%', 'h': 84, 'w': 227}]], ['App端 · A08e 工作流三件交付、样本三档与律衡复核门禁页（用户情绪分析）', [{'txt': '样本充足（≥50 条） 正常计费 本次有效评论 86 条', 'h': 92, 'w': 312}, {'txt': '样本偏少（30–49 条） 黄标提示 有效评论 38 条', 'h': 92, 'w': 312}, {'txt': '样本不足 · 未计费（≤29 条） 100% 解冻 有效', 'h': 92, 'w': 312}]]]
+  footerTotal: 522
+  footerAsymmetricCount: 255
+  footerAsymmetricSamples: count=15 sample=[['Sage 2.7 圆角模态对话框体系', [{'pt': 8, 'pb': 0, 'parentPt': 16, 'parentPb': 16, 'symmetric': False, 'text': 'L 账户与设置 本期已用 1,180 credits'}, {'pt': 4, 'pb': 4, 'parentPt': 24, 'parentPb': 24, 'symmetric': False, 'text': '精选预设 自定义地址'}, {'pt': 0, 'pb': 0, 'parentPt': 8, 'parentPb': 8, 'symmetric': False, 'text': ''}]], ['Sage 2.7 圆角会话画布与输入区', [{'pt': 12, 'pb': 0, 'parentPt': 16, 'parentPb': 16, 'symmetric': False, 'text': 'L 账户与设置 本期已用 1,180 credits'}]], ['App端 · A01 工作流', [{'pt': 12, 'pb': 0, 'parentPt': 16, 'parentPb': 16, 'symmetric': False, 'text': '示例试跑（免授权） 使用'}, {'pt': 12, 'pb': 0, 'parentPt': 16, 'parentPb': 16, 'symmetric': False, 'text': '详情 使用'}, {'pt': 12, 'pb': 0, 'parentPt': 16, 'parentPb': 16, 'symmetric': False, 'text': '详情 使用'}, {'pt': 12, 'pb': 0, 'parentPt': 16, 'parentPb': 16, 'symmetric': False, 'text': '详情 使用'}, {'pt': 12, 'pb': 0, 'parentPt': 16, 'parentPb': 16, 'symmetric': False, 'text': '详情 使用'}, {'pt': 12, 'pb': 0, 'parentPt': 16, 'parentPb': 16, 'symmetric': False, 'text': '详情 使用'}]], ['App端 · A02 详情抽屉（工业级内容审核）', [{'pt': 12, 'pb': 0, 'parentPt': 16, 'parentPb': 16, 'symmetric': False, 'text': '查看详情 登记需求'}, {'pt': 12, 'pb': 0, 'parentPt': 16, 'parentPb': 16, 'symmetric': False, 'text': '查看详情 登记需求'}, {'pt': 12, 'pb': 0, 'parentPt': 16, 'parentPb': 16, 'symmetric': False, 'text': '查看详情 登记需求'}, {'pt': 12, 'pb': 0, 'parentPt': 16, 'parentPb': 16, 'symmetric': False, 'text': '查看详情 登记需求'}]]]
+  switchSizes: {'36x22(b=1px,k=14x14)': 40}
+  chipPrimaryAbuseCount: 21
+  chipPrimaryAbuseSamples: count=13 sample=[['App端 · A09 会话申诉弹窗', ['场景-03.jpg', '结论判错']], ['App端 · A13 账号与设置 › 用量与账单', ['75% 预警']], ['App端 · A17 扩展管理 › 连接器', ['全部']], ['App端 · 15 进行中总览', ['全部 6']]]
+  drawerShapes: {'ASIDE:r=0px:s=shadow': 15, 'ASIDE:r=0px:s=none': 2}
+  settingsNavCounts: count=0 sample=[]
+  numericWithoutTabularTotal: 1
+  opacityDisabledTotal: 0
+  boxInBoxTotal: 7
+  solidPrimarySpansTotal: 4
+  ghostNameScreens: count=53 sample=[['App端 · A05 会话报价卡（待确认）', ['林溪']], ['App端 · A08 会话审核报告与交付', ['林溪']], ['App端 · A07 会话运行中', ['林溪']], ['App端 · A07b 会话运行中取消后', ['林溪']]]
+  bannedWordScreens: count=3 sample=[['App端 · 16b 工作区详情与规则编辑', ['/Users/']], ['App端 · 01b 启动安全门控（数据根归属维护与校验失败）', ['/Users/']], ['App端 · 16c 工作区文件下钻与撤销写回堆栈', ['/Users/']]]
+  creditsCapsTotal: 11
+  creditsLowerTotal: 321
+[prd2]
+  totalScreens: 158
+  overflows900Count: 0
+  overflows900Titles: count=0 sample=[]
+  multiSidebarHighlights: count=134 sample=[['Sage 2.7 圆角模态对话框体系', ['新任务 ⌘N', '搜索 ⌘K', '工作流', '进行中 6', '收件 9', '成果', '专家', '知识中心', '扩展', '自动化', '全部任务', '德国站 Listing 批量发布与同步', '吸奶器主图合规审核']], ['Sage 2.7 圆角会话画布与输入区', ['新任务 ⌘N', '搜索 ⌘K', '工作流', '进行中 6', '收件 9', '成果', '专家', '知识中心', '扩展', '自动化', '全部任务', '德国站 Listing 批量发布与同步', '吸奶器主图合规审核']], ['App端 · A01 工作流', ['新任务 ⌘N', '搜索 ⌘K', '工作流', '进行中 6', '收件 9', '成果', '专家', '知识中心', '扩展', '自动化', '全部任务', '德国站 Listing 批量发布与同步', '吸奶器主图合规审核']], ['App端 · A02 详情抽屉（工业级内容审核）', ['新任务 ⌘N', '搜索 ⌘K', '工作流', '进行中 6', '收件 9', '成果', '专家', '知识中心', '扩展', '自动化', '全部任务', '德国站 Listing 批量发布与同步', '吸奶器主图合规审核']]]
+  leftBorderBarScreens: count=0 sample=[]
+  workflowRedDotScreens: count=0 sample=[]
+  accountTexts: {'李 账号与设置 本期已用 1,180 credits': 15, '李 账号与设置 本期已用 1,180 credits 12%': 1}
+  accountAvatars: {'账号与设置': 10, '李': 6}
+  accountTags: {"('BUTTON', 'menu')": 13, "('BUTTON', None)": 3}
+  zone0Count: 49
+  btnH36Total: 77
+  btnH32Total: 254
+  btnH28Total: 127
+  btnFlatTotal: 739
+  btnWrappedTotal: 6
+  flatSampleScreens: count=15 sample=[['Sage 2.7 圆角模态对话框体系', [{'txt': '精选预设', 'h': 19, 'w': 86}, {'txt': '自定义地址', 'h': 17, 'w': 97}]], ['App端 · A01 工作流', [{'txt': '刷新', 'h': 19, 'w': 52}, {'txt': '全部', 'h': 19, 'w': 50}, {'txt': '新市场进入与上架', 'h': 19, 'w': 123}, {'txt': '新品机会与老品改良', 'h': 19, 'w': 135}, {'txt': '店铺增长与促销', 'h': 19, 'w': 111}, {'txt': '客服售后与质量事件', 'h': 19, 'w': 135}, {'txt': '补货采购与履约', 'h': 19, 'w': 111}, {'txt': '经营复盘与财务', 'h': 19, 'w': 111}]], ['App端 · A02 详情抽屉（工业级内容审核）', [{'txt': '示例试跑（免授权）', 'h': 19, 'w': 127}, {'txt': '使用', 'h': 17, 'w': 58}, {'txt': '免费试用', 'h': 17, 'w': 84}, {'txt': '登记需求', 'h': 19, 'w': 86}, {'txt': '登记需求', 'h': 19, 'w': 86}, {'txt': '登记需求', 'h': 19, 'w': 86}, {'txt': '查看详情', 'h': 22, 'w': 351}]], ['App端 · A05 会话报价卡（待确认）', [{'txt': '资料', 'h': 19, 'w': 50}, {'txt': '专家', 'h': 19, 'w': 50}, {'txt': '技能', 'h': 19, 'w': 50}]]]
+  wrappedSampleScreens: count=2 sample=[['App端 · 70 设置 › 模型与推理偏好', [{'txt': '平衡路由 推荐 日常问答用轻量模型，复杂调研自动切换深度', 'h': 84, 'w': 255}, {'txt': '深度优先 优先调用旗舰推理模型，确保高复杂度研究质量。', 'h': 84, 'w': 255}, {'txt': '极速省额 优先使用低延迟模型，单次额度消耗降低约 45%', 'h': 84, 'w': 255}]], ['App端 · A08e 工作流三件交付、样本三档与律衡复核门禁页（用户情绪分析）', [{'txt': '样本充足（≥50 条） 正常计费 本次有效评论 86 条', 'h': 109, 'w': 245}, {'txt': '样本偏少（30–49 条） 黄标提示 有效评论 38 条', 'h': 109, 'w': 245}, {'txt': '样本不足 · 未计费（≤29 条） 100% 解冻 有效', 'h': 109, 'w': 245}]]]
+  footerTotal: 506
+  footerAsymmetricCount: 356
+  footerAsymmetricSamples: count=15 sample=[['Sage 2.7 圆角模态对话框体系', [{'pt': 12, 'pb': 0, 'parentPt': 16, 'parentPb': 16, 'symmetric': False, 'text': '李 账号与设置 本期已用 1,180 credits'}, {'pt': 4, 'pb': 4, 'parentPt': 24, 'parentPb': 24, 'symmetric': False, 'text': '精选预设 自定义地址'}, {'pt': 12, 'pb': 0, 'parentPt': 24, 'parentPb': 24, 'symmetric': False, 'text': '14px 圆角模态框 · 6px 控件圆角 取消 保存并启用'}, {'pt': 12, 'pb': 0, 'parentPt': 24, 'parentPb': 24, 'symmetric': False, 'text': '取消 确认移除'}, {'pt': 0, 'pb': 0, 'parentPt': 8, 'parentPb': 8, 'symmetric': False, 'text': ''}]], ['Sage 2.7 圆角会话画布与输入区', [{'pt': 12, 'pb': 0, 'parentPt': 16, 'parentPb': 16, 'symmetric': False, 'text': '李 账号与设置 本期已用 1,180 credits'}, {'pt': 8, 'pb': 0, 'parentPt': 12, 'parentPb': 12, 'symmetric': False, 'text': '两步确认已就绪 · 仅本次生效 暂不执行 确认允许这一次'}]], ['App端 · A01 工作流', [{'pt': 12, 'pb': 0, 'parentPt': 16, 'parentPb': 16, 'symmetric': False, 'text': '示例试跑（免授权） 使用'}, {'pt': 12, 'pb': 0, 'parentPt': 16, 'parentPb': 16, 'symmetric': False, 'text': '查看详情 免费试用'}, {'pt': 12, 'pb': 0, 'parentPt': 16, 'parentPb': 16, 'symmetric': False, 'text': '查看详情 登记需求'}, {'pt': 12, 'pb': 0, 'parentPt': 16, 'parentPb': 16, 'symmetric': False, 'text': '查看详情 登记需求'}, {'pt': 12, 'pb': 0, 'parentPt': 16, 'parentPb': 16, 'symmetric': False, 'text': '查看详情 登记需求'}, {'pt': 12, 'pb': 0, 'parentPt': 16, 'parentPb': 16, 'symmetric': False, 'text': '查看详情 登记需求'}]], ['App端 · A02 详情抽屉（工业级内容审核）', [{'pt': 12, 'pb': 0, 'parentPt': 16, 'parentPb': 16, 'symmetric': False, 'text': '示例试跑（免授权） 使用'}, {'pt': 12, 'pb': 0, 'parentPt': 16, 'parentPb': 16, 'symmetric': False, 'text': '查看详情 免费试用'}, {'pt': 12, 'pb': 0, 'parentPt': 16, 'parentPb': 16, 'symmetric': False, 'text': '查看详情 登记需求'}, {'pt': 12, 'pb': 0, 'parentPt': 16, 'parentPb': 16, 'symmetric': False, 'text': '查看详情 登记需求'}, {'pt': 12, 'pb': 0, 'parentPt': 16, 'parentPb': 16, 'symmetric': False, 'text': '查看详情 登记需求'}]]]
+  switchSizes: {'36x20(b=0px,k=16x16)': 14, '36x20(b=1px,k=16x16)': 1, '36x22(b=1px,k=14x14)': 3, '40x24(b=0px,k=16x16)': 18, '40x24(b=1px,k=16x16)': 2, '36x20(b=0px,k=14x14)': 2}
+  chipPrimaryAbuseCount: 17
+  chipPrimaryAbuseSamples: count=10 sample=[['App端 · A01 工作流', ['全部', '全部']], ['App端 · A09 会话申诉弹窗', ['场景-03.jpg', '结论判错']], ['App端 · 15 进行中总览', ['全部 6']], ['App端 · 02 首次引导', ['美国', '德国', 'Amazon', 'TikTok Shop', '家用小家电']]]
+  drawerShapes: {'ASIDE:r=0px:s=shadow': 6, 'SECTION:r=0px:s=shadow': 12, 'SECTION:r=0px:s=none': 1, 'ASIDE:r=0px:s=none': 1}
+  settingsNavCounts: count=20 sample=[['App端 · A13 账号与设置 › 用量与账单', 12, ['个人资料', '用量与账单', '外观与语言', '通知', '记忆', '快捷键', '模型', '工具目录', '安全', '企业管理', '帮助与诊断', '关于 Sage']], ['App端 · 68 设置与外观', 12, ['个人资料', '用量与账单', '外观与语言', '通知', '记忆', '快捷键', '模型', '工具目录', '安全', '企业管理', '帮助与诊断', '关于 Sage']], ['App端 · 77 企业策略与审计', 12, ['个人资料', '用量与账单', '外观与语言', '通知', '记忆', '快捷键', '模型', '工具目录', '安全', '企业管理', '帮助与诊断', '关于 Sage']], ['App端 · 69 多端登录与权限安全设置', 12, ['个人资料', '用量与账单', '外观与语言', '通知', '记忆', '快捷键', '模型', '工具目录', '安全', '企业管理', '帮助与诊断', '关于 Sage']]]
+  numericWithoutTabularTotal: 6
+  opacityDisabledTotal: 1
+  boxInBoxTotal: 2
+  solidPrimarySpansTotal: 7
+  ghostNameScreens: count=0 sample=[]
+  bannedWordScreens: count=0 sample=[]
+  creditsCapsTotal: 17
+  creditsLowerTotal: 297
+
+=== B. PRD1 vs PRD2 PIXEL DIFF BREAKDOWN ===
+pair sample keys: ['matchKey', 'prd1Id', 'prd2Id', 'prd1Title', 'prd2Title', 'sameTitle', 'diffPng', 'pixel', 'domDiff']
+pair[0]: {"matchKey": "65", "prd1Id": "node_3577048563965316957", "prd2Id": "node_3577048563965316957", "prd1Title": "App端 · 65 加购（跳转官网）", "prd2Title": "App端 · 65 加购（跳转官网）", "sameTitle": true, "diffPng": "diffs/prd1-vs-prd2/65__node_3577048563965316957-diff.png", "pixel": {"prd1Size": "1440x1024", "prd2Size": "1440x900", "comparedSize": "1440x900", "sizeMismatch": true, "diffPixels": 1215362, "totalPixels": 1296000, "diffPercentage": 93.778, "regions": {"sidebarPct": 100.0, "topbarPct": 100.0, "rightDrawerPct": 99.366, "bottomDockPct": 100.0, "mainCanvasPct": 85.64}}, "domDiff": {"overflow1": false, "overflow2": false, "scrollH1": 1024, "scrollH2": 900, "activeHighlights1": 13, "activeHighlights2": 13, "leftBorderBars1": 0, "leftBorderBars2": 0, "workflowRedDot1": false, "workflowRedDot2": false, "account1": null, "account2": {"tag": "BUTTON", "type": "button", "ariaHaspopup": null, "text": "李 账号与设置 本期已用 1,180 credits", "avatarText": "李", "height": 53}, "zone0_1": false, "zone0_2": false, "wrappedBtns1": 1, "wrappedBtns2": 1, "flatBtns1": 0, "flatBtns2": 0, "switches1": [], "switches2": [], "drawer1": null, "drawer2": null, "redlines1": {"opacityAbuse": 0, "boxInBox": 0, "solidPrimarySpanBadges": 0}, "redlines2": {"opacityAbuse": 0, "boxInBox": 0, "solidPrimarySpanBadges": 0}, "banned1": [], "banned2": [], "addedTextLines": ["李", "账号与设置", "设置", "个人资料", "外观与语言", "通知", "记忆", "快捷键", "模型", "工具目录", "安全", "企业管理", "帮助与诊断", "关于 Sage", "账户信息、用量与账单；加购统一走 Sage 计费页", "6,820", "池内可用余额（credits · Teams 企业版 · 8,000 credits/席/月）", "加购 Credits", "本期已用（本地估算）", "1,180 credits"], "removedTextLines": ["L", "账户与设置", "个人版本 · 数据来自账单服务，更新于 2 分钟前", "当前计费账户：Lillian Li · 个人", "充值", "本期剩余", "3,720 / 5,000 credits", "当前套餐", "本期用量：1,180 / 10,000 credits", "每日消耗 (14天)", "充值 credits", "Lillian Li · 个人", "当前剩余", "3,720 credits", "点击后将在浏览器中打开官网充值页面，并自动带上当前账户，无需重新登录或选择。支付完成后，这里的额度会自动更新。", "前往官网充值"]}}
+totalPairs=151, validDiff=0, sizeMismatch=0, sameSize=0
+Top 15 SAME-SIZE PRD1 vs PRD2 diffs:
+All SIZE-MISMATCH sample (first 10):
+
+=== C. PHASE 3A STATIC AUDIT ===
+  opacity (len=12):
+    {'file': 'apps/sage-shell/src/product/app/desktop/extensions/access-plan-pairing-drawer.tsx', 'line': 6, 'text': '*   zero `opacity: 0.4/0.5`, `tabular-nums` on every version, count, and credit figure.'}
+    {'file': 'apps/sage-shell/src/product/app/desktop/session/styles-session.ts', 'line': 86, 'text': '`@keyframes sage-status-pulse { 0%, 100% { opacity: 1; } 50% { opacity: 0.35; } }`,'}
+    {'file': 'apps/sage-shell/src/product/app/desktop/session/styles-session.ts', 'line': 152, 'text': '`.sage-desktop .user-message-actions { opacity: 0.42; margin-top: 4px; transition: opacity var(--sage-motion); }`,'}
+    {'file': 'apps/sage-shell/src/product/app/desktop/session/styles-session.ts', 'line': 176, 'text': '`.sage-desktop .reply-actions { opacity: 0.62; transition: opacity var(--sage-motion); }`,'}
+    {'file': 'apps/sage-shell/src/product/app/desktop/styles-overhaul.ts', 'line': 527, 'text': '.sage-desktop .review-finding-applied, .sage-desktop .review-finding-dismissed { opacity: 0.72; }'}
+    {'file': 'apps/sage-shell/src/product/app/desktop/ui/styles-craft.ts', 'line': 92, 'text': '`.sage-desktop .pending-send-echo { opacity: 0.82; border: 1px dashed var(--sage-border); display: flex; flex-direction: column; align-items'}
+    {'file': 'apps/sage-shell/src/product/app/desktop/ui/styles-craft.ts', 'line': 96, 'text': '`.sage-desktop [data-pending="true"] { opacity: 0.72; cursor: progress; }`,'}
+    {'file': 'apps/sage-shell/src/product/app/desktop/ui/styles-static-surface.ts', 'line': 80, 'text': '`.sage-desktop .usage-sparkline-bar { fill: var(--sage-brand); opacity: 0.85; }`,'}
+    {'file': 'apps/sage-shell/src/product/app/desktop/ui/styles-v2-foundation.ts', 'line': 147, 'text': '.sage-desktop .kg-edge-collab { stroke: var(--sage-accent); stroke-dasharray: 4 3; opacity: .55; }'}
+    {'file': 'apps/sage-shell/src/product/app/desktop/ui/styles-v2-foundation.ts', 'line': 148, 'text': '.sage-desktop .kg-edge-handoff { stroke: var(--sage-warning); stroke-dasharray: 2 3; opacity: .7; }'}
+    {'file': 'apps/sage-shell/src/product/app/desktop/ui/styles-v2-foundation.ts', 'line': 159, 'text': '.sage-desktop .kg-node-superseded { opacity: .45; }'}
+    {'file': 'apps/sage-shell/src/product/app/desktop/ui/styles-v2-foundation.ts', 'line': 172, 'text': '.sage-desktop .kg-fact-superseded { opacity: .55; }'}
+  textBox (len=2):
+    {'file': 'apps/sage-shell/src/product/app/desktop/styles-shell.ts', 'line': 221, 'text': '.sage-desktop :is(.sg-page-header h1, .sg-count-badge, .sg-badge-brand, .sidebar-badge, .control-item-badge, .market-badge, .sage-tone-badge'}
+    {'file': 'apps/sage-shell/src/product/app/desktop/ui/styles-craft.ts', 'line': 16, 'text': '`.sage-desktop :is(.sidebar-row, .shell-status, .composer-entry, .composer-mode-chip, .composer-queue-badge, .composer-steer-button, .sg-men'}
+  accountLabel (len=31):
+    {'file': 'apps/sage-shell/src/product/app/desktop/composer/command-score.ts', 'line': 174, 'text': "{ id: 'page-账号与设置', label: '账号与设置', pinyin: 'zhanghaoyushezhi', initials: 'zhysz', keywords: ['settings', 'account'], page: '账号与设置' },"}
+    {'file': 'apps/sage-shell/src/product/app/desktop/desktop-home-content.tsx', 'line': 22, 'text': "export type Page = '新任务' | '搜索' | '工作流' | '工作区' | '专家' | '知识中心' | '协作' | '自动化' | '扩展' | '账号与设置' | '收件' | '进行中' | '成果' | '全部任务' | '通知中心' | '用"}
+    {'file': 'apps/sage-shell/src/product/app/desktop/extensions/extensions-failure-surfaces.tsx', 'line': 158, 'text': '<p>建议操作：点击「重试」重新读取；若持续失败，请前往「账号与设置 › 帮助与诊断」导出脱敏诊断包。</p>'}
+    {'file': 'apps/sage-shell/src/product/app/desktop/inbox/notification-center-page.tsx', 'line': 208, 'text': '<button type="button" className="text-button" aria-label="通知设置" onClick={() => navigate(\'账号与设置\', \'notifications\')}>通知设置</button>'}
+    {'file': 'apps/sage-shell/src/product/app/desktop/login-page.tsx', 'line': 77, 'text': "? '已切换为本机密钥模式；可在账号与设置里填写并验证模型密钥。'"}
+    {'file': 'apps/sage-shell/src/product/app/desktop/page.tsx', 'line': 411, 'text': "onConfigureModels: () => navigate('账号与设置', 'models'),"}
+    {'file': 'apps/sage-shell/src/product/app/desktop/page.tsx', 'line': 436, 'text': "onFinished={() => { setOnboardingFinished(true); setOnboardingGate('hide') }} onConfigureModels={() => navigate('账号与设置', 'models')} /></Desk"}
+    {'file': 'apps/sage-shell/src/product/app/desktop/page.tsx', 'line': 457, 'text': "onOpenAbout={() => { setSettingsInitialPane('about'); setPage('账号与设置') }}"}
+    {'file': 'apps/sage-shell/src/product/app/desktop/page.tsx', 'line': 458, 'text': "onOpenDiagnostics={() => { setSettingsInitialPane('diagnostics'); setPage('账号与设置') }}"}
+    {'file': 'apps/sage-shell/src/product/app/desktop/page.tsx', 'line': 479, 'text': '<Sidebar page={page} navigate={navigate} account={{ read: accountRead, busy: accountBusy, onAction: actOnAccount, onRefresh: refreshAccount '}
+    {'file': 'apps/sage-shell/src/product/app/desktop/page.tsx', 'line': 573, 'text': "onConfigureModels={() => navigate('账号与设置', 'models')} onStopExecution={() => { void actOnSession('stop') }}"}
+    {'file': 'apps/sage-shell/src/product/app/desktop/page.tsx', 'line': 656, 'text': "expertLocked={expertLocked} modelRoutesController={modelRoutesController} onConfigureModels={() => navigate('账号与设置', 'models')}"}
+    {'file': 'apps/sage-shell/src/product/app/desktop/session/session-controller.ts', 'line': 490, 'text': "? '请先登录后再发送：在左下角「账号与设置」登录，草稿已为你保留。'"}
+    {'file': 'apps/sage-shell/src/product/app/desktop/styles-lifecycle.ts', 'line': 194, 'text': '256px sidebar never lights a 工作 item for a page that lives under 账号与设置. */'}
+    {'file': 'apps/sage-shell/src/product/app/desktop/ui/copy-catalog.ts', 'line': 55, 'text': "statusSignedOutHint: '登录后才能同步状态，请在左下角「账号与设置」登录。',"}
+    {'file': 'apps/sage-shell/src/product/app/desktop/ui/desktop-shell-overlays.tsx', 'line': 208, 'text': "const pageOwnsFallbackBanner = currentPage === '工作流' || currentPage === '用量与账单' || currentPage === '账号与设置'"}
+    {'file': 'apps/sage-shell/src/product/app/desktop/ui/page-secondary-views.tsx', 'line': 497, 'text': "case '账号与设置':"}
+    {'file': 'apps/sage-shell/src/product/app/desktop/ui/reason-copy.ts', 'line': 14, 'text': "const SIGN_IN: ReasonCopy = { title: '需要先登录', detail: '登录后才能读取这部分内容。可以在左下角的「账号与设置」里登录。' }"}
+    {'file': 'apps/sage-shell/src/product/app/desktop/ui/sidebar-account-entry.tsx', 'line': 56, 'text': '/** T-W1-04 A1: settings subpages all highlight 账号与设置 in the rail. */'}
+    {'file': 'apps/sage-shell/src/product/app/desktop/ui/sidebar-account-entry.tsx', 'line': 183, 'text': '<button className={`account-row${currentPage === \'账号与设置\' ? \' active\' : \'\'}`} ref={opener} aria-label="账号与设置" title="账号与设置" aria-haspopup="di'}
+    ... (+11 more)
+  ledger (len=1):
+    {'file': 'apps/sage-shell/src/product/app/desktop/extensions/store-workflow-section.tsx', 'line': 657, 'text': "export const STORE_SECTION_FORBIDDEN_LABEL = '查看执行台账'"}
+  agentTerm (len=0):
+  budgetLimit (len=12):
+    {'file': 'apps/sage-shell/src/product/app/desktop/extensions/store-run-contract.ts', 'line': 141, 'text': 'readonly maxCredits: number'}
+    {'file': 'apps/sage-shell/src/product/app/desktop/extensions/store-run-contract.ts', 'line': 219, 'text': 'readonly maxCredits?: number'}
+    {'file': 'apps/sage-shell/src/product/app/desktop/extensions/store-run-contract.ts', 'line': 323, 'text': 'const { quote_id: quoteId, workflow, summary, unit_price: unitPrice, max_credits: maxCredits, beta } = input'}
+    {'file': 'apps/sage-shell/src/product/app/desktop/extensions/store-run-contract.ts', 'line': 325, 'text': "if (typeof unitPrice !== 'number' || typeof maxCredits !== 'number' || typeof beta !== 'boolean') return null"}
+    {'file': 'apps/sage-shell/src/product/app/desktop/extensions/store-run-contract.ts', 'line': 342, 'text': 'maxCredits,'}
+    {'file': 'apps/sage-shell/src/product/app/desktop/extensions/store-run-contract.ts', 'line': 499, 'text': '...(isSafeCount(input.max_credits) ? { maxCredits: input.max_credits } : {}),'}
+    {'file': 'apps/sage-shell/src/product/app/desktop/extensions/store-run-contract.ts', 'line': 535, 'text': 'const heldBaseline = run.maxCredits ?? run.reserved ?? 0'}
+    {'file': 'apps/sage-shell/src/product/app/desktop/extensions/store-run-lifecycle-cards.tsx', 'line': 136, 'text': 'detail: `企业账户可用额度不足（需 ${String(quote.maxCredits)} credits，当前可用 ${availableText} credits），请联系企业管理员加购或切换个人计费账户。`,'}
+    {'file': 'apps/sage-shell/src/product/app/desktop/extensions/store-run-lifecycle-cards.tsx', 'line': 142, 'text': 'detail: `企业账户可用额度不足（需 ${String(quote.maxCredits)} credits，当前可用 ${availableText} credits），请前往官网加购 Credits 后重新报价。`,'}
+    {'file': 'apps/sage-shell/src/product/app/desktop/extensions/store-run-lifecycle-cards.tsx', 'line': 154, 'text': 'detail: `当前计费账户可用额度不足（需 ${String(quote.maxCredits)} credits，当前可用 ${availableText} credits），请先加购 Credits 或切换其他计费账户。`,'}
+    {'file': 'apps/sage-shell/src/product/app/desktop/extensions/store-run-lifecycle-cards.tsx', 'line': 194, 'text': "{quote.beta ? '内测白名单：本次不扣费' : `最多 ${String(quote.maxCredits)} credits`}"}
+    {'file': 'apps/sage-shell/src/product/app/desktop/session/session-sentiment-workflow-card.tsx', 'line': 60, 'text': "charged: sampleTierMode === 'insufficient' || betaEligible ? 0 : (card.charged ?? card.maxCredits),"}
+  tabularNums (len=111):
+    {'file': 'apps/sage-shell/src/product/app/desktop/composer/styles-downloads-pill.ts', 'line': 4, 'text': '* (importing) state is solid theme tokens instead of transparency, every readout is `tabular-nums`,'}
+    {'file': 'apps/sage-shell/src/product/app/desktop/composer/styles-downloads-pill.ts', 'line': 14, 'text': '.sage-desktop .downloads-report-pill-age { flex: none; font-size: var(--sage-fs-xs); color: var(--sage-faint); font-variant-numeric: tabular'}
+    {'file': 'apps/sage-shell/src/product/app/desktop/composer/styles-downloads-pill.ts', 'line': 18, 'text': '.sage-desktop .downloads-report-pill-note { flex: none; max-width: 22ch; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; fon'}
+    {'file': 'apps/sage-shell/src/product/app/desktop/extensions/access-plan-pairing-drawer.tsx', 'line': 6, 'text': '*   zero `opacity: 0.4/0.5`, `tabular-nums` on every version, count, and credit figure.'}
+    {'file': 'apps/sage-shell/src/product/app/desktop/extensions/effective-toolset-inspector.tsx', 'line': 5, 'text': '* and `免审直通` vs `需人工确认` counts (`tabular-nums`) for both ConnectorDrawer and matter footer pills.'}
+    {'file': 'apps/sage-shell/src/product/app/desktop/extensions/styles-mcp.ts', 'line': 53, 'text': '.sage-desktop .wf-tab-count { padding: 2px 8px; border-radius: 999px; background: var(--sage-raised); color: var(--sage-ink); font-size: var'}
+    {'file': 'apps/sage-shell/src/product/app/desktop/extensions/styles-mcp.ts', 'line': 90, 'text': '.sage-desktop .wf-drawer-price-row strong { font-size: var(--sage-fs-section); color: var(--sage-ink); font-variant-numeric: tabular-nums; }'}
+    {'file': 'apps/sage-shell/src/product/app/desktop/extensions/styles-mcp.ts', 'line': 118, 'text': '.sage-desktop .mcp-a18b-step-meta { font-size: var(--sage-fs-xs); color: var(--sage-muted); font-variant-numeric: tabular-nums; }'}
+    {'file': 'apps/sage-shell/src/product/app/desktop/extensions/styles-plugin-drawer.ts', 'line': 22, 'text': '.sage-desktop .plugin-drawer-step-num { width: 20px; height: 20px; border-radius: 999px; background: var(--sage-primary); color: var(--sage-'}
+    {'file': 'apps/sage-shell/src/product/app/desktop/extensions/styles-plugin-drawer.ts', 'line': 25, 'text': '.sage-desktop .access-plan-num { font-variant-numeric: tabular-nums; }'}
+    {'file': 'apps/sage-shell/src/product/app/desktop/extensions/styles-plugin-drawer.ts', 'line': 33, 'text': '.sage-desktop .access-plan-badge { padding: 2px 8px; border-radius: 999px; background: var(--sage-raised); color: var(--sage-ink); font-size'}
+    {'file': 'apps/sage-shell/src/product/app/desktop/extensions/styles-plugin-drawer.ts', 'line': 43, 'text': '.sage-desktop .access-plan-version { font-size: var(--sage-fs-xs); color: var(--sage-muted); font-weight: 500; flex-shrink: 0; font-variant-'}
+    {'file': 'apps/sage-shell/src/product/app/desktop/extensions/styles-plugin-drawer.ts', 'line': 54, 'text': '.sage-desktop .access-plan-dim-chip { padding: 2px 6px; border-radius: 4px; font-size: var(--sage-fs-xs); border: 1px solid var(--sage-borde'}
+    {'file': 'apps/sage-shell/src/product/app/desktop/session/styles-session-editorial.ts', 'line': 28, 'text': '`.sage-desktop .sage-plan-step-no { font-size: var(--sage-fs-sm); color: var(--sage-faint); font-variant-numeric: tabular-nums; flex: none; '}
+    {'file': 'apps/sage-shell/src/product/app/desktop/session/styles-session-editorial.ts', 'line': 57, 'text': '`.sage-desktop .commerce-metric-value { font-size: var(--sage-fs-display); line-height: 1.15; color: var(--sage-ink); font-variant-numeric: '}
+    {'file': 'apps/sage-shell/src/product/app/desktop/session/styles-session-editorial.ts', 'line': 59, 'text': '`.sage-desktop .commerce-metric-meta { font-size: var(--sage-fs-sm); color: var(--sage-faint); font-variant-numeric: tabular-nums; }`,'}
+    {'file': 'apps/sage-shell/src/product/app/desktop/session/styles-session-editorial.ts', 'line': 98, 'text': '`.sage-desktop .market-ref-ordinal { font-size: var(--sage-fs-sm); color: var(--sage-ink); font-variant-numeric: tabular-nums; }`,'}
+    {'file': 'apps/sage-shell/src/product/app/desktop/session/styles-session-editorial.ts', 'line': 101, 'text': '`.sage-desktop .market-ref-lines { font-size: var(--sage-fs-xs); color: var(--sage-faint); font-variant-numeric: tabular-nums; }`,'}
+    {'file': 'apps/sage-shell/src/product/app/desktop/session/styles-session-editorial.ts', 'line': 105, 'text': '`.sage-desktop .content-review-meta { display: flex; align-items: baseline; flex-wrap: wrap; gap: 12px; padding-bottom: 8px; border-bottom: '}
+    {'file': 'apps/sage-shell/src/product/app/desktop/session/styles-session-editorial.ts', 'line': 116, 'text': '`.sage-desktop .content-review-location { display: flex; flex-wrap: wrap; gap: 8px; font-size: var(--sage-fs-xs); color: var(--sage-faint); '}
+    ... (+91 more)
+  usersPath (len=0):
+  univer (len=0):
+  visibleBannedWords (len=6):
+    {'file': 'apps/sage-shell/src/product/app/desktop/extensions/plugin-market.tsx', 'line': 140, 'literal': '（版本记录 #${installState.generation.slice(0, 8)}）'}
+    {'file': 'apps/sage-shell/src/product/app/desktop/session/governance.ts', 'line': 219, 'literal': ' || requestId.length > 128) return { kind: '}
+    {'file': 'apps/sage-shell/src/product/app/desktop/session/session-action-dock.tsx', 'line': 271, 'literal': 'requestId:${card.requestId} · intent:${action.intent}'}
+    {'file': 'apps/sage-shell/src/product/app/desktop/session/session-action-dock.tsx', 'line': 726, 'literal': 'requestId:${item.requestId} · tool:${item.toolName}'}
+    {'file': 'apps/sage-shell/src/product/app/desktop/session/session-rail-sections.tsx', 'line': 245, 'literal': '已发到侧聊 ${sideChatId}（回执 ${outcome.requestId}）。'}
+    {'file': 'apps/sage-shell/src/product/app/desktop/ui/sidebar-attention.tsx', 'line': 204, 'literal': '${item.kind}:${item.matterRef}:${item.requestId ?? String(idx)}'}
+  buttonAndCraftCss (dict len=13): {"product/app/desktop/extensions/styles-plugin-drawer.ts": ["16: .sage-desktop .plugin-uninstall-locked { align-self: flex-start; padding: 8px 14px; border: 0; border-radius: 10px; background: var(--sage-r"], "product/app/desktop/session/styles-session.ts": ["86: `@keyframes sage-status-pulse { 0%, 100% { opacity: 1; } 50% { opacity: 0.35; } }`,", "87: `@keyframes sage-cursor-blink { 0%, 100% { opacity: 1; } 50% { opacity: 0; } }`,", "152: `.sage-desktop .user-message-actions { opacity: 0.42; margin-top: 4px; transition: opacity var(--sage-motion); }`,", "153: `.sage-desktop .user-message:hover .user-message-actions, .sage-desktop .user-message:focus-within .user-message-actions { opacity: 1; }`,", "176: `.sage-desktop .reply-actions { opacity: 0.62; transition: opacity var(--sage-motion); }`,", "177: `.sage-desktop .assistant-message:hover .reply-actions, .sage-desktop .assistant-message:focus-within .reply-actions { opacity: 1; }`,"], "product/app/desktop/styles-lifecycle.ts": ["192: .sage-desktop .product-sidebar .account-row { min-height: 44px; padding: 0 8px; }", "195: .sage-desktop .product-sidebar .account-row.active { background: var(--sage-overlay); color: var(--sage-ink); }", "196: .sage-desktop .product-sidebar .account-row[aria-current=\"page\"] strong { color: var(--sage-ink); }", "226: .sage-desktop .product-sidebar .account-row > span:not(.avatar),", "227: .sage-desktop .product-sidebar .account-row > svg { display: none; }", "228: .sage-desktop .product-sideba
+  screens148Count: 148
+  m61OverlayScenarios (len=7):
+    01
+    01b
+    02
+    82
+    83
+    98-S5
+    A06b
+  mainOverrideScenarios (len=8):
+    16c
+    55b
+    68
+    68b
+    A06
+    A08
+    A11
+    A20c
+
+=== D. CODE VS PRD2 PIXEL DIFF SUMMARY & TOP/BOTTOM ===
+summary: {
+  "readyOkCount": 148,
+  "readyFailedCodes": [],
+  "consoleErrorsTotal": 0,
+  "pageErrorsTotal": 0,
+  "meanDiffPct": 20.333,
+  "medianDiffPct": 13.835,
+  "maxDiffPct": 98.994,
+  "minDiffPct": 4.388,
+  "diffBuckets": {
+    "lt5": 4,
+    "5to20": 122,
+    "20to40": 4,
+    "ge40": 18
+  },
+  "sizeMismatchCount": 81,
+  "btnBucketsTotal": {
+    "total": 6392,
+    "h36": 2606,
+    "h32": 1467,
+    "h28": 921,
+    "flat": 103,
+    "other": 1295,
+    "wrapped": 9
+  },
+  "switchSizes": {
+    "36x22(b=1)": 30
+  },
+  "accountLabels": {
+    "账号与设置": 136,
+    "账": 7
+  },
+  "accountAvatars": {
+    "账": 143
+  },
+  "accountHaspopup": {
+    "dialog": 143
+  },
+  "zone0ToplineBarCount": 93,
+  "zone0InlinePageHeaderCount": 0,
+  "footerTotal": 1235,
+  "footerSymmetric": 14,
+  "dimDisabledScreens": [],
+  "dimVisibleScreensCount": 0,
+  "ghostScreens": [],
+  "bannedScreens": [],
+  "overflowXScreens": []
+}
+cscreen[0]: {"code": "01", "screenId": "node_6413448376676810961", "label": "登录", "appPage": "新任务", "scenario": "m61-01-login", "viewport": "1440x900", "theme": "fashion-editorial", "colorMode": "light", "scale": "standard", "readyOk": true, "consoleErrors": 0, "pageErrors": 0, "ghosts": [], "banned": [], "diff": {"prd2Size": "1440x900", "codeSize": "1440x900", "comparedSize": "1440x900", "sizeMismatch": false, "diffPixels": 56864, "totalPixels": 1296000, "diffPct": 4.388, "regions": {"header_zone0": 0.66, "main": 4.69}}, "domSummary": {"scrollWidth": 1440, "clientWidth": 1440, "scrollHeight": 900, "sidebar": null, "zone0": {"hasToplineBar": false, "toplineHeight": 0, "toplineTop": null, "statusText": null, "statusInPageHeader": false, "bellInPageHeader": false}, "btnBuckets": {"total": 3, "h36": 0, "h32": 0, "h28": 0, "flat": 0, "other": 3, "wrapped": 0}, "flatSamples": [], "wrappedSamples": [], "dimDisabled": [], "dimVisible": [], "footerChecks": [{"pt": 28, "pb": 28, "parentPb": 24, "symmetric": false, "cls": "first-run-panel"}], "switches": [], "drawer": null, "modal": null, "settingsNavCount": 0, "cssRadiusVar": "10px", "canvasBg": "rgb(251, 250, 247)"}}
+Top 25 Code vs PRD2 diffs:
+  01 (node_6413448376676810961): diff=None% | sizeMismatch=None | prd2=None | code=None | reg=None | None
+  01b (node_3123305812205811806): diff=None% | sizeMismatch=None | prd2=None | code=None | reg=None | None
+  02 (node_11936957703899832161): diff=None% | sizeMismatch=None | prd2=None | code=None | reg=None | None
+  03 (node_7122358522196340610): diff=None% | sizeMismatch=None | prd2=None | code=None | reg=None | None
+  03b (node_15460628564811041309): diff=None% | sizeMismatch=None | prd2=None | code=None | reg=None | None
+  03c (node_14815701862067649235): diff=None% | sizeMismatch=None | prd2=None | code=None | reg=None | None
+  04 (node_17303802672359014592): diff=None% | sizeMismatch=None | prd2=None | code=None | reg=None | None
+  101 (node_16589590378450483408): diff=None% | sizeMismatch=None | prd2=None | code=None | reg=None | None
+  104 (node_1768052018873767049): diff=None% | sizeMismatch=None | prd2=None | code=None | reg=None | None
+  105 (node_2344273444635562040): diff=None% | sizeMismatch=None | prd2=None | code=None | reg=None | None
+  106 (node_1116639642667508246): diff=None% | sizeMismatch=None | prd2=None | code=None | reg=None | None
+  107 (node_8011847072697750284): diff=None% | sizeMismatch=None | prd2=None | code=None | reg=None | None
+  108 (node_2323708994817056889): diff=None% | sizeMismatch=None | prd2=None | code=None | reg=None | None
+  109 (node_4683685695633947521): diff=None% | sizeMismatch=None | prd2=None | code=None | reg=None | None
+  110 (node_12190861969561896338): diff=None% | sizeMismatch=None | prd2=None | code=None | reg=None | None
+  14 (node_17415680257413329568): diff=None% | sizeMismatch=None | prd2=None | code=None | reg=None | None
+  15 (node_8555411049583612665): diff=None% | sizeMismatch=None | prd2=None | code=None | reg=None | None
+  15b (node_7307877746428915611): diff=None% | sizeMismatch=None | prd2=None | code=None | reg=None | None
+  16 (node_18230488464774649683): diff=None% | sizeMismatch=None | prd2=None | code=None | reg=None | None
+  16b (node_3554431737365149357): diff=None% | sizeMismatch=None | prd2=None | code=None | reg=None | None
+  16c (node_7974395619070671668): diff=None% | sizeMismatch=None | prd2=None | code=None | reg=None | None
+  21 (node_10885075140697103321): diff=None% | sizeMismatch=None | prd2=None | code=None | reg=None | None
+  23 (node_14225144782582659285): diff=None% | sizeMismatch=None | prd2=None | code=None | reg=None | None
+  25 (node_5737321475447876505): diff=None% | sizeMismatch=None | prd2=None | code=None | reg=None | None
+  25b (node_3419772837765231388): diff=None% | sizeMismatch=None | prd2=None | code=None | reg=None | None
+Bottom 10 Code vs PRD2 diffs:
+  01 (node_6413448376676810961): diff=None% | reg=None | None
+  01b (node_3123305812205811806): diff=None% | reg=None | None
+  02 (node_11936957703899832161): diff=None% | reg=None | None
+  03 (node_7122358522196340610): diff=None% | reg=None | None
+  03b (node_15460628564811041309): diff=None% | reg=None | None
+  03c (node_14815701862067649235): diff=None% | reg=None | None
+  04 (node_17303802672359014592): diff=None% | reg=None | None
+  101 (node_16589590378450483408): diff=None% | reg=None | None
+  104 (node_1768052018873767049): diff=None% | reg=None | None
+  105 (node_2344273444635562040): diff=None% | reg=None | None
+
+=== E. CODE VS PRD2 KEY TARGETS & DOM DETAILS ===
+  [03] id=node_7122358522196340610 diff=None% reg=None btnBuckets={'total': 35, 'h36': 3, 'h32': 4, 'h28': 11, 'flat': 0, 'other': 17, 'wrapped': 0} flat=[] wrap=[] z0={'hasToplineBar': True, 'toplineHeight': 42, 'toplineTop': 0, 'statusText': '已就绪', 'statusInPageHeader': False, 'bellInPageHeader': False} sidebar={'width': 256, 'height': 900, 'activeRows': ['新任务 ⌘N'], 'activeCount': 1, 'wfHasBadge': False, 'accountEntry': {'tag': 'BUTTON', 'type': None, 'ariaHaspopup': 'dialog', 'text': '账 账号与设置 已登录', 'avatarText': '账', 'height': 44}, 'navLabels': ['新任务', '搜索', '工作流', '进行中', '收件', '成果', '专家', '知识中心', '扩展', '自动化', '用量']} drawer=None modal=None
+  [03b] id=node_15460628564811041309 diff=None% reg=None btnBuckets={'total': 38, 'h36': 6, 'h32': 4, 'h28': 11, 'flat': 0, 'other': 17, 'wrapped': 0} flat=[] wrap=[] z0={'hasToplineBar': True, 'toplineHeight': 42, 'toplineTop': 0, 'statusText': '已就绪', 'statusInPageHeader': False, 'bellInPageHeader': False} sidebar={'width': 256, 'height': 900, 'activeRows': ['新任务 ⌘N'], 'activeCount': 1, 'wfHasBadge': False, 'accountEntry': {'tag': 'BUTTON', 'type': None, 'ariaHaspopup': 'dialog', 'text': '账 账号与设置 已登录', 'avatarText': '账', 'height': 44}, 'navLabels': ['新任务', '搜索', '工作流', '进行中', '收件', '成果', '专家', '知识中心', '扩展', '自动化', '用量']} drawer=None modal=None
+  [03c] id=node_14815701862067649235 diff=None% reg=None btnBuckets={'total': 35, 'h36': 3, 'h32': 4, 'h28': 11, 'flat': 0, 'other': 17, 'wrapped': 0} flat=[] wrap=[] z0={'hasToplineBar': True, 'toplineHeight': 42, 'toplineTop': 0, 'statusText': '已就绪', 'statusInPageHeader': False, 'bellInPageHeader': False} sidebar={'width': 256, 'height': 900, 'activeRows': ['新任务 ⌘N'], 'activeCount': 1, 'wfHasBadge': False, 'accountEntry': {'tag': 'BUTTON', 'type': None, 'ariaHaspopup': 'dialog', 'text': '账 账号与设置 已登录', 'avatarText': '账', 'height': 44}, 'navLabels': ['新任务', '搜索', '工作流', '进行中', '收件', '成果', '专家', '知识中心', '扩展', '自动化', '用量']} drawer=None modal=None
+  [32] id=node_12379651102515818588 diff=None% reg=None btnBuckets={'total': 13, 'h36': 2, 'h32': 9, 'h28': 1, 'flat': 0, 'other': 1, 'wrapped': 0} flat=[] wrap=[] z0={'hasToplineBar': True, 'toplineHeight': 42, 'toplineTop': 0, 'statusText': '已就绪', 'statusInPageHeader': False, 'bellInPageHeader': False} sidebar={'width': 256, 'height': 900, 'activeRows': [], 'activeCount': 0, 'wfHasBadge': False, 'accountEntry': {'tag': 'BUTTON', 'type': None, 'ariaHaspopup': 'dialog', 'text': '账 账号与设置 已登录', 'avatarText': '账', 'height': 44}, 'navLabels': ['新任务', '搜索', '工作流', '进行中', '收件', '成果', '专家', '知识中心', '扩展', '自动化', '用量']} drawer=None modal=None
+  [32b] id=node_18010786260163985697 diff=None% reg=None btnBuckets={'total': 13, 'h36': 2, 'h32': 9, 'h28': 1, 'flat': 0, 'other': 1, 'wrapped': 0} flat=[] wrap=[] z0={'hasToplineBar': True, 'toplineHeight': 42, 'toplineTop': 0, 'statusText': '已就绪', 'statusInPageHeader': False, 'bellInPageHeader': False} sidebar={'width': 256, 'height': 900, 'activeRows': [], 'activeCount': 0, 'wfHasBadge': False, 'accountEntry': {'tag': 'BUTTON', 'type': None, 'ariaHaspopup': 'dialog', 'text': '账 账号与设置 已登录', 'avatarText': '账', 'height': 44}, 'navLabels': ['新任务', '搜索', '工作流', '进行中', '收件', '成果', '专家', '知识中心', '扩展', '自动化', '用量']} drawer=None modal=None
+  [48] id=node_10240129445266952018 diff=None% reg=None btnBuckets={'total': 20, 'h36': 8, 'h32': 9, 'h28': 1, 'flat': 0, 'other': 2, 'wrapped': 0} flat=[] wrap=[] z0={'hasToplineBar': True, 'toplineHeight': 42, 'toplineTop': 0, 'statusText': '已就绪', 'statusInPageHeader': False, 'bellInPageHeader': False} sidebar={'width': 256, 'height': 900, 'activeRows': ['收件 1'], 'activeCount': 1, 'wfHasBadge': False, 'accountEntry': {'tag': 'BUTTON', 'type': None, 'ariaHaspopup': 'dialog', 'text': '账 账号与设置 已登录', 'avatarText': '账', 'height': 44}, 'navLabels': ['新任务', '搜索', '工作流', '进行中', '收件', '成果', '专家', '知识中心', '扩展', '自动化', '用量']} drawer=None modal=None
+  [55b] id=node_9176546572798071954 diff=None% reg=None btnBuckets={'total': 2, 'h36': 2, 'h32': 0, 'h28': 0, 'flat': 0, 'other': 0, 'wrapped': 0} flat=[] wrap=[] z0={'hasToplineBar': False, 'toplineHeight': 0, 'toplineTop': None, 'statusText': None, 'statusInPageHeader': False, 'bellInPageHeader': False} sidebar=None drawer=None modal=None
+  [68] id=node_5121386754694372002 diff=None% reg=None btnBuckets={'total': 32, 'h36': 0, 'h32': 13, 'h28': 11, 'flat': 0, 'other': 8, 'wrapped': 0} flat=[] wrap=[] z0={'hasToplineBar': True, 'toplineHeight': 42, 'toplineTop': 0, 'statusText': '已就绪', 'statusInPageHeader': False, 'bellInPageHeader': False} sidebar={'width': 256, 'height': 900, 'activeRows': [], 'activeCount': 0, 'wfHasBadge': False, 'accountEntry': {'tag': 'BUTTON', 'type': None, 'ariaHaspopup': 'dialog', 'text': '账 账号与设置 已登录', 'avatarText': '账', 'height': 44}, 'navLabels': ['新任务', '搜索', '工作流', '进行中', '收件', '成果', '专家', '知识中心', '扩展', '自动化', '用量']} drawer=None modal=None
+  [70] id=node_2668846073739404604 diff=None% reg=None btnBuckets={'total': 26, 'h36': 2, 'h32': 16, 'h28': 4, 'flat': 0, 'other': 4, 'wrapped': 2} flat=[] wrap=[{'txt': '平衡路由 推荐 日常问答用轻量模型，复杂调研自动', 'h': 106, 'w': 258}, {'txt': '深度优先 优先调用旗舰推理模型，确保高复杂度研究', 'h': 106, 'w': 258}] z0={'hasToplineBar': True, 'toplineHeight': 42, 'toplineTop': 0, 'statusText': '已就绪', 'statusInPageHeader': False, 'bellInPageHeader': False} sidebar={'width': 256, 'height': 900, 'activeRows': [], 'activeCount': 0, 'wfHasBadge': False, 'accountEntry': {'tag': 'BUTTON', 'type': None, 'ariaHaspopup': 'dialog', 'text': '账 账号与设置 已登录', 'avatarText': '账', 'height': 44}, 'navLabels': ['新任务', '搜索', '工作流', '进行中', '收件', '成果', '专家', '知识中心', '扩展', '自动化', '用量']} drawer=None modal=None
+  [71] id=node_5199859330930773204 diff=None% reg=None btnBuckets={'total': 25, 'h36': 1, 'h32': 21, 'h28': 1, 'flat': 0, 'other': 2, 'wrapped': 1} flat=[] wrap=[{'txt': '添加记忆', 'h': 52, 'w': 73}] z0={'hasToplineBar': True, 'toplineHeight': 42, 'toplineTop': 0, 'statusText': '已就绪', 'statusInPageHeader': False, 'bellInPageHeader': False} sidebar={'width': 256, 'height': 900, 'activeRows': [], 'activeCount': 0, 'wfHasBadge': False, 'accountEntry': {'tag': 'BUTTON', 'type': None, 'ariaHaspopup': 'dialog', 'text': '账 账号与设置 已登录', 'avatarText': '账', 'height': 44}, 'navLabels': ['新任务', '搜索', '工作流', '进行中', '收件', '成果', '专家', '知识中心', '扩展', '自动化', '用量']} drawer=None modal=None
+  [79] id=node_2113004259566864398 diff=None% reg=None btnBuckets={'total': 20, 'h36': 0, 'h32': 18, 'h28': 1, 'flat': 0, 'other': 1, 'wrapped': 0} flat=[] wrap=[] z0={'hasToplineBar': True, 'toplineHeight': 42, 'toplineTop': 0, 'statusText': '已就绪', 'statusInPageHeader': False, 'bellInPageHeader': False} sidebar={'width': 256, 'height': 900, 'activeRows': [], 'activeCount': 0, 'wfHasBadge': False, 'accountEntry': {'tag': 'BUTTON', 'type': None, 'ariaHaspopup': 'dialog', 'text': '账 账号与设置 已登录', 'avatarText': '账', 'height': 44}, 'navLabels': ['新任务', '搜索', '工作流', '进行中', '收件', '成果', '专家', '知识中心', '扩展', '自动化', '用量']} drawer=None modal=None
+  [80] id=node_17750512257068555225 diff=None% reg=None btnBuckets={'total': 20, 'h36': 0, 'h32': 18, 'h28': 1, 'flat': 0, 'other': 1, 'wrapped': 0} flat=[] wrap=[] z0={'hasToplineBar': True, 'toplineHeight': 42, 'toplineTop': 0, 'statusText': '已就绪', 'statusInPageHeader': False, 'bellInPageHeader': False} sidebar={'width': 256, 'height': 900, 'activeRows': [], 'activeCount': 0, 'wfHasBadge': False, 'accountEntry': {'tag': 'BUTTON', 'type': None, 'ariaHaspopup': 'dialog', 'text': '账 账号与设置 已登录', 'avatarText': '账', 'height': 44}, 'navLabels': ['新任务', '搜索', '工作流', '进行中', '收件', '成果', '专家', '知识中心', '扩展', '自动化', '用量']} drawer=None modal=None
+  [81] id=node_877352763481513301 diff=None% reg=None btnBuckets={'total': 20, 'h36': 0, 'h32': 18, 'h28': 1, 'flat': 0, 'other': 1, 'wrapped': 0} flat=[] wrap=[] z0={'hasToplineBar': True, 'toplineHeight': 42, 'toplineTop': 0, 'statusText': '已就绪', 'statusInPageHeader': False, 'bellInPageHeader': False} sidebar={'width': 256, 'height': 900, 'activeRows': [], 'activeCount': 0, 'wfHasBadge': False, 'accountEntry': {'tag': 'BUTTON', 'type': None, 'ariaHaspopup': 'dialog', 'text': '账 账号与设置 已登录', 'avatarText': '账', 'height': 44}, 'navLabels': ['新任务', '搜索', '工作流', '进行中', '收件', '成果', '专家', '知识中心', '扩展', '自动化', '用量']} drawer=None modal=None
+  [A02] id=node_18115711018931527600 diff=None% reg=None btnBuckets={'total': 54, 'h36': 12, 'h32': 14, 'h28': 20, 'flat': 2, 'other': 6, 'wrapped': 0} flat=[{'txt': '预估评论量', 'h': 23, 'w': 1108, 'cls': ''}, {'txt': '生成报价', 'h': 23, 'w': 1108, 'cls': ''}] wrap=[] z0={'hasToplineBar': True, 'toplineHeight': 42, 'toplineTop': 0, 'statusText': '已就绪', 'statusInPageHeader': False, 'bellInPageHeader': False} sidebar={'width': 256, 'height': 900, 'activeRows': ['工作流'], 'activeCount': 1, 'wfHasBadge': False, 'accountEntry': {'tag': 'BUTTON', 'type': None, 'ariaHaspopup': 'dialog', 'text': '账 账号与设置 已登录', 'avatarText': '账', 'height': 44}, 'navLabels': ['新任务', '搜索', '工作流', '进行中', '收件', '成果', '专家', '知识中心', '扩展', '自动化', '用量']} drawer={'tag': 'ASIDE', 'cls': 'wf-detail-drawer', 'w': 400, 'h': 900, 'radius': '0px', 'shadow': 'none'} modal=None
+  [A02b] id=node_2747812994944858937 diff=None% reg=None btnBuckets={'total': 55, 'h36': 12, 'h32': 15, 'h28': 20, 'flat': 2, 'other': 6, 'wrapped': 0} flat=[{'txt': '预估评论量', 'h': 23, 'w': 692, 'cls': ''}, {'txt': '生成报价', 'h': 23, 'w': 692, 'cls': ''}] wrap=[] z0={'hasToplineBar': True, 'toplineHeight': 42, 'toplineTop': 0, 'statusText': '已就绪', 'statusInPageHeader': False, 'bellInPageHeader': False} sidebar={'width': 256, 'height': 900, 'activeRows': ['工作流'], 'activeCount': 1, 'wfHasBadge': False, 'accountEntry': {'tag': 'BUTTON', 'type': None, 'ariaHaspopup': 'dialog', 'text': '账 账号与设置 已登录', 'avatarText': '账', 'height': 44}, 'navLabels': ['新任务', '搜索', '工作流', '进行中', '收件', '成果', '专家', '知识中心', '扩展', '自动化', '用量']} drawer={'tag': 'ASIDE', 'cls': 'wf-detail-drawer', 'w': 400, 'h': 900, 'radius': '0px', 'shadow': 'none'} modal=None
+  [A08c] id=node_15704219337797919791 diff=None% reg=None btnBuckets={'total': 45, 'h36': 1, 'h32': 11, 'h28': 6, 'flat': 1, 'other': 26, 'wrapped': 0} flat=[{'txt': '演示剧本 · a08c-missing-spend-', 'h': 19, 'w': 316, 'cls': 'session-title-edit'}] wrap=[] z0={'hasToplineBar': False, 'toplineHeight': 0, 'toplineTop': None, 'statusText': '已就绪', 'statusInPageHeader': False, 'bellInPageHeader': False} sidebar={'width': 256, 'height': 900, 'activeRows': ['新任务 ⌘N'], 'activeCount': 1, 'wfHasBadge': False, 'accountEntry': {'tag': 'BUTTON', 'type': None, 'ariaHaspopup': 'dialog', 'text': '账 账号与设置 已登录', 'avatarText': '账', 'height': 44}, 'navLabels': ['新任务', '搜索', '工作流', '进行中', '收件', '成果', '专家', '知识中心', '扩展', '自动化', '用量']} drawer=None modal=None
+  [A08d] id=node_5540989374736749866 diff=None% reg=None btnBuckets={'total': 48, 'h36': 3, 'h32': 10, 'h28': 6, 'flat': 1, 'other': 28, 'wrapped': 0} flat=[{'txt': '演示剧本 · m5-a08d-source-loca', 'h': 19, 'w': 275, 'cls': 'session-title-edit'}] wrap=[] z0={'hasToplineBar': False, 'toplineHeight': 0, 'toplineTop': None, 'statusText': '已就绪', 'statusInPageHeader': False, 'bellInPageHeader': False} sidebar={'width': 256, 'height': 900, 'activeRows': ['新任务 ⌘N'], 'activeCount': 1, 'wfHasBadge': False, 'accountEntry': {'tag': 'BUTTON', 'type': None, 'ariaHaspopup': 'dialog', 'text': '账 账号与设置 已登录', 'avatarText': '账', 'height': 44}, 'navLabels': ['新任务', '搜索', '工作流', '进行中', '收件', '成果', '专家', '知识中心', '扩展', '自动化', '用量']} drawer=None modal=None
+  [A08e] id=node_596384768125251580 diff=None% reg=None btnBuckets={'total': 54, 'h36': 5, 'h32': 11, 'h28': 11, 'flat': 1, 'other': 26, 'wrapped': 0} flat=[{'txt': '演示剧本 · a08e-compliance-gat', 'h': 19, 'w': 267, 'cls': 'session-title-edit'}] wrap=[] z0={'hasToplineBar': False, 'toplineHeight': 0, 'toplineTop': None, 'statusText': '已就绪', 'statusInPageHeader': False, 'bellInPageHeader': False} sidebar={'width': 256, 'height': 900, 'activeRows': ['新任务 ⌘N'], 'activeCount': 1, 'wfHasBadge': False, 'accountEntry': {'tag': 'BUTTON', 'type': None, 'ariaHaspopup': 'dialog', 'text': '账 账号与设置 已登录', 'avatarText': '账', 'height': 44}, 'navLabels': ['新任务', '搜索', '工作流', '进行中', '收件', '成果', '专家', '知识中心', '扩展', '自动化', '用量']} drawer=None modal=None
+  [A08f] id=node_3373369438450972353 diff=None% reg=None btnBuckets={'total': 44, 'h36': 1, 'h32': 10, 'h28': 6, 'flat': 1, 'other': 26, 'wrapped': 0} flat=[{'txt': '演示剧本 · a08f-calculators-pa', 'h': 19, 'w': 358, 'cls': 'session-title-edit'}] wrap=[] z0={'hasToplineBar': False, 'toplineHeight': 0, 'toplineTop': None, 'statusText': '已就绪', 'statusInPageHeader': False, 'bellInPageHeader': False} sidebar={'width': 256, 'height': 900, 'activeRows': ['新任务 ⌘N'], 'activeCount': 1, 'wfHasBadge': False, 'accountEntry': {'tag': 'BUTTON', 'type': None, 'ariaHaspopup': 'dialog', 'text': '账 账号与设置 已登录', 'avatarText': '账', 'height': 44}, 'navLabels': ['新任务', '搜索', '工作流', '进行中', '收件', '成果', '专家', '知识中心', '扩展', '自动化', '用量']} drawer=None modal=None
+  [A13] id=node_13479630322728804461 diff=None% reg=None btnBuckets={'total': 22, 'h36': 1, 'h32': 15, 'h28': 5, 'flat': 0, 'other': 1, 'wrapped': 0} flat=[] wrap=[] z0={'hasToplineBar': True, 'toplineHeight': 42, 'toplineTop': 0, 'statusText': '已就绪', 'statusInPageHeader': False, 'bellInPageHeader': False} sidebar={'width': 256, 'height': 900, 'activeRows': [], 'activeCount': 0, 'wfHasBadge': False, 'accountEntry': {'tag': 'BUTTON', 'type': None, 'ariaHaspopup': 'dialog', 'text': '账 账号与设置 已登录 · 本期 5,400', 'avatarText': '账', 'height': 44}, 'navLabels': ['新任务', '搜索', '工作流', '进行中', '收件', '成果', '专家', '知识中心', '扩展', '自动化', '用量']} drawer=None modal=None
+  [A16] id=node_7596196978219764986 diff=None% reg=None btnBuckets={'total': 21, 'h36': 14, 'h32': 5, 'h28': 1, 'flat': 0, 'other': 1, 'wrapped': 0} flat=[] wrap=[] z0={'hasToplineBar': True, 'toplineHeight': 42, 'toplineTop': 0, 'statusText': '已就绪', 'statusInPageHeader': False, 'bellInPageHeader': False} sidebar={'width': 256, 'height': 900, 'activeRows': ['扩展'], 'activeCount': 1, 'wfHasBadge': False, 'accountEntry': {'tag': 'BUTTON', 'type': None, 'ariaHaspopup': 'dialog', 'text': '账 账号与设置 已登录', 'avatarText': '账', 'height': 44}, 'navLabels': ['新任务', '搜索', '工作流', '进行中', '收件', '成果', '专家', '知识中心', '扩展', '自动化', '用量']} drawer={'tag': 'ASIDE', 'cls': 'plugin-drawer', 'w': 400, 'h': 900, 'radius': '0px', 'shadow': 'none'} modal=None
+  [A16b] id=node_15820989902671042435 diff=None% reg=None btnBuckets={'total': 23, 'h36': 15, 'h32': 6, 'h28': 1, 'flat': 0, 'other': 1, 'wrapped': 0} flat=[] wrap=[] z0={'hasToplineBar': True, 'toplineHeight': 42, 'toplineTop': 0, 'statusText': '已就绪', 'statusInPageHeader': False, 'bellInPageHeader': False} sidebar={'width': 256, 'height': 900, 'activeRows': ['扩展'], 'activeCount': 1, 'wfHasBadge': False, 'accountEntry': {'tag': 'BUTTON', 'type': None, 'ariaHaspopup': 'dialog', 'text': '账 账号与设置 已登录', 'avatarText': '账', 'height': 44}, 'navLabels': ['新任务', '搜索', '工作流', '进行中', '收件', '成果', '专家', '知识中心', '扩展', '自动化', '用量']} drawer={'tag': 'ASIDE', 'cls': 'plugin-drawer', 'w': 400, 'h': 900, 'radius': '0px', 'shadow': 'none'} modal=None
+  [A17] id=node_12416808920130513237 diff=None% reg=None btnBuckets={'total': 27, 'h36': 13, 'h32': 5, 'h28': 8, 'flat': 0, 'other': 1, 'wrapped': 0} flat=[] wrap=[] z0={'hasToplineBar': True, 'toplineHeight': 42, 'toplineTop': 0, 'statusText': '已就绪', 'statusInPageHeader': False, 'bellInPageHeader': False} sidebar={'width': 256, 'height': 900, 'activeRows': ['扩展'], 'activeCount': 1, 'wfHasBadge': False, 'accountEntry': {'tag': 'BUTTON', 'type': None, 'ariaHaspopup': 'dialog', 'text': '账 账号与设置 已登录', 'avatarText': '账', 'height': 44}, 'navLabels': ['新任务', '搜索', '工作流', '进行中', '收件', '成果', '专家', '知识中心', '扩展', '自动化', '用量']} drawer=None modal=None
+  [A18b] id=node_18254295588583364292 diff=None% reg=None btnBuckets={'total': 40, 'h36': 17, 'h32': 6, 'h28': 11, 'flat': 0, 'other': 6, 'wrapped': 5} flat=[] wrap=[{'txt': '广告投放知识库 接入本地广告投放知识图谱与方法论', 'h': 86, 'w': 239}, {'txt': 'NativeAgent知识库 接入项目 AI 组', 'h': 86, 'w': 239}, {'txt': '广告投放知识库（云端） 接入远程广告投放知识图谱', 'h': 86, 'w': 239}] z0={'hasToplineBar': True, 'toplineHeight': 42, 'toplineTop': 0, 'statusText': '已就绪', 'statusInPageHeader': False, 'bellInPageHeader': False} sidebar={'width': 256, 'height': 900, 'activeRows': ['扩展'], 'activeCount': 1, 'wfHasBadge': False, 'accountEntry': {'tag': 'BUTTON', 'type': None, 'ariaHaspopup': 'dialog', 'text': '账 账号与设置 已登录', 'avatarText': '账', 'height': 44}, 'navLabels': ['新任务', '搜索', '工作流', '进行中', '收件', '成果', '专家', '知识中心', '扩展', '自动化', '用量']} drawer=None modal={'cls': 'mcp-form', 'w': 1040, 'h': 988, 'radius': '14px'}
+  [A20c] id=node_13241942479274263746 diff=None% reg=None btnBuckets={'total': 29, 'h36': 13, 'h32': 11, 'h28': 1, 'flat': 3, 'other': 1, 'wrapped': 0} flat=[{'txt': '发现', 'h': 23, 'w': 40, 'cls': 'active'}, {'txt': '可安装', 'h': 23, 'w': 54, 'cls': ''}, {'txt': '已安装', 'h': 23, 'w': 54, 'cls': ''}] wrap=[] z0={'hasToplineBar': True, 'toplineHeight': 42, 'toplineTop': 0, 'statusText': '已就绪', 'statusInPageHeader': False, 'bellInPageHeader': False} sidebar={'width': 256, 'height': 900, 'activeRows': ['扩展'], 'activeCount': 1, 'wfHasBadge': False, 'accountEntry': {'tag': 'BUTTON', 'type': None, 'ariaHaspopup': 'dialog', 'text': '账 账号与设置 已登录', 'avatarText': '账', 'height': 44}, 'navLabels': ['新任务', '搜索', '工作流', '进行中', '收件', '成果', '专家', '知识中心', '扩展', '自动化', '用量']} drawer={'tag': 'ASIDE', 'cls': 'plugin-drawer access-plan-drawer', 'w': 400, 'h': 900, 'radius': '0px', 'shadow': 'none'} modal=None
+  [DS1-A3] id=node_4450549049772811235 diff=None% reg=None btnBuckets={'total': 58, 'h36': 3, 'h32': 5, 'h28': 11, 'flat': 0, 'other': 39, 'wrapped': 0} flat=[] wrap=[] z0={'hasToplineBar': True, 'toplineHeight': 42, 'toplineTop': 0, 'statusText': '已就绪', 'statusInPageHeader': False, 'bellInPageHeader': False} sidebar={'width': 256, 'height': 900, 'activeRows': ['新任务 ⌘N'], 'activeCount': 1, 'wfHasBadge': False, 'accountEntry': {'tag': 'BUTTON', 'type': None, 'ariaHaspopup': 'dialog', 'text': '账 账号与设置 已登录', 'avatarText': '账', 'height': 44}, 'navLabels': ['新任务', '搜索', '工作流', '进行中', '收件', '成果', '专家', '知识中心', '扩展', '自动化', '用量']} drawer=None modal={'cls': 'ds1-modal-card is-first-select', 'w': 560, 'h': 308, 'radius': '14px'}
+  [DS1-A4] id=node_15596539714661900507 diff=None% reg=None btnBuckets={'total': 25, 'h36': 3, 'h32': 15, 'h28': 5, 'flat': 0, 'other': 2, 'wrapped': 0} flat=[] wrap=[] z0={'hasToplineBar': True, 'toplineHeight': 42, 'toplineTop': 0, 'statusText': '已就绪', 'statusInPageHeader': False, 'bellInPageHeader': False} sidebar={'width': 256, 'height': 900, 'activeRows': [], 'activeCount': 0, 'wfHasBadge': False, 'accountEntry': {'tag': 'BUTTON', 'type': None, 'ariaHaspopup': 'dialog', 'text': '账 账号与设置 已登录', 'avatarText': '账', 'height': 44}, 'navLabels': ['新任务', '搜索', '工作流', '进行中', '收件', '成果', '专家', '知识中心', '扩展', '自动化', '用量']} drawer=None modal={'cls': 'ds1-modal-card is-switch-confirm', 'w': 480, 'h': 277, 'radius': '14px'}
+
+=== F. SLASH MENU & RED BORDER ROOT CAUSE IN CODE ===
+  slash: apps/sage-shell/src/product/app/desktop/styles-overhaul.ts:232: .sage-desktop .composer-slash-menu {
+  slash: apps/sage-shell/src/product/app/desktop/styles-shell.ts:222: .sage-desktop :is(.small-menu, .composer-slash-menu, .model-selector-menu, .search-dialog, .settings-modal, .inbox-chann
+  slash: apps/sage-shell/src/product/app/desktop/ui/styles-craft.ts:23: `.sage-desktop :is(.small-menu:not(.account-menu):not(.sg-account-menu), .usage-menu, .composer-slash-menu, .model-selec
+  slash: apps/sage-shell/src/product/app/desktop/ui/styles-craft.ts:46: `.sage-desktop :is(.small-menu, .composer-slash-menu, .model-selector-menu, .sage-action-dock, .composer-advanced-popove
+  slash: apps/sage-shell/src/product/app/desktop/ui/styles-craft.ts:48: `@starting-style { .sage-desktop :is(.sg-dialog, .automation-dialog, .knowledge-dialog, .settings-modal, .small-menu, .c
+  slash: apps/sage-shell/src/product/app/desktop/ui/styles-craft.ts:68: `.sage-desktop :is(.sidebar-primary, .sidebar-content, .artifact-rail-scroll-body, .settings-nav, .small-menu, .context-
+  slash: apps/sage-shell/src/product/app/desktop/ui/styles-craft.ts:87: `@media (prefers-reduced-transparency: reduce) { .sage-desktop :is(.small-menu, .composer-slash-menu, .model-selector-me
+  slash: apps/sage-shell/src/product/app/desktop/ui/styles-craft.ts:111: `:root[data-sage-style="sharp-electric"] .sage-desktop :is(.small-menu:not(.account-menu):not(.sg-account-menu), .usage-
+  slash: apps/sage-shell/src/product/app/desktop/ui/styles-craft.ts:115: `:root[data-sage-style="minimal-focus"] .sage-desktop :is(.sg-dialog, .settings-modal, .knowledge-dialog, .automation-di
+  slash: apps/sage-shell/src/product/app/desktop/composer/desktop-composer.tsx:357: {slashSuggestions.length > 0 && <div className="composer-slash-menu" role="listbox" aria-label="斜杠指令候选列表">
+  slash: apps/sage-shell/src/web-harness/harness-m61-autodrive.ts:63: return document.querySelector('.composer-slash-menu') !== null
+
+=== G. TABULAR-NUMS COVERAGE CHECK ON NUMERIC UI CONTAINERS ===
+Total CSS lines declaring tabular-nums in product/: 111
+
+=== H. CHECK ELECTRON COMPARE FAILURE DETAIL FOR EXPERTS & INVALID PAGES ===
+  compare-app13-experts-1440x900.json: verdict=failed reason=None ratio=0.885 scored=78 flat=66 keys=['schema', 'verdict', 'grid', 'threshold', 'baseline', 'candidate', 'regionsTotal', 'regionsScored', 'regionsMatched', 'regionsFlat', 'alignmentRatio', 'control', 'perRegion'] worstRegions=[]
+  compare-app13-inbox-1440x900.json: verdict=invalid reason=None ratio=0.872 scored=39 flat=105 keys=['schema', 'verdict', 'grid', 'threshold', 'baseline', 'candidate', 'regionsTotal', 'regionsScored', 'regionsMatched', 'regionsFlat', 'alignmentRatio', 'control', 'perRegion'] worstRegions=[]
+  compare-app13-new-task-1440x900.json: verdict=invalid reason=None ratio=0.909 scored=66 flat=78 keys=['schema', 'verdict', 'grid', 'threshold', 'baseline', 'candidate', 'regionsTotal', 'regionsScored', 'regionsMatched', 'regionsFlat', 'alignmentRatio', 'control', 'perRegion'] worstRegions=[]
+  compare-app13-search-1440x900.json: verdict=invalid reason=None ratio=0.808 scored=26 flat=118 keys=['schema', 'verdict', 'grid', 'threshold', 'baseline', 'candidate', 'regionsTotal', 'regionsScored', 'regionsMatched', 'regionsFlat', 'alignmentRatio', 'control', 'perRegion'] worstRegions=[]
+  compare-app13-workflow-1440x900.json: verdict=invalid reason=None ratio=0.921 scored=76 flat=68 keys=['schema', 'verdict', 'grid', 'threshold', 'baseline', 'candidate', 'regionsTotal', 'regionsScored', 'regionsMatched', 'regionsFlat', 'alignmentRatio', 'control', 'perRegion'] worstRegions=[]

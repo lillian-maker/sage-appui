@@ -1,0 +1,126 @@
+{
+  "viewport": {
+    "vw": 1440,
+    "vh": 1024,
+    "scrollW": 1440,
+    "scrollH": 1024,
+    "rootH": 65
+  },
+  "tokens": {
+    "bodyBg": "rgb(251, 250, 247)",
+    "bodyColor": "rgb(17, 17, 17)",
+    "bodyFont": "Manrope, \"Noto Sans SC\", -apple-system, \"system-ui\", sans-serif",
+    "bodyFs": "16px",
+    "rootBg": "rgba(251, 250, 247, 0.9)",
+    "h1Text": "工业级内容审核 · 异常与取消状态",
+    "h1Font": "Manrope, sans-serif",
+    "h1Fs": "20px",
+    "sidebarBg": null,
+    "sidebarW": null,
+    "primaryBtnBg": "rgb(17, 17, 17)"
+  },
+  "sidebar": {
+    "itemCount": 0,
+    "items": [],
+    "activeHighlights": [],
+    "leftBorderBars": 0,
+    "workflowHasRedDot": false,
+    "accountEntry": null
+  },
+  "zone0": {
+    "present": false,
+    "readyText": false,
+    "hasBell": false,
+    "topbarHeight": null
+  },
+  "buttons": {
+    "total": 4,
+    "wrappedButtons": 0,
+    "flattenedButtons": 3,
+    "sample": [
+      {
+        "text": "W06b 取消后",
+        "w": 96.9,
+        "h": 16.6,
+        "fs": "12px",
+        "lh": "16.8px",
+        "textBoxTrim": "trim-both",
+        "bg": "rgb(17, 17, 17)",
+        "radius": "999px",
+        "whiteSpace": "normal",
+        "top": 94,
+        "left": 994
+      },
+      {
+        "text": "W40 运行失败",
+        "w": 100.2,
+        "h": 16.6,
+        "fs": "12px",
+        "lh": "16.8px",
+        "textBoxTrim": "trim-both",
+        "bg": "rgba(0, 0, 0, 0)",
+        "radius": "999px",
+        "whiteSpace": "normal",
+        "top": 94,
+        "left": 1091
+      },
+      {
+        "text": "W48 部分交付",
+        "w": 99.8,
+        "h": 16.6,
+        "fs": "12px",
+        "lh": "16.8px",
+        "textBoxTrim": "trim-both",
+        "bg": "rgba(0, 0, 0, 0)",
+        "radius": "999px",
+        "whiteSpace": "normal",
+        "top": 94,
+        "left": 1191
+      },
+      {
+        "text": "查看 2 份报告",
+        "w": 109.7,
+        "h": 25.4,
+        "fs": "13px",
+        "lh": "18.85px",
+        "textBoxTrim": "trim-both",
+        "bg": "rgb(17, 17, 17)",
+        "radius": "6px",
+        "whiteSpace": "normal",
+        "top": 486,
+        "left": 1161
+      }
+    ]
+  },
+  "footerSymmetry": [
+    {
+      "pt": "4px",
+      "pb": "4px",
+      "parentPb": "0px",
+      "parentPt": "0px",
+      "text": "W06b 取消后 W40 运行失败 W48 部分交付"
+    },
+    {
+      "pt": "0px",
+      "pb": "0px",
+      "parentPb": "24px",
+      "parentPt": "24px",
+      "text": "主图-01.jpg 已交付 · 计 10 credits 主图-02.jpg 已"
+    }
+  ],
+  "switches": [],
+  "pressedChips": [],
+  "drawerInfo": null,
+  "redlines": {
+    "opacityAbuse": 0,
+    "boxInBox": 0,
+    "solidPrimarySpanBadges": 1
+  },
+  "visibleText": "Sage\n产品\nAI 团队\n企业服务\n价格\n文档\n李\n李琳\n下载\nSage Store\n/\n工业级内容审核\n/\n运行状态\n工业级内容审核 · 异常与取消状态\nW06b 取消后\nW40 运行失败\nW48 部分交付\n已取消运行 · 完成 2/5 张\n\n已审完的 2 张正常交付并按合格计费（20 credits）；未审的 3 张不计费，预留 30 credits 已退回。\n\n已取消\n主图-01.jpg\n已交付 · 计 10 credits\n主图-02.jpg\n已交付 · 计 10 credits\n场景-03.jpg\n已取消 · 不计费\n场景-04.jpg\n已取消 · 不计费\n细节-05.jpg\n已取消 · 不计费\n查看 2 份报告",
+  "id": "node_9468326815157927846",
+  "title": "网站端 · W06b/W40/W48 取消、失败重试与部分交付",
+  "declaredViewport": {
+    "width": 1440,
+    "height": 1024
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "id": "node_15732003075981349621",
+  "title": "App端 · 57 自动化",
+  "width": 1440,
+  "height": 900,
+  "deviceType": "DESKTOP",
+  "screenType": "DESIGN",
+  "sourceUri": "screens/app-automations/index.html",
+  "canvasPosition": {
+    "x": 7200,
+    "y": 31010,
+    "width": 1440,
+    "height": 900
+  },
+  "htmlCode": {
+    "mimeType": "text/html",
+    "name": "projects/14193097608986504913/files/node_15732003075981349621"
+  }
+}

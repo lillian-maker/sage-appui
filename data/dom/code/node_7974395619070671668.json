@@ -1,0 +1,125 @@
+{
+  "vw": 1440,
+  "vh": 900,
+  "scrollWidth": 1440,
+  "clientWidth": 1440,
+  "scrollHeight": 900,
+  "rootStyle": "fashion-editorial",
+  "rootMode": "light",
+  "rootScale": "standard",
+  "cssRadiusVar": "10px",
+  "canvasBg": "rgb(251, 250, 247)",
+  "sidebar": {
+    "width": 256,
+    "height": 900,
+    "activeRows": [],
+    "activeCount": 0,
+    "wfHasBadge": false,
+    "accountEntry": {
+      "tag": "BUTTON",
+      "type": null,
+      "ariaHaspopup": "dialog",
+      "text": "账 账号与设置 已登录",
+      "avatarText": "账",
+      "height": 44
+    },
+    "navLabels": [
+      "新任务",
+      "搜索",
+      "工作流",
+      "进行中",
+      "收件",
+      "成果",
+      "专家",
+      "知识中心",
+      "扩展",
+      "自动化",
+      "用量"
+    ]
+  },
+  "zone0": {
+    "hasToplineBar": true,
+    "toplineHeight": 42,
+    "toplineTop": 0,
+    "statusText": "已就绪",
+    "statusInPageHeader": false,
+    "bellInPageHeader": false
+  },
+  "btnBuckets": {
+    "total": 23,
+    "h36": 14,
+    "h32": 3,
+    "h28": 5,
+    "flat": 0,
+    "other": 1,
+    "wrapped": 0
+  },
+  "flatSamples": [],
+  "hExamples": [
+    {
+      "txt": "已就绪",
+      "h": 26,
+      "cls": "shell-status"
+    },
+    {
+      "txt": "通知中心",
+      "h": 28,
+      "cls": "icon-button"
+    },
+    {
+      "txt": "返回工作区",
+      "h": 36,
+      "cls": "text-button"
+    },
+    {
+      "txt": "复制路径",
+      "h": 36,
+      "cls": "text-button"
+    },
+    {
+      "txt": "在此工作区新建任务",
+      "h": 34,
+      "cls": "sg-button"
+    },
+    {
+      "txt": "更多操作 德国站新品项目工作区",
+      "h": 28,
+      "cls": "icon-button"
+    },
+    {
+      "txt": "1 项",
+      "h": 32,
+      "cls": "text-button ws-kpi-value"
+    },
+    {
+      "txt": "点击查看",
+      "h": 32,
+      "cls": "text-button ws-kpi-value"
+    }
+  ],
+  "wrappedSamples": [],
+  "dimDisabled": [],
+  "dimVisible": [],
+  "footerChecks": [
+    {
+      "pt": 8,
+      "pb": 0,
+      "parentPb": 12,
+      "symmetric": false,
+      "cls": "ws-undo-panel"
+    }
+  ],
+  "switches": [],
+  "drawer": null,
+  "modal": null,
+  "settingsNav": null,
+  "code": "16c",
+  "screenId": "node_7974395619070671668",
+  "label": "工作区文件下钻与撤销写回堆栈",
+  "readyOk": true,
+  "consoleErrors": [],
+  "pageErrors": [],
+  "ghosts": [],
+  "banned": [],
+  "visibleTextLen": 831
+}

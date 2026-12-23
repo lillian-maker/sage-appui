@@ -1,0 +1,290 @@
+{
+  "viewport": {
+    "vw": 1440,
+    "vh": 900,
+    "scrollW": 1440,
+    "scrollH": 900,
+    "rootH": 900
+  },
+  "tokens": {
+    "bodyBg": "rgb(14, 13, 12)",
+    "bodyColor": "rgb(243, 240, 234)",
+    "bodyFont": "Manrope, \"Noto Sans SC\", -apple-system, \"system-ui\", sans-serif",
+    "bodyFs": "16px",
+    "rootBg": "rgb(14, 13, 12)",
+    "h1Text": "德国站竞品格局调研",
+    "h1Font": "Manrope, sans-serif",
+    "h1Fs": "16px",
+    "sidebarBg": "rgb(22, 20, 18)",
+    "sidebarW": 256,
+    "primaryBtnBg": null
+  },
+  "sidebar": {
+    "itemCount": 13,
+    "items": [
+      {
+        "text": "新任务 ⌘N",
+        "h": 27,
+        "bg": "rgba(0, 0, 0, 0)",
+        "cls": "flex items-center justify-between px-md py-xs rounded-control text-dark-muted hover:bg-dark-overlay font-body text-body-sm"
+      },
+      {
+        "text": "搜索 ⌘K",
+        "h": 27,
+        "bg": "rgba(0, 0, 0, 0)",
+        "cls": "flex items-center justify-between px-md py-xs rounded-control text-dark-muted hover:bg-dark-overlay font-body text-body-sm"
+      },
+      {
+        "text": "工作流",
+        "h": 27,
+        "bg": "rgba(0, 0, 0, 0)",
+        "cls": "flex items-center gap-sm px-md py-xs rounded-control text-dark-muted hover:bg-dark-overlay font-body text-body-sm"
+      },
+      {
+        "text": "进行中 6",
+        "h": 27,
+        "bg": "rgba(0, 0, 0, 0)",
+        "cls": "flex items-center justify-between px-md py-xs rounded-control text-dark-muted hover:bg-dark-overlay font-body text-body-sm"
+      },
+      {
+        "text": "收件 9",
+        "h": 27,
+        "bg": "rgba(0, 0, 0, 0)",
+        "cls": "flex items-center justify-between px-md py-xs rounded-control text-dark-muted hover:bg-dark-overlay font-body text-body-sm"
+      },
+      {
+        "text": "成果",
+        "h": 27,
+        "bg": "rgba(0, 0, 0, 0)",
+        "cls": "flex items-center gap-sm px-md py-xs rounded-control text-dark-muted hover:bg-dark-overlay font-body text-body-sm"
+      },
+      {
+        "text": "专家",
+        "h": 27,
+        "bg": "rgba(0, 0, 0, 0)",
+        "cls": "flex items-center gap-sm px-md py-xs rounded-control text-dark-muted hover:bg-dark-overlay font-body text-body-sm"
+      },
+      {
+        "text": "知识中心",
+        "h": 27,
+        "bg": "rgba(0, 0, 0, 0)",
+        "cls": "flex items-center gap-sm px-md py-xs rounded-control text-dark-muted hover:bg-dark-overlay font-body text-body-sm"
+      },
+      {
+        "text": "扩展",
+        "h": 27,
+        "bg": "rgba(0, 0, 0, 0)",
+        "cls": "flex items-center gap-sm px-md py-xs rounded-control text-dark-muted hover:bg-dark-overlay font-body text-body-sm"
+      },
+      {
+        "text": "自动化",
+        "h": 27,
+        "bg": "rgba(0, 0, 0, 0)",
+        "cls": "flex items-center gap-sm px-md py-xs rounded-control text-dark-muted hover:bg-dark-overlay font-body text-body-sm"
+      },
+      {
+        "text": "全部任务",
+        "h": 27,
+        "bg": "rgba(0, 0, 0, 0)",
+        "cls": "px-md py-xs rounded-control text-dark-muted hover:bg-dark-overlay font-body text-body-sm"
+      },
+      {
+        "text": "德国站 Listing 批量发布与同步",
+        "h": 25,
+        "bg": "rgb(43, 39, 34)",
+        "cls": "px-md py-xs rounded-control bg-dark-overlay text-dark-ink font-caption text-caption-sm truncate"
+      },
+      {
+        "text": "吸奶器主图合规审核",
+        "h": 25,
+        "bg": "rgba(0, 0, 0, 0)",
+        "cls": "px-md py-xs rounded-control text-dark-muted hover:bg-dark-overlay font-caption text-caption-sm truncate"
+      }
+    ],
+    "activeHighlights": [
+      {
+        "text": "德国站 Listing 批量发布与同步",
+        "bg": "rgb(43, 39, 34)",
+        "cls": "px-md py-xs rounded-control bg-dark-overlay text-dark-ink font-caption text-caption-sm truncate"
+      }
+    ],
+    "leftBorderBars": 0,
+    "workflowHasRedDot": false,
+    "accountEntry": null
+  },
+  "zone0": {
+    "present": false,
+    "readyText": false,
+    "hasBell": false,
+    "topbarHeight": null
+  },
+  "buttons": {
+    "total": 9,
+    "wrappedButtons": 0,
+    "flattenedButtons": 8,
+    "sample": [
+      {
+        "text": "编排",
+        "w": 42.3,
+        "h": 18.6,
+        "fs": "12px",
+        "lh": "16.8px",
+        "textBoxTrim": "trim-both",
+        "bg": "rgb(26, 24, 21)",
+        "radius": "999px",
+        "whiteSpace": "normal",
+        "top": 13,
+        "left": 1316
+      },
+      {
+        "text": "邀请",
+        "w": 50.3,
+        "h": 18.6,
+        "fs": "12px",
+        "lh": "16.8px",
+        "textBoxTrim": "trim-both",
+        "bg": "rgb(26, 24, 21)",
+        "radius": "6px",
+        "whiteSpace": "normal",
+        "top": 13,
+        "left": 1366
+      },
+      {
+        "text": "拒绝",
+        "w": 52,
+        "h": 19.4,
+        "fs": "13px",
+        "lh": "18.85px",
+        "textBoxTrim": "trim-both",
+        "bg": "rgb(26, 24, 21)",
+        "radius": "6px",
+        "whiteSpace": "normal",
+        "top": 442,
+        "left": 327
+      },
+      {
+        "text": "修改范围",
+        "w": 78,
+        "h": 19.4,
+        "fs": "13px",
+        "lh": "18.85px",
+        "textBoxTrim": "trim-both",
+        "bg": "rgba(34, 31, 27, 0.6)",
+        "radius": "6px",
+        "whiteSpace": "normal",
+        "top": 442,
+        "left": 927
+      },
+      {
+        "text": "批准",
+        "w": 58,
+        "h": 17.4,
+        "fs": "13px",
+        "lh": "18.85px",
+        "textBoxTrim": "trim-both",
+        "bg": "rgb(243, 240, 234)",
+        "radius": "6px",
+        "whiteSpace": "normal",
+        "top": 443,
+        "left": 1013
+      },
+      {
+        "text": "资料",
+        "w": 42.3,
+        "h": 18.6,
+        "fs": "12px",
+        "lh": "16.8px",
+        "textBoxTrim": "trim-both",
+        "bg": "rgba(34, 31, 27, 0.6)",
+        "radius": "999px",
+        "whiteSpace": "normal",
+        "top": 846,
+        "left": 321
+      },
+      {
+        "text": "专家",
+        "w": 42.3,
+        "h": 18.6,
+        "fs": "12px",
+        "lh": "16.8px",
+        "textBoxTrim": "trim-both",
+        "bg": "rgba(34, 31, 27, 0.6)",
+        "radius": "999px",
+        "whiteSpace": "normal",
+        "top": 846,
+        "left": 367
+      },
+      {
+        "text": "技能",
+        "w": 42.3,
+        "h": 18.6,
+        "fs": "12px",
+        "lh": "16.8px",
+        "textBoxTrim": "trim-both",
+        "bg": "rgba(34, 31, 27, 0.6)",
+        "radius": "999px",
+        "whiteSpace": "normal",
+        "top": 846,
+        "left": 414
+      },
+      {
+        "text": "",
+        "w": 32,
+        "h": 32,
+        "fs": "16px",
+        "lh": "24px",
+        "textBoxTrim": "trim-both",
+        "bg": "rgb(243, 240, 234)",
+        "radius": "999px",
+        "whiteSpace": "normal",
+        "top": 839,
+        "left": 1043
+      }
+    ]
+  },
+  "footerSymmetry": [
+    {
+      "pt": "12px",
+      "pb": "0px",
+      "parentPb": "12px",
+      "parentPt": "12px",
+      "text": "李 账号与设置 本期已用 1,180 credits"
+    },
+    {
+      "pt": "12px",
+      "pb": "0px",
+      "parentPb": "16px",
+      "parentPt": "16px",
+      "text": "拒绝 修改范围 批准"
+    },
+    {
+      "pt": "4px",
+      "pb": "0px",
+      "parentPb": "12px",
+      "parentPt": "12px",
+      "text": "资料 专家 技能"
+    },
+    {
+      "pt": "12px",
+      "pb": "0px",
+      "parentPb": "16px",
+      "parentPt": "16px",
+      "text": "成果 德国站竞品格局报告 草稿 v1 竞品价格带.xlsx v1"
+    }
+  ],
+  "switches": [],
+  "pressedChips": [],
+  "drawerInfo": null,
+  "redlines": {
+    "opacityAbuse": 0,
+    "boxInBox": 0,
+    "solidPrimarySpanBadges": 0
+  },
+  "visibleText": "Sage\n新任务\n⌘N\n搜索\n⌘K\n工作\n工作流\n进行中\n6\n收件\n9\n成果\n资源\n专家\n知识中心\n扩展\n自动化\n工作区\n全部任务\n德国站 Listing 批量发布与同步\n吸奶器主图合规审核\n李\n账号与设置\n本期已用 1,180 credits\n德国站竞品格局调研\n德国市场进入\n待你确认\n编排\n邀请\n\n帮我评估家用小家电进入德国市场的机会，重点看 Amazon.de 的竞争格局和 EPR 合规要求，给出是否进入的建议。\n\n竞品清单.xlsx\n品牌手册 2026\n望\n望野 · 主责\n市场竞争与机会研究 · 09:52\n\n我把任务拆成 5 步，前 3 步已完成。初步结论：要判断能不能进入，还需要估算竞品的月销量。\n\n已核验来源 · 3 项\n德国市场法规库 · 命中 3 处段落\n竞品清单.xlsx\n已核验\nAmazon.de 类目页 · 11月3日\n公开网页\n德国 EPR 法规摘要.pdf\n已核验\n需要你确认\n只读查询\n约 40 Credits · 仅本次任务\n\n望野想用 Jungle Scout 读取 Amazon.de 小家电类目前 50 名竞品的销量估算（只读查询，不写入外部系统）。\n\n拒绝\n修改范围\n批准\n资料\n专家\n技能\n进度\n成果 2 · 资料 3\n明确评估范围与指标\n望野 · 3 分钟\n收集 Amazon.de 竞品与价格带\n望野 · 12 分钟\n估算竞品销量\n等待你确认数据使用\n成果\n德国站竞品格局报告\n草稿 v1\n竞品价格带.xlsx\nv1",
+  "id": "node_2837468642973585779",
+  "title": "App端 · 98 深色模式任务详情",
+  "declaredViewport": {
+    "width": 1440,
+    "height": 900
+  }
+}

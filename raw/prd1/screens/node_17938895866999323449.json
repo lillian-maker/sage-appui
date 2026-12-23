@@ -1,0 +1,19 @@
+{
+  "id": "node_17938895866999323449",
+  "title": "App端 · A07e 会话首次连接店铺跳转引导态（WP8.2）",
+  "width": 1440,
+  "height": 900,
+  "deviceType": "DESKTOP",
+  "screenType": "DESIGN",
+  "sourceUri": "screens/app-session-first-connector-guide/index.html",
+  "canvasPosition": {
+    "x": 3600,
+    "y": 12904,
+    "width": 1440,
+    "height": 900
+  },
+  "htmlCode": {
+    "mimeType": "text/html",
+    "name": "projects/14193097608986504913/files/node_17938895866999323449"
+  }
+}

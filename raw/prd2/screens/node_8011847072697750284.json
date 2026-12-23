@@ -1,0 +1,19 @@
+{
+  "id": "node_8011847072697750284",
+  "title": "App端 · 107 极窄窗口 800 会话输出契约与行动接缝",
+  "width": 800,
+  "height": 900,
+  "deviceType": "TABLET",
+  "screenType": "DESIGN",
+  "sourceUri": "screens/app-narrow-session-output-contracts-800/index.html",
+  "canvasPosition": {
+    "x": 12600,
+    "y": 18584,
+    "width": 800,
+    "height": 900
+  },
+  "htmlCode": {
+    "mimeType": "text/html",
+    "name": "projects/11167952065278097692/files/node_8011847072697750284"
+  }
+}

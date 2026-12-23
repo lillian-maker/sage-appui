@@ -1,0 +1,19 @@
+{
+  "id": "node_11721504647448446700",
+  "title": "网站端 · W03b 接入其他 AI 工具（一键复制）",
+  "width": 1440,
+  "height": 1024,
+  "deviceType": "DESKTOP",
+  "screenType": "DESIGN",
+  "sourceUri": "screens/web-workflow-connect-copy/index.html",
+  "canvasPosition": {
+    "x": 14400,
+    "y": 260,
+    "width": 1440,
+    "height": 1024
+  },
+  "htmlCode": {
+    "mimeType": "text/html",
+    "name": "projects/11167952065278097692/files/node_11721504647448446700"
+  }
+}

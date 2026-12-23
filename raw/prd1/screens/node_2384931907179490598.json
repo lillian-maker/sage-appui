@@ -1,0 +1,19 @@
+{
+  "id": "node_2384931907179490598",
+  "title": "App端 · S2-24 按钮、列表与同步加载态规范标本",
+  "width": 1440,
+  "height": 900,
+  "deviceType": "DESKTOP",
+  "screenType": "DESIGN",
+  "sourceUri": "screens/app-loading-sync-states/index.html",
+  "canvasPosition": {
+    "x": 0,
+    "y": 16330,
+    "width": 1440,
+    "height": 900
+  },
+  "htmlCode": {
+    "mimeType": "text/html",
+    "name": "projects/14193097608986504913/files/node_2384931907179490598"
+  }
+}

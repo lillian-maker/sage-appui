@@ -1,0 +1,334 @@
+{
+  "viewport": {
+    "vw": 1440,
+    "vh": 900,
+    "scrollW": 1440,
+    "scrollH": 900,
+    "rootH": 900
+  },
+  "tokens": {
+    "bodyBg": "rgb(251, 250, 247)",
+    "bodyColor": "rgb(17, 17, 17)",
+    "bodyFont": "Manrope, \"Noto Sans SC\", -apple-system, \"system-ui\", sans-serif",
+    "bodyFs": "16px",
+    "rootBg": "rgb(251, 250, 247)",
+    "h1Text": "用量明细与退款记录",
+    "h1Font": "Manrope, sans-serif",
+    "h1Fs": "20px",
+    "sidebarBg": "rgb(243, 240, 234)",
+    "sidebarW": 256,
+    "primaryBtnBg": null
+  },
+  "sidebar": {
+    "itemCount": 13,
+    "items": [
+      {
+        "text": "新任务 ⌘N",
+        "h": 36,
+        "bg": "rgb(255, 255, 255)",
+        "cls": "h-9 px-md rounded-block bg-surface border border-border hover:bg-raised flex items-center justify-between text-ink font-body text-body-sm font-medium transition-colors"
+      },
+      {
+        "text": "搜索 ⌘K",
+        "h": 34,
+        "bg": "rgba(0, 0, 0, 0)",
+        "cls": "h-[34px] px-[10px] rounded-control text-muted hover:bg-overlay font-body text-body-md flex items-center justify-between transition-colors"
+      },
+      {
+        "text": "工作流",
+        "h": 34,
+        "bg": "rgba(0, 0, 0, 0)",
+        "cls": "h-[34px] px-[10px] rounded-control text-muted hover:bg-overlay font-body text-body-md flex items-center gap-sm transition-colors"
+      },
+      {
+        "text": "进行中 6",
+        "h": 34,
+        "bg": "rgba(0, 0, 0, 0)",
+        "cls": "h-[34px] px-[10px] rounded-control text-muted hover:bg-overlay font-body text-body-md flex items-center justify-between transition-colors"
+      },
+      {
+        "text": "收件 9",
+        "h": 34,
+        "bg": "rgba(0, 0, 0, 0)",
+        "cls": "h-[34px] px-[10px] rounded-control text-muted hover:bg-overlay font-body text-body-md flex items-center justify-between transition-colors"
+      },
+      {
+        "text": "成果",
+        "h": 34,
+        "bg": "rgba(0, 0, 0, 0)",
+        "cls": "h-[34px] px-[10px] rounded-control text-muted hover:bg-overlay font-body text-body-md flex items-center gap-sm transition-colors"
+      },
+      {
+        "text": "专家",
+        "h": 34,
+        "bg": "rgba(0, 0, 0, 0)",
+        "cls": "h-[34px] px-[10px] rounded-control text-muted hover:bg-overlay font-body text-body-md flex items-center gap-sm transition-colors"
+      },
+      {
+        "text": "知识中心",
+        "h": 34,
+        "bg": "rgba(0, 0, 0, 0)",
+        "cls": "h-[34px] px-[10px] rounded-control text-muted hover:bg-overlay font-body text-body-md flex items-center gap-sm transition-colors"
+      },
+      {
+        "text": "扩展",
+        "h": 34,
+        "bg": "rgba(0, 0, 0, 0)",
+        "cls": "h-[34px] px-[10px] rounded-control text-muted hover:bg-overlay font-body text-body-md flex items-center gap-sm transition-colors"
+      },
+      {
+        "text": "自动化",
+        "h": 34,
+        "bg": "rgba(0, 0, 0, 0)",
+        "cls": "h-[34px] px-[10px] rounded-control text-muted hover:bg-overlay font-body text-body-md flex items-center gap-sm transition-colors"
+      },
+      {
+        "text": "全部任务",
+        "h": 27,
+        "bg": "rgba(0, 0, 0, 0)",
+        "cls": "px-[10px] py-xs rounded-control text-muted hover:bg-overlay font-body text-body-sm truncate transition-colors"
+      },
+      {
+        "text": "德国站 Listing 批量发布与同步",
+        "h": 27,
+        "bg": "rgba(0, 0, 0, 0)",
+        "cls": "px-[10px] py-xs rounded-control text-muted hover:bg-overlay font-body text-body-sm truncate transition-colors"
+      },
+      {
+        "text": "吸奶器主图合规审核",
+        "h": 27,
+        "bg": "rgba(0, 0, 0, 0)",
+        "cls": "px-[10px] py-xs rounded-control text-muted hover:bg-overlay font-body text-body-sm truncate transition-colors"
+      }
+    ],
+    "activeHighlights": [
+      {
+        "text": "搜索 ⌘K",
+        "bg": "rgba(0, 0, 0, 0)",
+        "cls": "h-[34px] px-[10px] rounded-control text-muted hover:bg-overlay font-body text-body-md flex items-center justify-between transition-colors"
+      },
+      {
+        "text": "工作流",
+        "bg": "rgba(0, 0, 0, 0)",
+        "cls": "h-[34px] px-[10px] rounded-control text-muted hover:bg-overlay font-body text-body-md flex items-center gap-sm transition-colors"
+      },
+      {
+        "text": "进行中 6",
+        "bg": "rgba(0, 0, 0, 0)",
+        "cls": "h-[34px] px-[10px] rounded-control text-muted hover:bg-overlay font-body text-body-md flex items-center justify-between transition-colors"
+      },
+      {
+        "text": "收件 9",
+        "bg": "rgba(0, 0, 0, 0)",
+        "cls": "h-[34px] px-[10px] rounded-control text-muted hover:bg-overlay font-body text-body-md flex items-center justify-between transition-colors"
+      },
+      {
+        "text": "成果",
+        "bg": "rgba(0, 0, 0, 0)",
+        "cls": "h-[34px] px-[10px] rounded-control text-muted hover:bg-overlay font-body text-body-md flex items-center gap-sm transition-colors"
+      },
+      {
+        "text": "专家",
+        "bg": "rgba(0, 0, 0, 0)",
+        "cls": "h-[34px] px-[10px] rounded-control text-muted hover:bg-overlay font-body text-body-md flex items-center gap-sm transition-colors"
+      },
+      {
+        "text": "知识中心",
+        "bg": "rgba(0, 0, 0, 0)",
+        "cls": "h-[34px] px-[10px] rounded-control text-muted hover:bg-overlay font-body text-body-md flex items-center gap-sm transition-colors"
+      },
+      {
+        "text": "扩展",
+        "bg": "rgba(0, 0, 0, 0)",
+        "cls": "h-[34px] px-[10px] rounded-control text-muted hover:bg-overlay font-body text-body-md flex items-center gap-sm transition-colors"
+      },
+      {
+        "text": "自动化",
+        "bg": "rgba(0, 0, 0, 0)",
+        "cls": "h-[34px] px-[10px] rounded-control text-muted hover:bg-overlay font-body text-body-md flex items-center gap-sm transition-colors"
+      },
+      {
+        "text": "全部任务",
+        "bg": "rgba(0, 0, 0, 0)",
+        "cls": "px-[10px] py-xs rounded-control text-muted hover:bg-overlay font-body text-body-sm truncate transition-colors"
+      },
+      {
+        "text": "德国站 Listing 批量发布与同步",
+        "bg": "rgba(0, 0, 0, 0)",
+        "cls": "px-[10px] py-xs rounded-control text-muted hover:bg-overlay font-body text-body-sm truncate transition-colors"
+      },
+      {
+        "text": "吸奶器主图合规审核",
+        "bg": "rgba(0, 0, 0, 0)",
+        "cls": "px-[10px] py-xs rounded-control text-muted hover:bg-overlay font-body text-body-sm truncate transition-colors"
+      }
+    ],
+    "leftBorderBars": 0,
+    "workflowHasRedDot": false,
+    "accountEntry": {
+      "tag": "BUTTON",
+      "type": "button",
+      "ariaHaspopup": "menu",
+      "text": "李 账户与设置 本期已用 1,180 credits",
+      "avatarText": "李",
+      "height": 44
+    }
+  },
+  "zone0": {
+    "present": false,
+    "readyText": false,
+    "hasBell": false,
+    "topbarHeight": null
+  },
+  "buttons": {
+    "total": 6,
+    "wrappedButtons": 0,
+    "flattenedButtons": 4,
+    "sample": [
+      {
+        "text": "李 账户与设置 本期已用 1,180 credits",
+        "w": 231,
+        "h": 44,
+        "fs": "16px",
+        "lh": "24px",
+        "textBoxTrim": "trim-both",
+        "bg": "rgb(236, 232, 224)",
+        "radius": "6px",
+        "whiteSpace": "normal",
+        "top": 844,
+        "left": 12
+      },
+      {
+        "text": "导出明细 CSV",
+        "w": 106.3,
+        "h": 32,
+        "fs": "13px",
+        "lh": "20px",
+        "textBoxTrim": "trim-both",
+        "bg": "rgb(255, 255, 255)",
+        "radius": "6px",
+        "whiteSpace": "nowrap",
+        "top": 31,
+        "left": 1302
+      },
+      {
+        "text": "全部",
+        "w": 50.3,
+        "h": 18.6,
+        "fs": "12px",
+        "lh": "16.8px",
+        "textBoxTrim": "trim-both",
+        "bg": "rgb(236, 232, 224)",
+        "radius": "999px",
+        "whiteSpace": "normal",
+        "top": 112,
+        "left": 1145
+      },
+      {
+        "text": "已扣费",
+        "w": 62.4,
+        "h": 18.6,
+        "fs": "12px",
+        "lh": "16.8px",
+        "textBoxTrim": "trim-both",
+        "bg": "rgb(255, 255, 255)",
+        "radius": "999px",
+        "whiteSpace": "normal",
+        "top": 112,
+        "left": 1199
+      },
+      {
+        "text": "结算中",
+        "w": 62.4,
+        "h": 18.6,
+        "fs": "12px",
+        "lh": "16.8px",
+        "textBoxTrim": "trim-both",
+        "bg": "rgb(255, 255, 255)",
+        "radius": "999px",
+        "whiteSpace": "normal",
+        "top": 112,
+        "left": 1265
+      },
+      {
+        "text": "已退回",
+        "w": 62.4,
+        "h": 18.6,
+        "fs": "12px",
+        "lh": "16.8px",
+        "textBoxTrim": "trim-both",
+        "bg": "rgb(255, 255, 255)",
+        "radius": "999px",
+        "whiteSpace": "normal",
+        "top": 112,
+        "left": 1332
+      }
+    ]
+  },
+  "footerSymmetry": [
+    {
+      "pt": "8px",
+      "pb": "0px",
+      "parentPb": "12px",
+      "parentPt": "12px",
+      "text": "李 账户与设置 本期已用 1,180 credits"
+    },
+    {
+      "pt": "0px",
+      "pb": "0px",
+      "parentPb": "16px",
+      "parentPt": "16px",
+      "text": ""
+    },
+    {
+      "pt": "12px",
+      "pb": "12px",
+      "parentPb": "0px",
+      "parentPt": "0px",
+      "text": "本期已用 1,180 credits"
+    },
+    {
+      "pt": "12px",
+      "pb": "12px",
+      "parentPb": "0px",
+      "parentPt": "0px",
+      "text": "预留 / 结算中 50 credits"
+    },
+    {
+      "pt": "12px",
+      "pb": "12px",
+      "parentPb": "0px",
+      "parentPt": "0px",
+      "text": "本期已退回 60 credits"
+    },
+    {
+      "pt": "0px",
+      "pb": "0px",
+      "parentPb": "32px",
+      "parentPt": "32px",
+      "text": "时间 工作流与运行说明 计费账户 状态 credits 变动 12-19 09:"
+    }
+  ],
+  "switches": [],
+  "pressedChips": [
+    {
+      "text": "全部",
+      "bg": "rgb(236, 232, 224)",
+      "color": "rgb(17, 17, 17)",
+      "border": "rgb(17, 17, 17)"
+    }
+  ],
+  "drawerInfo": null,
+  "redlines": {
+    "opacityAbuse": 0,
+    "boxInBox": 0,
+    "solidPrimarySpanBadges": 0
+  },
+  "visibleText": "Sage\n新任务\n⌘N\n搜索\n⌘K\n工作\n工作流\n进行中\n6\n收件\n9\n成果\n资源\n专家\n知识中心\n扩展\n自动化\n工作区\n全部任务\n德国站 Listing 批量发布与同步\n吸奶器主图合规审核\n李\n账户与设置\n本期已用 1,180 credits\n设置\n个人资料\n用量与账单\n外观与语言\n通知\n记忆\n快捷键\n模型\n扩展\n安全\n企业管理\n帮助与诊断\n← 用量与账单\n用量明细与退款记录\n导出明细 CSV\n当前计费账户：Lillian Li · 个人（可用 1,180 credits）\n全部\n已扣费\n结算中\n已退回\n本期已用\n1,180 credits\n预留 / 结算中\n50 credits\n本期已退回\n60 credits\n时间\t工作流与运行说明\t计费账户\t状态\tcredits 变动\n12-19 09:12\t\n工业级内容审核 · 5 张主图\n等待审核结果最终结算\n\tLillian Li · 个人\t结算中\t预留 -50 credits\n12-18 17:40\t\n工业级内容审核 · 场景-03.jpg 申诉成立退回\n申诉成立退回原扣费账户\n\tLillian Li · 个人\t已退回\t+10 credits\n12-18 14:25\t\n工业级内容审核 · 2/5 张部分交付\n未审 3 张预留 30 credits 已退回\n\tLillian Li · 个人\t已扣费\t-20 credits\n12-17 20:08\t\n工业级内容审核 · 审核服务超时失败退回\n运行失败全额释放预留\n\tLillian Li · 个人\t已退回\t+50 credits\n12-16 11:30\t\n用户情绪分析 · 吸奶器 90 天评论\n\tLillian Li · 个人\t已扣费\t-200 credits",
+  "id": "node_2630340089568833988",
+  "title": "App端 · A13b 账户与设置 › 用量明细与退款记录",
+  "declaredViewport": {
+    "width": 1440,
+    "height": 900
+  }
+}

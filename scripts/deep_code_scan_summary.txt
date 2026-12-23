@@ -1,0 +1,200 @@
+=== 1. PACKAGE.JSON & GATES ===
+root scripts: {"gate": "node scripts/gate.mjs --scope sage --mode quick", "gate:full": "node scripts/eval/run.mjs --report-only --out tmp/outputs/eval-gate-full.json && node scripts/gate.mjs --scope sage --mode full", "eval": "node scripts/eval/run.mjs", "acceptance:feature-pages": "node scripts/acceptance/feature-pages.mjs", "gate:strict": "node scripts/gate.mjs --scope sage --mode full --require-no-skip", "gate:list": "node scripts/gate.mjs --scope sage --list", "test:packaging-sage": "node packaging-sage/tests/run-contract-tests.mjs", "verify:candidate": "node packaging-sage/scripts/verify-candidate.mjs", "test:gate": "node --test scripts/gate-scope.test.mjs scripts/gates/ci-workflow.test.mjs scripts/gates/gate-result.test.mjs scripts/gates/node-interpreter.test.mjs scripts/gates/sage-shell-pin.test.mjs scripts/gates/sage-product-boundary.test.mjs scripts/gates/sage-data-isolation.test.mjs scripts/gates/sage-base-path-hygiene.test.mjs scripts/gates/sage-service-consumption.test.mjs scripts/gates/sage-route-authority.test.mjs scripts/gates/stitch-surface-alignment.test.mjs scripts/gates/sage-packaging-contracts.test.mjs scripts/gates/service-consumption.test.mjs scripts/gates/adr-agent-records.test.mjs scripts/gates/docs-links.test.mjs scripts/gates/expert-registry-bundles.test.mjs scripts/gates/attestation-temp-janitor.test.mjs scripts/check-note-facts.test.mjs scripts/generate-sage-assets.test.mjs scripts/experts/emitter.test.mjs scripts/gates/sage-manual-storage-claims.test.mjs scripts/lib/app-resources.test.mjs scripts/lib/mutation-fixture.test.mjs scripts/lib/repo-attest.test.mjs scripts/lib/repo-snapshot.test.mjs scripts/lib/run-script.test.mjs scripts/lib/cleanup-inventory.test.mjs scripts/notify-feishu-progress.test.mjs scripts/sync-feishu-progress.test.mjs scripts/design-loop/verify_ticket.test.mjs scripts/eval/run.test.mjs scripts/acceptance/feature-pages.test.mjs scripts/gates/gate-wave0-selftest.test.mjs scripts/gates/gate-skill-and-mcp-security.test.mjs scripts/gates/gate-bundle-footprint.test.mjs scripts/gates/gate-zero-telemetry.test.mjs scripts/gates/deps-reproducible.test.mjs scripts/stitch/stitch-baseline.test.mjs scripts/stitch/sync-baseline.test.mjs scripts/gates/stitch-baseline-integrity.test.mjs scripts/gates/stitch-visual-parity.test.mjs scripts/visual-fidelity/compare.test.mjs", "feishu:iterations": "node scripts/sync-feishu-iterations.mjs", "design:lint": "npx --yes @google/design.md@0.4.0 lint apps/sage-shell/DESIGN.md"}
+sage-shell scripts: {"typecheck": "tsc --noEmit", "build": "tsc && node scripts/build-renderer.mjs", "test": "node scripts/test.mjs run", "test:electron": "node scripts/test.mjs run --config vitest.electron.config.ts", "materialize": "node scripts/materialize.mjs", "reobserve:probe": "node scripts/inventory-probe.mjs", "reobserve:matrix": "ELECTRON_RUN_AS_NODE=1 electron scripts/refresh-session-matrix.mjs", "preview": "node scripts/preview.mjs", "smoke": "node scripts/smoke.mjs", "dev": "tsc && node scripts/build-renderer.mjs && electron .", "dev:debug": "node scripts/dev-debug.mjs", "build:web-harness": "node scripts/build-web-harness.mjs", "dev:web": "node scripts/dev-web-harness.mjs"}
+
+=== 2. A08c/d/e/f SLASH MENU & SCREEN STATES IN STITCH-V2-SCREEN-STATES ===
+--- node_15704219337797919791 ---
+ "light", scale: "standard", viewport: "1440x900", landmarkKind: "standard", width: 1440, height: 900 },
+  { screenId: "node_15704219337797919791", code: "A08c", label: "独立站经营诊断卡（查算分离）", appPage: "新任务", harnessScenario: "a08c-missing-spend-roi-fuse", theme: "fashion-editorial", colorMode: "light", scale: "standard", viewport: "1440x900", landmarkKind: "standard", width: 1440, height: 900 },
+  { screenId: "node_5540989374736749866", code: "A08d", label: "市场洞察证据分级与来源高
+--- node_5540989374736749866 ---
+ "light", scale: "standard", viewport: "1440x900", landmarkKind: "standard", width: 1440, height: 900 },
+  { screenId: "node_5540989374736749866", code: "A08d", label: "市场洞察证据分级与来源高亮", appPage: "新任务", harnessScenario: "m5-a08d-source-locate", theme: "fashion-editorial", colorMode: "light", scale: "standard", viewport: "1440x900", landmarkKind: "standard", width: 1440, height: 900 },
+  { screenId: "node_596384768125251580", code: "A08e", label: "工作流三件交付、样本三档与律衡复核门禁页（
+--- node_596384768125251580 ---
+ "light", scale: "standard", viewport: "1440x900", landmarkKind: "standard", width: 1440, height: 900 },
+  { screenId: "node_596384768125251580", code: "A08e", label: "工作流三件交付、样本三档与律衡复核门禁页（用户情绪分析）", appPage: "新任务", harnessScenario: "a08e-compliance-gate", theme: "fashion-editorial", colorMode: "light", scale: "standard", viewport: "1440x900", landmarkKind: "standard", width: 1440, height: 900 },
+  { screenId: "node_3373369438450972353", code: "A08f", label: "会话确定性业务
+--- node_3373369438450972353 ---
+ "light", scale: "standard", viewport: "1440x900", landmarkKind: "standard", width: 1440, height: 900 },
+  { screenId: "node_3373369438450972353", code: "A08f", label: "会话确定性业务核算卡（四大跨境核算器契约）", appPage: "新任务", harnessScenario: "a08f-calculators-pass-and-abstain", theme: "fashion-editorial", colorMode: "light", scale: "standard", viewport: "1440x900", landmarkKind: "standard", width: 1440, height: 900 },
+  { screenId: "node_10628344987167959900", code: "A09", label: "
+
+=== 3. SEARCH SLASH MENU TRIGGER IN PRODUCT/ OR WEB-HARNESS/ ===
+
+=== 4. EVO-CONTRACTS USAGE IN PRODUCT/ vs APPSERVICE/ vs TEST/ ===
+  ConnectorInstanceDTO: {'product': 0, 'appservice': 0, 'main': 0, 'domain': 3, 'web-harness': 0, 'test': 0} | prod_files=[]
+  ConnectorSystemCategory: {'product': 7, 'appservice': 2, 'main': 4, 'domain': 4, 'web-harness': 0, 'test': 1} | prod_files=['lib/product/app/desktop/extensions/extension-items.d.ts', 'lib/product/app/desktop/extensions/mcp-actions.d.ts', 'lib/product/app/desktop/extensions/extensions-page-sections.d.ts']
+  inferConnectorSystemCategory: {'product': 2, 'appservice': 0, 'main': 1, 'domain': 2, 'web-harness': 0, 'test': 0} | prod_files=['lib/product/app/desktop/extensions/extension-items.d.ts', 'src/product/app/desktop/extensions/extension-items.tsx']
+  KnowledgeOwnershipScope: {'product': 9, 'appservice': 3, 'main': 5, 'domain': 6, 'web-harness': 0, 'test': 1} | prod_files=['lib/product/app/desktop/knowledge/knowledge-ownership-view.d.ts', 'lib/product/app/desktop/knowledge/knowledge-scope-copy.d.ts', 'lib/product/app/desktop/client/client-knowledge-parser.d.ts']
+  ExternalSourceRange: {'product': 9, 'appservice': 3, 'main': 2, 'domain': 2, 'web-harness': 0, 'test': 2} | prod_files=['lib/product/app/desktop/knowledge/knowledge-scope-copy.d.ts', 'lib/product/app/desktop/knowledge/mcp-kb-create-dialog.d.ts', 'lib/product/app/desktop/knowledge/external-kb-scope-edit.d.ts']
+  KnowledgeSelectionIntent: {'product': 8, 'appservice': 5, 'main': 18, 'domain': 2, 'web-harness': 0, 'test': 1} | prod_files=['lib/product/app/desktop/composer/desktop-composer.d.ts', 'lib/product/app/desktop/composer/use-quick-start.d.ts', 'lib/product/app/desktop/session/session.d.ts']
+  parseKnowledgeSelectionIntent: {'product': 0, 'appservice': 1, 'main': 1, 'domain': 2, 'web-harness': 0, 'test': 1} | prod_files=[]
+  OperationStepReceipt: {'product': 17, 'appservice': 0, 'main': 8, 'domain': 2, 'web-harness': 0, 'test': 3} | prod_files=['lib/product/app/desktop/extensions/installed-plugins-section.d.ts', 'lib/product/app/desktop/extensions/extensions-page-actions.d.ts', 'lib/product/app/desktop/extensions/mcp-actions.d.ts']
+  DiagnosticAction: {'product': 14, 'appservice': 3, 'main': 4, 'domain': 2, 'web-harness': 0, 'test': 4} | prod_files=['lib/product/app/desktop/session/CommerceDiagnosticsCard.d.ts', 'lib/product/app/desktop/session/session-view.d.ts', 'lib/product/app/desktop/session/session-main-column.d.ts']
+  BUSINESS_ACTION_INTENTS: {'product': 0, 'appservice': 1, 'main': 1, 'domain': 2, 'web-harness': 0, 'test': 1} | prod_files=[]
+  MetricCell: {'product': 2, 'appservice': 0, 'main': 0, 'domain': 2, 'web-harness': 0, 'test': 1} | prod_files=['src/product/commerce/overseas-commerce-diagnostics.ts', 'src/product/app/desktop/session/CommerceDiagnosticsCard.tsx']
+  CommerceDiagnosticsDTO: {'product': 7, 'appservice': 2, 'main': 2, 'domain': 2, 'web-harness': 0, 'test': 3} | prod_files=['lib/product/commerce/overseas-commerce-diagnostics.d.ts', 'lib/product/app/desktop/session/CommerceDiagnosticsCard.d.ts', 'lib/product/app/desktop/session/session-assembly-types.d.ts']
+  parseCommerceDiagnosticsDTO: {'product': 2, 'appservice': 0, 'main': 1, 'domain': 2, 'web-harness': 0, 'test': 0} | prod_files=['src/product/commerce/overseas-commerce-diagnostics.ts', 'src/product/app/desktop/session/session-tool-results.ts']
+  MarketInsightItemDTO: {'product': 4, 'appservice': 2, 'main': 0, 'domain': 2, 'web-harness': 0, 'test': 2} | prod_files=['lib/product/app/desktop/session/MarketInsightsCard.d.ts', 'lib/product/app/desktop/session/session-assembly-types.d.ts', 'src/product/app/desktop/session/session-assembly-types.ts']
+  parseMarketInsightItems: {'product': 1, 'appservice': 0, 'main': 2, 'domain': 2, 'web-harness': 0, 'test': 0} | prod_files=['src/product/app/desktop/session/session-tool-results.ts']
+  ContentReviewReportDTO: {'product': 16, 'appservice': 2, 'main': 0, 'domain': 2, 'web-harness': 0, 'test': 5} | prod_files=['lib/product/commerce/overseas-commerce-diagnostics.d.ts', 'lib/product/app/desktop/session/review-directory.d.ts', 'lib/product/app/desktop/session/session-view.d.ts']
+  parseContentReviewReport: {'product': 2, 'appservice': 0, 'main': 1, 'domain': 2, 'web-harness': 0, 'test': 0} | prod_files=['src/product/commerce/overseas-commerce-diagnostics.ts', 'src/product/app/desktop/session/session-tool-results.ts']
+  reviewOperationState: {'product': 1, 'appservice': 0, 'main': 0, 'domain': 2, 'web-harness': 0, 'test': 1} | prod_files=['src/product/app/desktop/session/content-review-card.tsx']
+  isReviewFullyClear: {'product': 1, 'appservice': 0, 'main': 0, 'domain': 2, 'web-harness': 0, 'test': 1} | prod_files=['src/product/app/desktop/session/content-review-card.tsx']
+  metricValue: {'product': 0, 'appservice': 0, 'main': 3, 'domain': 2, 'web-harness': 0, 'test': 6} | prod_files=[]
+  roasFromBackend: {'product': 0, 'appservice': 0, 'main': 0, 'domain': 2, 'web-harness': 0, 'test': 1} | prod_files=[]
+  KnowledgeCoverageSummaryDTO: {'product': 2, 'appservice': 2, 'main': 0, 'domain': 2, 'web-harness': 0, 'test': 0} | prod_files=['lib/product/app/desktop/session/KnowledgeCoverageSection.d.ts', 'src/product/app/desktop/session/KnowledgeCoverageSection.tsx']
+  parseKnowledgeCoverageSummary: {'product': 1, 'appservice': 0, 'main': 2, 'domain': 2, 'web-harness': 0, 'test': 1} | prod_files=['src/product/app/desktop/session/session-tool-results.ts']
+  DeterministicCalculatorCardDTO: {'product': 4, 'appservice': 2, 'main': 0, 'domain': 2, 'web-harness': 0, 'test': 0} | prod_files=['lib/product/app/desktop/session/DeterministicCalculatorCard.d.ts', 'lib/product/app/desktop/session/session-assembly-types.d.ts', 'src/product/app/desktop/session/DeterministicCalculatorCard.tsx']
+  parseDeterministicCalculatorCard: {'product': 1, 'appservice': 0, 'main': 1, 'domain': 2, 'web-harness': 0, 'test': 0} | prod_files=['src/product/app/desktop/session/session-tool-results.ts']
+  StoreSentimentSessionCardDTO: {'product': 4, 'appservice': 2, 'main': 0, 'domain': 2, 'web-harness': 0, 'test': 0} | prod_files=['lib/product/app/desktop/session/session-sentiment-workflow-card.d.ts', 'lib/product/app/desktop/session/session-assembly-types.d.ts', 'src/product/app/desktop/session/session-sentiment-workflow-card.tsx']
+  parseStoreSentimentSessionCard: {'product': 1, 'appservice': 0, 'main': 0, 'domain': 2, 'web-harness': 0, 'test': 0} | prod_files=['src/product/app/desktop/session/session-tool-results.ts']
+  explainRefusal: {'product': 92, 'appservice': 0, 'main': 0, 'domain': 2, 'web-harness': 0, 'test': 5} | prod_files=['lib/product/app/desktop/ui/reason-copy.d.ts', 'lib/product/app/desktop/settings/recent-refusals-section.d.ts', 'lib/product/app/desktop/extensions/store-workflow-section.d.ts']
+
+=== 5. WRAPPED / SQUASHED BUTTONS & 03/48/A17/70/71/A18b DOM SNAPSHOTS ===
+  DOM 03 (node_7122358522196340610): keys=['vw', 'vh', 'scrollWidth', 'clientWidth', 'scrollHeight', 'rootStyle', 'rootMode', 'rootScale', 'cssRadiusVar', 'canvasBg', 'sidebar', 'zone0', 'btnBuckets', 'flatSamples', 'hExamples', 'wrappedSamples', 'dimDisabled', 'dimVisible', 'footerChecks', 'switches', 'drawer', 'modal', 'settingsNav', 'code', 'screenId', 'label', 'readyOk', 'consoleErrors', 'pageErrors', 'ghosts', 'banned', 'visibleTextLen']
+    totalBtns=0, weirdBtns(0): []
+    overflowX=None, account=None, sidebarActive=None, zone0={'hasToplineBar': True, 'toplineHeight': 42, 'toplineTop': 0, 'statusText': '已就绪', 'statusInPageHeader': False, 'bellInPageHeader': False}
+  DOM 48 (node_10240129445266952018): keys=['vw', 'vh', 'scrollWidth', 'clientWidth', 'scrollHeight', 'rootStyle', 'rootMode', 'rootScale', 'cssRadiusVar', 'canvasBg', 'sidebar', 'zone0', 'btnBuckets', 'flatSamples', 'hExamples', 'wrappedSamples', 'dimDisabled', 'dimVisible', 'footerChecks', 'switches', 'drawer', 'modal', 'settingsNav', 'code', 'screenId', 'label', 'readyOk', 'consoleErrors', 'pageErrors', 'ghosts', 'banned', 'visibleTextLen']
+    totalBtns=0, weirdBtns(0): []
+    overflowX=None, account=None, sidebarActive=None, zone0={'hasToplineBar': True, 'toplineHeight': 42, 'toplineTop': 0, 'statusText': '已就绪', 'statusInPageHeader': False, 'bellInPageHeader': False}
+  DOM A08f (node_3373369438450972353): keys=['vw', 'vh', 'scrollWidth', 'clientWidth', 'scrollHeight', 'rootStyle', 'rootMode', 'rootScale', 'cssRadiusVar', 'canvasBg', 'sidebar', 'zone0', 'btnBuckets', 'flatSamples', 'hExamples', 'wrappedSamples', 'dimDisabled', 'dimVisible', 'footerChecks', 'switches', 'drawer', 'modal', 'settingsNav', 'code', 'screenId', 'label', 'readyOk', 'consoleErrors', 'pageErrors', 'ghosts', 'banned', 'visibleTextLen']
+    totalBtns=0, weirdBtns(0): []
+    overflowX=None, account=None, sidebarActive=None, zone0={'hasToplineBar': False, 'toplineHeight': 0, 'toplineTop': None, 'statusText': '已就绪', 'statusInPageHeader': False, 'bellInPageHeader': False}
+
+=== 6. CHECK MATRIX ONLY_IN_PRD2 vs CODE REPO STATUS ===
+Total rendered Code vs PRD2 screens: 148
+  Only_in_PRD2 W08 (node_17725462980120498460): rendered=NO, diff=None%, title=网站端 · W08 申诉弹窗
+  Only_in_PRD2 W09 (node_13542800844105260424): rendered=NO, diff=None%, title=网站端 · W09/W49 申诉中与判定结果
+  Only_in_PRD2 W39 (node_9733174585120973167): rendered=NO, diff=None%, title=网站端 · W39 报价余额不足拦截
+  Only_in_PRD2 W06b (node_9468326815157927846): rendered=NO, diff=None%, title=网站端 · W06b/W40/W48 取消、失败重试与部分交付
+  Only_in_PRD2 W03b (node_11721504647448446700): rendered=NO, diff=None%, title=网站端 · W03b 接入其他 AI 工具（一键复制）
+  Only_in_PRD2 A20c (node_13241942479274263746): rendered=YES, diff=None%, title=App端 · A20c 扩展管理 › Store 接入计划核验与四态回执抽屉（ADR-0687）
+  Only_in_PRD2 A08f (node_3373369438450972353): rendered=YES, diff=None%, title=App端 · A08f 会话确定性业务核算卡（四大跨境核算器契约）
+
+=== 7. CHECK TABULAR-NUMS & MULTI-CTA & BOX-IN-BOX IN PRODUCT/ TSX ===
+Potential KPI/table blocks without local tabular-nums class (sample): 164
+  product/app/markdown.tsx:553: table: ({ children }: { readonly children?: ReactNode }) => <div className="md-table-wrap"><table>{c
+  product/app/desktop/ui/sidebar-usage-entry.tsx:191: return <div className="usage-root" ref={root}>
+  product/app/desktop/ui/sidebar-usage-entry.tsx:195: {open ? <div className="small-menu usage-menu" ref={dialog} tabIndex={-1} role="dialog" aria-modal="
+  product/app/desktop/ui/sidebar-usage-entry.tsx:197: <div className="usage-menu-head">
+  product/app/desktop/ui/sidebar-usage-entry.tsx:198: <div className="usage-menu-head-copy">
+  product/app/desktop/ui/sidebar-usage-entry.tsx:199: <div className="usage-menu-title-row">
+  product/app/desktop/ui/sidebar-usage-entry.tsx:251: ? <p className="usage-row" role="status" data-reason="usage-provider-unavailable">{copy.shell.usageP
+  product/app/desktop/ui/sidebar-usage-entry.tsx:254: : <div className="usage-metric-box">
+  product/app/desktop/ui/sidebar-usage-entry.tsx:255: <span className="usage-metric-title">当前会话上下文与用量统计</span>
+  product/app/desktop/ui/sidebar-usage-entry.tsx:256: <div className="usage-metric-grid">
+  product/app/desktop/ui/sidebar-usage-entry.tsx:258: <div className="usage-metric-cell">
+  product/app/desktop/ui/sidebar-usage-entry.tsx:259: <span className="usage-metric-label">非缓存输入</span>
+  tabular-nums defined/used at product/app/desktop/styles-lifecycle.ts:16: .sage-desktop .partition-row-note { color: var(--sage-faint); font-size: var(--sage-fs-sm); font-var
+  tabular-nums defined/used at product/app/desktop/styles-lifecycle.ts:20: .sage-desktop .matter-expert-stack-more { display: inline-flex; align-items: center; justify-content
+  tabular-nums defined/used at product/app/desktop/styles-lifecycle.ts:23: .sage-desktop .usage-kpi-value, .sage-desktop .usage-kpi-sub, .sage-desktop .usage-table, .sage-desk
+  tabular-nums defined/used at product/app/desktop/styles-lifecycle.ts:41: .sage-desktop .usage-watermark-current { margin-left: auto; font-variant-numeric: tabular-nums; colo
+  tabular-nums defined/used at product/app/desktop/styles-lifecycle.ts:324: .sage-desktop .automation-run-duration { font-size: var(--sage-fs-sm); color: var(--sage-muted); fon
+  tabular-nums defined/used at product/app/desktop/styles-lifecycle.ts:343: .sage-desktop .parameter-field-value { font-size: var(--sage-fs-body); font-weight: 600; font-varian
+  tabular-nums defined/used at product/app/desktop/styles-lifecycle.ts:345: .sage-desktop .parameter-field-input { font: inherit; font-size: var(--sage-fs-body); font-variant-n
+  tabular-nums defined/used at product/app/desktop/styles-lifecycle.ts:395: .sage-desktop .artifact-versions-item { display: flex; align-items: center; justify-content: space-b
+  tabular-nums defined/used at product/app/desktop/styles-lifecycle.ts:401: .sage-desktop .kb-engine-pill-num { font-variant-numeric: tabular-nums; color: var(--sage-ink); }
+  tabular-nums defined/used at product/app/desktop/styles-lifecycle.ts:403: .sage-desktop .kb-layer-pill { min-height: 28px; padding: 4px 12px; border: 1px solid var(--sage-bor
+  tabular-nums defined/used at product/app/desktop/styles-lifecycle.ts:419: .sage-desktop .kb-auth-num { font-variant-numeric: tabular-nums; white-space: nowrap; }
+  tabular-nums defined/used at product/app/desktop/styles.ts:262: .sage-desktop .settings-row-text small { font-variant-numeric: tabular-nums; }
+  tabular-nums defined/used at product/app/desktop/styles.ts:300: .sage-desktop .settings-notification-window { margin: 0; padding: 12px 16px; border: 1px solid var(-
+  tabular-nums defined/used at product/app/desktop/styles-overhaul.ts:135: font-variant-numeric: tabular-nums;
+  tabular-nums defined/used at product/app/desktop/styles-overhaul.ts:203: font-variant-numeric: tabular-nums;
+  tabular-nums defined/used at product/app/desktop/styles-overhaul.ts:666: .sage-desktop:not([data-font-style="serif"]) .sg-page-title, .sage-desktop:not([data-font-style="ser
+  tabular-nums defined/used at product/app/desktop/styles-overhaul.ts:667: .sage-desktop[data-font-style="serif"] :is(.sg-page-title, .page-header h1, .home-hero-title, .first
+  tabular-nums defined/used at product/app/desktop/styles-overhaul.ts:678: .sage-desktop .expert-metrics-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(1
+  tabular-nums defined/used at product/app/desktop/styles-overhaul.ts:689: .sage-desktop .usage-domain-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(120
+  tabular-nums defined/used at product/app/desktop/styles-shell.ts:61: .sage-desktop time, .sage-desktop table, .sage-desktop .sidebar-badge, .sage-desktop .partition-coun
+  tabular-nums defined/used at product/app/desktop/styles-shell.ts:146: .sage-desktop .onboarding-progress { margin-bottom: 28px; font-size: var(--sage-fs-sm); line-height:
+  tabular-nums defined/used at product/app/desktop/styles-shell.ts:271: .sage-desktop .sage-store-result__filename { color: var(--sage-muted); font-size: var(--sage-fs-sm);
+  tabular-nums defined/used at product/app/desktop/styles-shell.ts:296: .sage-desktop .task-templates-cat { padding: 4px 12px; border: 1px solid var(--sage-border); border-
+  tabular-nums defined/used at product/app/desktop/styles-shell.ts:303: .sage-desktop .task-template-time { font-size: var(--sage-fs-sm); color: var(--sage-faint); font-var
+  tabular-nums defined/used at product/app/desktop/styles-shell.ts:336: .sage-desktop .usage-metric-val { font-size: var(--sage-fs-sm); font-weight: 600; color: var(--sage-
+  tabular-nums defined/used at product/app/desktop/styles-shell.ts:345: .sage-desktop .appearance-preview-badge { padding: 4px 8px; border-radius: 999px; font-size: var(--s
+  tabular-nums defined/used at product/app/desktop/styles-shell.ts:365: .sage-desktop .sg-toast-countdown { font-size: var(--sage-fs-xs); font-variant-numeric: tabular-nums
+  tabular-nums defined/used at product/app/desktop/styles-shell.ts:402: .sage-desktop .experts-filter-count { display: inline-flex; align-items: center; justify-content: ce
+  tabular-nums defined/used at product/app/desktop/styles-shell.ts:429: .sage-desktop .experts-group-count { display: inline-flex; align-items: center; padding: 2px 8px; bo
+  tabular-nums defined/used at product/app/desktop/ui/styles-wave-h1.ts:6: `.sage-desktop .det-calc-meta { font-size: var(--sage-fs-xs); color: var(--sage-muted); font-variant
+  tabular-nums defined/used at product/app/desktop/ui/styles-wave-h1.ts:13: `.sage-desktop .det-calc-value { color: var(--sage-ink); font-weight: 600; font-variant-numeric: tab
+  tabular-nums defined/used at product/app/desktop/ui/styles-wave-h1.ts:14: `.sage-desktop .det-calc-version { font-size: var(--sage-fs-xs); color: var(--sage-muted); font-vari
+  tabular-nums defined/used at product/app/desktop/ui/styles-wave-h1.ts:17: `.sage-desktop .det-calc-abstain-list { margin: 0; font-size: var(--sage-fs-xs); color: var(--sage-m
+  tabular-nums defined/used at product/app/desktop/ui/styles-wave-h1.ts:20: `.sage-desktop .session-receipt-revision { font-size: var(--sage-fs-xs); color: var(--sage-muted); f
+  tabular-nums defined/used at product/app/desktop/ui/styles-wave-h1.ts:29: `.sage-desktop .enterprise-num { font-variant-numeric: tabular-nums; }`,
+  tabular-nums defined/used at product/app/desktop/ui/styles-v2-shell.ts:21: .sage-desktop .shell-topline .shell-status { height: 26px; min-height: 26px; padding: 0 10px; border
+  tabular-nums defined/used at product/app/desktop/ui/styles-v2-shell.ts:33: .sage-desktop .session-header-zone0 .shell-status { height: 26px; min-height: 26px; padding: 0 10px;
+  tabular-nums defined/used at product/app/desktop/ui/styles-v2-shell.ts:36: .sage-desktop .session-context-warning { display: flex; align-items: center; justify-content: space-
+  tabular-nums defined/used at product/app/desktop/ui/styles-v2-shell.ts:68: .sage-desktop .sidebar-credits-num { font-variant-numeric: tabular-nums; }
+  tabular-nums defined/used at product/app/desktop/ui/styles-v2-shell.ts:69: .sage-desktop .usage-metric-val-pct { font-variant-numeric: tabular-nums; font-size: var(--sage-fs-x
+  tabular-nums defined/used at product/app/desktop/ui/styles-v2-shell.ts:104: .sage-desktop .first-run-version { font-size: var(--sage-fs-sm); color: var(--sage-faint); font-vari
+  tabular-nums defined/used at product/app/desktop/ui/styles-v2-ds1.ts:4: .sage-desktop .ds1-num { font-variant-numeric: tabular-nums; }
+  tabular-nums defined/used at product/app/desktop/ui/styles-v2-ds1.ts:10: .sage-desktop .ds1-account-trigger-meta small { font-size: var(--sage-fs-sm); color: var(--sage-mute
+  tabular-nums defined/used at product/app/desktop/ui/styles-v2-ds1.ts:17: .sage-desktop .ds1-account-option-copy small { font-size: var(--sage-fs-xs); color: var(--sage-muted
+  tabular-nums defined/used at product/app/desktop/ui/styles-v2-ds1.ts:31: .sage-desktop .ds1-modal-option-credits { flex: 0 0 auto; font-size: var(--sage-fs-sm); font-weight:
+  tabular-nums defined/used at product/app/desktop/ui/styles-v2-ds1.ts:36: .sage-desktop .ds1-compare-cell small { font-size: var(--sage-fs-xs); color: var(--sage-muted); font
+  tabular-nums defined/used at product/app/desktop/ui/styles-v2-ds1.ts:52: .sage-desktop .ds1-quote-row { display: flex; justify-content: space-between; gap: 12px; font-size: 
+  tabular-nums defined/used at product/app/desktop/ui/styles-v2-ds1.ts:70: .sage-desktop .m5-diagnostics-panel code { font-size: var(--sage-fs-xs); font-variant-numeric: tabul
+  tabular-nums defined/used at product/app/desktop/ui/styles-v2-ds1.ts:72: .sage-desktop .m5-market-count { margin-left: 6px; font-size: var(--sage-fs-sm); color: var(--sage-f
+  tabular-nums defined/used at product/app/desktop/ui/styles-static-surface.ts:73: `.sage-desktop .usage-kpi-value { display: flex; align-items: baseline; gap: 8px; flex-wrap: wrap; f
+  tabular-nums defined/used at product/app/desktop/ui/styles-static-surface.ts:76: `.sage-desktop .usage-kpi-sub { margin: 0; font-size: var(--sage-fs-sm); line-height: 18px; color: v
+  tabular-nums defined/used at product/app/desktop/ui/styles-static-surface.ts:89: `.sage-desktop .usage-limit-field input { height: 36px; min-height: 36px; padding: 4px 12px; border:
+  tabular-nums defined/used at product/app/desktop/ui/styles-static-surface.ts:90: `.sage-desktop .usage-table { width: 100%; border-collapse: collapse; font-size: var(--sage-fs-body-
+  tabular-nums defined/used at product/app/desktop/ui/styles-static-surface.ts:105: `.sage-desktop .usage-menu-kv { display: flex; align-items: center; justify-content: space-between; 
+  tabular-nums defined/used at product/app/desktop/ui/styles-static-surface.ts:156: `.sage-desktop .sg-task-row-meta { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; f
+  tabular-nums defined/used at product/app/desktop/ui/styles-static-surface.ts:205: `.sage-desktop .partition-filter-count { margin-left: 4px; font-size: var(--sage-fs-xs); color: var(
+  tabular-nums defined/used at product/app/desktop/ui/styles-craft.ts:18: `.sage-desktop :is(.sage-tech-inline, .sage-tone-badge, .sg-count-badge, .composer-entry-badge, .com
+  tabular-nums defined/used at product/app/desktop/ui/styles-craft.ts:93: `.sage-desktop .pending-send-badge { font-size: var(--sage-fs-xs); color: var(--sage-muted); font-va
+  tabular-nums defined/used at product/app/desktop/ui/styles-wave-h2.ts:13: `.sage-desktop .sage-sentiment-metric-num { font-size: var(--sage-fs-body-sm); color: var(--sage-ink
+  tabular-nums defined/used at product/app/desktop/ui/styles-wave-h2.ts:20: `.sage-desktop .sage-subrun-duration { font-size: var(--sage-fs-xs); color: var(--sage-muted); font-
+  tabular-nums defined/used at product/app/desktop/ui/styles-wave-h2.ts:26: `.sage-desktop .sage-offline-countdown { font-size: var(--sage-fs-sm); color: var(--sage-muted); fon
+  tabular-nums defined/used at product/app/desktop/ui/styles-wave-h2.ts:29: `.sage-desktop .sage-idempotency-diff-list > li { display: flex; align-items: center; justify-conten
+  tabular-nums defined/used at product/app/desktop/ui/styles-wave-h2.ts:33: `.sage-desktop .ws-undo-meta { font-variant-numeric: tabular-nums; overflow-wrap: anywhere; }`,
+  tabular-nums defined/used at product/app/desktop/ui/styles-wave-h2.ts:52: `.sage-desktop .sage-storefront-chip { background: var(--sage-raised); color: var(--sage-ink); borde
+  tabular-nums defined/used at product/app/desktop/ui/styles-wave-h2.ts:53: `.sage-desktop .sage-storefront-verdict { border-radius: 999px; padding: 4px 10px; font-size: var(--
+  tabular-nums defined/used at product/app/desktop/ui/styles-wave-h2.ts:71: `.sage-desktop .sage-storefront-sha { font-size: var(--sage-fs-sm); font-variant-numeric: tabular-nu
+  tabular-nums defined/used at product/app/desktop/ui/styles-wave-h2.ts:85: `.sage-desktop .sage-kbd-dock-diff-row { display: flex; justify-content: space-between; align-items:
+  tabular-nums defined/used at product/app/desktop/ui/styles-wave-h2.ts:87: `.sage-desktop .sage-kbd-dock-diff-val { color: var(--sage-muted); font-variant-numeric: tabular-num
+  tabular-nums defined/used at product/app/desktop/ui/styles-wave-h2.ts:92: `.sage-desktop .sage-kbd-dock-btn { border-radius: 10px; padding: 6px 12px; font-size: var(--sage-fs
+  tabular-nums defined/used at product/app/desktop/ui/styles-wave-h2.ts:102: `.sage-desktop .sage-toolset-pruned-badge { background: var(--sage-raised); color: var(--sage-muted)
+  tabular-nums defined/used at product/app/desktop/ui/styles-wave-h2.ts:103: `.sage-desktop .sage-toolset-metrics { display: flex; gap: 8px; flex-wrap: wrap; font-size: var(--sa
+  tabular-nums defined/used at product/app/desktop/ui/styles-wave-h2.ts:104: `.sage-desktop .sage-toolset-pill { border-radius: 999px; padding: 4px 10px; font-size: var(--sage-f
+  tabular-nums defined/used at product/app/desktop/ui/styles-wave-h2.ts:114: `.sage-desktop .sage-toolset-item-right { display: flex; align-items: center; gap: 8px; font-variant
+  tabular-nums defined/used at product/app/desktop/ui/styles-wave-h2.ts:115: `.sage-desktop .sage-toolset-item-tokens { color: var(--sage-muted); font-size: var(--sage-fs-sm); f
+  tabular-nums defined/used at product/app/desktop/composer/styles-downloads-pill.ts:4: * (importing) state is solid theme tokens instead of transparency, every readout is `tabular-nums`,
+  tabular-nums defined/used at product/app/desktop/composer/styles-downloads-pill.ts:14: .sage-desktop .downloads-report-pill-age { flex: none; font-size: var(--sage-fs-xs); color: var(--sa
+  tabular-nums defined/used at product/app/desktop/composer/styles-downloads-pill.ts:18: .sage-desktop .downloads-report-pill-note { flex: none; max-width: 22ch; overflow: hidden; text-over
+  tabular-nums defined/used at product/app/desktop/workspace/styles-workspace.ts:65: `.sage-desktop .ws-undo-badge { padding: 4px 8px; border-radius: 999px; border: 1px solid var(--sage
+  tabular-nums defined/used at product/app/desktop/workspace/styles-workspace.ts:79: `.sage-desktop .ws-xlsx-preview-table { width: 100%; border-collapse: collapse; font-size: var(--sag
+  tabular-nums defined/used at product/app/desktop/extensions/effective-toolset-inspector.tsx:5: * and `免审直通` vs `需人工确认` counts (`tabular-nums`) for both ConnectorDrawer and matter footer pills.
+  tabular-nums defined/used at product/app/desktop/extensions/access-plan-pairing-drawer.tsx:6: *   zero `opacity: 0.4/0.5`, `tabular-nums` on every version, count, and credit figure.
+  tabular-nums defined/used at product/app/desktop/extensions/styles-mcp.ts:53: .sage-desktop .wf-tab-count { padding: 2px 8px; border-radius: 999px; background: var(--sage-raised)
+  tabular-nums defined/used at product/app/desktop/extensions/styles-mcp.ts:90: .sage-desktop .wf-drawer-price-row strong { font-size: var(--sage-fs-section); color: var(--sage-ink
+  tabular-nums defined/used at product/app/desktop/extensions/styles-mcp.ts:118: .sage-desktop .mcp-a18b-step-meta { font-size: var(--sage-fs-xs); color: var(--sage-muted); font-var
+  tabular-nums defined/used at product/app/desktop/extensions/styles-plugin-drawer.ts:22: .sage-desktop .plugin-drawer-step-num { width: 20px; height: 20px; border-radius: 999px; background:
+  tabular-nums defined/used at product/app/desktop/extensions/styles-plugin-drawer.ts:25: .sage-desktop .access-plan-num { font-variant-numeric: tabular-nums; }
+  tabular-nums defined/used at product/app/desktop/extensions/styles-plugin-drawer.ts:33: .sage-desktop .access-plan-badge { padding: 2px 8px; border-radius: 999px; background: var(--sage-ra
+  tabular-nums defined/used at product/app/desktop/extensions/styles-plugin-drawer.ts:43: .sage-desktop .access-plan-version { font-size: var(--sage-fs-xs); color: var(--sage-muted); font-we
+  tabular-nums defined/used at product/app/desktop/extensions/styles-plugin-drawer.ts:54: .sage-desktop .access-plan-dim-chip { padding: 2px 6px; border-radius: 4px; font-size: var(--sage-fs
+  tabular-nums defined/used at product/app/desktop/windows/styles-matter-clipper.ts:6: * corner is on the 6 / 10 / 14 / 999 scale, every number is `tabular-nums`.
+  tabular-nums defined/used at product/app/desktop/windows/styles-matter-clipper.ts:20: .sage-desktop .matter-clipper-metric-value { margin: 0; font-size: var(--sage-fs-body); font-weight:
+  tabular-nums defined/used at product/app/desktop/windows/styles-matter-clipper.ts:24: .sage-desktop .matter-clipper-skipped { margin: 0; font-size: var(--sage-fs-xs); color: var(--sage-f
+  tabular-nums defined/used at product/app/desktop/windows/styles-excel-diff.ts:4: * every number is `tabular-nums`; disabled controls use solid theme tokens (no opacity).
+  tabular-nums defined/used at product/app/desktop/windows/styles-excel-diff.ts:11: .sage-desktop .excel-diff-meta { margin-top: 4px; display: flex; align-items: center; gap: 8px; flex
+  tabular-nums defined/used at product/app/desktop/windows/styles-excel-diff.ts:12: .sage-desktop .excel-diff-sha-badge { display: inline-flex; align-items: center; padding: 2px 8px; b
+  tabular-nums defined/used at product/app/desktop/windows/styles-excel-diff.ts:14: .sage-desktop .excel-diff-count { font-size: var(--sage-fs-sm); color: var(--sage-muted); font-varia
+  tabular-nums defined/used at product/app/desktop/windows/styles-excel-diff.ts:20: .sage-desktop .excel-diff-redline-value { color: var(--sage-muted); font-variant-numeric: tabular-nu
+  tabular-nums defined/used at product/app/desktop/windows/styles-excel-diff.ts:28: .sage-desktop .excel-diff-table { width: 100%; border-collapse: collapse; font-size: var(--sage-fs-b
+  tabular-nums defined/used at product/app/desktop/windows/styles-excel-diff.ts:35: .sage-desktop .excel-diff-value { color: var(--sage-ink); overflow-wrap: anywhere; max-width: 280px;
+  tabular-nums defined/used at product/app/desktop/windows/styles-excel-diff.ts:39: .sage-desktop .excel-diff-delta { text-align: end; font-variant-numeric: tabular-nums; white-space: 
+  tabular-nums defined/used at product/app/desktop/session/styles-session-editorial.ts:28: `.sage-desktop .sage-plan-step-no { font-size: var(--sage-fs-sm); color: var(--sage-faint); font-var
+  tabular-nums defined/used at product/app/desktop/session/styles-session-editorial.ts:57: `.sage-desktop .commerce-metric-value { font-size: var(--sage-fs-display); line-height: 1.15; color:
+  tabular-nums defined/used at product/app/desktop/session/styles-session-editorial.ts:59: `.sage-desktop .commerce-metric-meta { font-size: var(--sage-fs-sm); color: var(--sage-faint); font-
+  tabular-nums defined/used at product/app/desktop/session/styles-session-editorial.ts:98: `.sage-desktop .market-ref-ordinal { font-size: var(--sage-fs-sm); color: var(--sage-ink); font-vari
+  tabular-nums defined/used at product/app/desktop/session/styles-session-editorial.ts:101: `.sage-desktop .market-ref-lines { font-size: var(--sage-fs-xs); color: var(--sage-faint); font-vari
+  tabular-nums defined/used at product/app/desktop/session/styles-session-editorial.ts:105: `.sage-desktop .content-review-meta { display: flex; align-items: baseline; flex-wrap: wrap; gap: 12
+  tabular-nums defined/used at product/app/desktop/session/styles-session-editorial.ts:116: `.sage-desktop .content-review-location { display: flex; flex-wrap: wrap; gap: 8px; font-size: var(-
+  tabular-nums defined/used at product/app/desktop/session/styles-session-editorial.ts:124: `.sage-desktop .knowledge-coverage-title { font-size: var(--sage-fs-sm); color: var(--sage-ink); fon
+  tabular-nums defined/used at product/app/desktop/session/styles-session-editorial.ts:136: `.sage-desktop .knowledge-query-detail { font-size: var(--sage-fs-sm); color: var(--sage-faint); fon
+  tabular-nums defined/used at product/app/desktop/session/styles-session.ts:29: `.sage-desktop .sage-receipt-time { color: var(--sage-faint); font-size: var(--sage-fs-xs); font-var
+  tabular-nums defined/used at product/app/desktop/session/styles-session.ts:80: `.sage-desktop .md-table-wrap table { width: 100%; border-collapse: collapse; font-variant-numeric: 

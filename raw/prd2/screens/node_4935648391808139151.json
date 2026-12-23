@@ -1,0 +1,19 @@
+{
+  "id": "node_4935648391808139151",
+  "title": "App端 · A14c 扩展管理 › 扩展包 · 刷新失败",
+  "width": 1440,
+  "height": 1024,
+  "deviceType": "DESKTOP",
+  "screenType": "DESIGN",
+  "sourceUri": "screens/app-extensions-plugins-refresh-failed/index.html",
+  "canvasPosition": {
+    "x": 9000,
+    "y": 4996,
+    "width": 1440,
+    "height": 1024
+  },
+  "htmlCode": {
+    "mimeType": "text/html",
+    "name": "projects/11167952065278097692/files/node_4935648391808139151"
+  }
+}

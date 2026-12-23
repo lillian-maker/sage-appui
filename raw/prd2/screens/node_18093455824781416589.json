@@ -1,0 +1,19 @@
+{
+  "id": "node_18093455824781416589",
+  "title": "App端 · A05c 工作流三步商品确认报价卡（用户情绪分析样板）",
+  "width": 1440,
+  "height": 900,
+  "deviceType": "DESKTOP",
+  "screenType": "DESIGN",
+  "sourceUri": "screens/app-session-sentiment-quote-card/index.html",
+  "canvasPosition": {
+    "x": 3600,
+    "y": 4996,
+    "width": 1440,
+    "height": 900
+  },
+  "htmlCode": {
+    "mimeType": "text/html",
+    "name": "projects/11167952065278097692/files/node_18093455824781416589"
+  }
+}

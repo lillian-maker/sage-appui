@@ -1,0 +1,19 @@
+{
+  "id": "node_16132621065240075076",
+  "title": "App端 · DS1-A6b 企业报价卡（成员遇企业余额不足）",
+  "width": 1440,
+  "height": 900,
+  "deviceType": "DESKTOP",
+  "screenType": "DESIGN",
+  "sourceUri": "screens/app-session-quote-enterprise-insufficient/index.html",
+  "canvasPosition": {
+    "x": 3600,
+    "y": 28741,
+    "width": 1440,
+    "height": 900
+  },
+  "htmlCode": {
+    "mimeType": "text/html",
+    "name": "projects/11167952065278097692/files/node_16132621065240075076"
+  }
+}

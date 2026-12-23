@@ -1,0 +1,94 @@
+{
+  "viewport": {
+    "vw": 1440,
+    "vh": 1024,
+    "scrollW": 1440,
+    "scrollH": 1024,
+    "rootH": 65
+  },
+  "tokens": {
+    "bodyBg": "rgb(251, 250, 247)",
+    "bodyColor": "rgb(17, 17, 17)",
+    "bodyFont": "Manrope, \"Noto Sans SC\", -apple-system, \"system-ui\", sans-serif",
+    "bodyFs": "16px",
+    "rootBg": "rgba(251, 250, 247, 0.9)",
+    "h1Text": "工业级内容审核",
+    "h1Font": "Manrope, sans-serif",
+    "h1Fs": "20px",
+    "sidebarBg": "rgb(255, 255, 255)",
+    "sidebarW": 368,
+    "primaryBtnBg": null
+  },
+  "sidebar": {
+    "itemCount": 0,
+    "items": [],
+    "activeHighlights": [],
+    "leftBorderBars": 0,
+    "workflowHasRedDot": false,
+    "accountEntry": null
+  },
+  "zone0": {
+    "present": false,
+    "readyText": false,
+    "hasBell": false,
+    "topbarHeight": null
+  },
+  "buttons": {
+    "total": 1,
+    "wrappedButtons": 0,
+    "flattenedButtons": 0,
+    "sample": [
+      {
+        "text": "返回修改",
+        "w": 86,
+        "h": 27.4,
+        "fs": "13px",
+        "lh": "18.85px",
+        "textBoxTrim": "trim-both",
+        "bg": "rgb(255, 255, 255)",
+        "radius": "6px",
+        "whiteSpace": "normal",
+        "top": 580,
+        "left": 710
+      }
+    ]
+  },
+  "footerSymmetry": [
+    {
+      "pt": "12px",
+      "pb": "12px",
+      "parentPb": "0px",
+      "parentPt": "0px",
+      "text": "✓ 上传资料 2 确认报价 · 余额不足 3 逐张审核 4 交付与验收"
+    },
+    {
+      "pt": "12px",
+      "pb": "0px",
+      "parentPb": "24px",
+      "parentPt": "24px",
+      "text": "已上传的 5 张图片将保留 30 分钟 返回修改 去充值"
+    },
+    {
+      "pt": "16px",
+      "pb": "16px",
+      "parentPb": "0px",
+      "parentPt": "0px",
+      "text": "当前账户余额 余额不足 20 credits 充值完成后回到本页，无需重新上传图"
+    }
+  ],
+  "switches": [],
+  "pressedChips": [],
+  "drawerInfo": null,
+  "redlines": {
+    "opacityAbuse": 0,
+    "boxInBox": 0,
+    "solidPrimarySpanBadges": 0
+  },
+  "visibleText": "Sage\n产品\nAI 团队\n企业服务\n价格\n文档\n李\n李琳\n下载\nSage Store\n/\n工业级内容审核\n/\n网页运行\n工业级内容审核\n付费运行\n✓\n上传资料\n2\n确认报价 · 余额不足\n3\n逐张审核\n4\n交付与验收\n!\ncredits 余额不足，无法开始审核\n\n本次预计消耗 50 credits（最多 50 credits），当前可用余额 20 credits，还差 30 credits。请先充值后再继续。\n\n交付物\n每张图一份审核报告，另附汇总表（共 5 张）\n本次依据\n平台通用规范 · 未挂载企业知识\n预计消耗\n预计 50 credits，最多 50 credits\n10 credits / 图（占位价）\n当前余额\n20 credits（不足 30 credits）\n已上传的 5 张图片将保留 30 分钟\n返回修改\n去充值\n当前账户余额\n余额不足\n20\ncredits\n\n充值完成后回到本页，无需重新上传图片即可确认报价。",
+  "id": "node_9733174585120973167",
+  "title": "网站端 · W39 报价余额不足拦截",
+  "declaredViewport": {
+    "width": 1440,
+    "height": 1024
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "id": "node_6023778055279502451",
+  "title": "App端 · A12 会话断网只读、未落盘保底与重试态",
+  "width": 1440,
+  "height": 900,
+  "deviceType": "DESKTOP",
+  "screenType": "DESIGN",
+  "sourceUri": "screens/app-session-offline-resilience/index.html",
+  "canvasPosition": {
+    "x": 3600,
+    "y": 28919,
+    "width": 1440,
+    "height": 900
+  },
+  "htmlCode": {
+    "mimeType": "text/html",
+    "name": "projects/14193097608986504913/files/node_6023778055279502451"
+  }
+}

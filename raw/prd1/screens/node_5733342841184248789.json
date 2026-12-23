@@ -1,0 +1,19 @@
+{
+  "id": "node_5733342841184248789",
+  "title": "App端 · 42 知识中心 › 授权范围",
+  "width": 1440,
+  "height": 900,
+  "deviceType": "DESKTOP",
+  "screenType": "DESIGN",
+  "sourceUri": "screens/app-knowledge-permissions/index.html",
+  "canvasPosition": {
+    "x": 7044,
+    "y": 25191,
+    "width": 1440,
+    "height": 900
+  },
+  "htmlCode": {
+    "mimeType": "text/html",
+    "name": "projects/14193097608986504913/files/node_5733342841184248789"
+  }
+}

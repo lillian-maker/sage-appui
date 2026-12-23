@@ -1,0 +1,1758 @@
+{
+  "name": "projects/11167952065278097692",
+  "title": "SageOS_APP_V2.0",
+  "visibility": "PRIVATE",
+  "createTime": "2026-12-19T08:14:32.990231Z",
+  "updateTime": "2026-12-23T07:27:27.369931Z",
+  "projectType": "DESIGN_V2",
+  "thumbnailScreenshot": {
+    "name": "projects/11167952065278097692/files/13118006733479637864",
+    "downloadUrl": "https://lh3.googleusercontent.com/aida/ALJJyrCZ14Yh8pw6sNxCJ8-iVGrxC4CCMdnOANWQt58zbfHyEtJIbDgKesCO2085QOrKMmaB7_PecHXkrSc-Pq9J9vZ1Z5Hi-zqURORgKBhqw81m0jV575lbLYnhCcn3Ac9UbfCAAeVxVUvpQJeyrIf37tm8UzCJn-3AEStTscBJx9bdYzMwrukEqKJ4NOuxZ-AcIUkmZtP4Cv7d8Fyqhza5N2cETttHL7gZSmvqCOYbeh6Z"
+  },
+  "origin": "REMIX",
+  "deviceType": "DESKTOP",
+  "designTheme": {
+    "colorMode": "LIGHT",
+    "font": "INTER",
+    "roundness": "ROUND_EIGHT",
+    "customColor": "#2e5a44",
+    "headlineFont": "INTER",
+    "bodyFont": "INTER",
+    "labelFont": "INTER",
+    "namedColors": {
+      "surface_container_low": "#f4f4f2",
+      "on_secondary": "#ffffff",
+      "on_primary": "#ffffff",
+      "tertiary_container": "#764345",
+      "primary": "#15422e",
+      "inverse_primary": "#a2d1b5",
+      "inverse_surface": "#2f3130",
+      "on_primary_fixed_variant": "#234f3a",
+      "error_container": "#ffdad6",
+      "secondary": "#505f76",
+      "primary_container": "#2e5a44",
+      "on_background": "#1a1c1b",
+      "tertiary_fixed_dim": "#fab5b6",
+      "background": "#f9f9f7",
+      "secondary_fixed_dim": "#b7c8e1",
+      "on_error": "#ffffff",
+      "outline_variant": "#c1c9c1",
+      "error": "#ba1a1a",
+      "surface_variant": "#e2e3e1",
+      "tertiary": "#5b2d2f",
+      "on_error_container": "#93000a",
+      "surface_container_high": "#e8e8e6",
+      "on_tertiary_container": "#f8b3b5",
+      "on_tertiary": "#ffffff",
+      "on_primary_fixed": "#002113",
+      "primary_fixed": "#bdeed0",
+      "on_tertiary_fixed_variant": "#69393b",
+      "on_secondary_fixed_variant": "#38485d",
+      "surface_dim": "#dadad8",
+      "surface_bright": "#f9f9f7",
+      "secondary_fixed": "#d3e4fe",
+      "primary_fixed_dim": "#a2d1b5",
+      "tertiary_fixed": "#ffdada",
+      "on_secondary_container": "#54647a",
+      "surface_container_highest": "#e2e3e1",
+      "outline": "#717973",
+      "on_surface": "#1a1c1b",
+      "on_surface_variant": "#414943",
+      "surface_container": "#eeeeec",
+      "on_primary_container": "#a0cfb4",
+      "surface_container_lowest": "#ffffff",
+      "surface": "#f9f9f7",
+      "secondary_container": "#d0e1fb",
+      "inverse_on_surface": "#f1f1ef",
+      "on_tertiary_fixed": "#350f12",
+      "surface_tint": "#3b6750",
+      "on_secondary_fixed": "#0b1c30"
+    },
+    "designMd": "---\nname: Executive Editorial\ncolors:\n  surface: '#f9f9f7'\n  surface-dim: '#dadad8'\n  surface-bright: '#f9f9f7'\n  surface-container-lowest: '#ffffff'\n  surface-container-low: '#f4f4f2'\n  surface-container: '#eeeeec'\n  surface-container-high: '#e8e8e6'\n  surface-container-highest: '#e2e3e1'\n  on-surface: '#1a1c1b'\n  on-surface-variant: '#414943'\n  inverse-surface: '#2f3130'\n  inverse-on-surface: '#f1f1ef'\n  outline: '#717973'\n  outline-variant: '#c1c9c1'\n  surface-tint: '#3b6750'\n  primary: '#15422e'\n  on-primary: '#ffffff'\n  primary-container: '#2e5a44'\n  on-primary-container: '#a0cfb4'\n  inverse-primary: '#a2d1b5'\n  secondary: '#505f76'\n  on-secondary: '#ffffff'\n  secondary-container: '#d0e1fb'\n  on-secondary-container: '#54647a'\n  tertiary: '#5b2d2f'\n  on-tertiary: '#ffffff'\n  tertiary-container: '#764345'\n  on-tertiary-container: '#f8b3b5'\n  error: '#ba1a1a'\n  on-error: '#ffffff'\n  error-container: '#ffdad6'\n  on-error-container: '#93000a'\n  primary-fixed: '#bdeed0'\n  primary-fixed-dim: '#a2d1b5'\n  on-primary-fixed: '#002113'\n  on-primary-fixed-variant: '#234f3a'\n  secondary-fixed: '#d3e4fe'\n  secondary-fixed-dim: '#b7c8e1'\n  on-secondary-fixed: '#0b1c30'\n  on-secondary-fixed-variant: '#38485d'\n  tertiary-fixed: '#ffdada'\n  tertiary-fixed-dim: '#fab5b6'\n  on-tertiary-fixed: '#350f12'\n  on-tertiary-fixed-variant: '#69393b'\n  background: '#f9f9f7'\n  on-background: '#1a1c1b'\n  surface-variant: '#e2e3e1'\ntypography:\n  headline-lg:\n    fontFamily: Inter\n    fontSize: 28px\n    fontWeight: '600'\n    lineHeight: 36px\n    letterSpacing: -0.02em\n  headline-md:\n    fontFamily: Inter\n    fontSize: 22px\n    fontWeight: '600'\n    lineHeight: 28px\n    letterSpacing: -0.015em\n  headline-sm:\n    fontFamily: Inter\n    fontSize: 18px\n    fontWeight: '600'\n    lineHeight: 24px\n    letterSpacing: -0.01em\n  title-lg:\n    fontFamily: Inter\n    fontSize: 16px\n    fontWeight: '600'\n    lineHeight: 22px\n    letterSpacing: -0.01em\n  title-md:\n    fontFamily: Inter\n    fontSize: 14px\n    fontWeight: '600'\n    lineHeight: 20px\n    letterSpacing: -0.005em\n  body-lg:\n    fontFamily: Inter\n    fontSize: 15px\n    fontWeight: '400'\n    lineHeight: 22px\n  body-md:\n    fontFamily: Inter\n    fontSize: 13px\n    fontWeight: '400'\n    lineHeight: 20px\n  body-sm:\n    fontFamily: Inter\n    fontSize: 12px\n    fontWeight: '400'\n    lineHeight: 18px\n  label-lg:\n    fontFamily: Inter\n    fontSize: 13px\n    fontWeight: '500'\n    lineHeight: 18px\n  label-md:\n    fontFamily: Inter\n    fontSize: 12px\n    fontWeight: '500'\n    lineHeight: 16px\n  label-sm:\n    fontFamily: Inter\n    fontSize: 11px\n    fontWeight: '500'\n    lineHeight: 14px\n    letterSpacing: 0.02em\nrounded:\n  sm: 0.25rem\n  DEFAULT: 0.5rem\n  md: 0.75rem\n  lg: 1rem\n  xl: 1.5rem\n  full: 9999px\nspacing:\n  gutter: 1.25rem\n  margin: 2rem\n  space-xs: 0.25rem\n  space-sm: 0.5rem\n  space-md: 1rem\n  space-lg: 1.5rem\n  space-xl: 2.5rem\n---\n\n## Brand & Style\n\nThis design system establishes an executive, calm, and high-craft editorial aesthetic tailored for a desktop macOS cross-border commerce AgenticOS. The interface is built for operators, founders, and finance leads managing complex international supply chains, multi-currency settlements, and autonomous agent workflows. It evokes a sense of quiet authority, precision, and clarity—eliminating visual noise so critical metrics and agentic decisions stand out effortlessly.\n\nThe visual language blends **Minimalism** with **Corporate / Modern** native macOS polish:\n- **Generous Whitespace:** Content breathes within a warm alabaster canvas, using deliberate spatial separation rather than heavy containers.\n- **Crisp Editorial Hierarchy:** Deep charcoal ink typography paired with muted slate metadata and tabular numerals ensures rapid scanning of financial figures, SKU counts, and agent statuses.\n- **Restrained Accenting:** A single refined sage-green accent guides primary actions and active states, keeping the workspace composed and distraction-free.\n\n## Colors\n\nThe palette is anchored in a warm, paper-like light mode designed for extended desktop focus:\n- **Canvas & Surfaces:** The primary application background uses a warm off-white alabaster (`#FBFBF9`), while elevated cards, popovers, and active panels sit on crisp pure white (`#FFFFFF`).\n- **Typography & Borders:** Primary text uses deep charcoal ink (`#18181B`) for maximum legibility, paired with muted slate (`#64748B`) for secondary labels, timestamps, and metadata. Structural separation relies on subtle 1px hairline borders (`#E5E5E0`).\n- **Primary Accent:** Deep forest sage (`#2E5A44`) is reserved strictly for primary actions, active navigation indicators, and key interactive states. Hover states darken slightly (`#244735`), while subtle tinted backgrounds (`#2E5A44` at 8% opacity) highlight selected rows or active agent badges.\n\n## Typography\n\nThe system uses `Inter` across all typographic roles, paired with native CJK fallbacks (`PingFang SC`, `Noto Sans SC`) to ensure seamless rendering for cross-border commerce workflows.\n\n- **Tabular Numerals:** All counters, financial metrics, currency conversions, timestamps, and table columns must apply `font-variant-numeric: tabular-nums` so numbers align vertically and never jitter during live updates.\n- **Desktop Scale:** Sizes are calibrated for high-DPI macOS displays, keeping body copy crisp at `13px`–`15px` and section headers restrained at `18px`–`28px` with tight negative tracking.\n- **Hierarchy:** Use weight (`600` for headings/titles, `500` for labels, `400` for body) and color (`#18181B` vs `#64748B`) rather than oversized font jumps to establish structure.\n\n## Layout & Spacing\n\nThis design system employs a **fluid 12-column desktop grid** tailored for macOS windowing, featuring `20px` (`1.25rem`) gutters and `32px` (`2rem`) outer canvas margins.\n\n- **Desktop Windowing:** A persistent left navigation sidebar (`220px`–`240px` fixed width) anchors the workspace, while the main content canvas fluidly adapts to window resizing.\n- **Responsive Adaptation:** On narrower desktop windows (`< 1024px`), multi-column metric cards collapse from 4-column or 3-column rows into 2-column grids, and outer margins tighten to `1.5rem`. On compact tablet/mobile viewports (`< 768px`), the sidebar collapses into a slide-over drawer and content stacks into a single column.\n- **Rhythm:** Generous `space-lg` (`1.5rem`) and `space-xl` (`2.5rem`) gaps separate major dashboard sections, while `space-sm` (`0.5rem`) and `space-md` (`1rem`) govern internal card padding and form field spacing.\n\n## Elevation & Depth\n\nDepth is conveyed through **low-contrast outlines** and **tonal surface separation** rather than heavy drop shadows:\n\n- **Surface Contrast:** The warm alabaster canvas (`#FBFBF9`) naturally recedes behind crisp pure white (`#FFFFFF`) cards and panels.\n- **Hairline Borders:** Every elevated card, table container, and input field is defined by a subtle `1px solid #E5E5E0` border.\n- **Ambient Shadows:** Shadows are used sparingly—only for floating macOS-style popovers, dropdown menus, and modal sheets—using a soft, diffused tint (`0 8px 24px -4px rgba(24, 24, 27, 0.06)`).\n\n## Shapes\n\nThe shape language is **Rounded** (`0.5rem` / `8px` base radius), striking a balance between approachable macOS native polish and crisp editorial geometry:\n- **Cards & Panels:** Use `0.75rem`–`1rem` (`12px`–`16px`) corners for primary workspace cards and modal sheets.\n- **Controls & Inputs:** Buttons, text inputs, and select menus use `0.5rem` (`8px`) corners.\n- **Micro-elements:** Badges, status pills, and tags use `0.375rem` (`6px`) or full pill radii (`9999px`) for compact status indicators.\n\n## Components\n\n- **Buttons:**\n  - *Primary:* Solid deep forest sage (`#2E5A44`) background, pure white (`#FFFFFF`) text, `0.5rem` radius, `13px` medium label.\n  - *Secondary:* Pure white (`#FFFFFF`) background, `1px solid #E5E5E0` border, charcoal (`#18181B`) text, subtle `#F4F4F0` hover state.\n  - *Ghost:* Transparent background, muted slate (`#64748B`) text, transitioning to charcoal on hover.\n- **Cards:** Pure white (`#FFFFFF`) surface, `1px solid #E5E5E0` border, `1rem` (`16px`) or `1.5rem` (`24px`) internal padding, zero heavy shadows.\n- **Input Fields:** Pure white (`#FFFFFF`) background, `1px solid #E5E5E0` border, `0.5rem` radius. Focus states replace the border with `#2E5A44` and a subtle `2px` outer ring at 15% opacity.\n- **Chips & Status Badges:** Compact `11px`–`12px` medium labels with `0.375rem` radius. Active or positive states use a soft sage tint (`#2E5A44` at 10% opacity) with `#2E5A44` text; neutral states use `#F4F4F0` with `#64748B` text.\n- **Lists & Tables:** Clean horizontal `1px solid #E5E5E0` dividers between rows, generous vertical row padding (`12px`–`16px`), and tabular numerals for all numeric columns.\n- **Checkboxes & Radio Buttons:** `16px`–`18px` crisp `1px solid #E5E5E0` borders on `#FFFFFF` when unchecked; filled `#2E5A44` with a white checkmark/dot when selected.",
+    "colorVariant": "FIDELITY",
+    "overridePrimaryColor": "#2e5a44",
+    "overrideSecondaryColor": "#64748b",
+    "overrideNeutralColor": "#fbfbf9",
+    "typography": {
+      "body-md": {
+        "fontFamily": "Inter",
+        "fontSize": "13px",
+        "fontWeight": "400",
+        "lineHeight": "20px"
+      },
+      "headline-lg": {
+        "fontFamily": "Inter",
+        "fontSize": "28px",
+        "fontWeight": "600",
+        "lineHeight": "36px",
+        "letterSpacing": "-0.02em"
+      },
+      "headline-sm": {
+        "fontFamily": "Inter",
+        "fontSize": "18px",
+        "fontWeight": "600",
+        "lineHeight": "24px",
+        "letterSpacing": "-0.01em"
+      },
+      "headline-md": {
+        "fontFamily": "Inter",
+        "fontSize": "22px",
+        "fontWeight": "600",
+        "lineHeight": "28px",
+        "letterSpacing": "-0.015em"
+      },
+      "label-md": {
+        "fontFamily": "Inter",
+        "fontSize": "12px",
+        "fontWeight": "500",
+        "lineHeight": "16px"
+      },
+      "label-sm": {
+        "fontFamily": "Inter",
+        "fontSize": "11px",
+        "fontWeight": "500",
+        "lineHeight": "14px",
+        "letterSpacing": "0.02em"
+      },
+      "label-lg": {
+        "fontFamily": "Inter",
+        "fontSize": "13px",
+        "fontWeight": "500",
+        "lineHeight": "18px"
+      },
+      "body-sm": {
+        "fontFamily": "Inter",
+        "fontSize": "12px",
+        "fontWeight": "400",
+        "lineHeight": "18px"
+      },
+      "title-lg": {
+        "fontFamily": "Inter",
+        "fontSize": "16px",
+        "fontWeight": "600",
+        "lineHeight": "22px",
+        "letterSpacing": "-0.01em"
+      },
+      "title-md": {
+        "fontFamily": "Inter",
+        "fontSize": "14px",
+        "fontWeight": "600",
+        "lineHeight": "20px",
+        "letterSpacing": "-0.005em"
+      },
+      "body-lg": {
+        "fontFamily": "Inter",
+        "fontSize": "15px",
+        "fontWeight": "400",
+        "lineHeight": "22px"
+      }
+    },
+    "spacing": {
+      "margin": "2rem",
+      "space-xs": "0.25rem",
+      "gutter": "1.25rem",
+      "space-lg": "1.5rem",
+      "space-md": "1rem",
+      "space-sm": "0.5rem",
+      "space-xl": "2.5rem"
+    },
+    "headlineFontFamily": "Inter",
+    "bodyFontFamily": "Inter",
+    "labelFontFamily": "Inter"
+  },
+  "screenInstances": [
+    {
+      "id": "node_7051428679362049440",
+      "y": 260,
+      "width": 960,
+      "height": 1440,
+      "label": "Sage Desktop 2.7 DESIGN.md",
+      "sourceAsset": "assets/canvas_node_node_7051428679362049440",
+      "type": "DESIGN_SYSTEM_INSTANCE"
+    },
+    {
+      "id": "node_4377864920773457872",
+      "sourceScreen": "projects/11167952065278097692/screens/node_4377864920773457872",
+      "y": 3044,
+      "width": 1440,
+      "height": 900,
+      "label": "Sage 2.7 圆角模态对话框体系",
+      "type": "SCREEN_INSTANCE"
+    },
+    {
+      "id": "node_15036800567861827009",
+      "sourceScreen": "projects/11167952065278097692/screens/node_15036800567861827009",
+      "y": 1860,
+      "width": 1440,
+      "height": 900,
+      "label": "Sage 2.7 圆角会话画布与输入区",
+      "type": "SCREEN_INSTANCE"
+    },
+    {
+      "id": "node_8551278938256812716",
+      "sourceScreen": "projects/11167952065278097692/screens/node_8551278938256812716",
+      "x": 5400,
+      "y": 14468,
+      "width": 1440,
+      "height": 1024,
+      "label": "App端 · A01 工作流",
+      "type": "SCREEN_INSTANCE"
+    },
+    {
+      "id": "node_18115711018931527600",
+      "sourceScreen": "projects/11167952065278097692/screens/node_18115711018931527600",
+      "x": 5400,
+      "y": 18020,
+      "width": 1440,
+      "height": 1024,
+      "label": "App端 · A02 详情抽屉（工业级内容审核）",
+      "type": "SCREEN_INSTANCE"
+    },
+    {
+      "id": "node_11189239974852120845",
+      "sourceScreen": "projects/11167952065278097692/screens/node_11189239974852120845",
+      "x": 3600,
+      "y": 2628,
+      "width": 1440,
+      "height": 900,
+      "label": "App端 · A05 会话报价卡（待确认）",
+      "type": "SCREEN_INSTANCE"
+    },
+    {
+      "id": "node_12541961277612317876",
+      "sourceScreen": "projects/11167952065278097692/screens/node_12541961277612317876",
+      "x": 3600,
+      "y": 14468,
+      "width": 1440,
+      "height": 1024,
+      "label": "App端 · A08 会话审核报告与交付",
+      "type": "SCREEN_INSTANCE"
+    },
+    {
+      "id": "node_10628344987167959900",
+      "sourceScreen": "projects/11167952065278097692/screens/node_10628344987167959900",
+      "x": 3600,
+      "y": 21637,
+      "width": 1440,
+      "height": 1024,
+      "label": "App端 · A09 会话申诉弹窗",
+      "type": "SCREEN_INSTANCE"
+    },
+    {
+      "id": "node_12161114485164670418",
+      "sourceScreen": "projects/11167952065278097692/screens/node_12161114485164670418",
+      "x": 5400,
+      "y": 15652,
+      "width": 1440,
+      "height": 1024,
+      "label": "App端 · A01b 工作流 › 市场",
+      "type": "SCREEN_INSTANCE"
+    },
+    {
+      "id": "node_13479630322728804461",
+      "sourceScreen": "projects/11167952065278097692/screens/node_13479630322728804461",
+      "x": 10800,
+      "y": 21611,
+      "width": 1440,
+      "height": 1024,
+      "label": "App端 · A13 账号与设置 › 用量与账单",
+      "type": "SCREEN_INSTANCE"
+    },
+    {
+      "id": "node_9285299055372859526",
+      "sourceScreen": "projects/11167952065278097692/screens/node_9285299055372859526",
+      "x": 3600,
+      "y": 8548,
+      "width": 1440,
+      "height": 1024,
+      "label": "App端 · A07 会话运行中",
+      "type": "SCREEN_INSTANCE"
+    },
+    {
+      "id": "node_10803004661731719531",
+      "sourceScreen": "projects/11167952065278097692/screens/node_10803004661731719531",
+      "x": 9000,
+      "y": 2628,
+      "width": 1440,
+      "height": 900,
+      "label": "App端 · A14 扩展管理 › 扩展包",
+      "type": "SCREEN_INSTANCE"
+    },
+    {
+      "id": "node_12416808920130513237",
+      "sourceScreen": "projects/11167952065278097692/screens/node_12416808920130513237",
+      "x": 9000,
+      "y": 9732,
+      "width": 1440,
+      "height": 1024,
+      "label": "App端 · A17 扩展管理 › 连接器",
+      "type": "SCREEN_INSTANCE"
+    },
+    {
+      "id": "node_14448760317705818188",
+      "sourceScreen": "projects/11167952065278097692/screens/node_14448760317705818188",
+      "x": 3600,
+      "y": 9732,
+      "width": 1440,
+      "height": 1024,
+      "label": "App端 · A07b 会话运行中取消后",
+      "type": "SCREEN_INSTANCE"
+    },
+    {
+      "id": "node_612012597851293144",
+      "sourceScreen": "projects/11167952065278097692/screens/node_612012597851293144",
+      "x": 9000,
+      "y": 6180,
+      "width": 1440,
+      "height": 1024,
+      "label": "App端 · A15 扩展管理 › 技能",
+      "type": "SCREEN_INSTANCE"
+    },
+    {
+      "id": "node_3160054960252460928",
+      "sourceScreen": "projects/11167952065278097692/screens/node_3160054960252460928",
+      "x": 9000,
+      "y": 10928,
+      "width": 1440,
+      "height": 1024,
+      "label": "App端 · A18 连接器详情抽屉",
+      "type": "SCREEN_INSTANCE"
+    },
+    {
+      "id": "node_7122358522196340610",
+      "sourceScreen": "projects/11167952065278097692/screens/node_7122358522196340610",
+      "x": 1800,
+      "y": 3812,
+      "width": 1440,
+      "height": 900,
+      "label": "App端 · 03 新建任务",
+      "type": "SCREEN_INSTANCE"
+    },
+    {
+      "id": "node_8555411049583612665",
+      "sourceScreen": "projects/11167952065278097692/screens/node_8555411049583612665",
+      "x": 5400,
+      "y": 260,
+      "width": 1440,
+      "height": 900,
+      "label": "App端 · 15 进行中总览",
+      "type": "SCREEN_INSTANCE"
+    },
+    {
+      "id": "node_10240129445266952018",
+      "sourceScreen": "projects/11167952065278097692/screens/node_10240129445266952018",
+      "x": 5400,
+      "y": 7364,
+      "width": 1440,
+      "height": 1024,
+      "label": "App端 · 48 收件（待我决定）",
+      "type": "SCREEN_INSTANCE"
+    },
+    {
+      "id": "node_5737321475447876505",
+      "sourceScreen": "projects/11167952065278097692/screens/node_5737321475447876505",
+      "x": 10800,
+      "y": 260,
+      "width": 1440,
+      "height": 900,
+      "label": "App端 · 25 侧栏账号浮层与菜单",
+      "type": "SCREEN_INSTANCE"
+    },
+    {
+      "id": "node_16841272954448933559",
+      "sourceScreen": "projects/11167952065278097692/screens/node_16841272954448933559",
+      "x": 7200,
+      "y": 260,
+      "width": 1440,
+      "height": 900,
+      "label": "App端 · 27 专家目录",
+      "type": "SCREEN_INSTANCE"
+    },
+    {
+      "id": "node_11378458243446537301",
+      "sourceScreen": "projects/11167952065278097692/screens/node_11378458243446537301",
+      "x": 7200,
+      "y": 6180,
+      "width": 1440,
+      "height": 900,
+      "label": "App端 · 39 知识中心",
+      "type": "SCREEN_INSTANCE"
+    },
+    {
+      "id": "node_9455389801435077729",
+      "sourceScreen": "projects/11167952065278097692/screens/node_9455389801435077729",
+      "x": 5400,
+      "y": 9732,
+      "width": 1440,
+      "height": 1024,
+      "label": "App端 · 54 成果",
+      "type": "SCREEN_INSTANCE"
+    },
+    {
+      "id": "node_15732003075981349621",
+      "sourceScreen": "projects/11167952065278097692/screens/node_15732003075981349621",
+      "x": 7200,
+      "y": 12100,
+      "width": 1440,
+      "height": 1024,
+      "label": "App端 · 57 自动化",
+      "type": "SCREEN_INSTANCE"
+    },
+    {
+      "id": "node_14737326481006823184",
+      "sourceScreen": "projects/11167952065278097692/screens/node_14737326481006823184",
+      "x": 1800,
+      "y": 8548,
+      "width": 1440,
+      "height": 1024,
+      "label": "App端 · 26 全局搜索",
+      "type": "SCREEN_INSTANCE"
+    },
+    {
+      "id": "node_18230488464774649683",
+      "sourceScreen": "projects/11167952065278097692/screens/node_18230488464774649683",
+      "x": 5400,
+      "y": 2628,
+      "width": 1440,
+      "height": 900,
+      "label": "App端 · 16 工作区总览",
+      "type": "SCREEN_INSTANCE"
+    },
+    {
+      "id": "node_10885075140697103321",
+      "sourceScreen": "projects/11167952065278097692/screens/node_10885075140697103321",
+      "x": 5400,
+      "y": 6180,
+      "width": 1440,
+      "height": 900,
+      "label": "App端 · 21 多专家编排视图",
+      "type": "SCREEN_INSTANCE"
+    },
+    {
+      "id": "node_5121386754694372002",
+      "sourceScreen": "projects/11167952065278097692/screens/node_5121386754694372002",
+      "x": 10800,
+      "y": 3812,
+      "width": 1440,
+      "height": 900,
+      "label": "App端 · 68 设置与外观",
+      "type": "SCREEN_INSTANCE"
+    },
+    {
+      "id": "node_16589590378450483408",
+      "sourceScreen": "projects/11167952065278097692/screens/node_16589590378450483408",
+      "x": 12600,
+      "y": 14344,
+      "width": 1024,
+      "height": 900,
+      "label": "App端 · 101 窄窗口 1024 任务详情",
+      "type": "SCREEN_INSTANCE"
+    },
+    {
+      "id": "node_6413448376676810961",
+      "sourceScreen": "projects/11167952065278097692/screens/node_6413448376676810961",
+      "x": 1800,
+      "y": 260,
+      "width": 1440,
+      "height": 900,
+      "label": "App端 · 01 登录",
+      "type": "SCREEN_INSTANCE"
+    },
+    {
+      "id": "node_11936957703899832161",
+      "sourceScreen": "projects/11167952065278097692/screens/node_11936957703899832161",
+      "x": 1800,
+      "y": 2628,
+      "width": 1440,
+      "height": 900,
+      "label": "App端 · 02 首次引导",
+      "type": "SCREEN_INSTANCE"
+    },
+    {
+      "id": "node_1053840821837595999",
+      "sourceScreen": "projects/11167952065278097692/screens/node_1053840821837595999",
+      "x": 5400,
+      "y": 13284,
+      "width": 1440,
+      "height": 1024,
+      "label": "App端 · 61 通知中心",
+      "type": "SCREEN_INSTANCE"
+    },
+    {
+      "id": "node_802778235240470220",
+      "sourceScreen": "projects/11167952065278097692/screens/node_802778235240470220",
+      "x": 10800,
+      "y": 15691,
+      "width": 1440,
+      "height": 1024,
+      "label": "App端 · 77 企业策略与审计",
+      "type": "SCREEN_INSTANCE"
+    },
+    {
+      "id": "node_17137084656745539887",
+      "sourceScreen": "projects/11167952065278097692/screens/node_17137084656745539887",
+      "x": 1800,
+      "y": 9732,
+      "width": 1440,
+      "height": 1024,
+      "label": "App端 · 83 四类通用异常态",
+      "type": "SCREEN_INSTANCE"
+    },
+    {
+      "id": "node_2837468642973585779",
+      "sourceScreen": "projects/11167952065278097692/screens/node_2837468642973585779",
+      "x": 12600,
+      "y": 260,
+      "width": 1440,
+      "height": 900,
+      "label": "App端 · 98 深色模式任务详情",
+      "type": "SCREEN_INSTANCE"
+    },
+    {
+      "id": "node_1768052018873767049",
+      "sourceScreen": "projects/11167952065278097692/screens/node_1768052018873767049",
+      "x": 12600,
+      "y": 15404,
+      "width": 800,
+      "height": 900,
+      "label": "App端 · 104 极窄窗口 800 任务详情",
+      "type": "SCREEN_INSTANCE"
+    },
+    {
+      "id": "node_12379651102515818588",
+      "sourceScreen": "projects/11167952065278097692/screens/node_12379651102515818588",
+      "x": 7200,
+      "y": 2628,
+      "width": 1440,
+      "height": 900,
+      "label": "App端 · 32 新建专家向导",
+      "type": "SCREEN_INSTANCE"
+    },
+    {
+      "id": "node_13802144846580385331",
+      "sourceScreen": "projects/11167952065278097692/screens/node_13802144846580385331",
+      "x": 5400,
+      "y": 10916,
+      "width": 1440,
+      "height": 1024,
+      "label": "App端 · 55 成果预览",
+      "type": "SCREEN_INSTANCE"
+    },
+    {
+      "id": "node_5472343927034845842",
+      "sourceScreen": "projects/11167952065278097692/screens/node_5472343927034845842",
+      "x": 7200,
+      "y": 4996,
+      "width": 1440,
+      "height": 900,
+      "label": "App端 · 33 专家资料与协作网络",
+      "type": "SCREEN_INSTANCE"
+    },
+    {
+      "id": "node_10397490781725912280",
+      "sourceScreen": "projects/11167952065278097692/screens/node_10397490781725912280",
+      "x": 7200,
+      "y": 8548,
+      "width": 1440,
+      "height": 1024,
+      "label": "App端 · 41 知识图谱",
+      "type": "SCREEN_INSTANCE"
+    },
+    {
+      "id": "node_1862025252193715826",
+      "sourceScreen": "projects/11167952065278097692/screens/node_1862025252193715826",
+      "x": 7200,
+      "y": 10916,
+      "width": 1440,
+      "height": 1024,
+      "label": "App端 · 56 成果沉淀为自动化规则",
+      "type": "SCREEN_INSTANCE"
+    },
+    {
+      "id": "node_5733342841184248789",
+      "sourceScreen": "projects/11167952065278097692/screens/node_5733342841184248789",
+      "x": 7200,
+      "y": 9732,
+      "width": 1440,
+      "height": 1024,
+      "label": "App端 · 42 知识中心 › 授权范围",
+      "type": "SCREEN_INSTANCE"
+    },
+    {
+      "id": "node_13323467976136845628",
+      "sourceScreen": "projects/11167952065278097692/screens/node_13323467976136845628",
+      "x": 7200,
+      "y": 13284,
+      "width": 1440,
+      "height": 1024,
+      "label": "App端 · 58 自动化运行历史与规则详情",
+      "type": "SCREEN_INSTANCE"
+    },
+    {
+      "id": "node_17303802672359014592",
+      "sourceScreen": "projects/11167952065278097692/screens/node_17303802672359014592",
+      "x": 1800,
+      "y": 7364,
+      "width": 1440,
+      "height": 1024,
+      "label": "App端 · 04 新任务模板库",
+      "type": "SCREEN_INSTANCE"
+    },
+    {
+      "id": "node_4616004870074594912",
+      "sourceScreen": "projects/11167952065278097692/screens/node_4616004870074594912",
+      "x": 10800,
+      "y": 6219,
+      "width": 1440,
+      "height": 1024,
+      "label": "App端 · 69 多端登录与权限安全设置",
+      "type": "SCREEN_INSTANCE"
+    },
+    {
+      "id": "node_2668846073739404604",
+      "sourceScreen": "projects/11167952065278097692/screens/node_2668846073739404604",
+      "x": 10800,
+      "y": 7403,
+      "width": 1440,
+      "height": 1024,
+      "label": "App端 · 70 设置 › 模型与推理偏好",
+      "type": "SCREEN_INSTANCE"
+    },
+    {
+      "id": "node_5199859330930773204",
+      "sourceScreen": "projects/11167952065278097692/screens/node_5199859330930773204",
+      "x": 10800,
+      "y": 8587,
+      "width": 1440,
+      "height": 1024,
+      "label": "App端 · 71 设置 › 长期记忆管理",
+      "type": "SCREEN_INSTANCE"
+    },
+    {
+      "id": "node_8414691721539336194",
+      "sourceScreen": "projects/11167952065278097692/screens/node_8414691721539336194",
+      "x": 10800,
+      "y": 9771,
+      "width": 1440,
+      "height": 1024,
+      "label": "App端 · 72 设置 › 快捷键配置",
+      "type": "SCREEN_INSTANCE"
+    },
+    {
+      "id": "node_10260211817254257464",
+      "sourceScreen": "projects/11167952065278097692/screens/node_10260211817254257464",
+      "x": 10800,
+      "y": 10955,
+      "width": 1440,
+      "height": 1024,
+      "label": "App端 · 73 设置 › 帮助与诊断",
+      "type": "SCREEN_INSTANCE"
+    },
+    {
+      "id": "node_3186578091939262897",
+      "sourceScreen": "projects/11167952065278097692/screens/node_3186578091939262897",
+      "x": 10800,
+      "y": 12139,
+      "width": 1440,
+      "height": 1024,
+      "label": "App端 · 74 设置 › 个人资料（左下角账号直达）",
+      "type": "SCREEN_INSTANCE"
+    },
+    {
+      "id": "node_3419772837765231388",
+      "sourceScreen": "projects/11167952065278097692/screens/node_3419772837765231388",
+      "x": 10800,
+      "y": 1444,
+      "width": 1440,
+      "height": 900,
+      "label": "App端 · 25b 侧栏左下角实时用量浮层",
+      "type": "SCREEN_INSTANCE"
+    },
+    {
+      "id": "node_11915207201387140855",
+      "sourceScreen": "projects/11167952065278097692/screens/node_11915207201387140855",
+      "x": 10800,
+      "y": 13323,
+      "width": 1440,
+      "height": 1024,
+      "label": "App端 · 75 设置 › 通知与勿扰",
+      "type": "SCREEN_INSTANCE"
+    },
+    {
+      "id": "node_6800565759867136839",
+      "sourceScreen": "projects/11167952065278097692/screens/node_6800565759867136839",
+      "x": 3600,
+      "y": 10916,
+      "width": 1440,
+      "height": 1024,
+      "label": "App端 · A07c 会话 ActionDock 高危审批与澄清提问态",
+      "type": "SCREEN_INSTANCE"
+    },
+    {
+      "id": "node_9112274483468860209",
+      "sourceScreen": "projects/11167952065278097692/screens/node_9112274483468860209",
+      "x": 3600,
+      "y": 6180,
+      "width": 1440,
+      "height": 900,
+      "label": "App端 · A06 会话 Plan Card 计划与步骤编辑态",
+      "type": "SCREEN_INSTANCE"
+    },
+    {
+      "id": "node_12944188790444619555",
+      "sourceScreen": "projects/11167952065278097692/screens/node_12944188790444619555",
+      "x": 3600,
+      "y": 22821,
+      "width": 1440,
+      "height": 1024,
+      "label": "App端 · A10a 会话 Side-Chat 侧边追问抽屉",
+      "type": "SCREEN_INSTANCE"
+    },
+    {
+      "id": "node_10912564925155996054",
+      "sourceScreen": "projects/11167952065278097692/screens/node_10912564925155996054",
+      "x": 10800,
+      "y": 14507,
+      "width": 1440,
+      "height": 1024,
+      "label": "App端 · 76 设置 › 工具目录",
+      "type": "SCREEN_INSTANCE"
+    },
+    {
+      "id": "node_16760468328976603022",
+      "sourceScreen": "projects/11167952065278097692/screens/node_16760468328976603022",
+      "x": 10800,
+      "y": 16875,
+      "width": 1440,
+      "height": 1024,
+      "label": "App端 · 78 设置 › 关于 Sage 与更新",
+      "type": "SCREEN_INSTANCE"
+    },
+    {
+      "id": "node_2113004259566864398",
+      "sourceScreen": "projects/11167952065278097692/screens/node_2113004259566864398",
+      "x": 10800,
+      "y": 18059,
+      "width": 1440,
+      "height": 1024,
+      "label": "App端 · 79 设置 › 企业成员与角色",
+      "type": "SCREEN_INSTANCE"
+    },
+    {
+      "id": "node_17750512257068555225",
+      "sourceScreen": "projects/11167952065278097692/screens/node_17750512257068555225",
+      "x": 10800,
+      "y": 19243,
+      "width": 1440,
+      "height": 1024,
+      "label": "App端 · 80 设置 › 企业额度分配",
+      "type": "SCREEN_INSTANCE"
+    },
+    {
+      "id": "node_877352763481513301",
+      "sourceScreen": "projects/11167952065278097692/screens/node_877352763481513301",
+      "x": 10800,
+      "y": 20427,
+      "width": 1440,
+      "height": 1024,
+      "label": "App端 · 81 设置 › 成员离职与资产交接",
+      "type": "SCREEN_INSTANCE"
+    },
+    {
+      "id": "node_9479045001780835633",
+      "sourceScreen": "projects/11167952065278097692/screens/node_9479045001780835633",
+      "x": 3600,
+      "y": 12100,
+      "width": 1440,
+      "height": 1024,
+      "label": "App端 · A07d 会话多专家并行子运行态",
+      "type": "SCREEN_INSTANCE"
+    },
+    {
+      "id": "node_17636792941153448861",
+      "sourceScreen": "projects/11167952065278097692/screens/node_17636792941153448861",
+      "x": 1800,
+      "y": 10916,
+      "width": 1440,
+      "height": 1024,
+      "label": "App端 · A04b Composer 斜杠命令与高阶参数浮层",
+      "type": "SCREEN_INSTANCE"
+    },
+    {
+      "id": "node_5420138608378656218",
+      "sourceScreen": "projects/11167952065278097692/screens/node_5420138608378656218",
+      "x": 3600,
+      "y": 25189,
+      "width": 1440,
+      "height": 900,
+      "label": "App端 · A11 会话伴生浏览器实时预览面板",
+      "type": "SCREEN_INSTANCE"
+    },
+    {
+      "id": "node_7307877746428915611",
+      "sourceScreen": "projects/11167952065278097692/screens/node_7307877746428915611",
+      "x": 5400,
+      "y": 1444,
+      "width": 1440,
+      "height": 900,
+      "label": "App端 · 15b 全部任务列表",
+      "type": "SCREEN_INSTANCE"
+    },
+    {
+      "id": "node_6069285534699723176",
+      "sourceScreen": "projects/11167952065278097692/screens/node_6069285534699723176",
+      "x": 7200,
+      "y": 1444,
+      "width": 1440,
+      "height": 900,
+      "label": "App端 · 28 专家团队",
+      "type": "SCREEN_INSTANCE"
+    },
+    {
+      "id": "node_3554431737365149357",
+      "sourceScreen": "projects/11167952065278097692/screens/node_3554431737365149357",
+      "x": 5400,
+      "y": 3812,
+      "width": 1440,
+      "height": 900,
+      "label": "App端 · 16b 工作区详情与规则编辑",
+      "type": "SCREEN_INSTANCE"
+    },
+    {
+      "id": "node_17557154370774274712",
+      "sourceScreen": "projects/11167952065278097692/screens/node_17557154370774274712",
+      "x": 5400,
+      "y": 8548,
+      "width": 1440,
+      "height": 1024,
+      "label": "App端 · 48b 收件渠道配置抽屉（飞书/企微/文件通道）",
+      "type": "SCREEN_INSTANCE"
+    },
+    {
+      "id": "node_233162567945495784",
+      "sourceScreen": "projects/11167952065278097692/screens/node_233162567945495784",
+      "x": 12600,
+      "y": 1444,
+      "width": 1440,
+      "height": 900,
+      "label": "App端 · 98b 深色模式 ActionDock 高危审批",
+      "type": "SCREEN_INSTANCE"
+    },
+    {
+      "id": "node_5934828520312074784",
+      "sourceScreen": "projects/11167952065278097692/screens/node_5934828520312074784",
+      "x": 12600,
+      "y": 13160,
+      "width": 1440,
+      "height": 1024,
+      "label": "App端 · 99 深色模式设置 › 个人资料与用量",
+      "type": "SCREEN_INSTANCE"
+    },
+    {
+      "id": "node_2344273444635562040",
+      "sourceScreen": "projects/11167952065278097692/screens/node_2344273444635562040",
+      "x": 12600,
+      "y": 16464,
+      "width": 800,
+      "height": 900,
+      "label": "App端 · 105 极窄窗口 800 ActionDock 与并行子运行",
+      "type": "SCREEN_INSTANCE"
+    },
+    {
+      "id": "node_1116639642667508246",
+      "sourceScreen": "projects/11167952065278097692/screens/node_1116639642667508246",
+      "x": 12600,
+      "y": 17524,
+      "width": 800,
+      "height": 900,
+      "label": "App端 · 106 极窄窗口 800 设置与企业管理",
+      "type": "SCREEN_INSTANCE"
+    },
+    {
+      "id": "node_17258961242807656587",
+      "sourceScreen": "projects/11167952065278097692/screens/node_17258961242807656587",
+      "x": 12600,
+      "y": 24364,
+      "width": 1440,
+      "height": 900,
+      "label": "App端 · T01 主题对照 › 标准 · 稳重 (sage)",
+      "type": "SCREEN_INSTANCE"
+    },
+    {
+      "id": "node_16753618787873932216",
+      "sourceScreen": "projects/11167952065278097692/screens/node_16753618787873932216",
+      "x": 12600,
+      "y": 25548,
+      "width": 1440,
+      "height": 900,
+      "label": "App端 · T02 主题对照 › 新锐 · 电光 (sharp-electric)",
+      "type": "SCREEN_INSTANCE"
+    },
+    {
+      "id": "node_4095843250991807627",
+      "sourceScreen": "projects/11167952065278097692/screens/node_4095843250991807627",
+      "x": 12600,
+      "y": 26732,
+      "width": 1440,
+      "height": 900,
+      "label": "App端 · T03 主题对照 › 舒适 · 易读 (comfortable-legible)",
+      "type": "SCREEN_INSTANCE"
+    },
+    {
+      "id": "node_5952037108854074072",
+      "sourceScreen": "projects/11167952065278097692/screens/node_5952037108854074072",
+      "x": 12600,
+      "y": 27916,
+      "width": 1440,
+      "height": 900,
+      "label": "App端 · T04 主题对照 › 极简 · 专注 (minimal-focus)",
+      "type": "SCREEN_INSTANCE"
+    },
+    {
+      "id": "node_7236367263549140873",
+      "sourceScreen": "projects/11167952065278097692/screens/node_7236367263549140873",
+      "x": 12600,
+      "y": 29100,
+      "width": 1440,
+      "height": 900,
+      "label": "App端 · T05 动态字号 › 超大号 (x-large 13–34px)",
+      "type": "SCREEN_INSTANCE"
+    },
+    {
+      "id": "node_17037796009839463434",
+      "sourceScreen": "projects/11167952065278097692/screens/node_17037796009839463434",
+      "x": 12600,
+      "y": 30284,
+      "width": 1440,
+      "height": 900,
+      "label": "App端 · T06 深色对照 › 标准 · 稳重 (sage dark)",
+      "type": "SCREEN_INSTANCE"
+    },
+    {
+      "id": "node_1366577412977359955",
+      "sourceScreen": "projects/11167952065278097692/screens/node_1366577412977359955",
+      "x": 12600,
+      "y": 31468,
+      "width": 1440,
+      "height": 900,
+      "label": "App端 · T07 深色对照 › 新锐 · 电光 (sharp-electric dark)",
+      "type": "SCREEN_INSTANCE"
+    },
+    {
+      "id": "node_12793020925077369010",
+      "sourceScreen": "projects/11167952065278097692/screens/node_12793020925077369010",
+      "x": 12600,
+      "y": 32652,
+      "width": 1440,
+      "height": 900,
+      "label": "App端 · T08 深色对照 › 舒适 · 易读 (comfortable-legible dark)",
+      "type": "SCREEN_INSTANCE"
+    },
+    {
+      "id": "node_12583455702560583680",
+      "sourceScreen": "projects/11167952065278097692/screens/node_12583455702560583680",
+      "x": 12600,
+      "y": 33836,
+      "width": 1440,
+      "height": 900,
+      "label": "App端 · T09 深色对照 › 极简 · 专注 (minimal-focus dark)",
+      "type": "SCREEN_INSTANCE"
+    },
+    {
+      "id": "node_6023778055279502451",
+      "sourceScreen": "projects/11167952065278097692/screens/node_6023778055279502451",
+      "x": 3600,
+      "y": 26373,
+      "width": 1440,
+      "height": 900,
+      "label": "App端 · A12 会话断网只读、未落盘保底与重试态",
+      "type": "SCREEN_INSTANCE"
+    },
+    {
+      "id": "node_6358413986448849587",
+      "sourceScreen": "projects/11167952065278097692/screens/node_6358413986448849587",
+      "y": 4228,
+      "width": 1440,
+      "height": 900,
+      "label": "Sage 2.7 导航栏、交互控件与主题矩阵规范",
+      "type": "SCREEN_INSTANCE"
+    },
+    {
+      "id": "node_1181037901457448563",
+      "sourceScreen": "projects/11167952065278097692/screens/node_1181037901457448563",
+      "x": 9000,
+      "y": 13296,
+      "width": 1440,
+      "height": 1024,
+      "label": "App端 · A20 扩展管理 › 市场 › 扩展包",
+      "type": "SCREEN_INSTANCE"
+    },
+    {
+      "id": "node_1503490415457888794",
+      "sourceScreen": "projects/11167952065278097692/screens/node_1503490415457888794",
+      "x": 9000,
+      "y": 16848,
+      "width": 1440,
+      "height": 1024,
+      "label": "App端 · A21 市场扩展包详情抽屉（未安装）",
+      "type": "SCREEN_INSTANCE"
+    },
+    {
+      "id": "node_17415680257413329568",
+      "sourceScreen": "projects/11167952065278097692/screens/node_17415680257413329568",
+      "x": 3600,
+      "y": 260,
+      "width": 1440,
+      "height": 900,
+      "label": "App端 · 14 本月额度已用完",
+      "type": "SCREEN_INSTANCE"
+    },
+    {
+      "id": "node_14225144782582659285",
+      "sourceScreen": "projects/11167952065278097692/screens/node_14225144782582659285",
+      "x": 3600,
+      "y": 1444,
+      "width": 1440,
+      "height": 900,
+      "label": "App端 · 23 内容审核结果卡",
+      "type": "SCREEN_INSTANCE"
+    },
+    {
+      "id": "node_18357848653277011433",
+      "sourceScreen": "projects/11167952065278097692/screens/node_18357848653277011433",
+      "x": 9000,
+      "y": 260,
+      "width": 1440,
+      "height": 900,
+      "label": "App端 · 45 技能详情抽屉",
+      "type": "SCREEN_INSTANCE"
+    },
+    {
+      "id": "node_3577048563965316957",
+      "sourceScreen": "projects/11167952065278097692/screens/node_3577048563965316957",
+      "x": 10800,
+      "y": 2628,
+      "width": 1440,
+      "height": 900,
+      "label": "App端 · 65 加购（跳转官网）",
+      "type": "SCREEN_INSTANCE"
+    },
+    {
+      "id": "node_9733762849727246509",
+      "sourceScreen": "projects/11167952065278097692/screens/node_9733762849727246509",
+      "y": 8132,
+      "width": 1440,
+      "height": 1024,
+      "label": "App端 · 82 确认弹窗与撤销提示条",
+      "type": "SCREEN_INSTANCE"
+    },
+    {
+      "id": "node_2883908842700134618",
+      "sourceScreen": "projects/11167952065278097692/screens/node_2883908842700134618",
+      "x": 5400,
+      "y": 21572,
+      "width": 1440,
+      "height": 1024,
+      "label": "App端 · A03 详情抽屉（筹备中 · 商品分镜）",
+      "type": "SCREEN_INSTANCE"
+    },
+    {
+      "id": "node_14742076851742436615",
+      "sourceScreen": "projects/11167952065278097692/screens/node_14742076851742436615",
+      "x": 12600,
+      "y": 23208,
+      "width": 1024,
+      "height": 900,
+      "label": "App端 · A04 详情抽屉浮层（1024 窄窗口）",
+      "type": "SCREEN_INSTANCE"
+    },
+    {
+      "id": "node_17493992275912914426",
+      "sourceScreen": "projects/11167952065278097692/screens/node_17493992275912914426",
+      "x": 5400,
+      "y": 16836,
+      "width": 1440,
+      "height": 1024,
+      "label": "App端 · A01c 市场工作流详情抽屉（多语言 Listing 本地化）",
+      "type": "SCREEN_INSTANCE"
+    },
+    {
+      "id": "node_14072270191307377621",
+      "sourceScreen": "projects/11167952065278097692/screens/node_14072270191307377621",
+      "x": 3600,
+      "y": 24005,
+      "width": 1440,
+      "height": 1024,
+      "label": "App端 · A10b 会话 · 申诉中",
+      "type": "SCREEN_INSTANCE"
+    },
+    {
+      "id": "node_14072270191307376573",
+      "sourceScreen": "projects/11167952065278097692/screens/node_14072270191307376573",
+      "x": 5400,
+      "y": 22756,
+      "width": 1440,
+      "height": 1024,
+      "label": "App端 · A22/A22b 进行中 · 工作流任务与交付状态",
+      "type": "SCREEN_INSTANCE"
+    },
+    {
+      "id": "node_17725462980120498460",
+      "sourceScreen": "projects/11167952065278097692/screens/node_17725462980120498460",
+      "x": 14400,
+      "y": 2628,
+      "width": 1440,
+      "height": 1024,
+      "label": "网站端 · W08 申诉弹窗",
+      "type": "SCREEN_INSTANCE"
+    },
+    {
+      "id": "node_13542800844105260424",
+      "sourceScreen": "projects/11167952065278097692/screens/node_13542800844105260424",
+      "x": 14400,
+      "y": 3812,
+      "width": 1440,
+      "height": 1024,
+      "label": "网站端 · W09/W49 申诉中与判定结果",
+      "type": "SCREEN_INSTANCE"
+    },
+    {
+      "id": "node_9733174585120973167",
+      "sourceScreen": "projects/11167952065278097692/screens/node_9733174585120973167",
+      "x": 14400,
+      "y": 4996,
+      "width": 1440,
+      "height": 1024,
+      "label": "网站端 · W39 报价余额不足拦截",
+      "type": "SCREEN_INSTANCE"
+    },
+    {
+      "id": "node_6063321457949449389",
+      "sourceScreen": "projects/11167952065278097692/screens/node_6063321457949449389",
+      "x": 3600,
+      "y": 3812,
+      "width": 1440,
+      "height": 900,
+      "label": "App端 · A05b 会话报价卡（余额不足）",
+      "type": "SCREEN_INSTANCE"
+    },
+    {
+      "id": "node_9468326815157927846",
+      "sourceScreen": "projects/11167952065278097692/screens/node_9468326815157927846",
+      "x": 14400,
+      "y": 1444,
+      "width": 1440,
+      "height": 1024,
+      "label": "网站端 · W06b/W40/W48 取消、失败重试与部分交付",
+      "type": "SCREEN_INSTANCE"
+    },
+    {
+      "id": "node_11721504647448446700",
+      "sourceScreen": "projects/11167952065278097692/screens/node_11721504647448446700",
+      "x": 14400,
+      "y": 260,
+      "width": 1440,
+      "height": 1024,
+      "label": "网站端 · W03b 接入其他 AI 工具（一键复制）",
+      "type": "SCREEN_INSTANCE"
+    },
+    {
+      "id": "node_15864233562769844432",
+      "sourceScreen": "projects/11167952065278097692/screens/node_15864233562769844432",
+      "x": 5400,
+      "y": 20388,
+      "width": 1440,
+      "height": 1024,
+      "label": "App端 · A02c 详情抽屉 › 接入其他 AI 工具（已复制）",
+      "type": "SCREEN_INSTANCE"
+    },
+    {
+      "id": "node_1256867964204695381",
+      "sourceScreen": "projects/11167952065278097692/screens/node_1256867964204695381",
+      "x": 9000,
+      "y": 1444,
+      "width": 1440,
+      "height": 900,
+      "label": "App端 · A01p 扩展管理 › 市场空态占位（四期前）",
+      "type": "SCREEN_INSTANCE"
+    },
+    {
+      "id": "node_2747812994944858937",
+      "sourceScreen": "projects/11167952065278097692/screens/node_2747812994944858937",
+      "x": 5400,
+      "y": 19204,
+      "width": 1440,
+      "height": 1024,
+      "label": "App端 · A02b 详情抽屉（展开全部区块）",
+      "type": "SCREEN_INSTANCE"
+    },
+    {
+      "id": "node_7596196978219764986",
+      "sourceScreen": "projects/11167952065278097692/screens/node_7596196978219764986",
+      "x": 9000,
+      "y": 7364,
+      "width": 1440,
+      "height": 1024,
+      "label": "App端 · A16 扩展包详情抽屉（已安装）",
+      "type": "SCREEN_INSTANCE"
+    },
+    {
+      "id": "node_12399757663484004788",
+      "sourceScreen": "projects/11167952065278097692/screens/node_12399757663484004788",
+      "x": 3600,
+      "y": 7364,
+      "width": 1440,
+      "height": 1024,
+      "label": "App端 · A06b 会话内工作流上传与补充输入",
+      "type": "SCREEN_INSTANCE"
+    },
+    {
+      "id": "node_16024185483537330122",
+      "sourceScreen": "projects/11167952065278097692/screens/node_16024185483537330122",
+      "x": 12600,
+      "y": 2628,
+      "width": 1440,
+      "height": 900,
+      "label": "App端 · 98-E1 深色 · 工作流详情抽屉（展开全部）",
+      "type": "SCREEN_INSTANCE"
+    },
+    {
+      "id": "node_14698885985268984499",
+      "sourceScreen": "projects/11167952065278097692/screens/node_14698885985268984499",
+      "x": 12600,
+      "y": 12100,
+      "width": 1024,
+      "height": 900,
+      "label": "App端 · 98-S5 深色 · 会话内上传与补充输入（1024 窄屏）",
+      "type": "SCREEN_INSTANCE"
+    },
+    {
+      "id": "node_18254295588583364292",
+      "sourceScreen": "projects/11167952065278097692/screens/node_18254295588583364292",
+      "x": 9000,
+      "y": 12112,
+      "width": 1440,
+      "height": 1024,
+      "label": "App端 · A18b 连接配置、授权与分步反馈",
+      "type": "SCREEN_INSTANCE"
+    },
+    {
+      "id": "node_4083787565358078263",
+      "sourceScreen": "projects/11167952065278097692/screens/node_4083787565358078263",
+      "x": 3600,
+      "y": 15717,
+      "width": 1440,
+      "height": 1024,
+      "label": "App端 · A08b 会话输出契约与行动接缝",
+      "type": "SCREEN_INSTANCE"
+    },
+    {
+      "id": "node_15704219337797919791",
+      "sourceScreen": "projects/11167952065278097692/screens/node_15704219337797919791",
+      "x": 3600,
+      "y": 16901,
+      "width": 1440,
+      "height": 1024,
+      "label": "App端 · A08c 独立站经营诊断卡（查算分离）",
+      "type": "SCREEN_INSTANCE"
+    },
+    {
+      "id": "node_5540989374736749866",
+      "sourceScreen": "projects/11167952065278097692/screens/node_5540989374736749866",
+      "x": 3600,
+      "y": 18085,
+      "width": 1440,
+      "height": 1024,
+      "label": "App端 · A08d 市场洞察证据分级与来源高亮",
+      "type": "SCREEN_INSTANCE"
+    },
+    {
+      "id": "node_10599607239555614605",
+      "sourceScreen": "projects/11167952065278097692/screens/node_10599607239555614605",
+      "x": 12600,
+      "y": 7364,
+      "width": 1440,
+      "height": 1024,
+      "label": "App端 · 98-S1 深色 · 会话输出契约与行动接缝",
+      "type": "SCREEN_INSTANCE"
+    },
+    {
+      "id": "node_9300534118453260936",
+      "sourceScreen": "projects/11167952065278097692/screens/node_9300534118453260936",
+      "x": 12600,
+      "y": 8548,
+      "width": 1440,
+      "height": 1024,
+      "label": "App端 · 98-S2 深色 · 独立站经营诊断卡（查算分离）",
+      "type": "SCREEN_INSTANCE"
+    },
+    {
+      "id": "node_7755926201400737356",
+      "sourceScreen": "projects/11167952065278097692/screens/node_7755926201400737356",
+      "x": 12600,
+      "y": 9732,
+      "width": 1440,
+      "height": 1024,
+      "label": "App端 · 98-S3 深色 · 市场洞察证据分级与来源高亮",
+      "type": "SCREEN_INSTANCE"
+    },
+    {
+      "id": "node_8011847072697750284",
+      "sourceScreen": "projects/11167952065278097692/screens/node_8011847072697750284",
+      "x": 12600,
+      "y": 18584,
+      "width": 800,
+      "height": 900,
+      "label": "App端 · 107 极窄窗口 800 会话输出契约与行动接缝",
+      "type": "SCREEN_INSTANCE"
+    },
+    {
+      "id": "node_2323708994817056889",
+      "sourceScreen": "projects/11167952065278097692/screens/node_2323708994817056889",
+      "x": 12600,
+      "y": 19740,
+      "width": 800,
+      "height": 900,
+      "label": "App端 · 108 极窄窗口 800 独立站经营诊断卡",
+      "type": "SCREEN_INSTANCE"
+    },
+    {
+      "id": "node_4683685695633947521",
+      "sourceScreen": "projects/11167952065278097692/screens/node_4683685695633947521",
+      "x": 12600,
+      "y": 20896,
+      "width": 800,
+      "height": 900,
+      "label": "App端 · 109 极窄窗口 800 市场洞察证据分级与来源高亮",
+      "type": "SCREEN_INSTANCE"
+    },
+    {
+      "id": "node_17596985140878073932",
+      "sourceScreen": "projects/11167952065278097692/screens/node_17596985140878073932",
+      "x": 12600,
+      "y": 10916,
+      "width": 1440,
+      "height": 1024,
+      "label": "App端 · 98-S4 深色 · 内容审核结果卡",
+      "type": "SCREEN_INSTANCE"
+    },
+    {
+      "id": "node_12190861969561896338",
+      "sourceScreen": "projects/11167952065278097692/screens/node_12190861969561896338",
+      "x": 12600,
+      "y": 22052,
+      "width": 800,
+      "height": 900,
+      "label": "App端 · 110 极窄窗口 800 内容审核结果卡",
+      "type": "SCREEN_INSTANCE"
+    },
+    {
+      "id": "node_11512468671362175200",
+      "sourceScreen": "projects/11167952065278097692/screens/node_11512468671362175200",
+      "x": 12600,
+      "y": 3812,
+      "width": 1440,
+      "height": 900,
+      "label": "App端 · 98-E2 深色 · 扩展包详情抽屉（已安装）",
+      "type": "SCREEN_INSTANCE"
+    },
+    {
+      "id": "node_7741730816714966489",
+      "sourceScreen": "projects/11167952065278097692/screens/node_7741730816714966489",
+      "x": 12600,
+      "y": 4996,
+      "width": 1440,
+      "height": 1024,
+      "label": "App端 · 98-E3 深色 · 连接器详情抽屉",
+      "type": "SCREEN_INSTANCE"
+    },
+    {
+      "id": "node_10181055249037503041",
+      "sourceScreen": "projects/11167952065278097692/screens/node_10181055249037503041",
+      "x": 12600,
+      "y": 6180,
+      "width": 1440,
+      "height": 1024,
+      "label": "App端 · 98-E4 深色 · 技能详情抽屉",
+      "type": "SCREEN_INSTANCE"
+    },
+    {
+      "id": "node_3123305812205811806",
+      "sourceScreen": "projects/11167952065278097692/screens/node_3123305812205811806",
+      "x": 1800,
+      "y": 1444,
+      "width": 1440,
+      "height": 900,
+      "label": "App端 · 01b 启动安全门控（数据根归属维护与校验失败）",
+      "type": "SCREEN_INSTANCE"
+    },
+    {
+      "id": "node_15460628564811041309",
+      "sourceScreen": "projects/11167952065278097692/screens/node_15460628564811041309",
+      "x": 1800,
+      "y": 4996,
+      "width": 1440,
+      "height": 900,
+      "label": "App端 · 03b 首页未配置模型凭证引导态（CredentialGuideCard）",
+      "type": "SCREEN_INSTANCE"
+    },
+    {
+      "id": "node_12852286949908843546",
+      "sourceScreen": "projects/11167952065278097692/screens/node_12852286949908843546",
+      "x": 7200,
+      "y": 7364,
+      "width": 1440,
+      "height": 1024,
+      "label": "App端 · 39b 外部知识库创建与资料范围编辑弹窗（UI-05 完整态）",
+      "type": "SCREEN_INSTANCE"
+    },
+    {
+      "id": "node_15820989902671042435",
+      "sourceScreen": "projects/11167952065278097692/screens/node_15820989902671042435",
+      "x": 9000,
+      "y": 8548,
+      "width": 1440,
+      "height": 1024,
+      "label": "App端 · A16b 扩展包卸载影响确认与对象内单步操作恢复（UI-11）",
+      "type": "SCREEN_INSTANCE"
+    },
+    {
+      "id": "node_10394297870910960979",
+      "sourceScreen": "projects/11167952065278097692/screens/node_10394297870910960979",
+      "x": -1800,
+      "y": 1444,
+      "width": 1440,
+      "height": 900,
+      "label": "Prototype · SageOS 核心全景交互原型（桌面端 1440×900）",
+      "type": "SCREEN_INSTANCE"
+    },
+    {
+      "id": "node_7974395619070671668",
+      "sourceScreen": "projects/11167952065278097692/screens/node_7974395619070671668",
+      "x": 5400,
+      "y": 4996,
+      "width": 1440,
+      "height": 900,
+      "label": "App端 · 16c 工作区文件下钻与撤销写回堆栈",
+      "type": "SCREEN_INSTANCE"
+    },
+    {
+      "id": "node_18010786260163985697",
+      "sourceScreen": "projects/11167952065278097692/screens/node_18010786260163985697",
+      "x": 7200,
+      "y": 3812,
+      "width": 1440,
+      "height": 900,
+      "label": "App端 · 32b 新建专家向导（能力组装与第 6 步测试验证）",
+      "type": "SCREEN_INSTANCE"
+    },
+    {
+      "id": "node_209455617696326538",
+      "sourceScreen": "projects/11167952065278097692/screens/node_209455617696326538",
+      "x": -1800,
+      "y": 260,
+      "width": 1440,
+      "height": 900,
+      "label": "Prototype · SageOS 启动门控与扩展知识库联调原型",
+      "type": "SCREEN_INSTANCE"
+    },
+    {
+      "id": "node_17938895866999323449",
+      "sourceScreen": "projects/11167952065278097692/screens/node_17938895866999323449",
+      "x": 3600,
+      "y": 13284,
+      "width": 1440,
+      "height": 1024,
+      "label": "App端 · A07e 会话首次连接店铺跳转引导态（WP8.2）",
+      "type": "SCREEN_INSTANCE"
+    },
+    {
+      "id": "node_18093455824781416589",
+      "sourceScreen": "projects/11167952065278097692/screens/node_18093455824781416589",
+      "x": 3600,
+      "y": 4996,
+      "width": 1440,
+      "height": 900,
+      "label": "App端 · A05c 工作流三步商品确认报价卡（用户情绪分析样板）",
+      "type": "SCREEN_INSTANCE"
+    },
+    {
+      "id": "node_596384768125251580",
+      "sourceScreen": "projects/11167952065278097692/screens/node_596384768125251580",
+      "x": 3600,
+      "y": 19269,
+      "width": 1440,
+      "height": 1024,
+      "label": "App端 · A08e 工作流三件交付、样本三档与律衡复核门禁页（用户情绪分析）",
+      "type": "SCREEN_INSTANCE"
+    },
+    {
+      "id": "node_9176546572798071954",
+      "sourceScreen": "projects/11167952065278097692/screens/node_9176546572798071954",
+      "x": 5400,
+      "y": 12100,
+      "width": 1440,
+      "height": 1024,
+      "label": "App端 · 55b 内置表格交付隔离审查窗（单元格级 Diff 与红线核验）",
+      "type": "SCREEN_INSTANCE"
+    },
+    {
+      "id": "node_7b6dfb33-d41b-4ef2-8303-99793d9065f3",
+      "sourceScreen": "projects/11167952065278097692/screens/node_7b6dfb33-d41b-4ef2-8303-99793d9065f3",
+      "x": 9000,
+      "y": 3812,
+      "width": 1440,
+      "height": 900,
+      "label": "App端 · A14b 扩展管理 › 扩展包 · 读取失败",
+      "type": "SCREEN_INSTANCE"
+    },
+    {
+      "id": "node_14815701862067649235",
+      "sourceScreen": "projects/11167952065278097692/screens/node_14815701862067649235",
+      "x": 1800,
+      "y": 6180,
+      "width": 1440,
+      "height": 900,
+      "label": "App端 · 03c 新建任务（标准 · 稳重主题对照）",
+      "type": "SCREEN_INSTANCE"
+    },
+    {
+      "id": "node_17833792154872234352",
+      "sourceScreen": "projects/11167952065278097692/screens/node_17833792154872234352",
+      "x": 10800,
+      "y": 5035,
+      "width": 1440,
+      "height": 1024,
+      "label": "App端 · 68b 切换主题页（已切换为 时尚 · 编辑）",
+      "type": "SCREEN_INSTANCE"
+    },
+    {
+      "id": "node_4935648391808139151",
+      "sourceScreen": "projects/11167952065278097692/screens/node_4935648391808139151",
+      "x": 9000,
+      "y": 4996,
+      "width": 1440,
+      "height": 1024,
+      "label": "App端 · A14c 扩展管理 › 扩展包 · 刷新失败",
+      "type": "SCREEN_INSTANCE"
+    },
+    {
+      "id": "node_13399113581861811938",
+      "sourceScreen": "projects/11167952065278097692/screens/node_13399113581861811938",
+      "x": 9000,
+      "y": 14480,
+      "width": 1440,
+      "height": 1024,
+      "label": "App端 · A20b 扩展管理 › 市场 › 扩展包 · 安装失败",
+      "type": "SCREEN_INSTANCE"
+    },
+    {
+      "id": "node_16001313776044792327",
+      "sourceScreen": "projects/11167952065278097692/screens/node_16001313776044792327",
+      "x": 9000,
+      "y": 18032,
+      "width": 1440,
+      "height": 1024,
+      "label": "App端 · A21b 市场扩展包详情抽屉 · 安装失败",
+      "type": "SCREEN_INSTANCE"
+    },
+    {
+      "id": "node_3413191178452574397",
+      "sourceScreen": "projects/11167952065278097692/screens/node_3413191178452574397",
+      "x": 10800,
+      "y": 22795,
+      "width": 1440,
+      "height": 1024,
+      "label": "App端 · DS1-A2 当前计费账户选择器（展开态）",
+      "type": "SCREEN_INSTANCE"
+    },
+    {
+      "id": "node_4450549049772811235",
+      "sourceScreen": "projects/11167952065278097692/screens/node_4450549049772811235",
+      "x": 10800,
+      "y": 23979,
+      "width": 1440,
+      "height": 1024,
+      "label": "App端 · DS1-A3 首次计费账户选择引导",
+      "type": "SCREEN_INSTANCE"
+    },
+    {
+      "id": "node_15596539714661900507",
+      "sourceScreen": "projects/11167952065278097692/screens/node_15596539714661900507",
+      "x": 10800,
+      "y": 25163,
+      "width": 1440,
+      "height": 900,
+      "label": "App端 · DS1-A4 切换计费账户确认弹窗",
+      "type": "SCREEN_INSTANCE"
+    },
+    {
+      "id": "node_13744553329406948605",
+      "sourceScreen": "projects/11167952065278097692/screens/node_13744553329406948605",
+      "x": 10800,
+      "y": 26347,
+      "width": 1440,
+      "height": 900,
+      "label": "App端 · DS1-A5a 计费账户失效（已回退个人账户）",
+      "type": "SCREEN_INSTANCE"
+    },
+    {
+      "id": "node_13136419000540660897",
+      "sourceScreen": "projects/11167952065278097692/screens/node_13136419000540660897",
+      "x": 10800,
+      "y": 27531,
+      "width": 1440,
+      "height": 900,
+      "label": "App端 · DS1-A5b 计费账户不可用与未选择状态",
+      "type": "SCREEN_INSTANCE"
+    },
+    {
+      "id": "node_15523690858812541383",
+      "sourceScreen": "projects/11167952065278097692/screens/node_15523690858812541383",
+      "x": 10800,
+      "y": 28715,
+      "width": 1440,
+      "height": 900,
+      "label": "App端 · DS1-A5c 没有可用计费账户状态",
+      "type": "SCREEN_INSTANCE"
+    },
+    {
+      "id": "node_14391102440108881447",
+      "sourceScreen": "projects/11167952065278097692/screens/node_14391102440108881447",
+      "x": 3600,
+      "y": 27557,
+      "width": 1440,
+      "height": 900,
+      "label": "App端 · DS1-A6a 企业报价卡（成员共享额度用完）",
+      "type": "SCREEN_INSTANCE"
+    },
+    {
+      "id": "node_16132621065240075076",
+      "sourceScreen": "projects/11167952065278097692/screens/node_16132621065240075076",
+      "x": 3600,
+      "y": 28741,
+      "width": 1440,
+      "height": 900,
+      "label": "App端 · DS1-A6b 企业报价卡（成员遇企业余额不足）",
+      "type": "SCREEN_INSTANCE"
+    },
+    {
+      "id": "node_2152933180788739069",
+      "sourceScreen": "projects/11167952065278097692/screens/node_2152933180788739069",
+      "x": 3600,
+      "y": 29925,
+      "width": 1440,
+      "height": 900,
+      "label": "App端 · DS1-A6c 企业报价卡（管理员余额不足与无席位共享）",
+      "type": "SCREEN_INSTANCE"
+    },
+    {
+      "id": "node_16531025927211659089",
+      "sourceScreen": "projects/11167952065278097692/screens/node_16531025927211659089",
+      "x": 9000,
+      "y": 19216,
+      "width": 1440,
+      "height": 1024,
+      "label": "App端 · DS1-B1a 云端 Store 连不上（首次进入整板）",
+      "type": "SCREEN_INSTANCE"
+    },
+    {
+      "id": "node_664353676965731951",
+      "sourceScreen": "projects/11167952065278097692/screens/node_664353676965731951",
+      "x": 9000,
+      "y": 20276,
+      "width": 1440,
+      "height": 1024,
+      "label": "App端 · DS1-B1b 云端 Store 连接中断（中途断网本地只读）",
+      "type": "SCREEN_INSTANCE"
+    },
+    {
+      "id": "node_11320230824777634170",
+      "sourceScreen": "projects/11167952065278097692/screens/node_11320230824777634170",
+      "x": 9000,
+      "y": 21336,
+      "width": 1440,
+      "height": 1024,
+      "label": "App端 · DS1-B2a 工作流目录刷新失败（保留上次读取结果）",
+      "type": "SCREEN_INSTANCE"
+    },
+    {
+      "id": "node_13293113854413320131",
+      "sourceScreen": "projects/11167952065278097692/screens/node_13293113854413320131",
+      "x": 9000,
+      "y": 22396,
+      "width": 1440,
+      "height": 1024,
+      "label": "App端 · DS1-B2b 工作流目录无法读取（无缓存整板）",
+      "type": "SCREEN_INSTANCE"
+    },
+    {
+      "id": "node_5195905806537598379",
+      "sourceScreen": "projects/11167952065278097692/screens/node_5195905806537598379",
+      "x": 10800,
+      "y": 29775,
+      "width": 1440,
+      "height": 900,
+      "label": "App端 · DS1-B3a 登录与账户关联异常（未登录 · 失效 · 未关联网站）",
+      "type": "SCREEN_INSTANCE"
+    },
+    {
+      "id": "node_4403927691144129761",
+      "sourceScreen": "projects/11167952065278097692/screens/node_4403927691144129761",
+      "x": 10800,
+      "y": 30835,
+      "width": 1440,
+      "height": 900,
+      "label": "App端 · DS1-B3b Store 权限与环境异常（未开内测 · 登录被拒 · 未配置）",
+      "type": "SCREEN_INSTANCE"
+    },
+    {
+      "id": "node_15228504042203928016",
+      "sourceScreen": "projects/11167952065278097692/screens/node_15228504042203928016",
+      "x": 9000,
+      "y": 23456,
+      "width": 1440,
+      "height": 1024,
+      "label": "App端 · DS1-B4 云端 Store 连接加载中与超时取消",
+      "type": "SCREEN_INSTANCE"
+    },
+    {
+      "id": "node_2853003068094731285",
+      "sourceScreen": "projects/11167952065278097692/screens/node_2853003068094731285",
+      "x": 10800,
+      "y": 31895,
+      "width": 1440,
+      "height": 900,
+      "label": "App端 · DS1-B5 余额与账户同步失败及离线禁写",
+      "type": "SCREEN_INSTANCE"
+    },
+    {
+      "id": "node_13241942479274263746",
+      "sourceScreen": "projects/11167952065278097692/screens/node_13241942479274263746",
+      "x": 9000,
+      "y": 15664,
+      "width": 1440,
+      "height": 1024,
+      "label": "App端 · A20c 扩展管理 › Store 接入计划核验与四态回执抽屉（ADR-0687）",
+      "type": "SCREEN_INSTANCE"
+    },
+    {
+      "id": "node_3373369438450972353",
+      "sourceScreen": "projects/11167952065278097692/screens/node_3373369438450972353",
+      "x": 3600,
+      "y": 20453,
+      "width": 1440,
+      "height": 1024,
+      "label": "App端 · A08f 会话确定性业务核算卡（四大跨境核算器契约）",
+      "type": "SCREEN_INSTANCE"
+    }
+  ],
+  "metadata": {
+    "userRole": "COMMENTER",
+    "isRemixed": true
+  },
+  "sharingSettings": {
+    "accessType": "RESTRICTED"
+  },
+  "dataBoundary": "CONSUMER_3P"
+}

@@ -1,0 +1,19 @@
+{
+  "id": "node_11512468671362175200",
+  "title": "App端 · 98-E2 深色 · 扩展包详情抽屉（已安装）",
+  "width": 1440,
+  "height": 900,
+  "deviceType": "DESKTOP",
+  "screenType": "DESIGN",
+  "sourceUri": "screens/app-dark-extension-pack-drawer/index.html",
+  "canvasPosition": {
+    "x": 12600,
+    "y": 30603,
+    "width": 1440,
+    "height": 900
+  },
+  "htmlCode": {
+    "mimeType": "text/html",
+    "name": "projects/14193097608986504913/files/node_11512468671362175200"
+  }
+}

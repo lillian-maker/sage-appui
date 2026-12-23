@@ -1,0 +1,19 @@
+{
+  "id": "node_11378458243446537301",
+  "title": "App端 · 39 知识中心",
+  "width": 1440,
+  "height": 900,
+  "deviceType": "DESKTOP",
+  "screenType": "DESIGN",
+  "sourceUri": "screens/app-knowledge/index.html",
+  "canvasPosition": {
+    "x": 7224,
+    "y": 18435,
+    "width": 1440,
+    "height": 900
+  },
+  "htmlCode": {
+    "mimeType": "text/html",
+    "name": "projects/14193097608986504913/files/node_11378458243446537301"
+  }
+}

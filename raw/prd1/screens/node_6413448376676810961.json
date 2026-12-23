@@ -1,0 +1,19 @@
+{
+  "id": "node_6413448376676810961",
+  "title": "App端 · 01 登录",
+  "width": 1440,
+  "height": 1024,
+  "deviceType": "DESKTOP",
+  "screenType": "DESIGN",
+  "sourceUri": "screens/app-login/index.html",
+  "canvasPosition": {
+    "x": 1810,
+    "y": 242,
+    "width": 1440,
+    "height": 1024
+  },
+  "htmlCode": {
+    "mimeType": "text/html",
+    "name": "projects/14193097608986504913/files/node_6413448376676810961"
+  }
+}

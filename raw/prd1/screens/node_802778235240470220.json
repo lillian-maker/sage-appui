@@ -1,0 +1,19 @@
+{
+  "id": "node_802778235240470220",
+  "title": "App端 · 77 企业策略与审计",
+  "width": 1440,
+  "height": 900,
+  "deviceType": "DESKTOP",
+  "screenType": "DESIGN",
+  "sourceUri": "screens/app-enterprise-policy/index.html",
+  "canvasPosition": {
+    "x": 10800,
+    "y": 39331,
+    "width": 1440,
+    "height": 900
+  },
+  "htmlCode": {
+    "mimeType": "text/html",
+    "name": "projects/14193097608986504913/files/node_802778235240470220"
+  }
+}

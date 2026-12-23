@@ -1,0 +1,19 @@
+{
+  "id": "node_7755926201400737356",
+  "title": "App端 · 98-S3 深色 · 市场洞察证据分级与来源高亮",
+  "width": 1440,
+  "height": 900,
+  "deviceType": "DESKTOP",
+  "screenType": "DESIGN",
+  "sourceUri": "screens/app-dark-session-market-insights/index.html",
+  "canvasPosition": {
+    "x": 12622,
+    "y": 19957,
+    "width": 1440,
+    "height": 900
+  },
+  "htmlCode": {
+    "mimeType": "text/html",
+    "name": "projects/14193097608986504913/files/node_7755926201400737356"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "id": "node_11320230824777634170",
+  "title": "App端 · DS1-B2a 工作流目录刷新失败（保留上次读取结果）",
+  "width": 1440,
+  "height": 1024,
+  "deviceType": "DESKTOP",
+  "screenType": "DESIGN",
+  "sourceUri": "screens/app-workflows-refresh-failed/index.html",
+  "canvasPosition": {
+    "x": 9000,
+    "y": 21336,
+    "width": 1440,
+    "height": 1024
+  },
+  "htmlCode": {
+    "mimeType": "text/html",
+    "name": "projects/11167952065278097692/files/node_11320230824777634170"
+  }
+}

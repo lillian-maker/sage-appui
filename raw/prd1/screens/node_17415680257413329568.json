@@ -1,0 +1,19 @@
+{
+  "id": "node_17415680257413329568",
+  "title": "App端 · 14 本月额度已用完",
+  "width": 1440,
+  "height": 900,
+  "deviceType": "DESKTOP",
+  "screenType": "DESIGN",
+  "sourceUri": "screens/app-session-quota-exhausted/index.html",
+  "canvasPosition": {
+    "x": 3600,
+    "y": 31349,
+    "width": 1440,
+    "height": 900
+  },
+  "htmlCode": {
+    "mimeType": "text/html",
+    "name": "projects/14193097608986504913/files/node_17415680257413329568"
+  }
+}

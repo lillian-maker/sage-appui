@@ -1,0 +1,19 @@
+{
+  "id": "node_1785787116044335279",
+  "title": "App端 · DS3-A05d 会话报价卡（报价过期与原账户报价）",
+  "width": 1440,
+  "height": 900,
+  "deviceType": "DESKTOP",
+  "screenType": "DESIGN",
+  "sourceUri": "screens/app-session-quote-expired-account/index.html",
+  "canvasPosition": {
+    "x": 3617,
+    "y": 19840,
+    "width": 1440,
+    "height": 900
+  },
+  "htmlCode": {
+    "mimeType": "text/html",
+    "name": "projects/14193097608986504913/files/node_1785787116044335279"
+  }
+}

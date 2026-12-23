@@ -1,0 +1,212 @@
+=== 1. PRD1 vs PRD2 EXACT PIXEL DIFF DISTRIBUTION ===
+Total=151, sizeMismatch=87, sameSize=64
+ALL: min=0.024, median=9.826, mean=17.944, max=93.778
+SAME_SIZE: min=0.024, median=9.216, mean=13.157, max=92.395
+SAME_SIZE buckets: 0%=0, <1%=7, 1-5%=11, 5-20%=38, 20-40%=3, >=40%=5
+Top 15 SAME-SIZE PRD1 vs PRD2:
+  DS1-A4 (node_15596539714661900507): 92.395% | reg={'sidebarPct': 100.0, 'topbarPct': 100.0, 'rightDrawerPct': 99.448, 'bottomDockPct': 100.0, 'mainCanvasPct': 82.302} | App端 · DS1-A4 切换计费账户确认弹窗
+  45 (node_18357848653277011433): 71.956% | reg={'sidebarPct': 99.832, 'topbarPct': 65.556, 'rightDrawerPct': 0.099, 'bottomDockPct': 66.43, 'mainCanvasPct': 99.466} | App端 · 45 技能详情抽屉
+  A04 (node_14742076851742436615): 61.547% | reg={'sidebarPct': 99.843, 'topbarPct': 47.557, 'rightDrawerPct': 2.086, 'bottomDockPct': 53.52, 'mainCanvasPct': 99.516} | App端 · A04 详情抽屉浮层（1024 窄窗口）
+  32 (node_12379651102515818588): 58.929% | reg={'sidebarPct': 0.925, 'topbarPct': 100.0, 'rightDrawerPct': 80.708, 'bottomDockPct': 100.0, 'mainCanvasPct': 57.014} | App端 · 32 新建专家向导
+  32b (node_18010786260163985697): 48.513% | reg={'sidebarPct': 0.925, 'topbarPct': 100.0, 'rightDrawerPct': 65.779, 'bottomDockPct': 83.211, 'mainCanvasPct': 46.213} | App端 · 32b 新建专家向导（能力组装与第 6 步测试验证）
+  DS1-B3b (node_4403927691144129761): 26.29% | reg={'sidebarPct': 99.515, 'topbarPct': 17.143, 'rightDrawerPct': 12.457, 'bottomDockPct': 0.0, 'mainCanvasPct': 11.461} | App端 · DS1-B3b Store 权限与环境异常（未开内测 · 登录被拒 · 未配置）
+  DS1-B3a (node_5195905806537598379): 23.333% | reg={'sidebarPct': 99.664, 'topbarPct': 18.629, 'rightDrawerPct': 5.613, 'bottomDockPct': 0.084, 'mainCanvasPct': 8.407} | App端 · DS1-B3a 登录与账户关联异常（未登录 · 失效 · 未关联网站）
+  A05c (node_18093455824781416589): 20.959% | reg={'sidebarPct': 6.345, 'topbarPct': 20.316, 'rightDrawerPct': 13.226, 'bottomDockPct': 9.242, 'mainCanvasPct': 34.029} | App端 · A05c 工作流三步商品确认报价卡（用户情绪分析样板）
+  A06 (node_9112274483468860209): 17.213% | reg={'sidebarPct': 7.329, 'topbarPct': 21.227, 'rightDrawerPct': 7.225, 'bottomDockPct': 10.408, 'mainCanvasPct': 27.805} | App端 · A06 会话 Plan Card 计划与步骤编辑态
+  25 (node_5737321475447876505): 16.44% | reg={'sidebarPct': 0.28, 'topbarPct': 29.512, 'rightDrawerPct': 8.664, 'bottomDockPct': 0.0, 'mainCanvasPct': 30.515} | App端 · 25 侧栏账号浮层与菜单
+  A12 (node_6023778055279502451): 14.562% | reg={'sidebarPct': 1.449, 'topbarPct': 26.184, 'rightDrawerPct': 11.447, 'bottomDockPct': 0.084, 'mainCanvasPct': 23.625} | App端 · A12 会话断网只读、未落盘保底与重试态
+  DS1-A6c (node_2152933180788739069): 14.536% | reg={'sidebarPct': 6.227, 'topbarPct': 12.599, 'rightDrawerPct': 12.613, 'bottomDockPct': 8.986, 'mainCanvasPct': 19.782} | App端 · DS1-A6c 企业报价卡（管理员余额不足与无席位共享）
+  DS1-A6a (node_14391102440108881447): 14.391% | reg={'sidebarPct': 6.227, 'topbarPct': 11.262, 'rightDrawerPct': 12.343, 'bottomDockPct': 8.986, 'mainCanvasPct': 19.85} | App端 · DS1-A6a 企业报价卡（成员共享额度用完）
+  A05b (node_6063321457949449389): 14.029% | reg={'sidebarPct': 6.227, 'topbarPct': 10.833, 'rightDrawerPct': 11.122, 'bottomDockPct': 8.986, 'mainCanvasPct': 19.856} | App端 · A05b 会话报价卡（余额不足）
+  14 (node_17415680257413329568): 13.956% | reg={'sidebarPct': 6.965, 'topbarPct': 15.533, 'rightDrawerPct': 8.683, 'bottomDockPct': 8.33, 'mainCanvasPct': 20.633} | App端 · 14 本月额度已用完
+Lowest 10 SAME-SIZE PRD1 vs PRD2:
+  DS1-A5c (node_15523690858812541383): 0.024% | App端 · DS1-A5c 没有可用计费账户状态
+  DS1-B5 (node_2853003068094731285): 0.026% | App端 · DS1-B5 余额与账户同步失败及离线禁写
+  15 (node_8555411049583612665): 0.045% | App端 · 15 进行中总览
+  A14b (node_7b6dfb33-d41b-4ef2-8303-99793d9065f3): 0.309% | App端 · A14b 扩展管理 › 扩展包 · 读取失败
+  16 (node_18230488464774649683): 0.506% | App端 · 16 工作区总览
+  15b (node_7307877746428915611): 0.584% | App端 · 15b 全部任务列表
+  A14 (node_10803004661731719531): 0.621% | App端 · A14 扩展管理 › 扩展包
+  108 (node_2323708994817056889): 2.04% | App端 · 108 极窄窗口 800 独立站经营诊断卡
+  T04 (node_5952037108854074072): 2.271% | App端 · T04 主题对照 › 极简 · 专注 (minimal-focus)
+  T01 (node_17258961242807656587): 2.44% | App端 · T01 主题对照 › 标准 · 稳重 (sage)
+Size Mismatch breakdown (prd1Size vs prd2Size):
+  combos: {"1440x1024 -> 1440x900": 4, "1440x900 -> 1440x1024": 76, "1427x900 -> 1440x1024": 1, "1280x900 -> 1440x900": 3, "1440x2220 -> 1440x1024": 1, "1280x5999 -> 1440x900": 1, "1280x6479 -> 1440x900": 1}
+
+=== 2. PRD1 vs PRD2 SETTINGS & DRAWER SHADOW & TOKEN DETAILS ===
+sage-craft.css lines: prd1=538, prd2=538
+DESIGN.md lines: prd1=580, prd2=590
+CSS var declarations prd1=332, prd2=332, onlyInPrd1=[], onlyInPrd2=[]
+PRD1 settingsNavCounts len=0
+PRD2 settingsNavCounts len=20
+PRD1 settingsNavCounts sample: []
+PRD2 settingsNavCounts sample: [['App端 · A13 账号与设置 › 用量与账单', 12, ['个人资料', '用量与账单', '外观与语言', '通知', '记忆', '快捷键', '模型', '工具目录', '安全', '企业管理', '帮助与诊断', '关于 Sage']], ['App端 · 68 设置与外观', 12, ['个人资料', '用量与账单', '外观与语言', '通知', '记忆', '快捷键', '模型', '工具目录', '安全', '企业管理', '帮助与诊断', '关于 Sage']], ['App端 · 77 企业策略与审计', 12, ['个人资料', '用量与账单', '外观与语言', '通知', '记忆', '快捷键', '模型', '工具目录', '安全', '企业管理', '帮助与诊断', '关于 Sage']], ['App端 · 69 多端登录与权限安全设置', 12, ['个人资料', '用量与账单', '外观与语言', '通知', '记忆', '快捷键', '模型', '工具目录', '安全', '企业管理', '帮助与诊断', '关于 Sage']], ['App端 · 70 设置 › 模型与推理偏好', 12, ['个人资料', '用量与账单', '外观与语言', '通知', '记忆', '快捷键', '模型', '工具目录', '安全', '企业管理', '帮助与诊断', '关于 Sage']]]
+
+=== 3. CODE VS PRD2 TOP 25, BOTTOM 15 & KEY TARGETS ===
+Total=148, sameSize=67, sizeMismatch=81
+SAME_SIZE Code vs PRD2: min=4.388, median=11.768, mean=15.156, max=81.96
+Top 25 Code vs PRD2 ALL:
+  A02b (node_2747812994944858937): diff=98.994% | szM=True (1440x1024 vs 1024x900) | reg={'sidebar': 99.27, 'header_zone0': 99.48, 'drawer_400': 99.2, 'main': 98.48} | 详情抽屉（展开全部区块）
+  A16b (node_15820989902671042435): diff=85.723% | szM=True (1440x1024 vs 1440x900) | reg={'sidebar': 99.26, 'header_zone0': 92.87, 'drawer_400': 97.4, 'main': 73.33} | 扩展包卸载影响确认与对象内单步操作恢复（UI-11）
+  DS1-A3 (node_4450549049772811235): diff=82.768% | szM=True (1440x1024 vs 1440x900) | reg={'sidebar': 70.77, 'header_zone0': 98.99, 'main': 84.25} | 首次计费账户选择引导
+  DS1-A4 (node_15596539714661900507): diff=81.96% | szM=False (1440x900 vs 1440x900) | reg={'sidebar': 67.06, 'header_zone0': 87.74, 'main': 84.97} | 切换计费账户确认弹窗
+  A20c (node_13241942479274263746): diff=81.184% | szM=True (1440x1024 vs 1440x900) | reg={'sidebar': 99.26, 'header_zone0': 71.61, 'drawer_400': 33.41, 'main': 99.64} | 扩展管理 › Store 接入计划核验与四态回执抽屉（ADR-0687）
+  A18 (node_3160054960252460928): diff=78.794% | szM=True (1440x1024 vs 1440x900) | reg={'sidebar': 99.26, 'header_zone0': 72.08, 'drawer_400': 25.89, 'main': 99.03} | 连接器详情抽屉
+  A01c (node_17493992275912914426): diff=78.009% | szM=True (1440x1024 vs 1440x900) | reg={'sidebar': 99.27, 'header_zone0': 70.37, 'drawer_400': 23.81, 'main': 98.63} | 市场工作流详情抽屉（多语言 Listing 本地化）
+  45 (node_18357848653277011433): diff=77.907% | szM=False (1440x900 vs 1440x900) | reg={'sidebar': 99.26, 'header_zone0': 72.0, 'drawer_400': 23.07, 'main': 98.82} | 技能详情抽屉
+  A02c (node_15864233562769844432): diff=77.657% | szM=True (1440x1024 vs 1440x900) | reg={'sidebar': 99.27, 'header_zone0': 69.07, 'drawer_400': 22.52, 'main': 98.63} | 详情抽屉 › 接入其他 AI 工具（已复制）
+  A02 (node_18115711018931527600): diff=77.379% | szM=True (1440x1024 vs 1440x900) | reg={'sidebar': 99.27, 'header_zone0': 69.72, 'drawer_400': 21.52, 'main': 98.63} | 详情抽屉（工业级内容审核）
+  A03 (node_2883908842700134618): diff=77.321% | szM=True (1440x1024 vs 1440x900) | reg={'sidebar': 99.27, 'header_zone0': 70.0, 'drawer_400': 21.31, 'main': 98.63} | 详情抽屉（筹备中 · 商品分镜）
+  48b (node_17557154370774274712): diff=76.831% | szM=True (1440x1024 vs 1440x900) | reg={'sidebar': 100.0, 'header_zone0': 74.73, 'drawer_400': 16.59, 'main': 100.0} | 收件渠道配置抽屉（飞书/企微/文件通道）
+  A21b (node_16001313776044792327): diff=75.689% | szM=True (1440x1024 vs 1440x900) | reg={'sidebar': 99.26, 'header_zone0': 71.65, 'drawer_400': 13.59, 'main': 99.67} | 市场扩展包详情抽屉 · 安装失败
+  A16 (node_7596196978219764986): diff=74.824% | szM=True (1440x1024 vs 1440x900) | reg={'sidebar': 99.26, 'header_zone0': 70.8, 'drawer_400': 11.33, 'main': 99.18} | 扩展包详情抽屉（已安装）
+  A21 (node_1503490415457888794): diff=74.666% | szM=True (1440x1024 vs 1440x900) | reg={'sidebar': 99.26, 'header_zone0': 71.61, 'drawer_400': 10.35, 'main': 99.42} | 市场扩展包详情抽屉（未安装）
+  55b (node_9176546572798071954): diff=72.059% | szM=True (1440x1024 vs 1440x900) | reg={'sidebar': 89.21, 'header_zone0': 99.61, 'main': 65.8} | 内置表格交付隔离审查窗（单元格级 Diff 与红线核验）
+  32 (node_12379651102515818588): diff=59.453% | szM=False (1440x900 vs 1440x900) | reg={'sidebar': 10.47, 'header_zone0': 99.72, 'main': 67.62} | 新建专家向导
+  32b (node_18010786260163985697): diff=48.072% | szM=False (1440x900 vs 1440x900) | reg={'sidebar': 10.47, 'header_zone0': 99.72, 'main': 52.65} | 新建专家向导（能力组装与第 6 步测试验证）
+  T07 (node_1366577412977359955): diff=27.639% | szM=False (1440x900 vs 1440x900) | reg={'sidebar': 12.81, 'header_zone0': 24.58, 'main': 31.36} | 深色对照 › 新锐 · 电光 (sharp-electric dark)
+  A10b (node_14072270191307377621): diff=21.991% | szM=True (1440x1024 vs 1440x900) | reg={'sidebar': 10.34, 'header_zone0': 15.07, 'main': 25.28} | 会话 · 申诉中
+  107 (node_8011847072697750284): diff=21.439% | szM=False (800x900 vs 800x900) | reg={'sidebar': 7.36, 'header_zone0': 18.2, 'main': 22.76} | 极窄窗口 800 会话输出契约与行动接缝
+  33 (node_5472343927034845842): diff=19.112% | szM=False (1440x900 vs 1440x900) | reg={'sidebar': 10.47, 'header_zone0': 9.02, 'main': 21.96} | 专家资料与协作网络
+  16c (node_7974395619070671668): diff=18.818% | szM=False (1440x900 vs 1440x900) | reg={'sidebar': 10.73, 'header_zone0': 9.04, 'main': 21.51} | 工作区文件下钻与撤销写回堆栈
+  42 (node_5733342841184248789): diff=18.716% | szM=True (1440x1024 vs 1440x900) | reg={'sidebar': 10.46, 'header_zone0': 7.7, 'main': 21.55} | 知识中心 › 授权范围
+  106 (node_1116639642667508246): diff=18.38% | szM=False (800x900 vs 800x900) | reg={'sidebar': 8.4, 'header_zone0': 20.96, 'main': 18.92} | 极窄窗口 800 设置与企业管理
+Top 20 SAME-SIZE Code vs PRD2:
+  DS1-A4 (node_15596539714661900507): diff=81.96% | reg={'sidebar': 67.06, 'header_zone0': 87.74, 'main': 84.97} | 切换计费账户确认弹窗
+  45 (node_18357848653277011433): diff=77.907% | reg={'sidebar': 99.26, 'header_zone0': 72.0, 'drawer_400': 23.07, 'main': 98.82} | 技能详情抽屉
+  32 (node_12379651102515818588): diff=59.453% | reg={'sidebar': 10.47, 'header_zone0': 99.72, 'main': 67.62} | 新建专家向导
+  32b (node_18010786260163985697): diff=48.072% | reg={'sidebar': 10.47, 'header_zone0': 99.72, 'main': 52.65} | 新建专家向导（能力组装与第 6 步测试验证）
+  T07 (node_1366577412977359955): diff=27.639% | reg={'sidebar': 12.81, 'header_zone0': 24.58, 'main': 31.36} | 深色对照 › 新锐 · 电光 (sharp-electric dark)
+  107 (node_8011847072697750284): diff=21.439% | reg={'sidebar': 7.36, 'header_zone0': 18.2, 'main': 22.76} | 极窄窗口 800 会话输出契约与行动接缝
+  33 (node_5472343927034845842): diff=19.112% | reg={'sidebar': 10.47, 'header_zone0': 9.02, 'main': 21.96} | 专家资料与协作网络
+  16c (node_7974395619070671668): diff=18.818% | reg={'sidebar': 10.73, 'header_zone0': 9.04, 'main': 21.51} | 工作区文件下钻与撤销写回堆栈
+  106 (node_1116639642667508246): diff=18.38% | reg={'sidebar': 8.4, 'header_zone0': 20.96, 'main': 18.92} | 极窄窗口 800 设置与企业管理
+  A06 (node_9112274483468860209): diff=17.954% | reg={'sidebar': 10.85, 'header_zone0': 12.3, 'main': 20.08} | 会话 Plan Card 计划与步骤编辑态
+  A05b (node_6063321457949449389): diff=17.475% | reg={'sidebar': 10.34, 'header_zone0': 10.56, 'main': 19.71} | 会话报价卡（余额不足）
+  A05c (node_18093455824781416589): diff=17.159% | reg={'sidebar': 10.41, 'header_zone0': 11.98, 'main': 19.16} | 工作流三步商品确认报价卡（用户情绪分析样板）
+  23 (node_14225144782582659285): diff=17.038% | reg={'sidebar': 10.48, 'header_zone0': 9.31, 'main': 19.2} | 内容审核结果卡
+  98b (node_233162567945495784): diff=16.48% | reg={'sidebar': 9.78, 'header_zone0': 15.8, 'main': 18.1} | 深色模式 ActionDock 高危审批
+  DS1-A6a (node_14391102440108881447): diff=16.111% | reg={'sidebar': 10.34, 'header_zone0': 10.79, 'main': 17.9} | 企业报价卡（成员共享额度用完）
+  14 (node_17415680257413329568): diff=16.097% | reg={'sidebar': 10.7, 'header_zone0': 18.32, 'main': 17.18} | 本月额度已用完
+  A05 (node_11189239974852120845): diff=15.899% | reg={'sidebar': 10.74, 'header_zone0': 10.08, 'main': 17.58} | 会话报价卡（待确认）
+  108 (node_2323708994817056889): diff=15.737% | reg={'sidebar': 7.36, 'header_zone0': 21.51, 'main': 15.89} | 极窄窗口 800 独立站经营诊断卡
+  DS1-A6b (node_16132621065240075076): diff=15.694% | reg={'sidebar': 10.34, 'header_zone0': 10.47, 'main': 17.37} | 企业报价卡（成员遇企业余额不足）
+  DS1-A5a (node_13744553329406948605): diff=15.644% | reg={'sidebar': 10.4, 'header_zone0': 9.62, 'main': 17.36} | 计费账户失效（已回退个人账户）
+Bottom 15 Code vs PRD2:
+  01 (node_6413448376676810961): diff=4.388% | szM=False | reg={'header_zone0': 0.66, 'main': 4.69} | 登录
+  A14b (node_7b6dfb33-d41b-4ef2-8303-99793d9065f3): diff=4.679% | szM=False | reg={'sidebar': 10.48, 'header_zone0': 5.58, 'main': 3.25} | 扩展管理 › 扩展包 · 读取失败
+  A01p (node_1256867964204695381): diff=4.797% | szM=False | reg={'sidebar': 10.48, 'header_zone0': 8.22, 'main': 3.19} | 扩展管理 › 市场空态占位（四期前）
+  01b (node_3123305812205811806): diff=4.824% | szM=False | reg={'header_zone0': 6.88, 'main': 4.66} | 启动安全门控（数据根归属维护与校验失败）
+  DS1-B1a (node_16531025927211659089): diff=5.012% | szM=True | reg={'sidebar': 13.55, 'header_zone0': 4.83, 'main': 3.03} | 云端 Store 连不上（首次进入整板）
+  26 (node_14737326481006823184): diff=5.059% | szM=True | reg={'sidebar': 7.11, 'header_zone0': 0.0, 'main': 4.99} | 全局搜索
+  DS1-A5c (node_15523690858812541383): diff=5.293% | szM=False | reg={'sidebar': 10.4, 'header_zone0': 10.76, 'main': 3.65} | 没有可用计费账户状态
+  02 (node_11936957703899832161): diff=5.32% | szM=False | reg={'header_zone0': 0.92, 'main': 5.68} | 首次引导
+  65 (node_3577048563965316957): diff=5.756% | szM=False | reg={'sidebar': 1.65, 'header_zone0': 6.74, 'main': 6.64} | 加购（跳转官网）
+  A22/A22b (node_14072270191307376573): diff=5.758% | szM=True | reg={'sidebar': 10.57, 'header_zone0': 5.76, 'main': 4.63} | 进行中 · 工作流任务与交付状态
+  82 (node_9733762849727246509): diff=5.785% | szM=True | reg={'sidebar': 7.16, 'header_zone0': 5.63, 'main': 5.48} | 确认弹窗与撤销提示条
+  25 (node_5737321475447876505): diff=5.79% | szM=False | reg={'sidebar': 10.75, 'header_zone0': 13.8, 'main': 3.97} | 侧栏账号浮层与菜单
+  61 (node_1053840821837595999): diff=5.793% | szM=True | reg={'sidebar': 10.48, 'header_zone0': 6.35, 'main': 4.65} | 通知中心
+  DS1-B3a (node_5195905806537598379): diff=6.271% | szM=False | reg={'sidebar': 10.63, 'header_zone0': 15.16, 'main': 4.52} | 登录与账户关联异常（未登录 · 失效 · 未关联网站）
+  DS1-A5b (node_13136419000540660897): diff=6.529% | szM=False | reg={'sidebar': 10.63, 'header_zone0': 14.28, 'main': 4.94} | 计费账户不可用与未选择状态
+
+=== 4. SPECIFIC SCREENS DETAIL (Code vs PRD2 + DOM) ===
+  [03] sid=node_7122358522196340610 diff=9.451% (1440x900->1440x900) reg={'sidebar': 13.73, 'header_zone0': 2.67, 'main': 9.0} btns={'total': 35, 'h36': 3, 'h32': 4, 'h28': 11, 'flat': 0, 'other': 17, 'wrapped': 0} flat=[] wrap=[] z0={'hasToplineBar': True, 'toplineHeight': 42, 'toplineTop': 0, 'statusText': '已就绪', 'statusInPageHeader': False, 'bellInPageHeader': False} radius=10px footers=1(sym=0) drawer=None modal=None sNav=0
+  [03b] sid=node_15460628564811041309 diff=9.199% (1440x900->1440x900) reg={'sidebar': 13.69, 'header_zone0': 7.96, 'main': 8.25} btns={'total': 38, 'h36': 6, 'h32': 4, 'h28': 11, 'flat': 0, 'other': 17, 'wrapped': 0} flat=[] wrap=[] z0={'hasToplineBar': True, 'toplineHeight': 42, 'toplineTop': 0, 'statusText': '已就绪', 'statusInPageHeader': False, 'bellInPageHeader': False} radius=10px footers=2(sym=0) drawer=None modal=None sNav=0
+  [03c] sid=node_14815701862067649235 diff=8.218% (1440x900->1440x900) reg={'sidebar': 8.0, 'header_zone0': 2.93, 'main': 8.7} btns={'total': 35, 'h36': 3, 'h32': 4, 'h28': 11, 'flat': 0, 'other': 17, 'wrapped': 0} flat=[] wrap=[] z0={'hasToplineBar': True, 'toplineHeight': 42, 'toplineTop': 0, 'statusText': '已就绪', 'statusInPageHeader': False, 'bellInPageHeader': False} radius=14px footers=1(sym=0) drawer=None modal=None sNav=0
+  [32] sid=node_12379651102515818588 diff=59.453% (1440x900->1440x900) reg={'sidebar': 10.47, 'header_zone0': 99.72, 'main': 67.62} btns={'total': 13, 'h36': 2, 'h32': 9, 'h28': 1, 'flat': 0, 'other': 1, 'wrapped': 0} flat=[] wrap=[] z0={'hasToplineBar': True, 'toplineHeight': 42, 'toplineTop': 0, 'statusText': '已就绪', 'statusInPageHeader': False, 'bellInPageHeader': False} radius=10px footers=0(sym=0) drawer=None modal=None sNav=0
+  [32b] sid=node_18010786260163985697 diff=48.072% (1440x900->1440x900) reg={'sidebar': 10.47, 'header_zone0': 99.72, 'main': 52.65} btns={'total': 13, 'h36': 2, 'h32': 9, 'h28': 1, 'flat': 0, 'other': 1, 'wrapped': 0} flat=[] wrap=[] z0={'hasToplineBar': True, 'toplineHeight': 42, 'toplineTop': 0, 'statusText': '已就绪', 'statusInPageHeader': False, 'bellInPageHeader': False} radius=10px footers=0(sym=0) drawer=None modal=None sNav=0
+  [48] sid=node_10240129445266952018 diff=15.197% (1440x1024->1440x900) reg={'sidebar': 10.66, 'header_zone0': 6.17, 'main': 17.0} btns={'total': 20, 'h36': 8, 'h32': 9, 'h28': 1, 'flat': 0, 'other': 2, 'wrapped': 0} flat=[] wrap=[] z0={'hasToplineBar': True, 'toplineHeight': 42, 'toplineTop': 0, 'statusText': '已就绪', 'statusInPageHeader': False, 'bellInPageHeader': False} radius=10px footers=2(sym=0) drawer=None modal=None sNav=0
+  [55b] sid=node_9176546572798071954 diff=72.059% (1440x1024->1440x900) reg={'sidebar': 89.21, 'header_zone0': 99.61, 'main': 65.8} btns={'total': 2, 'h36': 2, 'h32': 0, 'h28': 0, 'flat': 0, 'other': 0, 'wrapped': 0} flat=[] wrap=[] z0={'hasToplineBar': False, 'toplineHeight': 0, 'toplineTop': None, 'statusText': None, 'statusInPageHeader': False, 'bellInPageHeader': False} radius=10px footers=0(sym=0) drawer=None modal=None sNav=0
+  [68] sid=node_5121386754694372002 diff=13.921% (1440x900->1440x900) reg={'sidebar': 14.16, 'header_zone0': 7.44, 'main': 14.39} btns={'total': 32, 'h36': 0, 'h32': 13, 'h28': 11, 'flat': 0, 'other': 8, 'wrapped': 0} flat=[] wrap=[] z0={'hasToplineBar': True, 'toplineHeight': 42, 'toplineTop': 0, 'statusText': '已就绪', 'statusInPageHeader': False, 'bellInPageHeader': False} radius=10px footers=2(sym=0) drawer=None modal=None sNav=12
+  [70] sid=node_2668846073739404604 diff=9.913% (1440x1024->1440x900) reg={'sidebar': 10.6, 'header_zone0': 11.08, 'main': 9.66} btns={'total': 26, 'h36': 2, 'h32': 16, 'h28': 4, 'flat': 0, 'other': 4, 'wrapped': 2} flat=[] wrap=[{'txt': '平衡路由 推荐 日常问答用轻量模型，复杂调研自动', 'h': 106, 'w': 258}, {'txt': '深度优先 优先调用旗舰推理模型，确保高复杂度研究', 'h': 106, 'w': 258}] z0={'hasToplineBar': True, 'toplineHeight': 42, 'toplineTop': 0, 'statusText': '已就绪', 'statusInPageHeader': False, 'bellInPageHeader': False} radius=10px footers=0(sym=0) drawer=None modal=None sNav=12
+  [71] sid=node_5199859330930773204 diff=11.089% (1440x1024->1440x900) reg={'sidebar': 10.6, 'header_zone0': 8.96, 'main': 11.38} btns={'total': 25, 'h36': 1, 'h32': 21, 'h28': 1, 'flat': 0, 'other': 2, 'wrapped': 1} flat=[] wrap=[{'txt': '添加记忆', 'h': 52, 'w': 73}] z0={'hasToplineBar': True, 'toplineHeight': 42, 'toplineTop': 0, 'statusText': '已就绪', 'statusInPageHeader': False, 'bellInPageHeader': False} radius=10px footers=0(sym=0) drawer=None modal=None sNav=12
+  [79] sid=node_2113004259566864398 diff=12.001% (1440x1024->1440x900) reg={'sidebar': 10.65, 'header_zone0': 8.64, 'main': 12.59} btns={'total': 20, 'h36': 0, 'h32': 18, 'h28': 1, 'flat': 0, 'other': 1, 'wrapped': 0} flat=[] wrap=[] z0={'hasToplineBar': True, 'toplineHeight': 42, 'toplineTop': 0, 'statusText': '已就绪', 'statusInPageHeader': False, 'bellInPageHeader': False} radius=10px footers=0(sym=0) drawer=None modal=None sNav=12
+  [80] sid=node_17750512257068555225 diff=11.387% (1440x1024->1440x900) reg={'sidebar': 10.65, 'header_zone0': 8.58, 'main': 11.79} btns={'total': 20, 'h36': 0, 'h32': 18, 'h28': 1, 'flat': 0, 'other': 1, 'wrapped': 0} flat=[] wrap=[] z0={'hasToplineBar': True, 'toplineHeight': 42, 'toplineTop': 0, 'statusText': '已就绪', 'statusInPageHeader': False, 'bellInPageHeader': False} radius=10px footers=0(sym=0) drawer=None modal=None sNav=12
+  [81] sid=node_877352763481513301 diff=14.507% (1440x1024->1440x900) reg={'sidebar': 10.65, 'header_zone0': 8.58, 'main': 15.89} btns={'total': 20, 'h36': 0, 'h32': 18, 'h28': 1, 'flat': 0, 'other': 1, 'wrapped': 0} flat=[] wrap=[] z0={'hasToplineBar': True, 'toplineHeight': 42, 'toplineTop': 0, 'statusText': '已就绪', 'statusInPageHeader': False, 'bellInPageHeader': False} radius=10px footers=0(sym=0) drawer=None modal=None sNav=12
+  [A02] sid=node_18115711018931527600 diff=77.379% (1440x1024->1440x900) reg={'sidebar': 99.27, 'header_zone0': 69.72, 'drawer_400': 21.52, 'main': 98.63} btns={'total': 54, 'h36': 12, 'h32': 14, 'h28': 20, 'flat': 2, 'other': 6, 'wrapped': 0} flat=[{'txt': '预估评论量', 'h': 23, 'w': 1108, 'cls': ''}, {'txt': '生成报价', 'h': 23, 'w': 1108, 'cls': ''}] wrap=[] z0={'hasToplineBar': True, 'toplineHeight': 42, 'toplineTop': 0, 'statusText': '已就绪', 'statusInPageHeader': False, 'bellInPageHeader': False} radius=10px footers=10(sym=0) drawer={'tag': 'ASIDE', 'cls': 'wf-detail-drawer', 'w': 400, 'h': 900, 'radius': '0px', 'shadow': 'none'} modal=None sNav=0
+  [A02b] sid=node_2747812994944858937 diff=98.994% (1440x1024->1024x900) reg={'sidebar': 99.27, 'header_zone0': 99.48, 'drawer_400': 99.2, 'main': 98.48} btns={'total': 55, 'h36': 12, 'h32': 15, 'h28': 20, 'flat': 2, 'other': 6, 'wrapped': 0} flat=[{'txt': '预估评论量', 'h': 23, 'w': 692, 'cls': ''}, {'txt': '生成报价', 'h': 23, 'w': 692, 'cls': ''}] wrap=[] z0={'hasToplineBar': True, 'toplineHeight': 42, 'toplineTop': 0, 'statusText': '已就绪', 'statusInPageHeader': False, 'bellInPageHeader': False} radius=10px footers=10(sym=0) drawer={'tag': 'ASIDE', 'cls': 'wf-detail-drawer', 'w': 400, 'h': 900, 'radius': '0px', 'shadow': 'none'} modal=None sNav=0
+  [A08c] sid=node_15704219337797919791 diff=14.378% (1440x1024->1440x900) reg={'sidebar': 10.6, 'header_zone0': 9.74, 'main': 15.64} btns={'total': 25, 'h36': 1, 'h32': 11, 'h28': 6, 'flat': 1, 'other': 6, 'wrapped': 0} flat=[{'txt': '演示剧本 · a08c-missing-spend-', 'h': 19, 'w': 316, 'cls': 'session-title-edit'}] wrap=[] z0={'hasToplineBar': False, 'toplineHeight': 0, 'toplineTop': None, 'statusText': '已就绪', 'statusInPageHeader': False, 'bellInPageHeader': False} radius=10px footers=2(sym=1) drawer=None modal=None sNav=0
+  [A08d] sid=node_5540989374736749866 diff=10.94% (1440x1024->1440x900) reg={'sidebar': 10.5, 'header_zone0': 13.68, 'main': 10.82} btns={'total': 28, 'h36': 3, 'h32': 10, 'h28': 6, 'flat': 1, 'other': 8, 'wrapped': 0} flat=[{'txt': '演示剧本 · m5-a08d-source-loca', 'h': 19, 'w': 275, 'cls': 'session-title-edit'}] wrap=[] z0={'hasToplineBar': False, 'toplineHeight': 0, 'toplineTop': None, 'statusText': '已就绪', 'statusInPageHeader': False, 'bellInPageHeader': False} radius=10px footers=1(sym=0) drawer=None modal=None sNav=0
+  [A08e] sid=node_596384768125251580 diff=17.345% (1440x1024->1440x900) reg={'sidebar': 10.22, 'header_zone0': 11.5, 'main': 19.49} btns={'total': 34, 'h36': 5, 'h32': 11, 'h28': 11, 'flat': 1, 'other': 6, 'wrapped': 0} flat=[{'txt': '演示剧本 · a08e-compliance-gat', 'h': 19, 'w': 267, 'cls': 'session-title-edit'}] wrap=[] z0={'hasToplineBar': False, 'toplineHeight': 0, 'toplineTop': None, 'statusText': '已就绪', 'statusInPageHeader': False, 'bellInPageHeader': False} radius=10px footers=1(sym=0) drawer=None modal=None sNav=0
+  [A08f] sid=node_3373369438450972353 diff=12.517% (1440x1024->1440x900) reg={'sidebar': 10.94, 'header_zone0': 14.64, 'main': 12.71} btns={'total': 24, 'h36': 1, 'h32': 10, 'h28': 6, 'flat': 1, 'other': 6, 'wrapped': 0} flat=[{'txt': '演示剧本 · a08f-calculators-pa', 'h': 19, 'w': 358, 'cls': 'session-title-edit'}] wrap=[] z0={'hasToplineBar': False, 'toplineHeight': 0, 'toplineTop': None, 'statusText': '已就绪', 'statusInPageHeader': False, 'bellInPageHeader': False} radius=10px footers=1(sym=0) drawer=None modal=None sNav=0
+  [A13] sid=node_13479630322728804461 diff=16.551% (1440x1024->1440x900) reg={'sidebar': 10.75, 'header_zone0': 12.14, 'main': 18.27} btns={'total': 22, 'h36': 1, 'h32': 15, 'h28': 5, 'flat': 0, 'other': 1, 'wrapped': 0} flat=[] wrap=[] z0={'hasToplineBar': True, 'toplineHeight': 42, 'toplineTop': 0, 'statusText': '已就绪', 'statusInPageHeader': False, 'bellInPageHeader': False} radius=10px footers=0(sym=0) drawer=None modal=None sNav=12
+  [A16] sid=node_7596196978219764986 diff=74.824% (1440x1024->1440x900) reg={'sidebar': 99.26, 'header_zone0': 70.8, 'drawer_400': 11.33, 'main': 99.18} btns={'total': 21, 'h36': 14, 'h32': 5, 'h28': 1, 'flat': 0, 'other': 1, 'wrapped': 0} flat=[] wrap=[] z0={'hasToplineBar': True, 'toplineHeight': 42, 'toplineTop': 0, 'statusText': '已就绪', 'statusInPageHeader': False, 'bellInPageHeader': False} radius=10px footers=7(sym=0) drawer={'tag': 'ASIDE', 'cls': 'plugin-drawer', 'w': 400, 'h': 900, 'radius': '0px', 'shadow': 'none'} modal=None sNav=0
+  [A16b] sid=node_15820989902671042435 diff=85.723% (1440x1024->1440x900) reg={'sidebar': 99.26, 'header_zone0': 92.87, 'drawer_400': 97.4, 'main': 73.33} btns={'total': 23, 'h36': 15, 'h32': 6, 'h28': 1, 'flat': 0, 'other': 1, 'wrapped': 0} flat=[] wrap=[] z0={'hasToplineBar': True, 'toplineHeight': 42, 'toplineTop': 0, 'statusText': '已就绪', 'statusInPageHeader': False, 'bellInPageHeader': False} radius=10px footers=7(sym=0) drawer={'tag': 'ASIDE', 'cls': 'plugin-drawer', 'w': 400, 'h': 900, 'radius': '0px', 'shadow': 'none'} modal=None sNav=0
+  [A17] sid=node_12416808920130513237 diff=11.425% (1440x1024->1440x900) reg={'sidebar': 10.48, 'header_zone0': 8.02, 'main': 11.92} btns={'total': 27, 'h36': 13, 'h32': 5, 'h28': 8, 'flat': 0, 'other': 1, 'wrapped': 0} flat=[] wrap=[] z0={'hasToplineBar': True, 'toplineHeight': 42, 'toplineTop': 0, 'statusText': '已就绪', 'statusInPageHeader': False, 'bellInPageHeader': False} radius=10px footers=7(sym=0) drawer=None modal=None sNav=0
+  [A18b] sid=node_18254295588583364292 diff=13.165% (1440x1024->1440x900) reg={'sidebar': 10.48, 'header_zone0': 9.96, 'main': 14.05} btns={'total': 40, 'h36': 17, 'h32': 6, 'h28': 11, 'flat': 0, 'other': 6, 'wrapped': 5} flat=[] wrap=[{'txt': '广告投放知识库 接入本地广告投放知识图谱与方法论', 'h': 86, 'w': 239}, {'txt': 'NativeAgent知识库 接入项目 AI 组', 'h': 86, 'w': 239}, {'txt': '广告投放知识库（云端） 接入远程广告投放知识图谱', 'h': 86, 'w': 239}] z0={'hasToplineBar': True, 'toplineHeight': 42, 'toplineTop': 0, 'statusText': '已就绪', 'statusInPageHeader': False, 'bellInPageHeader': False} radius=10px footers=7(sym=0) drawer=None modal={'cls': 'mcp-form', 'w': 1040, 'h': 988, 'radius': '14px'} sNav=0
+  [A20c] sid=node_13241942479274263746 diff=81.184% (1440x1024->1440x900) reg={'sidebar': 99.26, 'header_zone0': 71.61, 'drawer_400': 33.41, 'main': 99.64} btns={'total': 29, 'h36': 13, 'h32': 11, 'h28': 1, 'flat': 3, 'other': 1, 'wrapped': 0} flat=[{'txt': '发现', 'h': 23, 'w': 40, 'cls': 'active'}, {'txt': '可安装', 'h': 23, 'w': 54, 'cls': ''}, {'txt': '已安装', 'h': 23, 'w': 54, 'cls': ''}] wrap=[] z0={'hasToplineBar': True, 'toplineHeight': 42, 'toplineTop': 0, 'statusText': '已就绪', 'statusInPageHeader': False, 'bellInPageHeader': False} radius=10px footers=0(sym=0) drawer={'tag': 'ASIDE', 'cls': 'plugin-drawer access-plan-drawer', 'w': 400, 'h': 900, 'radius': '0px', 'shadow': 'none'} modal=None sNav=0
+  [DS1-A3] sid=node_4450549049772811235 diff=82.768% (1440x1024->1440x900) reg={'sidebar': 70.77, 'header_zone0': 98.99, 'main': 84.25} btns={'total': 38, 'h36': 3, 'h32': 5, 'h28': 11, 'flat': 0, 'other': 19, 'wrapped': 0} flat=[] wrap=[] z0={'hasToplineBar': True, 'toplineHeight': 42, 'toplineTop': 0, 'statusText': '已就绪', 'statusInPageHeader': False, 'bellInPageHeader': False} radius=10px footers=2(sym=0) drawer=None modal={'cls': 'ds1-modal-card is-first-select', 'w': 560, 'h': 308, 'radius': '14px'} sNav=0
+  [DS1-A4] sid=node_15596539714661900507 diff=81.96% (1440x900->1440x900) reg={'sidebar': 67.06, 'header_zone0': 87.74, 'main': 84.97} btns={'total': 25, 'h36': 3, 'h32': 15, 'h28': 5, 'flat': 0, 'other': 2, 'wrapped': 0} flat=[] wrap=[] z0={'hasToplineBar': True, 'toplineHeight': 42, 'toplineTop': 0, 'statusText': '已就绪', 'statusInPageHeader': False, 'bellInPageHeader': False} radius=10px footers=1(sym=0) drawer=None modal={'cls': 'ds1-modal-card is-switch-confirm', 'w': 480, 'h': 277, 'radius': '14px'} sNav=12
+
+=== 5. WHY A08c/d/e/f SHOW SLASH MENU + RED CARD BORDER + A17 WRAP CHECK ===
+  wh:harness-scenario-presets-h1.ts:8: | 'a08f-calculators-pass-and-abstain'
+  wh:harness-scenario-presets-h1.ts:9: | 'a08e-compliance-gate'
+  wh:harness-scenario-presets-h1.ts:18: 'a08f-calculators-pass-and-abstain',
+  wh:harness-scenario-presets-h1.ts:19: 'a08e-compliance-gate',
+  wh:harness-scenario-presets-h1.ts:34: { id: 'a08f-calculators-pass-and-abstain', label: '12 · A08f 确定性核算与缺参弃权', defaultPage: '新任务', summary: '十进制精确核算直出卡片 + 缺参琥珀色诚实弃权卡' },
+  wh:harness-scenario-presets-h1.ts:35: { id: 'a08e-compliance-gate', label: '13 · A08e 律衡合规门禁与按行改写', defaultPage: '新任务', summary: '合规专家「律衡」未复核通过前禁止复制与导出' },
+  wh:harness-scenario-presets-h1.ts:45: 'a08f-calculators-pass-and-abstain': [
+  wh:harness-scenario-presets-h1.ts:49: 'a08e-compliance-gate': [
+  wh:harness-scenario-presets-h1.ts:140: case 'a08f-calculators-pass-and-abstain':
+  wh:harness-scenario-presets-h1.ts:146: { role: 'user', text: '请核算 SKU-DE-09 德国站毛利保本 ROAS，并校验包装尺寸门槛（暂缺高度与实重）。', source: 'history', at: AT_1, attachments: [], messageRef: 'req-h1-a0
+  wh:harness-scenario-presets-h1.ts:153: resultId: 'res-a08f-pair',
+  wh:harness-scenario-presets-h1.ts:175: case 'a08e-compliance-gate':
+  wh:harness-scenario-presets-h1.ts:181: { role: 'user', text: '审核德站新款不锈钢保温壶五点文案，并在律衡复核前锁住导出。', source: 'history', at: AT_1, attachments: [], messageRef: 'req-h1-a08e' },
+  wh:harness-scenario-presets-h1.ts:188: resultId: 'res-a08e-review',
+  wh:harness-scenario-presets-h1.ts:198: baselinePackageRevisionId: 'pkg-rev-a08e-01',
+  wh:harness-scenario-presets-h1.ts:206: revisionId: 'pkg-rev-a08e-01',
+  wh:harness-scenario-presets.ts:203: case 'a08c-missing-spend-roi-fuse':
+  wh:harness-scenario-presets.ts:216: resultId: 'res-a08c-missing',
+  wh:harness-scenario-presets-m61.ts:10: | 'm61-a04b-slash-and-advanced'
+  wh:harness-scenario-presets-m61.ts:76: ['m61-a04b-slash-and-advanced', 'M61 · A04b 斜杠命令与高阶浮层', '新任务', '输入框斜杠候选项与高级参数浮层同时展开'],
+  wh:harness-scenario-presets-m61.ts:161: 'm61-a04b-slash-and-advanced',
+  wh:harness-scenario-presets-m61.ts:280: case 'm61-a04b-slash-and-advanced':
+  wh:harness-m61-autodrive.ts:54: case 'm61-a04b-slash-and-advanced':
+  wh:harness-m61-autodrive.ts:63: return document.querySelector('.composer-slash-menu') !== null
+  wh:harness-sse-scenarios.ts:62: { id: 'a08c-missing-spend-roi-fuse', label: '05 · A08c 缺花费显「-」熔断 ROI', defaultPage: '新任务', summary: 'UI-T16 查算分离，adSpend 缺失严格显 -' },
+  wh:harness-sse-scenarios.ts:99: 'a08c-missing-spend-roi-fuse': [{ text: '独立站 7 日诊断已生成；广告花费缺失项保持「-」。' }],
+  wh:url-state.ts:48: | 'a08c-missing-spend-roi-fuse'
+  wh:url-state.ts:139: 'a08c-missing-spend-roi-fuse',
+  wh:stitch-v2-screen-states.ts:45: { screenId: "node_2323708994817056889", code: "108", label: "极窄窗口 800 独立站经营诊断卡", appPage: "新任务", harnessScenario: "a08c-missing-spend-roi-fu
+  wh:stitch-v2-screen-states.ts:102: { screenId: "node_9300534118453260936", code: "98-S2", label: "深色 · 独立站经营诊断卡（查算分离）", appPage: "新任务", harnessScenario: "a08c-missing-spend-ro
+  wh:stitch-v2-screen-states.ts:117: { screenId: "node_17636792941153448861", code: "A04b", label: "Composer 斜杠命令与高阶参数浮层", appPage: "新任务", harnessScenario: "m61-a04b-slash-and-a
+  wh:stitch-v2-screen-states.ts:130: { screenId: "node_15704219337797919791", code: "A08c", label: "独立站经营诊断卡（查算分离）", appPage: "新任务", harnessScenario: "a08c-missing-spend-roi-fus
+  wh:stitch-v2-screen-states.ts:132: { screenId: "node_596384768125251580", code: "A08e", label: "工作流三件交付、样本三档与律衡复核门禁页（用户情绪分析）", appPage: "新任务", harnessScenario: "a08e-complianc
+  wh:stitch-v2-screen-states.ts:133: { screenId: "node_3373369438450972353", code: "A08f", label: "会话确定性业务核算卡（四大跨境核算器契约）", appPage: "新任务", harnessScenario: "a08f-calculators-pas
+  red-border:product/app/desktop/styles-lifecycle.ts:85: .sage-desktop .inbox-message-card[data-unread="true"] { border-color: var(--sage-brand-border); }
+  red-border:product/app/desktop/styles-lifecycle.ts:432: .sage-desktop .deliverable-auto-freq-card[aria-pressed="true"] { border-color: var(--sage-brand-border); background: var
+  red-border:product/app/desktop/styles-overhaul.ts:546: .sage-desktop .market-snapshot-card.extension-card:hover { border-color: var(--sage-brand-border); }
+  red-border:product/app/desktop/styles-shell.ts:433: .sage-desktop .expert-card:hover { border-color: var(--sage-brand-border); }
+  red-border:product/app/desktop/ui/styles-static-surface.ts:8: `.sage-desktop .suggestion-card:hover:not(:disabled), .sage-desktop .sg-task-row:hover, .sage-desktop .search-hit:hover,
+  red-border:product/app/desktop/ui/styles-static-surface.ts:129: `.sage-desktop .settings-strategy-card:hover:not(:disabled) { border-color: var(--sage-brand-border); background: var(--
+  red-border:product/app/desktop/ui/styles-craft.ts:117: `:root[data-sage-style="sharp-electric"] .sage-desktop :is(.sg-avatar, .expert-avatar, .expert-avatar-mini) { border-rad
+  red-border:product/app/desktop/workspace/styles-workspace.ts:11: `.sage-desktop .ws-card:hover { border-color: var(--sage-brand-border); }`,
+  red-border:product/app/desktop/extensions/styles-mcp.ts:15: .sage-desktop .sg-mcp-preset-card.is-active { border-color: var(--sage-brand-border); background: var(--sage-raised); }
+  red-border:product/app/desktop/session/styles-session.ts:184: `.sage-desktop .session-empty .suggestion-card:hover { border-color: var(--sage-brand-border); background: var(--sage-ra
+
+=== 6. CHECK MATRIX ONLY_IN_PRD2 vs CODE REPO FILES ===
+PRD2 matrix [待新增]/A08e/A08f/A20c lines (24):
+  > - 桌面端渲染层（`apps/sage-shell/src/product/app/desktop/`）：仅存在 13 个真实子目录（`automation/`、`client/`、`composer/`、`experts/`、`extensions/`、`inbox/`、`knowledge/`、`market/`、`matter/`、`session
+  | **01b** 启动安全门控（数据根归属维护与校验失败） | `[待新增] product/app/desktop/client/startup-security-gate-modal.tsx` + `main/` | `owner_mismatch`（三选一：`confirmBind \| pickEmptyDir \| cancelAndQuit`）
+  | **A05c** 工作流三步商品确认报价卡（用户情绪分析样板） | `[待新增] product/app/desktop/session/sentiment-quote-card.tsx` | 三步确认（ASIN/变体清洗 → `<30` 条有效评论提醒 → 200 credits 占位价/内测免扣/非内测「准备中」实色禁用） | `T-W3-01` |
+  | **A07d** 会话多专家并行子运行态 | `[待新增] product/app/desktop/session/parallel-subruns-panel.tsx` | 子任务状态数组 `queued \| running \| done \| failed`（`tabular-nums` 耗时） | `T-W3-02` | `A12 / V14`
+  | **A07e** 会话首次连接店铺跳转引导态（WP8.2） | `[待新增] product/app/desktop/session/first-connector-guide-card.tsx` | 暖白引导卡跳转连接器完成只读授权（不在会话内嵌弹窗），回流顶部「已就绪 · 点击返回原会话继续执行」 | `T-W2-03` | `A10 / V11` 
+  | **A08b** 会话输出契约与行动接缝 | `[待新增] product/app/desktop/session/output-contracts-panel.tsx` | 消费 `DiagnosticAction`；结构化交付物契约与下游派发 | `T-W3-02` | `A12 / V14` | `[依赖后端新 DTO]` |
+  | **A08c** 独立站经营诊断卡（查算分离） | `[待新增] product/app/desktop/session/commerce-diagnostics-card.tsx` | 消费 `CommerceDiagnosticsDTO`；查算分离，`missing` 严格输出 `"-"` | `T-W3-03` | `A13 / V15` | `[
+  | **A08d** 市场洞察证据分级与来源高亮 | `[待新增] product/app/desktop/session/market-insights-card.tsx` | 消费 `MarketInsightItemDTO`（`high_confidence \| supported_by_cases \| speculative \| conflic
+  | **A08e** 工作流三件交付、样本三档与律衡复核门禁页 | `[待新增] product/app/desktop/session/sentiment-delivery-gate.tsx` | 三件标准产物 + 样本三档真实结算（`≥50` / `30–49` / `≤29` 100% 解冻）+ 5 专家接力 + 律衡未复核前实色禁用「复制草稿/导出文
+  | **A08f** 会话确定性业务核算卡（四大跨境核算器契约） | `[待新增] product/app/desktop/session/deterministic-calculators-card.tsx` | 四大确定性核算器后端直出十进制卡片（公式版本戳 + 右对齐 `tabular-nums`，禁前端自算）+ 缺必填参数诚实琥珀色弃权态（「无法计算
+  | **A11** 会话伴生浏览器实时预览面板 | `[待新增] product/app/desktop/session/companion-browser-pane.tsx` | 受控浏览器沙箱 URL、操作日志与人工接管切换态 | `T-W3-05` | `A14 / V18` | `[依赖后端新 DTO]` |
+  | **A12** 会话断网只读、未落盘保底与重试态 | `[待新增] product/app/desktop/session/offline-resilience-banner.tsx` | `offline_readonly \| local_draft_unsaved \| retrying`；本地草稿保底提示 | `T-W3-05` | `A14 /
+  | **21** 多专家编排视图 | `[待新增] product/app/desktop/session/multi-expert-orchestration-view.tsx` | 专家协作 DAG / 阶段流转与子任务依赖状态 | `T-W4-02` | `A15 / V19` | `[依赖后端新 DTO]` |
+  | **48b** 收件渠道配置抽屉 | `[待新增] product/app/desktop/inbox/inbox-channels-drawer.tsx` | 400px 抽屉；飞书 / 企微 / 文件通道绑定与启停契约 | `T-W4-03` | `A15 / V19` | `[依赖后端新 DTO]` |
+  | **55b** 内置表格交付隔离审查窗（单元格级 Diff 与红线核验） | `[待新增] product/app/desktop/session/excel-diff-panel.tsx` | 独立审查窗：毛利率/保本 ROAS 红线核验条 + 文件指纹徽标 + 单元格级数值/公式 Diff + 确认写回本地 | `T-W4-04` | `A15 / 
+  | **16c** 工作区文件下钻与撤销写回堆栈 | `[待新增] product/app/desktop/workspace/workspace-files-undo-page.tsx` | 经校验本地绝对路径目录树 + 撤销写回快照堆栈（diff 预览 / 一键回滚） | `T-W4-05` | `A16 / V20` | `[依赖后端新 DTO]` |
+  | **32b** 新建专家向导（能力组装与第 6 步测试验证） | `[待新增] product/app/desktop/experts/create-expert-assembly.tsx` | 第 4–6 步：默认知识库 + 声明取用技能/连接器 + 沙箱测试验证 | `T-W4-06` | `A16 / V20` | `[依赖后端新 DTO]` |
+  | **39b** 外部知识库创建与资料范围编辑弹窗 | `[待新增] product/app/desktop/knowledge/external-knowledge-modal.tsx` | 2A 六层归属单选（权限不向上冒）正交分离 2B 外部范围（整连/指定容器）；五态校验 | `T-W2-04` | `A11 / V12` | `[依赖后端新 DT
+  | **56** 成果沉淀为自动化规则 | `[待新增] product/app/desktop/automation/deliverable-to-automation-modal.tsx` | **C7 裁定**：物理无单次费用上限；默认频率「每月」（切高频且 `<30` 条温提示）；监控阈值选填且默认留空；关联工作流互跳 | `T-W4-07` | `
+  | **A16b** 扩展包卸载影响确认与单步操作恢复 | `[待新增] product/app/desktop/extensions/plugin-uninstall-recovery.tsx` | 卸载前置影响面 + 消费 `OperationStepReceipt`（`partial_success` / `timeout_unknown` / 后台持
+  | **A20c** 扩展管理 › Store 接入计划核验与四态回执抽屉（ADR-0687） | `[待新增] product/app/desktop/market/store-install-plan-drawer.tsx` | 400px 抽屉；计划码与快照指纹锁（确认前零本地写入）+ 五类归口对照 + 四态回执（`success/failed/pen
+  | **A18b** 连接配置、授权与分步反馈 | `[待新增] product/app/desktop/extensions/connector-config-modal.tsx` | 消费 `ConnectorInstanceDTO`；「添加连接」+ 权限档位（`只读 / 写草稿`）+ 参数/授权/探测分步反馈 | `T-W2-02` | `A9 / V
+  | **77 / 79 / 80 / 81** 企业策略 / 成员 / 额度 / 离职交接 | `product/app/desktop/settings/`（`81` `[待新增] enterprise-offboarding-page.tsx`） | **公司 → 组织域 → 成员 → 原子层权限** 四级树、配额分配与离职资产交接 | `T-W4-09
+  - **C6 种子工作流下单前确认与去台账红线**：`A05c` 三步确认（ASIN 变体 / `<30` 条温提示 / 200 credits 与内测免扣）；`A08` 与 `A08e` **物理无任何「查看执行台账」入口**；`A08e` 呈现样本三档真实结算与「律衡」合规硬门禁（未复核前实色禁用复制/导出）。

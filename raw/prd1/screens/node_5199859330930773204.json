@@ -1,0 +1,19 @@
+{
+  "id": "node_5199859330930773204",
+  "title": "App端 · 71 设置 › 长期记忆管理",
+  "width": 1440,
+  "height": 900,
+  "deviceType": "DESKTOP",
+  "screenType": "DESIGN",
+  "sourceUri": "screens/app-settings-memory/index.html",
+  "canvasPosition": {
+    "x": 10812,
+    "y": 25707,
+    "width": 1440,
+    "height": 900
+  },
+  "htmlCode": {
+    "mimeType": "text/html",
+    "name": "projects/14193097608986504913/files/node_5199859330930773204"
+  }
+}

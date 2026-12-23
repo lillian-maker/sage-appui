@@ -1,0 +1,19 @@
+{
+  "id": "node_3413191178452574397",
+  "title": "App端 · DS1-A2 当前计费账户选择器（展开态）",
+  "width": 1440,
+  "height": 900,
+  "deviceType": "DESKTOP",
+  "screenType": "DESIGN",
+  "sourceUri": "screens/app-billing-account-switcher/index.html",
+  "canvasPosition": {
+    "x": 10812,
+    "y": 22849,
+    "width": 1440,
+    "height": 900
+  },
+  "htmlCode": {
+    "mimeType": "text/html",
+    "name": "projects/14193097608986504913/files/node_3413191178452574397"
+  }
+}

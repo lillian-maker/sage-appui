@@ -1,0 +1,19 @@
+{
+  "id": "node_10628344987167959900",
+  "title": "App端 · A09 会话申诉弹窗",
+  "width": 1440,
+  "height": 900,
+  "deviceType": "DESKTOP",
+  "screenType": "DESIGN",
+  "sourceUri": "screens/app-session-appeal-modal/index.html",
+  "canvasPosition": {
+    "x": 3600,
+    "y": 39324,
+    "width": 1440,
+    "height": 900
+  },
+  "htmlCode": {
+    "mimeType": "text/html",
+    "name": "projects/14193097608986504913/files/node_10628344987167959900"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "id": "node_7596196978219764986",
+  "title": "App端 · A16 扩展包详情抽屉（已安装）",
+  "width": 1427,
+  "height": 900,
+  "deviceType": "DESKTOP",
+  "screenType": "DESIGN",
+  "sourceUri": "screens/app-plugin-detail-drawer/index.html",
+  "canvasPosition": {
+    "x": 8957,
+    "y": 1570,
+    "width": 1427,
+    "height": 900
+  },
+  "htmlCode": {
+    "mimeType": "text/html",
+    "name": "projects/14193097608986504913/files/node_7596196978219764986"
+  }
+}

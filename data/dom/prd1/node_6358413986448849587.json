@@ -1,0 +1,187 @@
+{
+  "viewport": {
+    "vw": 1280,
+    "vh": 900,
+    "scrollW": 1280,
+    "scrollH": 900,
+    "rootH": 518
+  },
+  "tokens": {
+    "bodyBg": "rgb(251, 250, 247)",
+    "bodyColor": "rgb(17, 17, 17)",
+    "bodyFont": "Manrope, \"Noto Sans SC\", -apple-system, \"system-ui\", sans-serif",
+    "bodyFs": "16px",
+    "rootBg": "rgba(0, 0, 0, 0)",
+    "h1Text": "Sage 2.7 导航栏、交互控件与主题矩阵规范",
+    "h1Font": "Manrope, sans-serif",
+    "h1Fs": "28px",
+    "sidebarBg": "rgb(243, 240, 234)",
+    "sidebarW": 271,
+    "primaryBtnBg": "rgb(17, 17, 17)"
+  },
+  "sidebar": {
+    "itemCount": 1,
+    "items": [
+      {
+        "text": "L 账户与设置 1,180 credits",
+        "h": 49,
+        "bg": "rgba(0, 0, 0, 0)",
+        "cls": "w-full text-left pt-md border-t border-border-tertiary flex items-center gap-sm px-xs rounded-control hover:bg-overlay transition-colors focus:outline-none focus-visible:ring-2 focus-visible:ring-primary"
+      }
+    ],
+    "activeHighlights": [
+      {
+        "text": "L 账户与设置 1,180 credits",
+        "bg": "rgba(0, 0, 0, 0)",
+        "cls": "w-full text-left pt-md border-t border-border-tertiary flex items-center gap-sm px-xs rounded-control hover:bg-overlay transition-colors focus:outline-none focus-visible:ring-2 focus-visible:ring-primary"
+      }
+    ],
+    "leftBorderBars": 0,
+    "workflowHasRedDot": false,
+    "accountEntry": null
+  },
+  "zone0": {
+    "present": false,
+    "readyText": false,
+    "hasBell": false,
+    "topbarHeight": null
+  },
+  "buttons": {
+    "total": 6,
+    "wrappedButtons": 1,
+    "flattenedButtons": 2,
+    "sample": [
+      {
+        "text": "L 账户与设置 1,180 credits",
+        "w": 245.3,
+        "h": 48.6,
+        "fs": "16px",
+        "lh": "24px",
+        "textBoxTrim": "trim-both",
+        "bg": "rgba(0, 0, 0, 0)",
+        "radius": "6px",
+        "whiteSpace": "normal",
+        "top": 463,
+        "left": 70
+      },
+      {
+        "text": "L",
+        "w": 28,
+        "h": 28,
+        "fs": "11px",
+        "lh": "15.4px",
+        "textBoxTrim": "trim-both",
+        "bg": "rgb(17, 17, 17)",
+        "radius": "999px",
+        "whiteSpace": "normal",
+        "top": 484,
+        "left": 354
+      },
+      {
+        "text": "",
+        "w": 36,
+        "h": 22,
+        "fs": "16px",
+        "lh": "24px",
+        "textBoxTrim": "trim-both",
+        "bg": "rgb(17, 17, 17)",
+        "radius": "999px",
+        "whiteSpace": "normal",
+        "top": 254,
+        "left": 774
+      },
+      {
+        "text": "",
+        "w": 36,
+        "h": 22,
+        "fs": "16px",
+        "lh": "24px",
+        "textBoxTrim": "trim-both",
+        "bg": "rgb(244, 240, 232)",
+        "radius": "999px",
+        "whiteSpace": "normal",
+        "top": 297,
+        "left": 774
+      },
+      {
+        "text": "浅色",
+        "w": 42,
+        "h": 17.4,
+        "fs": "13px",
+        "lh": "18.85px",
+        "textBoxTrim": "trim-both",
+        "bg": "rgb(255, 255, 255)",
+        "radius": "6px",
+        "whiteSpace": "normal",
+        "top": 346,
+        "left": 474
+      },
+      {
+        "text": "深色",
+        "w": 42,
+        "h": 17.4,
+        "fs": "13px",
+        "lh": "18.85px",
+        "textBoxTrim": "trim-both",
+        "bg": "rgba(0, 0, 0, 0)",
+        "radius": "6px",
+        "whiteSpace": "normal",
+        "top": 346,
+        "left": 520
+      }
+    ]
+  },
+  "footerSymmetry": [
+    {
+      "pt": "12px",
+      "pb": "12px",
+      "parentPb": "0px",
+      "parentPt": "0px",
+      "text": "新任务 ⌘N 工作 工作流 / 进行中 / 收件 / 成果 6 资源 专家 · "
+    },
+    {
+      "pt": "12px",
+      "pb": "0px",
+      "parentPb": "12px",
+      "parentPt": "12px",
+      "text": "L 账户与设置 1,180 credits"
+    },
+    {
+      "pt": "24px",
+      "pb": "0px",
+      "parentPb": "24px",
+      "parentPt": "24px",
+      "text": "断网只读 + 本地草稿保底 stale-offline"
+    }
+  ],
+  "switches": [
+    {
+      "w": 36,
+      "h": 22,
+      "border": "1px",
+      "knobW": 14,
+      "knobH": 14
+    },
+    {
+      "w": 36,
+      "h": 22,
+      "border": "1px",
+      "knobW": 14,
+      "knobH": 14
+    }
+  ],
+  "pressedChips": [],
+  "drawerInfo": null,
+  "redlines": {
+    "opacityAbuse": 0,
+    "boxInBox": 0,
+    "solidPrimarySpanBadges": 1
+  },
+  "visibleText": "LAYER 0 · EXTRACTED SURFACE CONTRACTS\nSage 2.7 导航栏、交互控件与主题矩阵规范\n\n从 81 个页面与仓库门禁萃取的三级响应式侧栏、设置页无障碍控件原语、状态胶囊内边距底线及 5 套三元主题矩阵\n\nWCAG 2.2 AA · VERIFIED\n1. 锁定左侧栏与三级折叠\n256 / 1024 / 56px\n\n固定拓扑：新任务/搜索 → 工作 → 资源 → 工作区（严格位于自动化下方）→ 左下角「账户与设置」。\n\n新任务\n⌘N\n工作\n工作流 / 进行中 / 收件 / 成果\n6\n资源\n专家 · 知识 · 扩展 · 自动化\n工作区（自动化下方）\n德国站 Listing 批量发布\nL\n账户与设置\n1,180 credits\n+\n⌘\nL\n2. 交互控件与胶囊底线\nARIA 原生语义\n\n开关、单选分段与下拉框均使用原生语义与足量内边距；所有带框状态胶囊强制 py-xs（4px）禁止 py-0。\n\n可切换开关 (`role=\"switch\"`)\n企业策略锁定\n已锁定\n浅色\n深色\nClaude 3.7 Sonnet\n低风险只读\n需要确认\n高危写入\n使用中\n3. 主题矩阵、字号与韧性态\n5 Themes · 13–34px\n\n五套主题 × 浅/深双色面均满足 >=4.5:1 对比度；x-large 下单行控件解锁 min-height: 36px；断网保留本地草稿。\n\nfashion-editorial（时尚·编辑）\n#c81e34 · 10px\nsage（标准·稳重）\n#396397 · 14px\nsharp-electric（新锐·电光）\n#5b3df5 · 18px\ncomfortable-legible（舒适·易读）\n#0f5e6b · 12px\nminimal-focus（极简·专注）\n#b53508 · 7px\n断网只读 + 本地草稿保底\nstale-offline",
+  "id": "node_6358413986448849587",
+  "title": "Sage 2.7 导航栏、交互控件与主题矩阵规范",
+  "declaredViewport": {
+    "width": 1280,
+    "height": 900
+  }
+}

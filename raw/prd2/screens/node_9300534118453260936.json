@@ -1,0 +1,19 @@
+{
+  "id": "node_9300534118453260936",
+  "title": "App端 · 98-S2 深色 · 独立站经营诊断卡（查算分离）",
+  "width": 1440,
+  "height": 1024,
+  "deviceType": "DESKTOP",
+  "screenType": "DESIGN",
+  "sourceUri": "screens/app-dark-session-commerce-diagnostics/index.html",
+  "canvasPosition": {
+    "x": 12600,
+    "y": 8548,
+    "width": 1440,
+    "height": 1024
+  },
+  "htmlCode": {
+    "mimeType": "text/html",
+    "name": "projects/11167952065278097692/files/node_9300534118453260936"
+  }
+}

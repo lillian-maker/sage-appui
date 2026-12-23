@@ -1,0 +1,19 @@
+{
+  "id": "node_9112274483468860209",
+  "title": "App端 · A06 会话 Plan Card 计划与步骤编辑态",
+  "width": 1440,
+  "height": 900,
+  "deviceType": "DESKTOP",
+  "screenType": "DESIGN",
+  "sourceUri": "screens/app-session-plan-card/index.html",
+  "canvasPosition": {
+    "x": 3600,
+    "y": 6180,
+    "width": 1440,
+    "height": 900
+  },
+  "htmlCode": {
+    "mimeType": "text/html",
+    "name": "projects/11167952065278097692/files/node_9112274483468860209"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "id": "node_12190861969561896338",
+  "title": "App端 · 110 极窄窗口 800 内容审核结果卡",
+  "width": 800,
+  "height": 900,
+  "deviceType": "TABLET",
+  "screenType": "DESIGN",
+  "sourceUri": "screens/app-narrow-session-audit-result-card-800/index.html",
+  "canvasPosition": {
+    "x": 12600,
+    "y": 22052,
+    "width": 800,
+    "height": 900
+  },
+  "htmlCode": {
+    "mimeType": "text/html",
+    "name": "projects/11167952065278097692/files/node_12190861969561896338"
+  }
+}

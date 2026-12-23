@@ -1,0 +1,19 @@
+{
+  "id": "node_14742076851742436615",
+  "title": "App端 · A04 详情抽屉浮层（1024 窄窗口）",
+  "width": 1024,
+  "height": 900,
+  "deviceType": "TABLET",
+  "screenType": "DESIGN",
+  "sourceUri": "screens/app-workflow-drawer-narrow-1024/index.html",
+  "canvasPosition": {
+    "x": 12600,
+    "y": 23208,
+    "width": 1024,
+    "height": 900
+  },
+  "htmlCode": {
+    "mimeType": "text/html",
+    "name": "projects/11167952065278097692/files/node_14742076851742436615"
+  }
+}

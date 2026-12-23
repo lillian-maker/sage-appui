@@ -1,0 +1,155 @@
+{
+  "vw": 1440,
+  "vh": 900,
+  "scrollWidth": 1440,
+  "clientWidth": 1440,
+  "scrollHeight": 900,
+  "rootStyle": "fashion-editorial",
+  "rootMode": "light",
+  "rootScale": "standard",
+  "cssRadiusVar": "10px",
+  "canvasBg": "rgb(251, 250, 247)",
+  "sidebar": {
+    "width": 256,
+    "height": 900,
+    "activeRows": [
+      "新任务 ⌘N"
+    ],
+    "activeCount": 1,
+    "wfHasBadge": false,
+    "accountEntry": {
+      "tag": "BUTTON",
+      "type": null,
+      "ariaHaspopup": "dialog",
+      "text": "账 账号与设置 已登录",
+      "avatarText": "账",
+      "height": 44
+    },
+    "navLabels": [
+      "新任务",
+      "搜索",
+      "工作流",
+      "进行中",
+      "收件",
+      "成果",
+      "专家",
+      "知识中心",
+      "扩展",
+      "自动化",
+      "用量"
+    ]
+  },
+  "zone0": {
+    "hasToplineBar": false,
+    "toplineHeight": 0,
+    "toplineTop": null,
+    "statusText": "已就绪",
+    "statusInPageHeader": false,
+    "bellInPageHeader": false
+  },
+  "btnBuckets": {
+    "total": 45,
+    "h36": 8,
+    "h32": 14,
+    "h28": 9,
+    "flat": 1,
+    "other": 13,
+    "wrapped": 0
+  },
+  "flatSamples": [
+    {
+      "txt": "演示剧本 · A10a-side-chat",
+      "h": 19,
+      "w": 210,
+      "cls": "session-title-edit"
+    }
+  ],
+  "hExamples": [
+    {
+      "txt": "演示剧本 · A10a-side-chat",
+      "h": 19,
+      "cls": "session-title-edit"
+    },
+    {
+      "txt": "对话",
+      "h": 26,
+      "cls": "sage-session-mode-tab"
+    },
+    {
+      "txt": "编排",
+      "h": 26,
+      "cls": "sage-session-mode-tab"
+    },
+    {
+      "txt": "侧面板",
+      "h": 32,
+      "cls": "text-button side-panel-toggle"
+    },
+    {
+      "txt": "已就绪",
+      "h": 26,
+      "cls": "shell-status"
+    },
+    {
+      "txt": "通知中心",
+      "h": 28,
+      "cls": "icon-button"
+    },
+    {
+      "txt": "编辑消息「第 1 轮分析指令：核对…」",
+      "h": 40,
+      "cls": "text-button"
+    },
+    {
+      "txt": "编辑消息「第 2 轮分析指令：核对…」",
+      "h": 40,
+      "cls": "text-button"
+    }
+  ],
+  "wrappedSamples": [],
+  "dimDisabled": [],
+  "dimVisible": [],
+  "footerChecks": [
+    {
+      "pt": 8,
+      "pb": 0,
+      "parentPb": 12,
+      "symmetric": false,
+      "cls": "delivery-next-steps"
+    },
+    {
+      "pt": 12,
+      "pb": 12,
+      "parentPb": 20,
+      "symmetric": false,
+      "cls": "sage-side-chat-drawer"
+    },
+    {
+      "pt": 8,
+      "pb": 0,
+      "parentPb": 12,
+      "symmetric": false,
+      "cls": "composer-bindings"
+    }
+  ],
+  "switches": [],
+  "drawer": {
+    "tag": "DIV",
+    "cls": "sage-side-chat-drawer",
+    "w": 400,
+    "h": 900,
+    "radius": "14px",
+    "shadow": "rgba(17, 17, 17, 0.08) 0px 10px 28px 0px, rgba(17, 17, 17, 0.04) 0px 1px 2px 0px"
+  },
+  "modal": null,
+  "settingsNav": null,
+  "code": "A10a",
+  "screenId": "node_12944188790444619555",
+  "label": "会话 Side-Chat 侧边追问抽屉",
+  "readyOk": true,
+  "consoleErrors": [],
+  "pageErrors": [],
+  "ghosts": [],
+  "banned": [],
+  "visibleTextLen": 1750
+}

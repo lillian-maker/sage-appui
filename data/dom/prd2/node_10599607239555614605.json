@@ -1,0 +1,229 @@
+{
+  "viewport": {
+    "vw": 1440,
+    "vh": 1024,
+    "scrollW": 1440,
+    "scrollH": 1024,
+    "rootH": 900
+  },
+  "tokens": {
+    "bodyBg": "rgb(14, 13, 12)",
+    "bodyColor": "rgb(243, 240, 234)",
+    "bodyFont": "Manrope, \"Noto Sans SC\", -apple-system, \"system-ui\", sans-serif",
+    "bodyFs": "16px",
+    "rootBg": "rgb(14, 13, 12)",
+    "h1Text": "北美独立站运费与库存巡检",
+    "h1Font": "Manrope, sans-serif",
+    "h1Fs": "16px",
+    "sidebarBg": "rgb(22, 20, 18)",
+    "sidebarW": 256,
+    "primaryBtnBg": null
+  },
+  "sidebar": {
+    "itemCount": 13,
+    "items": [
+      {
+        "text": "新任务 ⌘N",
+        "h": 27,
+        "bg": "rgba(0, 0, 0, 0)",
+        "cls": "flex items-center justify-between px-md py-xs rounded-control text-dark-muted hover:bg-dark-overlay font-body text-body-sm"
+      },
+      {
+        "text": "搜索 ⌘K",
+        "h": 27,
+        "bg": "rgba(0, 0, 0, 0)",
+        "cls": "flex items-center justify-between px-md py-xs rounded-control text-dark-muted hover:bg-dark-overlay font-body text-body-sm"
+      },
+      {
+        "text": "工作流",
+        "h": 27,
+        "bg": "rgba(0, 0, 0, 0)",
+        "cls": "flex items-center gap-sm px-md py-xs rounded-control text-dark-muted hover:bg-dark-overlay font-body text-body-sm"
+      },
+      {
+        "text": "进行中 6",
+        "h": 27,
+        "bg": "rgba(0, 0, 0, 0)",
+        "cls": "flex items-center justify-between px-md py-xs rounded-control text-dark-muted hover:bg-dark-overlay font-body text-body-sm"
+      },
+      {
+        "text": "收件 9",
+        "h": 27,
+        "bg": "rgba(0, 0, 0, 0)",
+        "cls": "flex items-center justify-between px-md py-xs rounded-control text-dark-muted hover:bg-dark-overlay font-body text-body-sm"
+      },
+      {
+        "text": "成果",
+        "h": 27,
+        "bg": "rgba(0, 0, 0, 0)",
+        "cls": "flex items-center gap-sm px-md py-xs rounded-control text-dark-muted hover:bg-dark-overlay font-body text-body-sm"
+      },
+      {
+        "text": "专家",
+        "h": 27,
+        "bg": "rgba(0, 0, 0, 0)",
+        "cls": "flex items-center gap-sm px-md py-xs rounded-control text-dark-muted hover:bg-dark-overlay font-body text-body-sm"
+      },
+      {
+        "text": "知识中心",
+        "h": 27,
+        "bg": "rgba(0, 0, 0, 0)",
+        "cls": "flex items-center gap-sm px-md py-xs rounded-control text-dark-muted hover:bg-dark-overlay font-body text-body-sm"
+      },
+      {
+        "text": "扩展",
+        "h": 27,
+        "bg": "rgba(0, 0, 0, 0)",
+        "cls": "flex items-center gap-sm px-md py-xs rounded-control text-dark-muted hover:bg-dark-overlay font-body text-body-sm"
+      },
+      {
+        "text": "自动化",
+        "h": 27,
+        "bg": "rgba(0, 0, 0, 0)",
+        "cls": "flex items-center gap-sm px-md py-xs rounded-control text-dark-muted hover:bg-dark-overlay font-body text-body-sm"
+      },
+      {
+        "text": "全部任务",
+        "h": 25,
+        "bg": "rgb(43, 39, 34)",
+        "cls": "px-md py-xs rounded-control bg-dark-overlay text-dark-ink font-caption text-caption-sm truncate"
+      },
+      {
+        "text": "德国站 Listing 批量发布与同步",
+        "h": 25,
+        "bg": "rgb(43, 39, 34)",
+        "cls": "px-md py-xs rounded-control bg-dark-overlay text-dark-ink font-caption text-caption-sm truncate"
+      },
+      {
+        "text": "吸奶器主图合规审核",
+        "h": 25,
+        "bg": "rgba(0, 0, 0, 0)",
+        "cls": "px-md py-xs rounded-control text-dark-muted hover:bg-dark-overlay font-caption text-caption-sm truncate"
+      }
+    ],
+    "activeHighlights": [
+      {
+        "text": "全部任务",
+        "bg": "rgb(43, 39, 34)",
+        "cls": "px-md py-xs rounded-control bg-dark-overlay text-dark-ink font-caption text-caption-sm truncate"
+      },
+      {
+        "text": "德国站 Listing 批量发布与同步",
+        "bg": "rgb(43, 39, 34)",
+        "cls": "px-md py-xs rounded-control bg-dark-overlay text-dark-ink font-caption text-caption-sm truncate"
+      }
+    ],
+    "leftBorderBars": 0,
+    "workflowHasRedDot": false,
+    "accountEntry": null
+  },
+  "zone0": {
+    "present": false,
+    "readyText": false,
+    "hasBell": false,
+    "topbarHeight": null
+  },
+  "buttons": {
+    "total": 5,
+    "wrappedButtons": 0,
+    "flattenedButtons": 5,
+    "sample": [
+      {
+        "text": "编排",
+        "w": 50.3,
+        "h": 18.6,
+        "fs": "12px",
+        "lh": "16.8px",
+        "textBoxTrim": "trim-both",
+        "bg": "rgb(26, 24, 21)",
+        "radius": "6px",
+        "whiteSpace": "normal",
+        "top": 13,
+        "left": 1366
+      },
+      {
+        "text": "调整满减阈值（进审批）",
+        "w": 157.3,
+        "h": 16.6,
+        "fs": "12px",
+        "lh": "16.8px",
+        "textBoxTrim": "trim-both",
+        "bg": "rgb(243, 240, 234)",
+        "radius": "6px",
+        "whiteSpace": "normal",
+        "top": 432,
+        "left": 389
+      },
+      {
+        "text": "同步至 Shopify",
+        "w": 107.8,
+        "h": 18.6,
+        "fs": "12px",
+        "lh": "16.8px",
+        "textBoxTrim": "trim-both",
+        "bg": "rgb(34, 31, 27)",
+        "radius": "6px",
+        "whiteSpace": "normal",
+        "top": 431,
+        "left": 554
+      },
+      {
+        "text": "批量改运费模板",
+        "w": 110.8,
+        "h": 18.6,
+        "fs": "12px",
+        "lh": "16.8px",
+        "textBoxTrim": "trim-both",
+        "bg": "rgb(34, 31, 27)",
+        "radius": "6px",
+        "whiteSpace": "normal",
+        "top": 431,
+        "left": 670
+      },
+      {
+        "text": "展开原始诊断详情",
+        "w": 115,
+        "h": 18.6,
+        "fs": "12px",
+        "lh": "16.8px",
+        "textBoxTrim": "trim-both",
+        "bg": "rgba(34, 31, 27, 0.6)",
+        "radius": "6px",
+        "whiteSpace": "normal",
+        "top": 487,
+        "left": 932
+      }
+    ]
+  },
+  "footerSymmetry": [
+    {
+      "pt": "12px",
+      "pb": "0px",
+      "parentPb": "12px",
+      "parentPt": "12px",
+      "text": "李 账号与设置 本期已用 1,180 credits"
+    },
+    {
+      "pt": "12px",
+      "pb": "12px",
+      "parentPb": "0px",
+      "parentPt": "0px",
+      "text": "受控行动接缝 (Action Seam) · 仅允许白名单 intent 调整满"
+    }
+  ],
+  "switches": [],
+  "pressedChips": [],
+  "drawerInfo": null,
+  "redlines": {
+    "opacityAbuse": 0,
+    "boxInBox": 0,
+    "solidPrimarySpanBadges": 0
+  },
+  "visibleText": "Sage\n新任务\n⌘N\n搜索\n⌘K\n工作\n工作流\n进行中\n6\n收件\n9\n成果\n资源\n专家\n知识中心\n扩展\n自动化\n工作区\n全部任务\n德国站 Listing 批量发布与同步\n吸奶器主图合规审核\n李\n账号与设置\n本期已用 1,180 credits\n北美独立站运费与库存巡检\n深色 · Action Seam\n编排\n明\n明镜\n运营分析\n15:08\n\n已核对近 14 天美国站物流与库存明细。建议将满包邮门槛从 $49 调整至 $59。\n\n操作链接已熔断\n正文中的非受控链接\n修改运费 (app://update-shipping)\n已在 AST 阶段剥离为纯文本，请使用下方受控行动按钮执行。\n库存与运费影响明细\n2026-11-26 至 2026-12-09 · USD\n·\n结构容错对齐 · 已补齐默认对齐\nSKU\t可用库存\t单均运费\t状态\nX1-DE-AIR\t312 件\t$6.80\t充足\nX1-FILTER-PRO\t48 件\t$4.20\t低库存\n受控行动接缝 (Action Seam) · 仅允许白名单 intent\n调整满减阈值（进审批）\n同步至 Shopify\n批量改运费模板\n结构降级展示 (Fallback)\n第三方 ERP 仓库回传结构与预期不匹配，已保留原始脱敏载荷\n展开原始诊断详情\n为避免吞没异常或静默丢弃数据，系统已将本次未通过校验的响应映射为降级块，不影响主流程继续。\n契约状态\n审批 1\n✓\nMarkdown 操作链接熔断\n已拦截 1 条 app:// 伪造动作\n!\n受控行动接缝拦截\n2 个按钮因连接器/权限置灰",
+  "id": "node_10599607239555614605",
+  "title": "App端 · 98-S1 深色 · 会话输出契约与行动接缝",
+  "declaredViewport": {
+    "width": 1440,
+    "height": 1024
+  }
+}
