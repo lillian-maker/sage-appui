@@ -1,0 +1,596 @@
+{
+  "schema": "sage.stitch-t09-app-pages.v1",
+  "createdAt": "2026-12-23T10:10:58.167Z",
+  "description": "T-09 对比扩展：13 个实机导航页 × V2 权威视口，baseline 校验并复用 tmp/stitch-baseline-27 全量基准缓存（缺失时现渲）+ candidate（Sage 实机 Electron 截图）+ compare v2（阳性对照 = 同尺寸另一页基准或探针）；appPageMatch=page 仅表示导航页匹配，不构成状态验收",
+  "instrument": {
+    "compare": "scripts/visual-fidelity/compare.mjs",
+    "schema": "sage.visual-fidelity.compare.v2"
+  },
+  "screens": [
+    {
+      "id": "app13-new-task-1440x900",
+      "screenId": "node_7122358522196340610",
+      "title": "App端 · 03 新建任务",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "appPage": "新任务",
+      "appPageMatch": "page",
+      "baseline": {
+        "file": "/Users/ll/Documents/Sage/.audit/prd-code-diff/live-electron/app13/baseline-app13-new-task-1440x900.png",
+        "width": 1440,
+        "height": 900,
+        "bytes": 135301,
+        "sha256": "8a6afc77dae44d1b3af73f950870d4be39adce3c2d6944378720e13c7086d2b1",
+        "sourceSha256": "9fe19d526531f031890ce1c71a0023984fa87fde0ce0a348fe279cd092630b6d"
+      },
+      "candidate": {
+        "file": "/Users/ll/Documents/Sage/.audit/prd-code-diff/live-electron/app13/candidate-app13-new-task-1440x900.png",
+        "width": 1440,
+        "height": 900,
+        "bytes": 142853,
+        "sha256": "40d20efa599b8a08698567346f3432a1f0c9c470302bb229da9a4b4d02b8b928"
+      },
+      "control": {
+        "screenId": "node_8551278938256812716",
+        "candidateId": null,
+        "file": "/Users/ll/Documents/Sage/.audit/prd-code-diff/live-electron/app13/baseline-app13-workflow-1440x900.png",
+        "width": 1440,
+        "height": 900,
+        "bytes": 168218,
+        "sha256": "411ac0f34e6e7a4f48d8027ee9a04abc50a9c8856dc19eca5b9e63aadcd2285e"
+      },
+      "compareExitCode": 2,
+      "verdict": "invalid",
+      "alignmentRatio": 0.909,
+      "regionsTotal": 144,
+      "regionsScored": 66,
+      "regionsMatched": 60,
+      "regionsFlat": 78,
+      "controlAlignmentRatio": 0.945,
+      "controlRegionsScored": 55,
+      "compareFile": "/Users/ll/Documents/Sage/.audit/prd-code-diff/live-electron/app13/compare-app13-new-task-1440x900.json"
+    },
+    {
+      "id": "app13-search-1440x900",
+      "screenId": "node_14737326481006823184",
+      "title": "App端 · 26 全局搜索",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "appPage": "搜索",
+      "appPageMatch": "page",
+      "baseline": {
+        "file": "/Users/ll/Documents/Sage/.audit/prd-code-diff/live-electron/app13/baseline-app13-search-1440x900.png",
+        "width": 1440,
+        "height": 900,
+        "bytes": 116992,
+        "sha256": "c7fba433bfa50391e04daf90ada65fc8b754f628b2658266c0bf3e4632301204",
+        "sourceSha256": "3d98a500fc10978fc75f06d5be9d459d94a44013412ebf9925a689a4449c6104"
+      },
+      "candidate": {
+        "file": "/Users/ll/Documents/Sage/.audit/prd-code-diff/live-electron/app13/candidate-app13-search-1440x900.png",
+        "width": 1440,
+        "height": 900,
+        "bytes": 123783,
+        "sha256": "a310732fd8876f2b3faf13397d58d6055f6d3d550e30e21a7e1078ac96eaa25b"
+      },
+      "control": {
+        "screenId": "node_7122358522196340610",
+        "candidateId": null,
+        "file": "/Users/ll/Documents/Sage/.audit/prd-code-diff/live-electron/app13/baseline-app13-new-task-1440x900.png",
+        "width": 1440,
+        "height": 900,
+        "bytes": 135301,
+        "sha256": "8a6afc77dae44d1b3af73f950870d4be39adce3c2d6944378720e13c7086d2b1"
+      },
+      "compareExitCode": 2,
+      "verdict": "invalid",
+      "alignmentRatio": 0.808,
+      "regionsTotal": 144,
+      "regionsScored": 26,
+      "regionsMatched": 21,
+      "regionsFlat": 118,
+      "controlAlignmentRatio": 0.956,
+      "controlRegionsScored": 45,
+      "compareFile": "/Users/ll/Documents/Sage/.audit/prd-code-diff/live-electron/app13/compare-app13-search-1440x900.json"
+    },
+    {
+      "id": "app13-workflow-1440x900",
+      "screenId": "node_8551278938256812716",
+      "title": "App端 · A01 工作流",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "appPage": "工作流",
+      "appPageMatch": "page",
+      "baseline": {
+        "file": "/Users/ll/Documents/Sage/.audit/prd-code-diff/live-electron/app13/baseline-app13-workflow-1440x900.png",
+        "width": 1440,
+        "height": 900,
+        "bytes": 168218,
+        "sha256": "411ac0f34e6e7a4f48d8027ee9a04abc50a9c8856dc19eca5b9e63aadcd2285e",
+        "sourceSha256": "96a1f65ac6524e29e5a0238a4744c13978ecaabd3cf734aa1202de1db95fd253"
+      },
+      "candidate": {
+        "file": "/Users/ll/Documents/Sage/.audit/prd-code-diff/live-electron/app13/candidate-app13-workflow-1440x900.png",
+        "width": 1440,
+        "height": 900,
+        "bytes": 202623,
+        "sha256": "7ca38538ab2350bb1786654c507261b2836a4f0304561cdacc0b50845820ac09"
+      },
+      "control": {
+        "screenId": "node_7122358522196340610",
+        "candidateId": null,
+        "file": "/Users/ll/Documents/Sage/.audit/prd-code-diff/live-electron/app13/baseline-app13-new-task-1440x900.png",
+        "width": 1440,
+        "height": 900,
+        "bytes": 135301,
+        "sha256": "8a6afc77dae44d1b3af73f950870d4be39adce3c2d6944378720e13c7086d2b1"
+      },
+      "compareExitCode": 2,
+      "verdict": "invalid",
+      "alignmentRatio": 0.921,
+      "regionsTotal": 144,
+      "regionsScored": 76,
+      "regionsMatched": 70,
+      "regionsFlat": 68,
+      "controlAlignmentRatio": 0.945,
+      "controlRegionsScored": 55,
+      "compareFile": "/Users/ll/Documents/Sage/.audit/prd-code-diff/live-electron/app13/compare-app13-workflow-1440x900.json"
+    },
+    {
+      "id": "app13-experts-1440x900",
+      "screenId": "node_16841272954448933559",
+      "title": "App端 · 27 专家目录",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "appPage": "专家",
+      "appPageMatch": "page",
+      "baseline": {
+        "file": "/Users/ll/Documents/Sage/.audit/prd-code-diff/live-electron/app13/baseline-app13-experts-1440x900.png",
+        "width": 1440,
+        "height": 900,
+        "bytes": 202870,
+        "sha256": "5da88b0d997b3c07f46b6ad1f2f7b205a14b1badbd21103b026afe9d7cb887ed",
+        "sourceSha256": "ddb1ed8e4801f8f028f4314ff11dabb6c6204874c646721b8a6f95579f9a1a33"
+      },
+      "candidate": {
+        "file": "/Users/ll/Documents/Sage/.audit/prd-code-diff/live-electron/app13/candidate-app13-experts-1440x900.png",
+        "width": 1440,
+        "height": 900,
+        "bytes": 225145,
+        "sha256": "000571de5201fc3e4d4e1d8c26070c3782d4805413f2427fd1647f214f4719b5"
+      },
+      "control": {
+        "screenId": "node_7122358522196340610",
+        "candidateId": null,
+        "file": "/Users/ll/Documents/Sage/.audit/prd-code-diff/live-electron/app13/baseline-app13-new-task-1440x900.png",
+        "width": 1440,
+        "height": 900,
+        "bytes": 135301,
+        "sha256": "8a6afc77dae44d1b3af73f950870d4be39adce3c2d6944378720e13c7086d2b1"
+      },
+      "compareExitCode": 1,
+      "verdict": "failed",
+      "alignmentRatio": 0.885,
+      "regionsTotal": 144,
+      "regionsScored": 78,
+      "regionsMatched": 69,
+      "regionsFlat": 66,
+      "controlAlignmentRatio": 0.877,
+      "controlRegionsScored": 65,
+      "compareFile": "/Users/ll/Documents/Sage/.audit/prd-code-diff/live-electron/app13/compare-app13-experts-1440x900.json"
+    },
+    {
+      "id": "app13-knowledge-1440x900",
+      "screenId": "node_11378458243446537301",
+      "title": "App端 · 39 知识中心",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "appPage": "知识中心",
+      "appPageMatch": "page",
+      "baseline": {
+        "file": "/Users/ll/Documents/Sage/.audit/prd-code-diff/live-electron/app13/baseline-app13-knowledge-1440x900.png",
+        "width": 1440,
+        "height": 900,
+        "bytes": 267341,
+        "sha256": "1be20c72a6965c387c7628b052a5bead1cf54491e279f099673274d73eeb5d04",
+        "sourceSha256": "460938d6442099b31aa163106cd6dfe0231925c53aab3e4d47c5f71673579405"
+      },
+      "candidate": {
+        "file": "/Users/ll/Documents/Sage/.audit/prd-code-diff/live-electron/app13/candidate-app13-knowledge-1440x900.png",
+        "width": 1440,
+        "height": 900,
+        "bytes": 116216,
+        "sha256": "cbbf9ca951e508689e440d55684ba2e62819a632d6cda2d426e6e8d3762debed"
+      },
+      "control": {
+        "screenId": "node_7122358522196340610",
+        "candidateId": null,
+        "file": "/Users/ll/Documents/Sage/.audit/prd-code-diff/live-electron/app13/baseline-app13-new-task-1440x900.png",
+        "width": 1440,
+        "height": 900,
+        "bytes": 135301,
+        "sha256": "8a6afc77dae44d1b3af73f950870d4be39adce3c2d6944378720e13c7086d2b1"
+      },
+      "compareExitCode": 0,
+      "verdict": "passed",
+      "alignmentRatio": 0.921,
+      "regionsTotal": 144,
+      "regionsScored": 63,
+      "regionsMatched": 58,
+      "regionsFlat": 81,
+      "controlAlignmentRatio": 0.892,
+      "controlRegionsScored": 65,
+      "compareFile": "/Users/ll/Documents/Sage/.audit/prd-code-diff/live-electron/app13/compare-app13-knowledge-1440x900.json"
+    },
+    {
+      "id": "app13-extensions-1440x900",
+      "screenId": "node_10803004661731719531",
+      "title": "App端 · A14 扩展管理 › 扩展包",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "appPage": "扩展",
+      "appPageMatch": "page",
+      "baseline": {
+        "file": "/Users/ll/Documents/Sage/.audit/prd-code-diff/live-electron/app13/baseline-app13-extensions-1440x900.png",
+        "width": 1440,
+        "height": 900,
+        "bytes": 128767,
+        "sha256": "0ab5fdf5ffe39013c4437f8717df98f649fac8070ac586c3cbab869800542e16",
+        "sourceSha256": "d2ea0b63ebc3be59241c8b0d4bacbc9a29dd4a73a248f64fd5f8302910fc503d"
+      },
+      "candidate": {
+        "file": "/Users/ll/Documents/Sage/.audit/prd-code-diff/live-electron/app13/candidate-app13-extensions-1440x900.png",
+        "width": 1440,
+        "height": 900,
+        "bytes": 153930,
+        "sha256": "d16db48e31e6b829884655d88332306678d449fa5e2d839d485051d8189fa8f2"
+      },
+      "control": {
+        "screenId": "node_7122358522196340610",
+        "candidateId": null,
+        "file": "/Users/ll/Documents/Sage/.audit/prd-code-diff/live-electron/app13/baseline-app13-new-task-1440x900.png",
+        "width": 1440,
+        "height": 900,
+        "bytes": 135301,
+        "sha256": "8a6afc77dae44d1b3af73f950870d4be39adce3c2d6944378720e13c7086d2b1"
+      },
+      "compareExitCode": 0,
+      "verdict": "passed",
+      "alignmentRatio": 0.9,
+      "regionsTotal": 144,
+      "regionsScored": 50,
+      "regionsMatched": 45,
+      "regionsFlat": 94,
+      "controlAlignmentRatio": 0.868,
+      "controlRegionsScored": 38,
+      "compareFile": "/Users/ll/Documents/Sage/.audit/prd-code-diff/live-electron/app13/compare-app13-extensions-1440x900.json"
+    },
+    {
+      "id": "app13-inbox-1440x900",
+      "screenId": "node_10240129445266952018",
+      "title": "App端 · 48 收件（待我决定）",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "appPage": "收件",
+      "appPageMatch": "page",
+      "baseline": {
+        "file": "/Users/ll/Documents/Sage/.audit/prd-code-diff/live-electron/app13/baseline-app13-inbox-1440x900.png",
+        "width": 1440,
+        "height": 900,
+        "bytes": 189487,
+        "sha256": "67d0a67d90515f3ce565f09395b8712c872371f6f2435c3ec2413238593a502d",
+        "sourceSha256": "77c7950ec64e76958fc0f4dc233153314b351d42f454b39b2a56104bea1bf0d8"
+      },
+      "candidate": {
+        "file": "/Users/ll/Documents/Sage/.audit/prd-code-diff/live-electron/app13/candidate-app13-inbox-1440x900.png",
+        "width": 1440,
+        "height": 900,
+        "bytes": 70765,
+        "sha256": "b4f47f82e26e55dd15a3ca99654dd2201b58a9a4f840cb08657dcfc1a84806c9"
+      },
+      "control": {
+        "screenId": "node_7122358522196340610",
+        "candidateId": null,
+        "file": "/Users/ll/Documents/Sage/.audit/prd-code-diff/live-electron/app13/baseline-app13-new-task-1440x900.png",
+        "width": 1440,
+        "height": 900,
+        "bytes": 135301,
+        "sha256": "8a6afc77dae44d1b3af73f950870d4be39adce3c2d6944378720e13c7086d2b1"
+      },
+      "compareExitCode": 2,
+      "verdict": "invalid",
+      "alignmentRatio": 0.872,
+      "regionsTotal": 144,
+      "regionsScored": 39,
+      "regionsMatched": 34,
+      "regionsFlat": 105,
+      "controlAlignmentRatio": 0.906,
+      "controlRegionsScored": 53,
+      "compareFile": "/Users/ll/Documents/Sage/.audit/prd-code-diff/live-electron/app13/compare-app13-inbox-1440x900.json"
+    },
+    {
+      "id": "app13-artifacts-1440x900",
+      "screenId": "node_9455389801435077729",
+      "title": "App端 · 54 成果",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "appPage": "成果",
+      "appPageMatch": "page",
+      "baseline": {
+        "file": "/Users/ll/Documents/Sage/.audit/prd-code-diff/live-electron/app13/baseline-app13-artifacts-1440x900.png",
+        "width": 1440,
+        "height": 900,
+        "bytes": 143015,
+        "sha256": "11a2e0cdb7a60f5214be13d2345575a53eb3c9775324c7e4575dd6b4e2425161",
+        "sourceSha256": "b9c968e093ac32396cb7a2a1334f1c429aae6f1445d7b98f362517fcb5f48990"
+      },
+      "candidate": {
+        "file": "/Users/ll/Documents/Sage/.audit/prd-code-diff/live-electron/app13/candidate-app13-artifacts-1440x900.png",
+        "width": 1440,
+        "height": 900,
+        "bytes": 60842,
+        "sha256": "113ec2abb967f13a61549c16c9dbb4ab0c8d4b6e4fe056a17f545b36eebf8651"
+      },
+      "control": {
+        "screenId": "node_7122358522196340610",
+        "candidateId": null,
+        "file": "/Users/ll/Documents/Sage/.audit/prd-code-diff/live-electron/app13/baseline-app13-new-task-1440x900.png",
+        "width": 1440,
+        "height": 900,
+        "bytes": 135301,
+        "sha256": "8a6afc77dae44d1b3af73f950870d4be39adce3c2d6944378720e13c7086d2b1"
+      },
+      "compareExitCode": 0,
+      "verdict": "passed",
+      "alignmentRatio": 0.938,
+      "regionsTotal": 144,
+      "regionsScored": 32,
+      "regionsMatched": 30,
+      "regionsFlat": 112,
+      "controlAlignmentRatio": 0.913,
+      "controlRegionsScored": 46,
+      "compareFile": "/Users/ll/Documents/Sage/.audit/prd-code-diff/live-electron/app13/compare-app13-artifacts-1440x900.json"
+    },
+    {
+      "id": "app13-automations-1440x900",
+      "screenId": "node_15732003075981349621",
+      "title": "App端 · 57 自动化",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "appPage": "自动化",
+      "appPageMatch": "page",
+      "baseline": {
+        "file": "/Users/ll/Documents/Sage/.audit/prd-code-diff/live-electron/app13/baseline-app13-automations-1440x900.png",
+        "width": 1440,
+        "height": 900,
+        "bytes": 147299,
+        "sha256": "28065e7b576ae025b8979e490aa11fa1ba8ce0e9367513a02b7b106d306b3305",
+        "sourceSha256": "453d965d924aec4e863e7fc35fd85a4f2aeab4ea5b15a2f8b81d34ed6c57ed4f"
+      },
+      "candidate": {
+        "file": "/Users/ll/Documents/Sage/.audit/prd-code-diff/live-electron/app13/candidate-app13-automations-1440x900.png",
+        "width": 1440,
+        "height": 900,
+        "bytes": 118457,
+        "sha256": "c6314bb78bf6e5ff9b6067f8a613550b1d5260ba4ebd1ec74600a4ce1d9056ff"
+      },
+      "control": {
+        "screenId": "node_7122358522196340610",
+        "candidateId": null,
+        "file": "/Users/ll/Documents/Sage/.audit/prd-code-diff/live-electron/app13/baseline-app13-new-task-1440x900.png",
+        "width": 1440,
+        "height": 900,
+        "bytes": 135301,
+        "sha256": "8a6afc77dae44d1b3af73f950870d4be39adce3c2d6944378720e13c7086d2b1"
+      },
+      "compareExitCode": 0,
+      "verdict": "passed",
+      "alignmentRatio": 0.965,
+      "regionsTotal": 144,
+      "regionsScored": 57,
+      "regionsMatched": 55,
+      "regionsFlat": 87,
+      "controlAlignmentRatio": 0.955,
+      "controlRegionsScored": 44,
+      "compareFile": "/Users/ll/Documents/Sage/.audit/prd-code-diff/live-electron/app13/compare-app13-automations-1440x900.json"
+    },
+    {
+      "id": "app13-in-progress-1440x900",
+      "screenId": "node_8555411049583612665",
+      "title": "App端 · 15 进行中总览",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "appPage": "进行中",
+      "appPageMatch": "page",
+      "baseline": {
+        "file": "/Users/ll/Documents/Sage/.audit/prd-code-diff/live-electron/app13/baseline-app13-in-progress-1440x900.png",
+        "width": 1440,
+        "height": 900,
+        "bytes": 128799,
+        "sha256": "f66b2ea660df03c4dfb8515656e626f614bf3f32ad2225c0453c05bb4605d176",
+        "sourceSha256": "149a1e7d382c870fceaafdefe3257beef5f5e247b2a64dfeeed6668d1631a0f8"
+      },
+      "candidate": {
+        "file": "/Users/ll/Documents/Sage/.audit/prd-code-diff/live-electron/app13/candidate-app13-in-progress-1440x900.png",
+        "width": 1440,
+        "height": 900,
+        "bytes": 61864,
+        "sha256": "1ef4cc518690ec6054f3c21eaac852d5fc21465f3433d96df18e267ade8b758f"
+      },
+      "control": {
+        "screenId": "node_7122358522196340610",
+        "candidateId": null,
+        "file": "/Users/ll/Documents/Sage/.audit/prd-code-diff/live-electron/app13/baseline-app13-new-task-1440x900.png",
+        "width": 1440,
+        "height": 900,
+        "bytes": 135301,
+        "sha256": "8a6afc77dae44d1b3af73f950870d4be39adce3c2d6944378720e13c7086d2b1"
+      },
+      "compareExitCode": 0,
+      "verdict": "passed",
+      "alignmentRatio": 1,
+      "regionsTotal": 144,
+      "regionsScored": 36,
+      "regionsMatched": 36,
+      "regionsFlat": 108,
+      "controlAlignmentRatio": 0.957,
+      "controlRegionsScored": 46,
+      "compareFile": "/Users/ll/Documents/Sage/.audit/prd-code-diff/live-electron/app13/compare-app13-in-progress-1440x900.json"
+    },
+    {
+      "id": "app13-workspace-1440x900",
+      "screenId": "node_18230488464774649683",
+      "title": "App端 · 16 工作区总览",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "appPage": "工作区",
+      "appPageMatch": "page",
+      "baseline": {
+        "file": "/Users/ll/Documents/Sage/.audit/prd-code-diff/live-electron/app13/baseline-app13-workspace-1440x900.png",
+        "width": 1440,
+        "height": 900,
+        "bytes": 164638,
+        "sha256": "7757fd854cf13bc55a9fb8f1eb9b68a0068c52b07558c149dc733f6b3cdf47c3",
+        "sourceSha256": "cb9e2f441e57e830c3efce2db1a4dc5972eb7cc9997849c2c847cd789df72b8f"
+      },
+      "candidate": {
+        "file": "/Users/ll/Documents/Sage/.audit/prd-code-diff/live-electron/app13/candidate-app13-workspace-1440x900.png",
+        "width": 1440,
+        "height": 900,
+        "bytes": 56170,
+        "sha256": "9477868208e2d3484fcd37b5a47945094cd831c09cdb2398ea1bf4832416e012"
+      },
+      "control": {
+        "screenId": "node_7122358522196340610",
+        "candidateId": null,
+        "file": "/Users/ll/Documents/Sage/.audit/prd-code-diff/live-electron/app13/baseline-app13-new-task-1440x900.png",
+        "width": 1440,
+        "height": 900,
+        "bytes": 135301,
+        "sha256": "8a6afc77dae44d1b3af73f950870d4be39adce3c2d6944378720e13c7086d2b1"
+      },
+      "compareExitCode": 0,
+      "verdict": "passed",
+      "alignmentRatio": 1,
+      "regionsTotal": 144,
+      "regionsScored": 33,
+      "regionsMatched": 33,
+      "regionsFlat": 111,
+      "controlAlignmentRatio": 0.977,
+      "controlRegionsScored": 43,
+      "compareFile": "/Users/ll/Documents/Sage/.audit/prd-code-diff/live-electron/app13/compare-app13-workspace-1440x900.json"
+    },
+    {
+      "id": "app13-all-tasks-1440x900",
+      "screenId": "node_7307877746428915611",
+      "title": "App端 · 15b 全部任务列表",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "appPage": "全部任务",
+      "appPageMatch": "page",
+      "baseline": {
+        "file": "/Users/ll/Documents/Sage/.audit/prd-code-diff/live-electron/app13/baseline-app13-all-tasks-1440x900.png",
+        "width": 1440,
+        "height": 900,
+        "bytes": 115633,
+        "sha256": "48407a6ccb7672ffeed37436dfc8ddd08abebcba38ff0b0fc6ea20c0bba847f2",
+        "sourceSha256": "57c4fd365383515ad943edac2a7e4ba8bbb0bf89f2b393853805202b08057db4"
+      },
+      "candidate": {
+        "file": "/Users/ll/Documents/Sage/.audit/prd-code-diff/live-electron/app13/candidate-app13-all-tasks-1440x900.png",
+        "width": 1440,
+        "height": 900,
+        "bytes": 73441,
+        "sha256": "fc13f00cc429bb4c6a495abb6590acf72628ea5c5759e83e77fd9e632860150c"
+      },
+      "control": {
+        "screenId": "node_16841272954448933559",
+        "candidateId": null,
+        "file": "/Users/ll/Documents/Sage/.audit/prd-code-diff/live-electron/app13/baseline-app13-experts-1440x900.png",
+        "width": 1440,
+        "height": 900,
+        "bytes": 202870,
+        "sha256": "5da88b0d997b3c07f46b6ad1f2f7b205a14b1badbd21103b026afe9d7cb887ed"
+      },
+      "compareExitCode": 0,
+      "verdict": "passed",
+      "alignmentRatio": 1,
+      "regionsTotal": 144,
+      "regionsScored": 41,
+      "regionsMatched": 41,
+      "regionsFlat": 103,
+      "controlAlignmentRatio": 0.965,
+      "controlRegionsScored": 57,
+      "compareFile": "/Users/ll/Documents/Sage/.audit/prd-code-diff/live-electron/app13/compare-app13-all-tasks-1440x900.json"
+    },
+    {
+      "id": "app13-settings-billing-1440x900",
+      "screenId": "node_5121386754694372002",
+      "title": "App端 · 68 设置与外观",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "appPage": "账号与设置",
+      "appPageMatch": "page",
+      "baseline": {
+        "file": "/Users/ll/Documents/Sage/.audit/prd-code-diff/live-electron/app13/baseline-app13-settings-billing-1440x900.png",
+        "width": 1440,
+        "height": 900,
+        "bytes": 165846,
+        "sha256": "6cde1defc53a184a2c0df50783aa4235a39022df294e92ff8c6e544ea73ea4cb",
+        "sourceSha256": "8edef2d98384ec73a1430ec2d88a3705e1f14b13658b19eae77e5ac1c326863f"
+      },
+      "candidate": {
+        "file": "/Users/ll/Documents/Sage/.audit/prd-code-diff/live-electron/app13/candidate-app13-settings-billing-1440x900.png",
+        "width": 1440,
+        "height": 900,
+        "bytes": 178713,
+        "sha256": "b289093419ab2415679b2cce88b63dd029783a2bf88914cbba1173948daef8b3"
+      },
+      "control": {
+        "screenId": null,
+        "candidateId": "control-app-newtask-1440x900",
+        "file": "/Users/ll/Documents/Sage/.audit/prd-code-diff/live-electron/app13/candidate-control-app-newtask-1440x900.png",
+        "width": 1440,
+        "height": 900,
+        "bytes": 140760,
+        "sha256": "42f14800d240ea81cdece2bdacd9b631e25972f1a333fac5ba9b8d7333ecc165"
+      },
+      "compareExitCode": 0,
+      "verdict": "passed",
+      "alignmentRatio": 1,
+      "regionsTotal": 144,
+      "regionsScored": 104,
+      "regionsMatched": 104,
+      "regionsFlat": 40,
+      "controlAlignmentRatio": 0.979,
+      "controlRegionsScored": 94,
+      "compareFile": "/Users/ll/Documents/Sage/.audit/prd-code-diff/live-electron/app13/compare-app13-settings-billing-1440x900.json"
+    }
+  ]
+}
